@@ -1,0 +1,255 @@
+{
+  "question_id": "o_level.biology.5090.2012.s.12.q011",
+  "status": "ok",
+  "question_explanation": "The question asks students to identify the physiological process illustrated by arrows in a cross‑section of a green leaf.",
+  "classified_topics": {
+    "topic_id": "O-BIO-07",
+    "topic_name": "Transport in flowering plants",
+    "subtopic_id": "O-BIO-07.2",
+    "subtopic_name": "Water uptake and transpiration",
+    "confidence": 0.99,
+    "evidence": [],
+    "alternate_topics": []
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Simple recall of transpiration concept illustrated in a clear diagram",
+    "drivers": [
+      "recall",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard MCQ with no apparent issues",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "diagram_interpretation",
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Incorrectly associating the arrows with oxygen or sugar transport, or photosynthetic gaseous exchange"
+    ],
+    "keywords": [
+      "transpiration",
+      "water movement",
+      "stomata",
+      "leaf cross‑section"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The arrows illustrate water moving towards the stomata, which is the key step in transpiration",
+    "solution_steps": [
+      "Identify the diagram as a leaf cross‑section",
+      "Recognise the arrows as depicting water flow from mesophyll to stomata"
+    ],
+    "option_explanations": {
+      "A": "Carbon dioxide is released during respiration and moves out of the cell, not shown here.",
+      "B": "Oxygen is produced in photosynthesis and stomata release oxygen, but the diagram shows upward water movement, not gaseous movement.",
+      "C": "Sugars are translocated through the phloem, not indicated by arrows in this leaf diagram.",
+      "D": "Water moves to the stomata driving transpiration – this matches the arrows shown."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "D - water during transpiration"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question text and diagram reference present",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete leaf cross-section diagram with visible arrows and cell structures",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.2,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 5.15,
+          "matched_terms": [
+            "carbon",
+            "dioxide",
+            "green",
+            "photosynthesis",
+            "respiration",
+            "through",
+            "transport"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 4.95,
+          "matched_terms": [
+            "during",
+            "movement",
+            "oxygen",
+            "respiration",
+            "through",
+            "transport"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.2",
+          "subtopic_name": "Water uptake and transpiration",
+          "score": 4.4,
+          "matched_terms": [
+            "transpiration",
+            "transport",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 4.3,
+          "matched_terms": [
+            "during",
+            "oxygen",
+            "respiration",
+            "transport"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.3",
+          "subtopic_name": "Translocation",
+          "score": 3.95,
+          "matched_terms": [
+            "movement",
+            "translocation",
+            "transport",
+            "water"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of a green leaf cross-section with arrows showing substance movement through stomata and mesophyll cells",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question text and diagram reference present",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete leaf cross-section diagram with visible arrows and cell structures",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-07",
+      "subtopic_id": "O-BIO-07.2",
+      "confidence": 0.98,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-07",
+      "subtopic_id": "O-BIO-07.2",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

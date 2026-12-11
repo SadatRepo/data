@@ -1,0 +1,248 @@
+{
+  "question_id": "o_level.biology.5090.2025.w.12.q001",
+  "status": "review",
+  "question_explanation": "Test of recognising plant cell organelles and mapping diagram labels to a table.",
+  "classified_topics": {
+    "topic_id": "O-BIO-01",
+    "topic_name": "Cells",
+    "subtopic_id": "O-BIO-01.1",
+    "subtopic_name": "Cell structure and function",
+    "confidence": 0.98,
+    "evidence": [
+      "identifying plant cell organelles in diagram",
+      "matching labels with table entries"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Recall of organelle identities and simple diagram‑table matching",
+    "drivers": [
+      "recall",
+      "diagram_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Low risk but conflicting visual notes prompt review",
+    "recommended_action": "review_answer"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "organelles_identification",
+      "diagram_interpretation",
+      "table_interpretation"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing mitochondrion with chloroplast",
+      "assuming empty spaces represent nucleus"
+    ],
+    "keywords": [
+      "chloroplast",
+      "mitochondrion",
+      "ribosome",
+      "plant cell"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Option A lists a chloroplast for X and a mitochondrion for Y, matching the diagram labels as per the mark‑scheme.",
+    "solution_steps": [
+      "Read labels X and Y on diagram. Identify organelle X (chloroplast). Identify organelle Y (mitochondrion). Locate row in table that matches these identities. Row A fits the mark‑scheme definition."
+    ],
+    "option_explanations": {
+      "A": "Matches the diagram’s labels: X=chloroplast, Y=mitochondrion.",
+      "B": "Suggests Y is ribosome – not shown in diagram.",
+      "C": "Gives nucleus for X – wrong.",
+      "D": "Places mitochondrion for X and ribosome for Y – inconsistent with diagram and mark‑scheme."
+    },
+    "answer_confidence": 0.85,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question text and diagram visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full cell diagram visible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.7,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 5.8,
+          "matched_terms": [
+            "cell",
+            "nucleus",
+            "plant",
+            "structure",
+            "structures"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.2",
+          "subtopic_name": "Leaf structure",
+          "score": 3.1,
+          "matched_terms": [
+            "plant",
+            "structure",
+            "structures"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-15",
+          "topic_name": "Coordination and response in plants",
+          "subtopic_id": "O-BIO-15.1",
+          "subtopic_name": "Plant hormones and tropisms",
+          "score": 1.8,
+          "matched_terms": [
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 1.65,
+          "matched_terms": [
+            "cell",
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 1.3,
+          "matched_terms": [
+            "plant",
+            "structure"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Plant cell diagram with labels X and Y pointing to organelles, and a table of multiple-choice options below.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question text and diagram visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full cell diagram visible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.95,
+      "correct_option": "A",
+      "answer_confidence": 0.85
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

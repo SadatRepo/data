@@ -1,0 +1,244 @@
+{
+  "question_id": "o_level.biology.5090.2018.w.12.q039",
+  "status": "ok",
+  "question_explanation": "Determine which members of a family pedigree with a recessive disease must be heterozygous.",
+  "classified_topics": {
+    "topic_id": "O-BIO-17",
+    "topic_name": "Inheritance",
+    "subtopic_id": "O-BIO-17.3",
+    "subtopic_name": "Inheritance",
+    "confidence": 0.99,
+    "evidence": [
+      "pedigree diagram, recessive allele, determination of zygosity"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires understanding of Mendelian inheritance and pedigree interpretation beyond recall of definitions.",
+    "drivers": [
+      "conceptual",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard difficulty, no urgent issues identified.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "interpret pedigree",
+      "identify heterozygotes"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing homozygous carriers with heterozygotes",
+      "assuming parents of a diseased child must both be affected"
+    ],
+    "keywords": [
+      "pedigree",
+      "recessive allele",
+      "heterozygous",
+      "genotype"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Individuals 5 and 7 are parents of affected child 3, so they must carry one recessive allele each to produce a disease‑sufferer.",
+    "solution_steps": [
+      "Identify affected individuals (grey symbols). 3 is grey (affected).",
+      "Parents of 3 are 5 (female) and 6 (male) – 6 is also affected, so 6 must be homozygous recessive.\nThus 5 must provide one recessive allele and has to be heterozygous (carrier).",
+      "Individual 7 is the mother of 6; since 6 is affected, 7 must carry the recessive allele – heterozygous.\nSo the only pair guaranteed to be carriers is 5 and 7."
+    ],
+    "option_explanations": {
+      "A": "Both 5 and 7 are required to be carriers (heterozygous) to produce the affected child 3.",
+      "B": "3 is affected (homozygous recessive) and 6 is affected, but neither is guaranteed to be heterozygote – 6 must be homozygous recessive.",
+      "C": "2 is unaffected and could be homozygous dominant or carrier; 5 is carrier but 2 is not guaranteed.",
+      "D": "1 is affected (homozygous recessive); 4 is unaffected and could be either type, but neither must be heterozygous."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and diagram visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete pedigree diagram visible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.3,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 2.8,
+          "matched_terms": [
+            "disease"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.3",
+          "subtopic_name": "Inheritance",
+          "score": 2.5,
+          "matched_terms": [
+            "allele",
+            "gene",
+            "heterozygous",
+            "recessive",
+            "some"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.2",
+          "subtopic_name": "Mammalian sense organs",
+          "score": 1.0,
+          "matched_terms": [
+            "diagram",
+            "some"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 0.8,
+          "matched_terms": [
+            "disease"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.3",
+          "subtopic_name": "Immunity",
+          "score": 0.8,
+          "matched_terms": [
+            "disease"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Pedigree chart showing individuals 1-7 with disease status (recessive allele).",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and diagram visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete pedigree diagram visible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-17",
+      "subtopic_id": "O-BIO-17.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-17",
+      "subtopic_id": "O-BIO-17.3",
+      "confidence": 1,
+      "correct_option": "A",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

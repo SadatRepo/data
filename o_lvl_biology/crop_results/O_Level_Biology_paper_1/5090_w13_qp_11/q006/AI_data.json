@@ -1,0 +1,242 @@
+{
+  "question_id": "o_level.biology.5090.2013.w.11.q006",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of the physiological roles of specific plant cells—phloem cells for sugar transport and root hair cells for ion uptake.",
+  "classified_topics": {
+    "topic_id": "O-BIO-07",
+    "topic_name": "Transport in flowering plants",
+    "subtopic_id": "O-BIO-07.1",
+    "subtopic_name": "Xylem and phloem",
+    "confidence": 0.8925,
+    "evidence": [
+      "Nucleus: question explicitly asks about phloem cells and root hair cells functions. Phloem cells are covered under Xylem and phloem, root hair cells under water uptake; both belong to transport in plants."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "straight recall of cell functions",
+    "drivers": [
+      "recall",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "standard item, no obvious issues",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "classification"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing sugar transport with photosynthesis; thinking root hair cells transpire"
+    ],
+    "keywords": [
+      "phloem",
+      "root hair",
+      "sugar transport",
+      "ion uptake"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Phloem cells transport sugars and root‑hair cells take up ions.",
+    "solution_steps": [
+      "Identify the role of phloem cells – sugar transport.",
+      "Identify the role of root hair cells – ion uptake.",
+      "Match these roles with the table entries (A)."
+    ],
+    "option_explanations": {
+      "A": "phloem: sugar transport, root hair: ion uptake – matches known functions.",
+      "B": "root hair cannot transpire.",
+      "C": "phloem does not photosynthesize and ion uptake is root‑hair function – mixed mismatch.",
+      "D": "phloem does not photosynthesize and root hair does not transpirate."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "The table is fully visible with all headers and option values readable."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.85,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 6.45,
+          "matched_terms": [
+            "cells",
+            "function",
+            "hair",
+            "ion",
+            "phloem",
+            "root",
+            "transpiration",
+            "transport",
+            "uptake"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 5.6,
+          "matched_terms": [
+            "cell",
+            "cells",
+            "function",
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 4.8,
+          "matched_terms": [
+            "cells",
+            "function",
+            "hair",
+            "ion",
+            "plant",
+            "root",
+            "transpiration",
+            "transport",
+            "uptake"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.2",
+          "subtopic_name": "Water uptake and transpiration",
+          "score": 4.4,
+          "matched_terms": [
+            "transpiration",
+            "transport",
+            "uptake"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 4.3,
+          "matched_terms": [
+            "cell",
+            "photosynthesis",
+            "plant",
+            "transport"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "A table with columns 'phloem cells' and 'root hair cells' and rows A-D listing functions (sugar transport, ion uptake, transpiration, photosynthesis).",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "The table is fully visible with all headers and option values readable."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-07",
+      "subtopic_id": "O-BIO-07.1",
+      "confidence": 0.7,
+      "second_choice_subtopic_id": "O-BIO-07.2",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": "question involves both phloem and root hair cells, spanning two subtopics"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-07",
+      "subtopic_id": "O-BIO-07.1",
+      "confidence": 0.95,
+      "correct_option": "A",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

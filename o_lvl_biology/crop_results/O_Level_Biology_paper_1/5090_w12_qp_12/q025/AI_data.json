@@ -1,0 +1,257 @@
+{
+  "question_id": "o_level.biology.5090.2012.w.12.q025",
+  "status": "ok",
+  "question_explanation": "Interpret the trends in smoking prevalence and lung cancer deaths to determine which smoking pattern could explain the rise in deaths between 1950 and 1975.",
+  "classified_topics": {
+    "topic_id": "O-BIO-12",
+    "topic_name": "Disease and immunity",
+    "subtopic_id": "O-BIO-12.1",
+    "subtopic_name": "Disease",
+    "confidence": 0.96,
+    "alternate_topics": [],
+    "evidence": [
+      "percentage of smokers",
+      "number of lung cancer deaths",
+      "graph showing trends",
+      "syllabus excerpt mentioning effects of tobacco smoke under O-BIO-12.1"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires interpreting two line graphs, recognising the latency between smoking exposure and cancer development, and selecting the appropriate causal statement.",
+    "drivers": [
+      "data_interpretation",
+      "graph_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is clear, all required visuals are present, and the answer is unambiguous.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "data_interpretation",
+      "graph_interpretation",
+      "analysis"
+    ],
+    "cognitive_level": "analysis",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming the effect of smoking on lung cancer is immediate",
+      "Assuming current smoking rates directly determine current death rates"
+    ],
+    "keywords": [
+      "smoking",
+      "lung cancer",
+      "time lag",
+      "graph interpretation"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The rise in lung cancer deaths between 1950 and 1975 occurred while smoking prevalence was falling, indicating a delayed effect of a higher proportion of smokers before 1950.",
+    "solution_steps": [
+      "Observe that the percentage of smokers declines from 1950 to 2000.",
+      "Observe that lung cancer deaths increase from 1950 to about 1975 before later declining.",
+      "Recall that cancer development has a latency period; exposure earlier can cause deaths later.",
+      "Conclude that a higher percentage of smokers before 1950 would lead to increased deaths in the following decades.",
+      "Select option C."
+    ],
+    "option_explanations": {
+      "A": "A lower percentage of smokers before 1950 would not explain an increase in deaths.",
+      "B": "A lower percentage of smokers after 1950 cannot account for the rise that occurred up to 1975.",
+      "C": "A higher percentage of smokers before 1950 provides a plausible delayed cause for the rise in deaths.",
+      "D": "Higher smoking after 1950 would affect deaths later than 1975 due to the latency period."
+    },
+    "answer_confidence": 0.98,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Contains full question text and all options",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Contains both graphs needed to analyze the trends",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 1.5,
+          "matched_terms": [
+            "between",
+            "cancer",
+            "lung"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.2",
+          "subtopic_name": "Asexual and sexual reproduction",
+          "score": 1.5,
+          "matched_terms": [
+            "after",
+            "between",
+            "changes"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.1",
+          "subtopic_name": "Variation",
+          "score": 1.5,
+          "matched_terms": [
+            "between",
+            "caused",
+            "number"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 1.0,
+          "matched_terms": [
+            "higher",
+            "lower"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.0,
+          "matched_terms": [
+            "number",
+            "table"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Two line graphs: left shows 'percentage of smokers' decreasing from 1950 to 2000; right shows 'number of lung cancer deaths per thousand' increasing from 1950 to a peak around 1975-1980 then decreasing. Options A-D relate to smoker percentages before/after 1950.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Contains full question text and all options",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Contains both graphs needed to analyze the trends",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-12.3",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.4",
+      "confidence": 0.9,
+      "correct_option": "C",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

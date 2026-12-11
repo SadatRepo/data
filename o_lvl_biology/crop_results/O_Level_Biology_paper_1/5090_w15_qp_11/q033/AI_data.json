@@ -1,0 +1,246 @@
+{
+  "question_id": "o_level.biology.5090.2015.w.11.q033",
+  "status": "ok",
+  "question_explanation": "Identifying botanical terms for pea pod structures labelled P (seed), Q (fruit) and R (pericarp).",
+  "classified_topics": {
+    "topic_id": "O-BIO-16",
+    "topic_name": "Development of organisms and continuity of life",
+    "subtopic_id": "O-BIO-16.3",
+    "subtopic_name": "Sexual reproduction in plants",
+    "confidence": 0.872,
+    "evidence": [
+      "Label P corresponds to the seed, Q to the entire pod (fruit), R to the inner wall (pericarp)"
+    ],
+    "alternate_topics": []
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Recall of basic plant terminology and matching labels in a simple diagram",
+    "drivers": [
+      "recall",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Correct answer provided in mark scheme; no ambiguity.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "definition",
+    "common_misconceptions": [
+      "Confusing fruit, seed and pericarp",
+      "Mislabeling the inner pod wall as testa"
+    ],
+    "keywords": [
+      "pea pod",
+      "fruit",
+      "seed",
+      "pericarp",
+      "testa"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The labels match seed, fruit and pericarp respectively.",
+    "solution_steps": [
+      "Examine diagram: P is the seed inside the pod.",
+      "Q is the pod itself, which is a fruit (legume).",
+      "R is the inner wall of the pod, i.e. the pericarp.",
+      "Compare with options – option C lists seed–fruit–pericarp in that order.",
+      "Hence C is correct."
+    ],
+    "option_explanations": {
+      "A": "Lists fruit–seed–pericarp; P is a seed, not a fruit.",
+      "B": "Lists fruit–testa–seed; R is pericarp, not testa.",
+      "C": "Matches the diagram: seed (P), fruit (Q), pericarp (R).",
+      "D": "Lists seed–fruit–testa; R should be pericarp, not testa."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full diagram and table visible"
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Diagram shows P (seeds), Q (pod/fruit), R (inner wall/pericarp)"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.3,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-15",
+          "topic_name": "Coordination and response in plants",
+          "subtopic_id": "O-BIO-15.1",
+          "subtopic_name": "Plant hormones and tropisms",
+          "score": 1.8,
+          "matched_terms": [
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.2",
+          "subtopic_name": "Asexual and sexual reproduction",
+          "score": 1.5,
+          "matched_terms": [
+            "fruit",
+            "seed",
+            "testa"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.2",
+          "subtopic_name": "Leaf structure",
+          "score": 1.3,
+          "matched_terms": [
+            "plant",
+            "structures"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 1.15,
+          "matched_terms": [
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 1.0,
+          "matched_terms": [
+            "plant",
+            "structures"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of a pea pod with labels P, Q, R pointing to seeds, the whole pod, and the inner pod wall respectively. Table lists options for these labels.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full diagram and table visible"
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Diagram shows P (seeds), Q (pod/fruit), R (inner wall/pericarp)"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-16",
+      "subtopic_id": "O-BIO-16.3",
+      "confidence": 0.92,
+      "second_choice_subtopic_id": "O-BIO-16.2",
+      "second_choice_confidence": 0.68,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-16",
+      "subtopic_id": "O-BIO-16.3",
+      "confidence": 0.8,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "question_id": "o_level.biology.5090.2018.s.12.q009",
+  "status": "ok",
+  "question_explanation": "Tests knowledge of dietary causes of rickets, a vitamin D deficiency disease.",
+  "classified_topics": {
+    "topic_id": "O-BIO-08",
+    "topic_name": "Human nutrition",
+    "subtopic_id": "O-BIO-08.1",
+    "subtopic_name": "Diet",
+    "confidence": 0.98,
+    "evidence": [
+      "rickets caused by vitamin D deficiency",
+      "vitamin D from sunlight and dairy products"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Recall of disease causes",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard difficulty, not urgent review",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Assuming rickets due to calcium deficiency alone"
+    ],
+    "keywords": [
+      "rickets",
+      "vitamin D",
+      "sunlight",
+      "dairy"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Rickets results from a deficiency of vitamin‑D, which is obtained from diet (especially dairy) and sunlight. Option D describes both a poor vitamin‑D diet and lack of sun exposure.",
+    "solution_steps": [
+      "Identify that rickets is due to lack of vitamin‑D"
+    ],
+    "option_explanations": {
+      "A": "Meat does not supply vitamin‑D; wholemeal cereals are inadequate.",
+      "B": "Polished rice lacks vitamin‑D; vegetarian diet alone would not normally cause rickets.",
+      "C": "Overcooked vegetables lose vitamin‑C but not vitamin‑D; fruit deficiency is not the main cause.",
+      "D": "Low dairy (source of vitamin‑D) and minimal sun exposure are classic causes of rickets."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 3.65,
+          "matched_terms": [
+            "diet",
+            "most",
+            "only",
+            "rickets"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 1.0,
+          "matched_terms": [
+            "most",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.0,
+          "matched_terms": [
+            "most",
+            "present"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 1.0,
+          "matched_terms": [
+            "not",
+            "only"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 1.0,
+          "matched_terms": [
+            "most",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.1",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

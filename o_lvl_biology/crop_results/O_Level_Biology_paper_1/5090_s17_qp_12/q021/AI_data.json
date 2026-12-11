@@ -1,0 +1,232 @@
+{
+  "question_id": "o_level.biology.5090.2017.s.12.q021",
+  "status": "ok",
+  "question_explanation": "Select the combination of eye structures (cornea, lens, sclera) that light passes through on its way to the retina.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.2",
+    "subtopic_name": "Mammalian sense organs",
+    "confidence": 0.96,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks which eye structures (cornea, lens, sclera) light passes through before reaching the retina.",
+      "Syllabus O-BIO-14.2 explicitly covers the anatomy of the eye, including cornea and lens functions related to light passage.",
+      "The sclera is not part of the light path, which aligns with the functional description in O-BIO-14.2."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires simple recall of eye anatomy and interpretation of a yes/no table; no calculations or multi‑step reasoning are needed.",
+    "drivers": [
+      "recall",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The content is straightforward, correctly aligned with the syllabus, and the answer is unambiguous.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identify eye structures involved in the light path"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "believing the sclera is transparent and part of the light path"
+    ],
+    "keywords": [
+      "cornea",
+      "lens",
+      "sclera",
+      "retina",
+      "eye"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Light travels through the cornea and lens but not the sclera before reaching the retina.",
+    "solution_steps": [
+      "Identify the three structures listed: cornea, lens, sclera.",
+      "Recall that the cornea and lens are transparent and refract/focus light, whereas the sclera is opaque.",
+      "Mark 'yes' for cornea and lens, 'no' for sclera, which corresponds to option B."
+    ],
+    "option_explanations": {
+      "A": "Indicates light passes through all three structures; incorrect because the sclera is opaque.",
+      "B": "Cornea yes, lens yes, sclera no – correct.",
+      "C": "Cornea yes, lens no, sclera yes – incorrect; lens is required for focusing light.",
+      "D": "All 'no' – incorrect; light must pass through at least the cornea and lens."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Complete table and text visible.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.2",
+          "subtopic_name": "Mammalian sense organs",
+          "score": 2.5,
+          "matched_terms": [
+            "cornea",
+            "lens",
+            "light",
+            "retina",
+            "structures"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.0,
+          "matched_terms": [
+            "structures",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 1.0,
+          "matched_terms": [
+            "light",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 1.0,
+          "matched_terms": [
+            "light",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 1.0,
+          "matched_terms": [
+            "light",
+            "through"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table with columns cornea, lens, sclera and rows A, B, C, D containing checkmarks (✓) and crosses (x). Key indicates ✓ = yes and x = no.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Complete table and text visible.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.2",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.85,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

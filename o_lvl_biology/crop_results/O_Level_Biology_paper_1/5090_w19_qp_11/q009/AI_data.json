@@ -1,0 +1,198 @@
+{
+  "question_id": "o_level.biology.5090.2019.w.11.q009",
+  "status": "ok",
+  "question_explanation": "The question tests recall of the organ in the human alimentary canal where both mechanical and chemical digestion of food take place.",
+  "classified_topics": {
+    "topic_id": "O-BIO-08",
+    "topic_name": "Human nutrition",
+    "subtopic_id": "O-BIO-08.3",
+    "subtopic_name": "Digestion and absorption",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks where food undergoes both physical (mechanical) and chemical breakdown.",
+      "The stomach is the organ where mechanical churning and chemical digestion by gastric juice occur.",
+      "This tests knowledge of the digestive function of the stomach, which falls under the subtopic Digestion and absorption."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The answer requires simple factual recall of the function of the stomach.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The answer is unambiguous and matches the mark scheme; no further review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing the stomach with the liver, colon or rectum as the site of digestion"
+    ],
+    "keywords": [
+      "digestion",
+      "stomach",
+      "mechanical digestion",
+      "chemical digestion",
+      "food breakdown"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The stomach is the organ where food is mechanically churned and chemically broken down by gastric acid and enzymes.",
+    "solution_steps": [
+      "Identify the organs listed in the options.",
+      "Recall that the stomach performs mechanical (churning) and chemical (acid, pepsin) digestion.",
+      "Recognise that the colon, liver and rectum do not carry out primary digestion."
+    ],
+    "option_explanations": {
+      "A": "The colon mainly absorbs water and electrolytes; it does not perform primary digestion.",
+      "B": "The liver produces bile that aids digestion but does not directly break down food.",
+      "C": "The rectum stores feces and is involved in expulsion, not digestion.",
+      "D": "The stomach carries out both mechanical and chemical breakdown of food."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.85,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 4.0,
+          "matched_terms": [
+            "breakdown",
+            "chemical",
+            "colon",
+            "food",
+            "liver",
+            "physical",
+            "rectum",
+            "stomach"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 3.15,
+          "matched_terms": [
+            "food",
+            "present",
+            "where"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 2.0,
+          "matched_terms": [
+            "do",
+            "food",
+            "not",
+            "where"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.5,
+          "matched_terms": [
+            "breakdown",
+            "chemical",
+            "liver"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 1.5,
+          "matched_terms": [
+            "food",
+            "liver",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.3",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

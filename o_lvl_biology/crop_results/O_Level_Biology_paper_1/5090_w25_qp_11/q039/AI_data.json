@@ -1,0 +1,258 @@
+{
+  "question_id": "o_level.biology.5090.2025.w.11.q039",
+  "status": "ok",
+  "question_explanation": "Which stage in the nitrogen cycle diagram is caused by a non‑biological process?",
+  "classified_topics": {
+    "topic_id": "O-BIO-19",
+    "topic_name": "Relationships of organisms with one another and with the environment",
+    "subtopic_id": "O-BIO-19.2",
+    "subtopic_name": "Nutrient cycles",
+    "confidence": 0.99,
+    "evidence": [
+      "Diagram of nitrogen cycle",
+      "Stage labels A‑D",
+      "Question asks which stage is not brought about by living bacteria"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires identification of diagram stages and recognising a non‑bacterial process",
+    "drivers": [
+      "diagram_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Answer provided in mark scheme, straightforward visual",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "conceptual"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "mistaking lightning for bacterial action",
+      "confusing plant uptake with bacterial nitrification"
+    ],
+    "keywords": [
+      "nitrogen cycle",
+      "bacteria",
+      "nitrogen fixation",
+      "nitrification",
+      "lightning",
+      "plant uptake"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Lightning converts atmospheric nitrogen to nitrates – a chemical, non‑biological process, so it is not performed by living bacteria.",
+    "solution_steps": [
+      "Identify each stage in the diagram",
+      "Determine which stages are biological (involving bacteria)",
+      "Recognise lightning is an abiotic process"
+    ],
+    "option_explanations": {
+      "A": "Lightning converting atmospheric N₂ to nitrates – an abiotic chemical reaction.",
+      "B": "Nitrates taken up by plants for growth – a stage involving plant cells, not bacteria.",
+      "C": "Ammonium conversion to nitrates (nitrification) – carried out by nitrifying bacteria.",
+      "D": "Other bacterial transformations within the soil, e.g., ammonification of organic matter."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Question text and diagram labels present",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Diagram is complete and readable, contains all stage labels (A-D) needed to answer the question",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.2",
+          "subtopic_name": "Nutrient cycles",
+          "score": 2.5,
+          "matched_terms": [
+            "bacteria",
+            "cycle",
+            "nitrogen",
+            "not",
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 2.15,
+          "matched_terms": [
+            "need",
+            "plant",
+            "provide"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 2.0,
+          "matched_terms": [
+            "need",
+            "nitrogen",
+            "not",
+            "some"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.1",
+          "subtopic_name": "Biotechnology",
+          "score": 2.0,
+          "matched_terms": [
+            "bacteria",
+            "growth",
+            "need",
+            "supply"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.4",
+          "subtopic_name": "Effects of humans on ecosystems",
+          "score": 2.0,
+          "matched_terms": [
+            "growth",
+            "nitrogen",
+            "plant",
+            "soil"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of nitrogen cycle with stages labeled A, B, C, D; question asks which stage is not from living bacteria",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Question text and diagram labels present",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Diagram is complete and readable, contains all stage labels (A-D) needed to answer the question",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.2",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

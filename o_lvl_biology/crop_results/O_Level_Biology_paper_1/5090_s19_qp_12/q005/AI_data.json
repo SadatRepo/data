@@ -1,0 +1,189 @@
+{
+  "question_id": "o_level.biology.5090.2019.s.12.q005",
+  "status": "ok",
+  "question_explanation": "Tests recall of the physiological impact of nitrate deficiency on plant leaf development.",
+  "classified_topics": {
+    "topic_id": "O-BIO-06",
+    "topic_name": "Plant nutrition",
+    "subtopic_id": "O-BIO-06.3",
+    "subtopic_name": "Mineral nutrition",
+    "confidence": 0.98,
+    "evidence": [
+      "Effect of nitrate deficiency on leaf growth",
+      "Nitrate as a nitrogen source vital for cell division in young leaves"
+    ],
+    "alternate_topics": []
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Requires recall of textbook knowledge about nitrate as a mineral nutrient",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Straightforward question with authoritative answer, low urgency for review",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Nitrate deficiency causes dark green leaves",
+      "It primarily causes wilting"
+    ],
+    "keywords": [
+      "nitrate",
+      "leaf",
+      "deficiency",
+      "growth"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Young leaves are the first to show reduced growth when nitrate is scarce.",
+    "solution_steps": [
+      "Identify that nitrate is a key nitrogen source for growth.",
+      "Recognise that lack of this nutrient slows cell division.\nNote that young leaves, undergoing active growth, are most affected."
+    ],
+    "option_explanations": {
+      "A": "All leaves turning dark green is an effect of chlorophyll excess, not nitrate deficiency.\nB:\"Leaves lose their yellow colour\" is contradictory; leaves normally yellow due to chlorophyll.\nC:\"The leaves wilt\" results from water stress, not nitrate lack.\nD:\"Young leaves grow very slowly\" reflects reduced growth rate from nitrogen deficiency."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "Young leaves grow very slowly."
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 2.8,
+          "matched_terms": [
+            "ions",
+            "leaves",
+            "nitrate",
+            "plant",
+            "their"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 2.15,
+          "matched_terms": [
+            "effect",
+            "green",
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 2.0,
+          "matched_terms": [
+            "effect",
+            "ions",
+            "not",
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 2.0,
+          "matched_terms": [
+            "ions",
+            "leaves",
+            "nitrate",
+            "their"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.2",
+          "subtopic_name": "Nutrient cycles",
+          "score": 2.0,
+          "matched_terms": [
+            "ions",
+            "nitrate",
+            "not",
+            "plant"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-07.1",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.3",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

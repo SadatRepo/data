@@ -1,0 +1,236 @@
+{
+  "question_id": "o_level.biology.5090.2024.s.11.q002",
+  "status": "ok",
+  "question_explanation": "The question tests a candidate’s ability to classify an organism based on the presence of DNA in a cellular structure, recognising that viruses lack cellular structure and therefore cannot be classified as organisms.",
+  "classified_topics": {
+    "topic_id": "O-BIO-02",
+    "topic_name": "Classification",
+    "subtopic_id": "O-BIO-02.2",
+    "subtopic_name": "Features of organisms",
+    "confidence": 0.99,
+    "evidence": [
+      "Stem refers to DNA in a cellular structure, a key distinguishing feature for cellular organisms.",
+      "Options distinguish bacterial and fungal cells from viruses, reflecting classification based on cellular structure."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Retrieval of basic knowledge regarding cellular organization versus viruses, straightforward table interpretation.",
+    "drivers": [
+      "recall",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Answer sourced from the mark scheme, no ambiguity detected.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "classification",
+      "conceptual understanding"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "viruses are considered organisms due to having DNA/RNA"
+    ],
+    "keywords": [
+      "DNA",
+      "cellular structure",
+      "bacteria",
+      "fungi",
+      "virus",
+      "classification"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The organism contains DNA in a cellular structure, so it could be a bacterium but not a virus, which lacks cellular structure.",
+    "solution_steps": [
+      "Identify that DNA inside a cellular structure indicates a cellular organism.",
+      "Recognise that viruses do not have a cellular structure.",
+      "Select the option matching this relationship."
+    ],
+    "option_explanations": {
+      "A": "Bacteria is correct for could belong to, but fungi could belong to as well; option fails because fungal organisms also have DNA in cells.",
+      "B": "Correct: Bacteria has cellular structure; viruses lack it.",
+      "C": "Wrong: Fungi belong but bacteria also have cells.",
+      "D": "Wrong: Viruses cannot belong here; bacteria also possess cells."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "Option B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question and table visible."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 4.15,
+          "matched_terms": [
+            "dna",
+            "group",
+            "organism",
+            "organisms",
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.2",
+          "subtopic_name": "DNA",
+          "score": 3.65,
+          "matched_terms": [
+            "contains",
+            "dna",
+            "not",
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-02",
+          "topic_name": "Classification",
+          "subtopic_id": "O-BIO-02.2",
+          "subtopic_name": "Features of organisms",
+          "score": 2.65,
+          "matched_terms": [
+            "organisms",
+            "viruses"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 2.3,
+          "matched_terms": [
+            "not",
+            "organisms",
+            "structure",
+            "viruses"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.2",
+          "subtopic_name": "Nutrient cycles",
+          "score": 2.3,
+          "matched_terms": [
+            "bacteria",
+            "fungi",
+            "not",
+            "organisms"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "A table listing four options (A, B, C, D) with two columns: 'could belong to' and 'could not belong to'.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question and table visible."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-02",
+      "subtopic_id": "O-BIO-02.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-02",
+      "subtopic_id": "O-BIO-02.2",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

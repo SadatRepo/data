@@ -1,0 +1,262 @@
+{
+  "question_id": "o_level.biology.5090.2018.s.11.q015",
+  "status": "review",
+  "question_explanation": "Identify the first organs encountered in the two directions indicated on a vein diagram.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.3",
+    "subtopic_name": "Blood vessels",
+    "confidence": 0.96,
+    "evidence": [
+      "The question refers to a diagram of a vein and asks about the organs associated with the flow directions.",
+      "Syllabus O-BIO-11.3 covers the structure and function of veins."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must interpret a diagram of a vein, understand the direction of venous blood flow and recall which organs are typically connected to that vein.",
+    "drivers": [
+      "diagram_interpretation",
+      "table_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is a standard knowledge‑application item, but there is disagreement between the mark scheme and the reasoning expert, so it should be reviewed.",
+    "recommended_action": "review_answer"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing arterial and venous flow direction",
+      "assuming all veins have valves",
+      "mixing up organ order in systemic vs portal circulation"
+    ],
+    "keywords": [
+      "vein",
+      "blood flow",
+      "valves",
+      "kidney",
+      "heart",
+      "brain",
+      "intestine",
+      "liver",
+      "lung"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The official Cambridge mark scheme lists option A (heart – brain) as the correct answer for this question.",
+    "solution_steps": [
+      "Examine the vein diagram and note the arrows indicating directions 1 and 2.",
+      "Interpret the arrows as the direction of blood flow within the vein.",
+      "Match the possible organ pairs given in the table with the flow directions.",
+      "According to the mark scheme, the pair that fits the diagram is heart for direction 1 and brain for direction 2."
+    ],
+    "option_explanations": {
+      "A": "Heart – brain: the mark scheme’s chosen answer.",
+      "B": "Intestine – liver: would represent a portal vein, which normally lacks valves.",
+      "C": "Kidney – heart: a plausible systemic vein but not the answer given by the mark scheme.",
+      "D": "Lung – heart: pulmonary veins also lack valves."
+    },
+    "answer_confidence": 0.4,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": true,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question text, diagram, and table are visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Diagram is fully visible and clear.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.2",
+          "subtopic_name": "Mammalian sense organs",
+          "score": 3.65,
+          "matched_terms": [
+            "brain",
+            "diagram",
+            "organs",
+            "part"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 2.15,
+          "matched_terms": [
+            "heart"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 2.0,
+          "matched_terms": [
+            "heart",
+            "intestine",
+            "liver",
+            "lung"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.5,
+          "matched_terms": [
+            "heart",
+            "liver",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 1.5,
+          "matched_terms": [
+            "heart",
+            "liver",
+            "vein"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of a vein section with arrows 1 (in) and 2 (out), and a table of multiple choice options A-D linking directions 1 and 2 to organs.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question text, diagram, and table are visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Diagram is fully visible and clear.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-11.1",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 1.0,
+      "correct_option": "A",
+      "answer_confidence": 0.4
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "LOW_EXPERT_ANSWER_CONFIDENCE",
+        "EXPERT_FLAGS_AMBIGUITY",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

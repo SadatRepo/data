@@ -1,0 +1,201 @@
+{
+  "question_id": "o_level.biology.5090.2015.w.11.q040",
+  "status": "ok",
+  "question_explanation": "The question asks what advantage results from engineering bacteria to produce human insulin.",
+  "classified_topics": {
+    "topic_id": "O-BIO-18",
+    "topic_name": "Biotechnology and genetic modification",
+    "subtopic_id": "O-BIO-18.2",
+    "subtopic_name": "Genetic modification",
+    "confidence": 0.99,
+    "evidence": [
+      "Genetic engineering of bacteria to produce human insulin is a classic example of genetic modification"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires recall of the purpose of genetically engineered insulin production and understanding of immune response",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard exam question with straightforward answer",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "definition",
+    "common_misconceptions": [
+      "Believing bacteria require no glucose after engineering",
+      "Assuming engineered bacteria grow faster"
+    ],
+    "keywords": [
+      "bacteria",
+      "genetic engineering",
+      "insulin",
+      "immune response"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Engineering bacteria to produce human insulin results in a protein that is identical to that produced in humans, so it is not recognised as foreign and does not elicit an immune response.",
+    "solution_steps": [
+      "1. Recognise that bacteria synthesize the human insulin gene product.",
+      "2. This insulin is the same as endogenous human insulin.",
+      "3. The immune system recognises it as self; no immune reaction occurs."
+    ],
+    "option_explanations": {
+      "A": "Bacteria still need glucose as carbon source when producing insulin.",
+      "B": "Growth rate is unchanged by expression of the insulin gene.",
+      "C": "Insulin still requires purification and quality control before use.",
+      "D": "Correct: the produced insulin is human and therefore unlikely to provoke an immune response."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 4.15,
+          "matched_terms": [
+            "glucose",
+            "grow",
+            "insulin",
+            "need",
+            "response"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 3.5,
+          "matched_terms": [
+            "bacteria",
+            "bacterial",
+            "can",
+            "do",
+            "into",
+            "not",
+            "when"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.2",
+          "subtopic_name": "Genetic modification",
+          "score": 3.5,
+          "matched_terms": [
+            "bacteria",
+            "bacterial",
+            "dna",
+            "gene",
+            "human",
+            "insulin",
+            "into"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.2",
+          "subtopic_name": "DNA",
+          "score": 3.15,
+          "matched_terms": [
+            "dna",
+            "gene",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.1",
+          "subtopic_name": "Nuclear division",
+          "score": 3.0,
+          "matched_terms": [
+            "can",
+            "dna",
+            "genetically",
+            "human",
+            "not",
+            "produce"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.2",
+      "confidence": 0.97,
+      "second_choice_subtopic_id": "O-BIO-18.1",
+      "second_choice_confidence": 0.33,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.2",
+      "confidence": 0.99,
+      "correct_option": "D",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

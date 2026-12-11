@@ -1,0 +1,256 @@
+{
+  "question_id": "o_level.biology.5090.2021.s.12.q008",
+  "status": "ok",
+  "question_explanation": "Interpret a nutrient bar chart to predict which combination of food‑test results best matches the composition of peanuts.",
+  "classified_topics": {
+    "topic_id": "O-BIO-04",
+    "topic_name": "Biological molecules",
+    "subtopic_id": "O-BIO-04.2",
+    "subtopic_name": "Food tests",
+    "confidence": 0.99,
+    "evidence": [
+      "Graph of nutrient percentages",
+      "Table of Benedict’s, biuret, ethanol emulsion and iodine test results"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires graph reading and mapping to qualitative test outcomes rather than complex calculation.",
+    "drivers": [
+      "graph_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard multiple‑choice question with little ambiguity.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "data_interpretation",
+      "conceptual_application"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming all sugars are present",
+      "Confusing starch with sugars",
+      "Thinking all tests give colour changes of the same type"
+    ],
+    "keywords": [
+      "nutrients",
+      "peanuts",
+      "Benedict’s test",
+      "biuret test",
+      "ethanol emulsion test",
+      "iodine test",
+      "reducing sugars",
+      "proteins",
+      "lipids",
+      "starch"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Peanuts contain low sugars, moderate proteins and high fats, and almost no starch. The Benedict’s test shows a weak positive (yellow), biuret a strong positive (purple), ethanol emulsion a positive lipid result (white), and iodine a negative starch result (brown).",
+    "solution_steps": [
+      "Read percentages of sugars, proteins and fats from the graph.\nDetermine expected colour changes for each test based on typical responses.\nMatch the predicted colours to a row in the table – row A is the only match."
+    ],
+    "option_explanations": {
+      "A": "Matches low sugar (yellow), high protein (purple), high fat (white) and no starch (brown).",
+      "B": "Black in Benedict’s would indicate no reaction, contradicting presence of sugars; blue in iodine indicates starch. Not suitable.",
+      "C": "Red in Benedict’s would indicate a strong positive sugar concentration; not consistent with low sugar in peanuts.",
+      "D": "Blue in Benedict’s indicates negligible sugars; also iodine blue signals starch presence – not the case."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and table visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete graph visible showing nutrient percentages."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 9.5486,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 11.0486,
+          "matched_terms": [
+            "Food tests",
+            "food",
+            "graph",
+            "results",
+            "table",
+            "tests"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 1.5,
+          "matched_terms": [
+            "food",
+            "red",
+            "white"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.1",
+          "subtopic_name": "Biotechnology",
+          "score": 1.5,
+          "matched_terms": [
+            "alcohol",
+            "alcohols",
+            "ethanol"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 1.0,
+          "matched_terms": [
+            "blue",
+            "iodine"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 1.0,
+          "matched_terms": [
+            "food",
+            "tests"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Bar chart showing nutrient percentages: sugars (~5-10%), fats (~50%), proteins (~30%). Table with 4 rows (A-D) showing test results for Benedict's, biuret, ethanol emulsion, and iodine tests.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and table visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete graph visible showing nutrient percentages."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-04.1",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.2",
+      "confidence": 0.98,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "question_id": "o_level.biology.5090.2010.w.11.q009",
+  "status": "ok",
+  "question_explanation": "The question asks which chemical test can be used to detect the presence of an enzyme (protein) in a biological washing powder.",
+  "classified_topics": {
+    "topic_id": "O-BIO-05",
+    "topic_name": "Enzymes",
+    "subtopic_id": "O-BIO-05.1",
+    "subtopic_name": "Enzyme action",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Enzymes are proteins; the biuret test detects peptide bonds in proteins, thus indicating the presence of enzymes in a washing powder."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The answer requires simple recall of which test detects proteins.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Straightforward factual recall; no ambiguity or complex reasoning required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing the biuret test with tests for sugars or starch.",
+      "Assuming enzymes are detected by Benedict’s or iodine tests."
+    ],
+    "keywords": [
+      "enzyme",
+      "protein",
+      "biuret test",
+      "washing powder",
+      "chemical test"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The biuret test reacts with peptide bonds in proteins, confirming the presence of enzymes which are proteins.",
+    "solution_steps": [
+      "Recognise that enzymes are proteins.",
+      "Recall that the biuret test detects peptide bonds in proteins.",
+      "Select the biuret test as the appropriate chemical test."
+    ],
+    "option_explanations": {
+      "A": "Benedict’s test detects reducing sugars, not enzymes.",
+      "B": "Biuret test reacts with peptide bonds in proteins, indicating enzymes.",
+      "C": "Ethanol emulsion test is used for detecting oils/fats, not enzymes.",
+      "D": "Iodine solution tests for starch, not enzymes."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.1",
+          "subtopic_name": "Enzyme action",
+          "score": 3.65,
+          "matched_terms": [
+            "biological",
+            "chemical",
+            "enzyme",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.1",
+          "subtopic_name": "Biotechnology",
+          "score": 3.0,
+          "matched_terms": [
+            "alcohol",
+            "alcohols",
+            "biological",
+            "ethanol",
+            "presence",
+            "washing"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.65,
+          "matched_terms": [
+            "biological",
+            "present"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 1.5,
+          "matched_terms": [
+            "biological",
+            "enzyme",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 1.0,
+          "matched_terms": [
+            "iodine",
+            "solution"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-05",
+      "subtopic_id": "O-BIO-05.1",
+      "confidence": 0.99,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

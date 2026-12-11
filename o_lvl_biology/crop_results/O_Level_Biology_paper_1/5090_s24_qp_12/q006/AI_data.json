@@ -1,0 +1,191 @@
+{
+  "question_id": "o_level.biology.5090.2024.s.12.q006",
+  "status": "ok",
+  "question_explanation": "The question asks which laboratory test is used to detect glucose in a sample.",
+  "classified_topics": {
+    "topic_id": "O-BIO-04",
+    "topic_name": "Biological molecules",
+    "subtopic_id": "O-BIO-04.2",
+    "subtopic_name": "Food tests",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Benedict’s test is a standard food test for detecting reducing sugars such as glucose.",
+      "The question asks which laboratory test can be used to determine the presence of glucose."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires recall of a specific biochemical test; no calculation or multi‑step reasoning is needed.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Routine recall question with a clear, unambiguous answer; no special review required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Biuret test is for proteins, not glucose.",
+      "Iodine test detects starch, not glucose.",
+      "Ethanol emulsion test is for fats, not glucose."
+    ],
+    "keywords": [
+      "glucose",
+      "Benedict test",
+      "food tests",
+      "reducing sugars"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Benedict’s test detects reducing sugars such as glucose.",
+    "solution_steps": [
+      "Add the sample to Benedict’s reagent.",
+      "Heat the mixture gently.",
+      "Observe a colour change to orange/red if glucose is present."
+    ],
+    "option_explanations": {
+      "A": "Correct – Benedict’s test is used to test for reducing sugars like glucose.",
+      "B": "Incorrect – Biuret test is for proteins.",
+      "C": "Incorrect – Ethanol emulsion test is not a standard carbohydrate test.",
+      "D": "Incorrect – Iodine test detects starch, not glucose."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.85,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.1",
+          "subtopic_name": "Biotechnology",
+          "score": 3.0,
+          "matched_terms": [
+            "alcohol",
+            "alcohols",
+            "can",
+            "ethanol",
+            "presence",
+            "used"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.15,
+          "matched_terms": [
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.5,
+          "matched_terms": [
+            "determine",
+            "present",
+            "used"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.5",
+          "subtopic_name": "Conservation",
+          "score": 1.5,
+          "matched_terms": [
+            "can",
+            "not",
+            "test"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 1.0,
+          "matched_terms": [
+            "can",
+            "iodine"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.2",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": "O-BIO-04.1",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.2",
+      "confidence": 1.0,
+      "correct_option": "A",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

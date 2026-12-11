@@ -1,0 +1,238 @@
+{
+  "question_id": "o_level.biology.5090.2023.w.12.q023",
+  "status": "ok",
+  "question_explanation": "Identify which labelled organ in the diagram is the site of urea production.",
+  "classified_topics": {
+    "topic_id": "O-BIO-13",
+    "topic_name": "Excretion",
+    "subtopic_id": "O-BIO-13.1",
+    "subtopic_name": "Excretion",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Urea is produced in the liver as part of the urea cycle (syllabus O-BIO-13.1).",
+      "Diagram label D points to the liver."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Recall of a basic fact about human physiology and simple interpretation of a labelled diagram.",
+    "drivers": [
+      "recall",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard factual recall question with low risk of error.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "diagram_interpretation"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Urea is produced in the kidney, not the liver"
+    ],
+    "keywords": [
+      "urea",
+      "liver",
+      "excretion",
+      "protein metabolism"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Urea is synthesized in the liver as part of the urea cycle.",
+    "solution_steps": [
+      "Identify the organs labelled A–D in the diagram.",
+      "Recall that the liver is the organ where the urea cycle occurs, producing urea from excess amino acids.",
+      "Select the label that points to the liver."
+    ],
+    "option_explanations": {
+      "A": "Stomach – does not produce urea.",
+      "B": "Pancreas – secretes digestive enzymes, not urea.",
+      "C": "Intestine – involved in nutrient absorption, not urea production.",
+      "D": "Liver – site of the urea cycle and urea synthesis."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete diagram with all labels visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Same diagram as question image, fully visible."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 1.0,
+          "matched_terms": [
+            "production",
+            "urea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 0.5,
+          "matched_terms": [
+            "label"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.2",
+          "subtopic_name": "Leaf structure",
+          "score": 0.5,
+          "matched_terms": [
+            "label"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 0.5,
+          "matched_terms": [
+            "production"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 0.5,
+          "matched_terms": [
+            "production"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram labels A (stomach), B (pancreas), C (intestine), D (liver) indicate organ locations; urea production occurs in the liver (D).",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete diagram with all labels visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Same diagram as question image, fully visible."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.1",
+      "confidence": 0.98,
+      "second_choice_subtopic_id": "O-BIO-13.2",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.1",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

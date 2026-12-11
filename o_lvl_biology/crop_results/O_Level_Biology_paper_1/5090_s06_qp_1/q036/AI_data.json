@@ -1,0 +1,224 @@
+{
+  "question_id": "o_level.biology.5090.2006.s.1.q036",
+  "status": "ok",
+  "question_explanation": "The candidate must use the table to decide which of the listed diseases can be cured with antibiotics, recognising the distinction between bacterial and viral infections.",
+  "classified_topics": {
+    "topic_id": "O-BIO-12",
+    "topic_name": "Disease and immunity",
+    "subtopic_id": "O-BIO-12.2",
+    "subtopic_name": "Antibiotics",
+    "confidence": 0.9755,
+    "evidence": [
+      "Table indicates which diseases are treatable with antibiotics",
+      "Antibiotics are for bacterial infections"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Recall of disease etiology and interpretation of a simple table",
+    "drivers": [
+      "recall",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 3,
+    "reasoning": "Standard question, no obvious issues",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "table interpretation"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "All STDs are curable; HIV is curable"
+    ],
+    "keywords": [
+      "antibiotics",
+      "gonorrhoea",
+      "HIV",
+      "syphilis"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Option C correctly marks that gonorrhoea and syphilis are bacterial infections treatable with antibiotics, while HIV is a viral infection not curable by antibiotics.",
+    "solution_steps": [
+      "Identify which of the diseases are bacterial"
+    ],
+    "option_explanations": {
+      "A": "Incorrect pattern",
+      "B": "Incorrect pattern",
+      "C": "Correct: gonorrhoea and syphilis – effectively treated; HIV – not curable by antibiotics",
+      "D": "Incorrect pattern"
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "Option C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full table and key visible, no cropping issues."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 3.15,
+          "matched_terms": [
+            "antibiotics",
+            "can",
+            "infection"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 1.5,
+          "matched_terms": [
+            "can",
+            "hiv",
+            "infection"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.3",
+          "subtopic_name": "Immunity",
+          "score": 1.5,
+          "matched_terms": [
+            "diseases",
+            "hiv",
+            "infection"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 1.0,
+          "matched_terms": [
+            "can",
+            "diseases"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 0.5,
+          "matched_terms": [
+            "can"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table showing options A-D for diseases gonorrhoea, HIV infection, and syphilis with checkmarks and crosses indicating curability with antibiotics.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full table and key visible, no cropping issues."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.2",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-12.3",
+      "second_choice_confidence": 0.4,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.2",
+      "confidence": 0.97,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

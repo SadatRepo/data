@@ -1,0 +1,198 @@
+{
+  "question_id": "o_level.biology.5090.2021.s.12.q022",
+  "status": "warning",
+  "question_explanation": "Tests knowledge of the muscular components of the iris responsible for the pupil reflex to bright light.",
+  "classified_topics": {
+    "topic_id": "O-BIO-01",
+    "topic_name": "Cells",
+    "subtopic_id": "O-BIO-01.1",
+    "subtopic_name": "Cell structure and function",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "iris contains radial and circular smooth muscle"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Recall of iris muscle actions",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard textbook recall with no ambiguity",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing radial and circular muscle roles"
+    ],
+    "keywords": [
+      "pupil reflex",
+      "iris",
+      "circular muscle",
+      "radial muscle",
+      "constriction"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Bright light causes constriction via contraction of the circular (pupillary sphincter) muscle and relaxation of the radial (pupillary dilator) muscle.",
+    "solution_steps": [
+      "1. Bright light stimulates retinal photoreceptors.",
+      "2. Signals travel to the oculomotor nucleus.",
+      "3. Parasympathetic efferents stimulate contraction of the circular iris muscle (pupillary sphincter).",
+      "4. Sympathetic relaxation of the radial iris muscle (pupillary dilator) occurs.",
+      "5. Combined effect leads to pupil constriction.",
+      "6. This is the pupil reflex to bright light."
+    ],
+    "option_explanations": {
+      "A": "Ciliary muscle (lens accommodation) and radial relaxation is incorrect; ciliary muscle is not involved in pupil reflex.",
+      "B": "Ciliary muscle contraction and suspensory ligaments pulled tight are unrelated to pupil size.",
+      "C": "Correct – circular muscle contraction and radial relaxation produce constriction.",
+      "D": "Circular muscle contraction is correct but suspensory ligaments have no role in pupil size."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 4.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.2",
+          "subtopic_name": "Mammalian sense organs",
+          "score": 5.5,
+          "matched_terms": [
+            "ciliary",
+            "circular",
+            "contraction",
+            "eye",
+            "ligaments",
+            "light",
+            "pupil",
+            "radial",
+            "reflex",
+            "relaxation"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 1.0,
+          "matched_terms": [
+            "circular",
+            "produce"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.3",
+          "subtopic_name": "Translocation",
+          "score": 1.0,
+          "matched_terms": [
+            "not",
+            "produce"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.1",
+          "subtopic_name": "Respiration",
+          "score": 1.0,
+          "matched_terms": [
+            "contraction",
+            "muscle"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 1.0,
+          "matched_terms": [
+            "contraction",
+            "muscle"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 1.0,
+      "correct_option": "C",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": true,
+      "error": "adjudicator failed after 2 attempts: HTTPSConnectionPool(host='integrate.api.nvidia.com', port=443): Read timed out. (read timeout=180.0)"
+    },
+    "audit_issues": [
+      "ADJUDICATOR_FAILED"
+    ]
+  }
+}

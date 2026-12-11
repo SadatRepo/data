@@ -1,0 +1,231 @@
+{
+  "question_id": "o_level.biology.5090.2006.w.1.q036",
+  "status": "ok",
+  "question_explanation": "The question asks which statement correctly describes the cause, incubation period and treatment of syphilis.",
+  "classified_topics": {
+    "topic_id": "O-BIO-12",
+    "topic_name": "Disease and immunity",
+    "subtopic_id": "O-BIO-12.1",
+    "subtopic_name": "Disease",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "Syphilis is caused by the bacterium Treponema pallidum.",
+      "The incubation period of syphilis is about 7–10 days.",
+      "Syphilis is treated with antibiotics (e.g., penicillin).",
+      "Option A in the table (bacterium, 7‑10 days, antibiotics) matches these facts."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires recall of basic factual information about a disease and simple comparison of table entries.",
+    "drivers": [
+      "recall",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The visual information is clear, the answer is unambiguous and matches the mark scheme.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Syphilis is a viral infection",
+      "Syphilis requires a vaccine for treatment"
+    ],
+    "keywords": [
+      "syphilis",
+      "Treponema pallidum",
+      "bacterium",
+      "incubation period",
+      "antibiotics"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Syphilis is a bacterial disease with a 7‑10 day incubation period that is treated with antibiotics.",
+    "solution_steps": [
+      "Identify the causative agent of syphilis – it is a bacterium.",
+      "Recall the typical incubation period – about 7 to 10 days.",
+      "Recall the standard treatment – antibiotics (penicillin).",
+      "Match these facts to the option table; only option A fits."
+    ],
+    "option_explanations": {
+      "A": "Correct – syphilis is caused by a bacterium, symptoms appear after 7‑10 days, and it is treated with antibiotics.",
+      "B": "Incorrect – although syphilis is bacterial, the incubation period is not ‘number of years’ and there is no vaccine.",
+      "C": "Incorrect – syphilis is not caused by a virus.",
+      "D": "Incorrect – syphilis is not viral and there is no vaccine."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full table with all options and details visible"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 2.65,
+          "matched_terms": [
+            "antibiotics",
+            "treatment"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.0,
+          "matched_terms": [
+            "10",
+            "after"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.0,
+          "matched_terms": [
+            "number",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 1.0,
+          "matched_terms": [
+            "10",
+            "virus"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 1.0,
+          "matched_terms": [
+            "bacterium",
+            "treatment"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table with options A-D detailing cause, symptoms develop after, and treatment for syphilis",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full table with all options and details visible"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 1.0,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

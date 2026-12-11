@@ -1,0 +1,185 @@
+{
+  "question_id": "o_level.biology.5090.2010.w.11.q014",
+  "status": "ok",
+  "question_explanation": "Tests recall of the human circulatory route taken by blood from the lower limb to the upper limb.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.1",
+    "subtopic_name": "Circulatory system",
+    "confidence": 0.93,
+    "evidence": [
+      "Circulatory pathway of blood",
+      "Blood passing through heart and lungs"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Simple recall of the sequence of heart, lungs and return to the arms; no complex deductions required.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "No apparent inaccuracies or extraction issues identified.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Incorrect sequence involving kidneys or gut",
+      "Presuming a direct route from leg to arm"
+    ],
+    "keywords": [
+      "circulatory system",
+      "blood flow",
+      "heart",
+      "lungs"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Blood travels from the leg to the heart, goes to the lungs, returns to the heart, and then to the arm.",
+    "solution_steps": [
+      "Blood from leg returns via the inferior vena cava to the right atrium.",
+      "Right atrium → right ventricle → pulmonary circulation to lungs.",
+      "After oxygenation returns to left atrium → left ventricle → systemic circulation to the arm."
+    ],
+    "option_explanations": {
+      "A": "Correct order of venous return and pulmonary passage.",
+      "B": "Kidney is not involved in circulation between heart and arm.",
+      "C": "Blood does not pass through the kidney before the heart.",
+      "D": "Gut is not on the blood route from leg to arm."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 3.15,
+          "matched_terms": [
+            "blood",
+            "heart",
+            "lungs"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 3.15,
+          "matched_terms": [
+            "blood",
+            "body",
+            "human"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "heart"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.0,
+          "matched_terms": [
+            "blood",
+            "body",
+            "heart",
+            "lungs"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-11.2",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 0.9,
+      "correct_option": "A",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

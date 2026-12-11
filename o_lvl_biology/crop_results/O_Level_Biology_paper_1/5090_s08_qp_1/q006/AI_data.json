@@ -1,0 +1,340 @@
+{
+  "question_id": "o_level.biology.5090.2008.s.1.q006",
+  "status": "ok",
+  "question_explanation": "Identify which tube shows a decrease in carbon dioxide concentration (purple colour) after exposure to sunlight, based on the presence of photosynthesising pond weed and whether the tube is open or sealed.",
+  "classified_topics": {
+    "topic_id": "O-BIO-06",
+    "topic_name": "Plant nutrition",
+    "subtopic_id": "O-BIO-06.1",
+    "subtopic_name": "Photosynthesis",
+    "confidence": 0.95,
+    "alternate_topics": [],
+    "evidence": [
+      "Purple indicator indicates a decrease in CO2 concentration.",
+      "Tube B is open and contains pond weed; photosynthesis in the pond weed consumes CO2.",
+      "Because the tube is open, the CO2 that is consumed can diffuse out, leading to a net decrease in CO2 concentration.",
+      "Other tubes either are sealed (A) or contain respiring animals (C, D) that increase CO2, causing yellow colour.",
+      "Thus the only tube where CO2 concentration falls is B."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The question requires simple interpretation of a diagram and application of the concept that photosynthesis consumes CO2, with no calculations.",
+    "drivers": [
+      "diagram_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard MCQ with a clear, unambiguous answer; no special review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "diagram_interpretation",
+      "conceptual_analysis"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming a sealed tube always leads to a decrease in CO2.",
+      "Thinking that photosynthesis increases CO2 concentration."
+    ],
+    "keywords": [
+      "bicarbonate indicator",
+      "CO2 concentration",
+      "photosynthesis",
+      "diffusion",
+      "pond weed",
+      "snails"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Tube B is open and contains pond weed; photosynthesis consumes CO2 and the open tube allows CO2 to diffuse out, decreasing its concentration and turning the indicator purple.",
+    "solution_steps": [
+      "Identify which tubes are sealed or open.",
+      "Recognise that pond weed performs photosynthesis, which consumes CO2.",
+      "Understand that an open tube permits CO2 to diffuse out, leading to a net decrease in CO2 concentration.",
+      "Determine that only tube B meets both conditions, so its indicator turns purple."
+    ],
+    "option_explanations": {
+      "A": "Sealed with pond weed – CO2 cannot escape; respiration dominates, increasing CO2, so the indicator turns yellow.",
+      "B": "Open with pond weed – photosynthesis consumes CO2 and the open tube allows diffusion out, decreasing CO2, so the indicator turns purple.",
+      "C": "Open with snails – snails respire, producing CO2, increasing its concentration, so the indicator turns yellow.",
+      "D": "Open with pond weed and snails – snail respiration adds CO2 faster than plant consumption, leading to an increase, so the indicator turns yellow."
+    },
+    "answer_confidence": 0.98,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question text and diagram visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete diagram of all four tubes visible.",
+        "missing_content": []
+      },
+      {
+        "label": "Option A",
+        "filename": "option_A.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full diagram of tube A visible.",
+        "missing_content": []
+      },
+      {
+        "label": "Option B",
+        "filename": "option_B.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full diagram of tube B visible.",
+        "missing_content": []
+      },
+      {
+        "label": "Option C",
+        "filename": "option_C.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full diagram of tube C visible.",
+        "missing_content": []
+      },
+      {
+        "label": "Option D",
+        "filename": "option_D.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full diagram of tube D visible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 2.5,
+          "matched_terms": [
+            "carbon",
+            "concentration",
+            "dioxide",
+            "indicator",
+            "solution"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 1.5,
+          "matched_terms": [
+            "carbon",
+            "dioxide",
+            "red"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.4",
+          "subtopic_name": "Effects of humans on ecosystems",
+          "score": 1.5,
+          "matched_terms": [
+            "carbon",
+            "concentration",
+            "dioxide"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.3",
+          "subtopic_name": "Translocation",
+          "score": 1.0,
+          "matched_terms": [
+            "no",
+            "tube"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 1.0,
+          "matched_terms": [
+            "change",
+            "increases"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram showing four tubes (A, B, C, D) with different contents (pond weed, snails) and sealing conditions (foil cover vs open).",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question text and diagram visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete diagram of all four tubes visible.",
+            "missing_content": []
+          },
+          {
+            "label": "Option A",
+            "filename": "option_A.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full diagram of tube A visible.",
+            "missing_content": []
+          },
+          {
+            "label": "Option B",
+            "filename": "option_B.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full diagram of tube B visible.",
+            "missing_content": []
+          },
+          {
+            "label": "Option C",
+            "filename": "option_C.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full diagram of tube C visible.",
+            "missing_content": []
+          },
+          {
+            "label": "Option D",
+            "filename": "option_D.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full diagram of tube D visible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.1",
+      "confidence": 0.92,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.1",
+      "confidence": 0.9,
+      "correct_option": "B",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

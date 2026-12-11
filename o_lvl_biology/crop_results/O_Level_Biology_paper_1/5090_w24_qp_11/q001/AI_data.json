@@ -1,0 +1,190 @@
+{
+  "question_id": "o_level.biology.5090.2024.w.11.q001",
+  "status": "ok",
+  "question_explanation": "Tests recall of plant‑cell structures absent in animal cells (cell wall, chloroplasts, large central vacuole).",
+  "classified_topics": {
+    "topic_id": "O-BIO-01",
+    "topic_name": "Cells",
+    "subtopic_id": "O-BIO-01.1",
+    "subtopic_name": "Cell structure and function",
+    "confidence": 0.99,
+    "evidence": [
+      "the question asks about structural differences between plant and animal cells"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "straight‑forward recall of basic cell structure facts",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Well‑documented, no ambiguity, no figures",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall of cell structures"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing chloroplasts with mitochondria; thinking animal cells have a cell wall"
+    ],
+    "keywords": [
+      "plant cell",
+      "cell wall",
+      "chloroplast",
+      "vacuole"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Only option B lists structures unique to plant cells (cellulose cell wall, chloroplasts and large central vacuole).",
+    "solution_steps": [
+      "Identify plant‑specific structures: cellulose cell wall, chloroplasts, large vacuole.\nCheck each option for inclusion of those structures.\nOption B includes all three; others include at least one common structure or miss a plant‑specific one."
+    ],
+    "option_explanations": {
+      "A": "Includes chloroplasts but also membrane and cytoplasm common to both.",
+      "B": "Correct – cellulose wall, chloroplasts, vacuole are plant‑only.",
+      "C": "Includes membrane and cytoplasm which are common; no vacuole.",
+      "D": "Contains nucleus, cytoplasm, chloroplasts – nucleus and cytoplasm are present in animal cells."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 5.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 8.8,
+          "matched_terms": [
+            "animal",
+            "cell",
+            "cells",
+            "cellulose",
+            "chloroplasts",
+            "cytoplasm",
+            "membrane",
+            "nucleus",
+            "plant",
+            "sap"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 3.65,
+          "matched_terms": [
+            "animal",
+            "cell",
+            "cells",
+            "membrane",
+            "plant",
+            "wall"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 2.65,
+          "matched_terms": [
+            "cell",
+            "cellulose",
+            "chloroplasts",
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.2",
+          "subtopic_name": "Organisation of cells",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.3",
+          "subtopic_name": "Specialised cells and microscopy",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.97,
+      "second_choice_subtopic_id": "O-BIO-01.2",
+      "second_choice_confidence": 0.35,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

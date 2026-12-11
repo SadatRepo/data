@@ -1,0 +1,233 @@
+{
+  "question_id": "o_level.biology.5090.2007.s.1.q031",
+  "status": "ok",
+  "question_explanation": "The item tests recall of the mosquito (malaria vector) life‑cycle, specifically which stages occur in water.",
+  "classified_topics": {
+    "topic_id": "O-BIO-02",
+    "topic_name": "Classification",
+    "subtopic_id": "O-BIO-02.2",
+    "subtopic_name": "Features of organisms",
+    "confidence": 0.95,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks which life‑cycle stages of the malaria vector (mosquito) live in water.",
+      "Knowledge of mosquito habitat (larval and pupal stages are aquatic) is a characteristic feature of the organism.",
+      "The syllabus subtopic 'Features of organisms' covers such biological characteristics, whereas the disease subtopic focuses on disease mechanisms rather than vector biology."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The answer requires simple recall of the mosquito development stages and a brief interpretation of a table.",
+    "drivers": [
+      "recall",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward, the answer is unambiguous and the visual information is clear.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "table_interpretation"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Adult mosquitoes live in water",
+      "All stages of the mosquito life cycle are aquatic"
+    ],
+    "keywords": [
+      "mosquito",
+      "malaria vector",
+      "larva",
+      "pupa",
+      "adult",
+      "water"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Larval and pupal stages develop in water; the adult stage is terrestrial.",
+    "solution_steps": [
+      "Recall the four stages of a mosquito life cycle: egg, larva, pupa, adult.",
+      "Identify which of these stages are aquatic – larvae and pupae live in water, adults emerge and live on land.",
+      "Select the table option that marks larva and pupa as the stages that live in water."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – includes the adult stage, which does not live in water.",
+      "B": "Correct – only the larva and pupa stages are aquatic.",
+      "C": "Incorrect – suggests all three stages are aquatic, which is false.",
+      "D": "Incorrect – suggests only the adult lives in water, which is false."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question and table visible, no cropping issues",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.2,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.0,
+          "matched_terms": [
+            "cycle",
+            "life",
+            "malarial",
+            "vector"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.2",
+          "subtopic_name": "Water uptake and transpiration",
+          "score": 1.8,
+          "matched_terms": [
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.1",
+          "subtopic_name": "Nuclear division",
+          "score": 1.3,
+          "matched_terms": [
+            "life",
+            "stages"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.3",
+          "subtopic_name": "Sexual reproduction in plants",
+          "score": 1.3,
+          "matched_terms": [
+            "life",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 1.3,
+          "matched_terms": [
+            "cycle",
+            "life"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table with columns larva, pupa, adult and rows A-D showing checkmarks (✓) and crosses (x) for each stage",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question and table visible, no cropping issues",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 0.65,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": "Vector life cycle not explicitly listed in syllabus; inferred from disease subtopic"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-02",
+      "subtopic_id": "O-BIO-02.2",
+      "confidence": 0.9,
+      "correct_option": "B",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "LOW_FAST_CLASSIFIER_CONFIDENCE"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

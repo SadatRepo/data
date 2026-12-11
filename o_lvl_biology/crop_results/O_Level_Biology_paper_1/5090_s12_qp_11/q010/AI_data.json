@@ -1,0 +1,254 @@
+{
+  "question_id": "o_level.biology.5090.2012.s.11.q010",
+  "status": "ok",
+  "question_explanation": "Tests understanding of the structure and specific functions of the parts of a small‐intestine villus.",
+  "classified_topics": {
+    "topic_id": "O-BIO-08",
+    "topic_name": "Human nutrition",
+    "subtopic_id": "O-BIO-08.3",
+    "subtopic_name": "Digestion and absorption",
+    "confidence": 0.99,
+    "evidence": [],
+    "alternate_topics": []
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Relies on conceptual knowledge of villi structure and matching diagram to functions.",
+    "drivers": [
+      "diagram_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "No evident errors or difficulties detected.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "matching diagram to function",
+      "identifying villi components"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing which vessels transport fat vs glucose",
+      "Assuming mucus production occurs on villi surface rather than goblet cells"
+    ],
+    "keywords": [
+      "villus",
+      "lacteal",
+      "capillary",
+      "microvilli",
+      "Goblet cell",
+      "absorption",
+      "transport",
+      "mucus"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Option D correctly lists the functions: 1 transports glucose (capillaries), 2 transports digested fats (lacteals), 3 absorbs digested food (microvilli), 4 produces mucus (Goblet cells).",
+    "solution_steps": [
+      "Identify part 1 as the capillary network that moves glucose into blood.",
+      "Identify part 2 as the lacteal that carries fat droplets into lymph.",
+      "Identify part 3 as the microvilli and epithelial cells that absorb nutrients.",
+      "Identify part 4 as goblet cells producing mucus to lubricate the mucosa."
+    ],
+    "option_explanations": {
+      "A": "Incorrectly assigns transport of fats to part 1 and places mucus production on part 4, misordering the functions.",
+      "B": "Places mucus production on part 3 instead of part 4 and wrongly assigns absorption to part 4.",
+      "C": "Swaps the functions of parts 1 and 2 relative to the diagram; part 1 should be glucose transport, not fat transport.",
+      "D": "Matches the diagram: part 1 (capillary) transports glucose, part 2 (lacteal) transports fats, part 3 (microvilli) absorbs digested food, part 4 (Goblet cells) produces mucus."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full question text and table present.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Diagram clearly shows the villus and magnified cells with labels 1-4.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 3.15,
+          "matched_terms": [
+            "glucose",
+            "parts",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 2.65,
+          "matched_terms": [
+            "food",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.5,
+          "matched_terms": [
+            "food",
+            "functions",
+            "glucose",
+            "mucus",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 1.5,
+          "matched_terms": [
+            "digested",
+            "food",
+            "functions"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.3",
+          "subtopic_name": "Mammalian hormones",
+          "score": 1.5,
+          "matched_terms": [
+            "diagram",
+            "glucose",
+            "produces"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of a villus with labels 1-4 and a magnified view of cells. Table below lists options A-D describing functions for parts 1-4.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full question text and table present.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Diagram clearly shows the villus and magnified cells with labels 1-4.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.3",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-08.2",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.3",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

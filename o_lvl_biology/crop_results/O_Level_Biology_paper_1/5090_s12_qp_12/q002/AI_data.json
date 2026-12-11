@@ -1,0 +1,230 @@
+{
+  "question_id": "o_level.biology.5090.2012.s.12.q002",
+  "status": "ok",
+  "question_explanation": "Tests knowledge of which membrane-dependent process (active transport, diffusion, osmosis) is unique to membrane activity.",
+  "classified_topics": {
+    "topic_id": "O-BIO-03",
+    "topic_name": "Movement into and out of cells",
+    "subtopic_id": "O-BIO-03.3",
+    "subtopic_name": "Active transport",
+    "confidence": 0.99,
+    "evidence": [
+      "Concept of active transport requiring membrane proteins",
+      "Table shows only active transport can occur only through a membrane"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Single table mapping, recall of basic cell biology concept",
+    "drivers": [
+      "table_interpretation",
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "No extraction issues, answer matches mark scheme",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall",
+      "Conceptual Understanding"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing diffusion or osmosis with requiring a membrane",
+      "Thinking all transport processes need transport proteins"
+    ],
+    "keywords": [
+      "active transport",
+      "membrane",
+      "diffusion",
+      "osmosis"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Active transport is the only process that depends on a membrane and transport proteins to move substances against a concentration gradient.",
+    "solution_steps": [
+      "Identify which of the listed processes necessitates a membrane",
+      "Recall that diffusion and osmosis rely on concentration differences but can occur across any boundary, while active transport requires membrane proteins"
+    ],
+    "option_explanations": {
+      "A": "Diffusion can occur across a cell membrane but is not exclusive to membranes",
+      "B": "Osmosis involves water movement across a semipermeable membrane but is not unique to membranes",
+      "C": "Active transport requires membrane-bound proteins and energy, thus only occurs via membrane",
+      "D": "Not a valid option"
+    },
+    "answer_confidence": 0.98,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Table is complete and readable, all necessary elements for solving the MCQ are present."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 5.0486,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 9.6986,
+          "matched_terms": [
+            "Active transport",
+            "active",
+            "through",
+            "transport"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 4.65,
+          "matched_terms": [
+            "active",
+            "diffusion",
+            "membrane",
+            "osmosis",
+            "through",
+            "transport"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.15,
+          "matched_terms": [
+            "can",
+            "through",
+            "transport"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 1.8,
+          "matched_terms": [
+            "osmosis"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 1.65,
+          "matched_terms": [
+            "through",
+            "transport"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table with columns 'active transport', 'diffusion', 'osmosis' and rows A-D showing checkmarks (✓) and crosses (x) for each process.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Table is complete and readable, all necessary elements for solving the MCQ are present."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.3",
+      "confidence": 0.97,
+      "correct_option": "C",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

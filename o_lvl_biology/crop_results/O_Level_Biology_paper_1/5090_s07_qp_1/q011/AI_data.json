@@ -1,0 +1,295 @@
+{
+  "question_id": "o_level.biology.5090.2007.s.1.q011",
+  "status": "warning",
+  "question_explanation": "The question tests knowledge of which factor most aids ion uptake by a root hair, focusing on the role of surface area.",
+  "classified_topics": {
+    "topic_id": "O-BIO-06",
+    "topic_name": "Plant nutrition",
+    "subtopic_id": "O-BIO-06.3",
+    "subtopic_name": "Mineral nutrition",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks which factor will assist ion uptake by a root hair.",
+      "The syllabus for O-BIO-06.3 states that students should relate the structure of root hair cells to their function of water and ion uptake, including the importance of a large surface area.",
+      "Large surface area increases the rate of diffusion of ions into the root hair, matching the correct answer D."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "Requires understanding that ion uptake occurs by diffusion and that a larger surface area provides more sites for diffusion, but no complex calculations.",
+    "drivers": [
+      "conceptual",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question is a straightforward factual/conceptual item with a clear correct answer.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "conceptual_understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming a higher concentration inside the root hair is needed for ion uptake",
+      "Thinking low temperature enhances absorption",
+      "Believing water uptake by osmosis is the primary driver of ion uptake"
+    ],
+    "keywords": [
+      "root hair",
+      "surface area",
+      "ion uptake",
+      "mineral nutrition",
+      "diffusion"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "A large surface area provides more sites for diffusion of ions into the root hair, facilitating uptake.",
+    "solution_steps": [
+      "Ions move from the soil into the root hair by diffusion down their concentration gradient.",
+      "The rate of diffusion is proportional to the surface area available for transport.",
+      "Root hairs have a very large surface area relative to their volume, increasing the total area for ion entry.",
+      "Therefore, the large surface area of the root hair assists ion uptake."
+    ],
+    "option_explanations": {
+      "A": "A higher concentration of ions inside the root hair would oppose diffusion from the soil, so it would not assist uptake.",
+      "B": "Low temperature reduces kinetic energy of particles, slowing diffusion rather than helping it.",
+      "C": "Osmosis of water can create a bulk flow of water, but ion uptake is primarily driven by diffusion; surface area is the key factor here.",
+      "D": "Correct – the large surface area of the root hair increases the rate of ion diffusion into the cell."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "review",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [
+      "ASSET_REVIEW_REQUIRED"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question text and diagram present."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "review",
+        "complete": false,
+        "contains_required_content": false,
+        "missing_edges": [
+          "left",
+          "top",
+          "bottom",
+          "right"
+        ],
+        "missing_content": [
+          "question text",
+          "options",
+          "full diagram context"
+        ],
+        "notes": "Cropped diagram image, missing surrounding context and text."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.85,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 4.5,
+          "matched_terms": [
+            "area",
+            "concentration",
+            "higher",
+            "ions",
+            "osmosis",
+            "surface",
+            "temperature",
+            "uptake",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.5",
+          "subtopic_name": "Temperature control",
+          "score": 3.65,
+          "matched_terms": [
+            "diagram",
+            "hair",
+            "surface",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.2",
+          "subtopic_name": "Water uptake and transpiration",
+          "score": 3.6,
+          "matched_terms": [
+            "uptake",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 3.0,
+          "matched_terms": [
+            "hair",
+            "ions",
+            "root",
+            "temperature",
+            "uptake",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 3.0,
+          "matched_terms": [
+            "hair",
+            "ions",
+            "root",
+            "temperature",
+            "uptake",
+            "water"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram showing root hair absorbing ions from soil with arrows indicating movement, accompanied by multiple choice options A-D.",
+      "missing_or_ambiguous": [
+        "Image 2 is a partial crop of the diagram, missing the question text and options found in Image 1"
+      ],
+      "crop_review": {
+        "overall_status": "review",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [
+          "ASSET_REVIEW_REQUIRED"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question text and diagram present."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "review",
+            "complete": false,
+            "contains_required_content": false,
+            "missing_edges": [
+              "left",
+              "top",
+              "bottom",
+              "right"
+            ],
+            "missing_content": [
+              "question text",
+              "options",
+              "full diagram context"
+            ],
+            "notes": "Cropped diagram image, missing surrounding context and text."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.3",
+      "confidence": 0.78,
+      "second_choice_subtopic_id": "O-BIO-07.2",
+      "second_choice_confidence": 0.22,
+      "uncertainty_reason": "Overlap with transport in flowering plants (O-BIO-07.2)"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.3",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "AI_CROP_REVIEW_REVIEW",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REVIEW"
+    ]
+  }
+}

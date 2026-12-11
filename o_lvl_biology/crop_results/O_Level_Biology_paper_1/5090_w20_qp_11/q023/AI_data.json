@@ -1,0 +1,197 @@
+{
+  "question_id": "o_level.biology.5090.2020.w.11.q023",
+  "status": "ok",
+  "question_explanation": "The item tests the candidate’s knowledge of a diagnostic sign of diabetes mellitus – the presence of glucose in the urine (glucosuria).",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.6",
+    "subtopic_name": "Blood glucose control",
+    "confidence": 0.96,
+    "alternate_topics": [
+      "O-BIO-12"
+    ],
+    "evidence": [
+      "The syllabus for O-BIO-14.6 explicitly lists the sign of diabetes mellitus as \"glucose in urine\".",
+      "The question asks for a sign of diabetes mellitus; the correct answer (glucose in urine) matches the content of O-BIO-14.6.",
+      "While O-BIO-12.1 (Disease) also covers diabetes, the narrowest relevant sub‑topic is blood glucose control."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The candidate only needs to recall a single factual association.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward with no ambiguity or complex reasoning required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Thinking that glucose in the blood alone is a diagnostic sign, rather than glucose in the urine."
+    ],
+    "keywords": [
+      "diabetes mellitus",
+      "glucose",
+      "urine",
+      "glucosuria",
+      "blood glucose control",
+      "renal threshold"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Glucose appears in the urine when blood glucose exceeds the renal threshold, a classic sign of diabetes mellitus.",
+    "solution_steps": [
+      "Recognise that diabetes mellitus causes hyperglycaemia (high blood glucose).",
+      "When blood glucose rises above the renal threshold (~180‑200 mg/dL), the kidneys cannot re‑absorb all the glucose.",
+      "The excess glucose is excreted in the urine (glucosuria).",
+      "Therefore, the presence of glucose in the urine is a diagnostic sign of diabetes."
+    ],
+    "option_explanations": {
+      "A": "Glucose in the blood is a result of diabetes but is not the specific sign asked for; the question seeks a detectable sign.",
+      "B": "Correct – glucosuria occurs when blood glucose exceeds the renal threshold and is a recognised sign of diabetes mellitus.",
+      "C": "Insulin levels may be low (type 1) or normal/high (type 2); its presence in the blood is not a diagnostic sign.",
+      "D": "Insulin is not normally excreted in urine; its presence would not indicate diabetes."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 5.8,
+          "matched_terms": [
+            "blood",
+            "diabetes",
+            "glucose",
+            "insulin",
+            "urine"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 3.15,
+          "matched_terms": [
+            "11",
+            "blood",
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 2.0,
+          "matched_terms": [
+            "blood",
+            "glucose",
+            "not",
+            "urine"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.5,
+          "matched_terms": [
+            "11",
+            "blood",
+            "glucose"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.6",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-14.3",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

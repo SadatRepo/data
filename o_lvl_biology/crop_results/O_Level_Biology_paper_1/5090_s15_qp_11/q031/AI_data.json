@@ -1,0 +1,190 @@
+{
+  "question_id": "o_level.biology.5090.2015.s.11.q031",
+  "status": "ok",
+  "question_explanation": "Asks the candidate to recall the mode of transmission of the malarial parasite.",
+  "classified_topics": {
+    "topic_id": "O-BIO-12",
+    "topic_name": "Disease and immunity",
+    "subtopic_id": "O-BIO-12.1",
+    "subtopic_name": "Disease",
+    "confidence": 0.99,
+    "evidence": [
+      "Mosquito is a vector that injects sporozoites into human blood during blood meal"
+    ],
+    "alternate_topics": []
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Direct recall of a basic fact about malaria transmission",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard question with no apparent extraction issues",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Mosquito larvae infect humans",
+      "Transmission occurs via contaminated water",
+      "Malaria eggs infect humans"
+    ],
+    "keywords": [
+      "malaria",
+      "parasite",
+      "mosquito",
+      "transmission",
+      "bite"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The parasite is transmitted to humans when a female adult mosquito feeds (bites) and injects sporozoites into the bloodstream.",
+    "solution_steps": [
+      "Understand that malaria is a disease caused by Plasmodium spp. that requires a vector for transmission.  The only mode of transfer from mosquitoes to humans is via the blood meal of a female adult mosquito.  It does not occur through larvae or eggs.",
+      "Rule out distractors: larvae are aquatic and not involved in human infection; contaminated water is not a transmission route; egg laying does not transfer the parasite.",
+      "Select option B as the correct statement."
+    ],
+    "option_explanations": {
+      "A": "Mosquito larvae live in water and do not transmit malaria to humans.",
+      "B": "Female adult mosquitoes feed on human blood and inject sporozoites, the stage that starts malaria infection in the human host.",
+      "C": "Contaminated drinking water does not transmit malaria.",
+      "D": "Lay eggs near human habitation does not result in transmission of the parasite."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 3.3,
+          "matched_terms": [
+            "can",
+            "female",
+            "humans",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.4",
+          "subtopic_name": "Effects of humans on ecosystems",
+          "score": 3.15,
+          "matched_terms": [
+            "containing",
+            "humans",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.8,
+          "matched_terms": [
+            "can",
+            "humans",
+            "malarial",
+            "mosquito",
+            "parasite"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.2",
+          "subtopic_name": "Water uptake and transpiration",
+          "score": 1.8,
+          "matched_terms": [
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 1.5,
+          "matched_terms": [
+            "can",
+            "containing",
+            "water"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

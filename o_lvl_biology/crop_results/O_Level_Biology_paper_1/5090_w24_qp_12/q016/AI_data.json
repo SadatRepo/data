@@ -1,0 +1,211 @@
+{
+  "question_id": "o_level.biology.5090.2024.w.12.q016",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of how a ventricular septal defect alters the direction of blood flow within the heart.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.2",
+    "subtopic_name": "Heart",
+    "confidence": 0.96,
+    "alternate_topics": [
+      "O-BIO-11.1"
+    ],
+    "evidence": [
+      "ventricular septal defect is a hole in the septum between left and right ventricles",
+      "question asks about effect on blood flow through the heart",
+      "requires knowledge of heart structure (septum, ventricles) and function (blood flow direction)",
+      "syllabus subtopic O-BIO-11.2 explicitly covers the septum and ventricular function"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must understand normal cardiac circulation and apply that knowledge to a structural defect, but no calculations or multi‑step reasoning are required.",
+    "drivers": [
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard curriculum question with a clear correct answer; no special review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "understanding cardiac circulation",
+      "recognising the effect of a septal defect on blood flow"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing pulmonary veins (carry oxygenated blood) with pulmonary arteries (carry deoxygenated blood)",
+      "thinking oxygenated blood can flow directly into the right atrium"
+    ],
+    "keywords": [
+      "ventricular septal defect",
+      "left ventricle",
+      "right ventricle",
+      "oxygenated blood",
+      "pulmonary artery",
+      "septum"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Oxygenated blood from the left ventricle can be shunted through the VSD into the right ventricle and then into the pulmonary artery.",
+    "solution_steps": [
+      "Identify that the left ventricle contains oxygenated blood.",
+      "Recognise that a VSD provides a pathway from the higher‑pressure left ventricle to the right ventricle.",
+      "Understand that blood leaving the right ventricle enters the pulmonary artery.",
+      "Conclude that some oxygenated blood therefore flows through the pulmonary artery."
+    ],
+    "option_explanations": {
+      "A": "Pulmonary veins carry oxygenated blood from the lungs to the left atrium; deoxygenated blood does not flow into them.",
+      "B": "Oxygenated blood from the left ventricle does not flow directly into the right atrium; the defect is between the ventricles.",
+      "C": "Correct – the left‑to‑right shunt sends oxygen‑rich blood into the right ventricle, which then empties into the pulmonary artery.",
+      "D": "Deoxygenated blood flows into the left atrium via the pulmonary veins, not directly from a VSD."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 5.15,
+          "matched_terms": [
+            "blood",
+            "effect",
+            "heart",
+            "left",
+            "right",
+            "septum",
+            "ventricles"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 4.15,
+          "matched_terms": [
+            "artery",
+            "blood",
+            "heart",
+            "pulmonary",
+            "vein"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 3.3,
+          "matched_terms": [
+            "blood",
+            "effect",
+            "flow",
+            "heart",
+            "into",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 3.15,
+          "matched_terms": [
+            "between",
+            "blood",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 3.0,
+          "matched_terms": [
+            "between",
+            "blood",
+            "effect",
+            "heart",
+            "into",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.2",
+      "confidence": 0.97,
+      "second_choice_subtopic_id": "O-BIO-11.1",
+      "second_choice_confidence": 0.68,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 0.95,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

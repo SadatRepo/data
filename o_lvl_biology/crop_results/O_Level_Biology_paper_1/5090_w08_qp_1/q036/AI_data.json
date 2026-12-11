@@ -1,0 +1,250 @@
+{
+  "question_id": "o_level.biology.5090.2008.w.1.q036",
+  "status": "ok",
+  "question_explanation": "Interpret a graph of uterine lining thickness over the menstrual cycle and identify the phase when the woman is most likely to be fertile.",
+  "classified_topics": {
+    "topic_id": "O-BIO-16",
+    "topic_name": "Development of organisms and continuity of life",
+    "subtopic_id": "O-BIO-16.4",
+    "subtopic_name": "Sexual reproduction in humans",
+    "confidence": 0.98,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks for the time in the menstrual cycle when a woman is most likely to be fertile, which is directly related to the fertile window and ovulation covered under Sexual reproduction in humans (O-BIO-16.4).",
+      "The diagram shows the thickness of the uterine lining; the peak thickness corresponds to the period when the endometrium is prepared for implantation, i.e., the fertile phase."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must read a graph, understand the relationship between endometrial thickness and fertility, and select the correct point.",
+    "drivers": [
+      "graph_interpretation",
+      "data_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard curriculum question with clear visual information; no ambiguity or extraction issues.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "interpret_graph",
+      "apply_reproductive_physiology"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing the day of maximum endometrial thickness with the exact day of ovulation."
+    ],
+    "keywords": [
+      "uterine lining",
+      "menstrual cycle",
+      "fertility",
+      "ovulation",
+      "endometrium"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Fertility is highest when the endometrium is at its greatest thickness, which is shown at point B on the diagram.",
+    "solution_steps": [
+      "Examine the graph of uterine lining thickness versus days of the menstrual cycle.",
+      "Identify the point where the lining is thickest.",
+      "Match that point to the corresponding answer label."
+    ],
+    "option_explanations": {
+      "A": "Represents the early menstrual phase when the lining is thin.",
+      "B": "Shows the maximum thickness of the endometrium, occurring during the fertile window.",
+      "C": "Indicates a post‑ovulation decline in thickness.",
+      "D": "Shows the late luteal/menstrual phase when the lining has thinned again."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question and graph visible"
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Graph is clear and complete"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 3.0,
+          "matched_terms": [
+            "changes",
+            "cycle",
+            "during",
+            "lining",
+            "menstrual",
+            "uterus"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 0.5,
+          "matched_terms": [
+            "fertile"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 0.5,
+          "matched_terms": [
+            "during"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 0.5,
+          "matched_terms": [
+            "most"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 0.5,
+          "matched_terms": [
+            "during"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram showing thickness of uterus lining vs days with points A, B, C, D",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question and graph visible"
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Graph is clear and complete"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-16",
+      "subtopic_id": "O-BIO-16.4",
+      "confidence": 0.97,
+      "second_choice_subtopic_id": "O-BIO-16.2",
+      "second_choice_confidence": 0.35,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-16.4",
+      "subtopic_id": "O-BIO-16.4",
+      "confidence": 0.95,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "EXPERT_CLASSIFIER_TAXONOMY_INVALID",
+        "FAST_EXPERT_TOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

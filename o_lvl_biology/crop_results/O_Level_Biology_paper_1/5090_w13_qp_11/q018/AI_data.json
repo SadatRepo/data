@@ -1,0 +1,265 @@
+{
+  "question_id": "o_level.biology.5090.2013.w.11.q018",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of which component of cigarette smoke is responsible for the rapid rise in heart rate observed between 10 and 18 minutes after smoking begins.",
+  "classified_topics": {
+    "topic_id": "O-BIO-09",
+    "topic_name": "Human gas exchange",
+    "subtopic_id": "O-BIO-09.3",
+    "subtopic_name": "Effects of smoking",
+    "confidence": 0.9,
+    "alternate_topics": [
+      "O-BIO-11.2"
+    ],
+    "evidence": [
+      "The question asks which substance in cigarette smoke causes the observed increase in heart rate, directly linking the effect to smoking.",
+      "Syllabus O-BIO-09.3 explicitly covers the effects of smoking, including physiological changes such as heart‑rate increase.",
+      "The heart‑rate change is a physiological response to a component of smoke, not a description of heart anatomy or function alone."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires recall of the pharmacological action of nicotine and interpretation of a simple heart‑rate versus time graph.",
+    "drivers": [
+      "recall",
+      "graph_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard multiple‑choice question with answer provided in the mark scheme; no immediate concern.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "understanding",
+      "graph_interpretation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Carbon monoxide causes tachycardia immediately",
+      "Tar is the main stimulant"
+    ],
+    "keywords": [
+      "nicotine",
+      "heart rate",
+      "cigarette smoke",
+      "smoking effects"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Nicotine in cigarette smoke stimulates the sympathetic nervous system and the heart’s pacemaker cells, producing a rapid increase in heart rate.",
+    "solution_steps": [
+      "Identify the time interval (10–18 min) where heart rate rises sharply after smoking begins.",
+      "Recall the main substances in cigarette smoke and their physiological actions.",
+      "Recognise that nicotine is a sympathomimetic agent that raises heart rate within minutes of inhalation.",
+      "Select option B (nicotine) as the substance responsible for the observed change."
+    ],
+    "option_explanations": {
+      "A": "Carbon monoxide reduces oxygen delivery, which can eventually increase heart rate, but its effect is slower and not responsible for the immediate rise shown.",
+      "B": "Nicotine is a potent stimulant that activates nicotinic receptors, increasing sympathetic activity and causing a rapid rise in heart rate.",
+      "C": "Smoke particles mainly irritate the respiratory tract; they do not produce the acute tachycardia observed.",
+      "D": "Tar contains many irritants but does not directly cause the immediate increase in heart rate."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and graph visible",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete graph with axes, labels, and trend visible",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.85,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 3.5,
+          "matched_terms": [
+            "between",
+            "carbon",
+            "heart",
+            "monoxide",
+            "nicotine",
+            "smoke",
+            "tar"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 2.65,
+          "matched_terms": [
+            "heart",
+            "rate"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 2.5,
+          "matched_terms": [
+            "10",
+            "between",
+            "changes",
+            "particles",
+            "rate"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.3",
+          "subtopic_name": "Mammalian hormones",
+          "score": 2.0,
+          "matched_terms": [
+            "diagram",
+            "heart",
+            "rate",
+            "substance"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 2.0,
+          "matched_terms": [
+            "10",
+            "between",
+            "changes",
+            "their"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing heart rate vs time, with X at ~10 minutes; options A-D listed",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and graph visible",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete graph with axes, labels, and trend visible",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.3",
+      "confidence": 0.75,
+      "second_choice_subtopic_id": "O-BIO-11.2",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": "The heart‑rate effect could also be linked to general cardiovascular physiology, but the syllabus explicitly lists smoking effects under O‑BIO‑09.3"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.2",
+      "confidence": 1.0,
+      "correct_option": "B",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

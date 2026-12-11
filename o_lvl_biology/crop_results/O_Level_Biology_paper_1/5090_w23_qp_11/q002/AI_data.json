@@ -1,0 +1,241 @@
+{
+  "question_id": "o_level.biology.5090.2023.w.11.q002",
+  "status": "ok",
+  "question_explanation": "Students interpret a table of leg counts for arthropods and determine which statement about the proportion of insects, arachnids or crustaceans is correct.",
+  "classified_topics": {
+    "topic_id": "O-BIO-02",
+    "topic_name": "Classification",
+    "subtopic_id": "O-BIO-02.2",
+    "subtopic_name": "Features of organisms",
+    "confidence": 0.98,
+    "evidence": [
+      "The question requires students to use leg number (a morphological feature) to identify arthropod groups (insects, arachnids, crustaceans) and calculate their proportions.",
+      "Syllabus O-BIO-02.2 explicitly covers using main features to place organisms into groups within the animal kingdom, including arthropod groups."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires simple extraction of data from a table, conversion to percentages and matching to the answer choices.",
+    "drivers": [
+      "table_interpretation",
+      "calculation",
+      "data_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is clear, data are unambiguous and the answer is well‑supported by the mark scheme.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "data_interpretation",
+      "calculation",
+      "basic_taxonomy"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Assuming all 20‑legged arthropods are insects",
+      "Mis‑reading the leg‑count categories and assigning them to the wrong groups"
+    ],
+    "keywords": [
+      "arthropods",
+      "insects",
+      "arachnids",
+      "crustaceans",
+      "leg count",
+      "percentage"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Insects (6 legs) account for 10 of the 20 arthropods, i.e., 50%.",
+    "solution_steps": [
+      "Identify the groups by leg number: insects = 6 legs, arachnids = 8 legs, crustaceans = 10 legs, others = 20+ legs.",
+      "Read the counts from the table: 6 legs → 10 arthropods; 8 legs → 4; 10 legs → 4; 20+ legs → 2.",
+      "Total arthropods = 10 + 4 + 4 + 2 = 20.",
+      "Calculate percentage of insects: (10 / 20) × 100 = 50%.",
+      "Compare with answer choices: only option C states 50% insects."
+    ],
+    "option_explanations": {
+      "A": "Insects (10) ≠ crustaceans (4); numbers are not the same.",
+      "B": "Arachnids are 4 of 20 = 20%, not 25%.",
+      "C": "Insects are 10 of 20 = 50%; this matches the data.",
+      "D": "Crustaceans are 4 of 20 = 20%, not 10%."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question, table, and options visible."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-02",
+          "topic_name": "Classification",
+          "subtopic_id": "O-BIO-02.2",
+          "subtopic_name": "Features of organisms",
+          "score": 2.0,
+          "matched_terms": [
+            "arachnids",
+            "arthropods",
+            "crustaceans",
+            "insects"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 2.0,
+          "matched_terms": [
+            "number",
+            "results",
+            "specimens",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.3",
+          "subtopic_name": "Inheritance",
+          "score": 2.0,
+          "matched_terms": [
+            "10",
+            "number",
+            "results",
+            "some"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.3",
+          "subtopic_name": "Immunity",
+          "score": 1.5,
+          "matched_terms": [
+            "10",
+            "each",
+            "their"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.1",
+          "subtopic_name": "Nuclear division",
+          "score": 1.5,
+          "matched_terms": [
+            "10",
+            "each",
+            "number"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table showing number of legs vs number of arthropods. Options A-D text.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question, table, and options visible."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-02",
+      "subtopic_id": "O-BIO-02.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-02",
+      "subtopic_id": "O-BIO-02.1",
+      "confidence": 0.98,
+      "correct_option": "C",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

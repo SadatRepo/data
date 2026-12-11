@@ -1,0 +1,184 @@
+{
+  "question_id": "o_level.biology.5090.2024.s.12.q001",
+  "status": "ok",
+  "question_explanation": "Tests the candidate’s recall that plant cells possess a cellulose cell wall.",
+  "classified_topics": {
+    "topic_id": "O-BIO-01",
+    "topic_name": "Cells",
+    "subtopic_id": "O-BIO-01.1",
+    "subtopic_name": "Cell structure and function",
+    "confidence": 0.99,
+    "evidence": [
+      "cell wall composition is a key feature of plant cells"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Straight recall of a basic biological fact",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Low complexity, no visible content issues",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "That all eukaryotic cells have cellulose walls, or that fungi have cellulose walls"
+    ],
+    "keywords": [
+      "cellulose",
+      "cell wall",
+      "plant cell"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Only plant cells have a cellulose cell wall.",
+    "solution_steps": [
+      "Identify cell types listed.\nRecall that cellulose is the main polysaccharide in plant cell walls.\nExclude animal (no cell wall), bacterium (peptidoglycan), fungus (chitin).",
+      "Select plant."
+    ],
+    "option_explanations": {
+      "A": "Animals have no cell wall",
+      "B": "Bacteria have a peptidoglycan wall, not cellulose",
+      "C": "Fungi have chitin walls",
+      "D": "Plant cells have a cellulose wall"
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 4.15,
+          "matched_terms": [
+            "animal",
+            "cell",
+            "cellulose",
+            "plant",
+            "wall"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 2.15,
+          "matched_terms": [
+            "cell",
+            "cellulose",
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 2.0,
+          "matched_terms": [
+            "animal",
+            "cell",
+            "plant",
+            "wall"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-15",
+          "topic_name": "Coordination and response in plants",
+          "subtopic_id": "O-BIO-15.1",
+          "subtopic_name": "Plant hormones and tropisms",
+          "score": 1.8,
+          "matched_terms": [
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-02",
+          "topic_name": "Classification",
+          "subtopic_id": "O-BIO-02.2",
+          "subtopic_name": "Features of organisms",
+          "score": 1.5,
+          "matched_terms": [
+            "animal",
+            "fungus",
+            "plant"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

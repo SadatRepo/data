@@ -1,0 +1,198 @@
+{
+  "question_id": "o_level.biology.5090.2023.w.11.q032",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of which mammalian hormone is responsible for triggering ovulation (release of the egg from the ovary).",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.3",
+    "subtopic_name": "Mammalian hormones",
+    "confidence": 0.98,
+    "evidence": [
+      "The question asks which hormone triggers ovulation (release of an egg cell).",
+      "Luteinising hormone (LH) surge is the hormone that causes the follicle to rupture and release the egg.",
+      "FSH stimulates follicle growth, estrogen prepares the endometrium, progesterone is produced after ovulation."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Requires simple recall of the hormone that causes ovulation.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward with an unambiguous answer and no extraction or visual issues.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing FSH with LH as the trigger for ovulation",
+      "Thinking estrogen directly causes the egg to be released"
+    ],
+    "keywords": [
+      "LH",
+      "ovulation",
+      "hormone"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "A surge in luteinising hormone (LH) triggers the rupture of the ovarian follicle, releasing the egg.",
+    "solution_steps": [
+      "Identify the hormones involved in the menstrual cycle.",
+      "Recall that LH surge is responsible for follicle rupture (ovulation).",
+      "Eliminate other options: FSH stimulates follicle growth, estrogen prepares the uterine lining, progesterone acts after ovulation."
+    ],
+    "option_explanations": {
+      "A": "FSH stimulates growth of ovarian follicles but does not cause the egg to be released.",
+      "B": "LH surge triggers ovulation by causing the mature follicle to rupture and release the egg.",
+      "C": "Estrogen rises before the LH surge and prepares the endometrium, but does not directly cause egg release.",
+      "D": "Progesterone is secreted after ovulation to maintain the uterine lining; it does not trigger egg release."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 6.0,
+          "matched_terms": [
+            "cell",
+            "egg",
+            "follicle",
+            "fsh",
+            "hormone",
+            "lh",
+            "luteinising",
+            "not",
+            "oestrogen",
+            "progesterone"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.3",
+          "subtopic_name": "Mammalian hormones",
+          "score": 4.0,
+          "matched_terms": [
+            "follicle",
+            "fsh",
+            "hormone",
+            "lh",
+            "luteinising",
+            "oestrogen",
+            "progesterone",
+            "stimulating"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 2.15,
+          "matched_terms": [
+            "cell"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.3",
+          "subtopic_name": "Translocation",
+          "score": 1.5,
+          "matched_terms": [
+            "cell",
+            "not",
+            "release"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.1",
+          "subtopic_name": "Respiration",
+          "score": 1.0,
+          "matched_terms": [
+            "cell",
+            "release"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.3",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": "O-BIO-16.4",
+      "second_choice_confidence": 0.85,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.3",
+      "confidence": 0.95,
+      "correct_option": "B",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

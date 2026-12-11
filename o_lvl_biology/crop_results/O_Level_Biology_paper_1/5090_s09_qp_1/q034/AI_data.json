@@ -1,0 +1,255 @@
+{
+  "question_id": "o_level.biology.5090.2009.s.1.q034",
+  "status": "ok",
+  "question_explanation": "Tests candidates’ understanding of the physiological requirement of oxygen for seed germination and interpretation of a simple germination diagram.",
+  "classified_topics": {
+    "topic_id": "O-BIO-10",
+    "topic_name": "Respiration",
+    "subtopic_id": "O-BIO-10.1",
+    "subtopic_name": "Respiration",
+    "confidence": 0.9825,
+    "evidence": [
+      "Requirement of oxygen for seed respiration"
+    ],
+    "alternate_topics": []
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Conceptual reasoning about respiration and germination; requires diagram interpretation",
+    "drivers": [
+      "conceptual",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Answer is straightforward, no ambiguity detected",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming water supplies enough oxygen",
+      "Believing light is required for germination"
+    ],
+    "keywords": [
+      "germination",
+      "oxygen",
+      "respiration",
+      "seed",
+      "submerged"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Seeds need oxygen for aerobic respiration; submergence limits oxygen availability, preventing germination.",
+    "solution_steps": [
+      "1. Germination requires energy from aerobic respiration.",
+      "2. Water around the seed reduces oxygen availability.",
+      "3. Lack of oxygen stops root metabolism, so germination fails."
+    ],
+    "option_explanations": {
+      "A": "CO₂ is available in water; seeds have internal carbon sources for germination.",
+      "B": "Oxygen is required for respiration; submerged gaps reduce O₂, impeding germination.",
+      "C": "Seeds store nitrogen internally; nitrates aren’t limiting for germination.",
+      "D": "Light is not required for germination; it is needed for later photosynthesis."
+    },
+    "answer_confidence": 0.98,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question text and diagram labels present",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Diagram shows X and Y with clear labels and descriptions",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.4",
+          "subtopic_name": "Effects of humans on ecosystems",
+          "score": 3.0,
+          "matched_terms": [
+            "carbon",
+            "dioxide",
+            "dissolved",
+            "oxygen",
+            "through",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.5,
+          "matched_terms": [
+            "carbon",
+            "dioxide",
+            "light",
+            "oxygen",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 2.0,
+          "matched_terms": [
+            "carbon",
+            "dioxide",
+            "light",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.2",
+          "subtopic_name": "Water uptake and transpiration",
+          "score": 1.8,
+          "matched_terms": [
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 1.5,
+          "matched_terms": [
+            "light",
+            "through",
+            "water"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram shows X (peas on wet cotton wool) and Y (peas covered with water); options A-D describe reasons for germination difference",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question text and diagram labels present",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Diagram shows X and Y with clear labels and descriptions",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.1",
+      "confidence": 0.92,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.1",
+      "confidence": 0.97,
+      "correct_option": "B",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

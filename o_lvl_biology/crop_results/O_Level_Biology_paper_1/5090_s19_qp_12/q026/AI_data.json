@@ -1,0 +1,255 @@
+{
+  "question_id": "o_level.biology.5090.2019.s.12.q026",
+  "status": "warning",
+  "question_explanation": "Select the combination of conditions that best supports large‑scale penicillin production in a fermenter.",
+  "classified_topics": {
+    "topic_id": "O-BIO-18",
+    "topic_name": "Biotechnology and genetic modification",
+    "subtopic_id": "O-BIO-18.1",
+    "subtopic_name": "Biotechnology",
+    "confidence": 0.98,
+    "alternate_topics": [],
+    "evidence": [
+      "penicillin is produced by Penicillium mould",
+      "large‑scale penicillin production uses aerobic fermentation",
+      "medium must contain carbohydrates and amino acids as substrates",
+      "yeast does not produce penicillin"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must recall the biological requirements for Penicillium fermentation and interpret a table to match the correct set of conditions.",
+    "drivers": [
+      "table_interpretation",
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard curriculum question with clear answer; no extraction or visual issues requiring urgent review.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "table interpretation",
+      "knowledge of fermentation conditions"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "belief that yeast can produce penicillin",
+      "assuming anaerobic conditions are best for Penicillium",
+      "thinking fats and proteins are required for penicillin production"
+    ],
+    "keywords": [
+      "penicillin",
+      "Penicillium",
+      "aerobic",
+      "carbohydrates",
+      "amino acids",
+      "fermentation",
+      "biotechnology"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Penicillin fermentation requires aerobic conditions, a carbohydrate and amino‑acid rich medium and the mould Penicillium; yeast and anaerobic conditions are unsuitable.",
+    "solution_steps": [
+      "Recall that Penicillium mould produces penicillin.",
+      "Identify that Penicillium grows best under aerobic conditions.",
+      "Recognise that carbohydrates and amino acids provide the carbon and nitrogen needed for growth and antibiotic synthesis.",
+      "Exclude options that contain anaerobic conditions, fats/proteins, or yeast."
+    ],
+    "option_explanations": {
+      "A": "Contains aerobic conditions, carbohydrates & amino acids, and Penicillium – all required for optimal penicillin production.",
+      "B": "Includes anaerobic conditions, which inhibit Penicillium growth and penicillin synthesis.",
+      "C": "Lists fats and proteins, which are not needed and may hinder penicillin production.",
+      "D": "Mentions yeast, which does not produce penicillin and would compete with Penicillium."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": true,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "rejected",
+    "question_complete": false,
+    "all_required_visuals_present": false,
+    "issues": [
+      "vision specialist failed"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "rejected",
+        "complete": false,
+        "contains_required_content": false,
+        "missing_edges": [],
+        "missing_content": [
+          "vision specialist failed"
+        ],
+        "notes": "vision specialist failed"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.95,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.1",
+          "subtopic_name": "Carbohydrates, proteins and lipids",
+          "score": 3.6,
+          "matched_terms": [
+            "carbohydrates",
+            "proteins"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.2",
+          "subtopic_name": "Aerobic respiration",
+          "score": 2.65,
+          "matched_terms": [
+            "aerobic",
+            "large"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 2.65,
+          "matched_terms": [
+            "anaerobic",
+            "yeast"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.1",
+          "subtopic_name": "Biotechnology",
+          "score": 2.5,
+          "matched_terms": [
+            "conditions",
+            "large",
+            "production",
+            "scale",
+            "yeast"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.0,
+          "matched_terms": [
+            "aerobic",
+            "anaerobic",
+            "large",
+            "yeast"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "unreadable",
+      "visual_summary": "Vision specialist unavailable; use extracted text and visual metadata only.",
+      "missing_or_ambiguous": [
+        "vision specialist failed"
+      ],
+      "crop_review": {
+        "overall_status": "rejected",
+        "question_complete": false,
+        "all_required_visuals_present": false,
+        "issues": [
+          "vision specialist failed"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "rejected",
+            "complete": false,
+            "contains_required_content": false,
+            "missing_edges": [],
+            "missing_content": [
+              "vision specialist failed"
+            ],
+            "notes": "vision specialist failed"
+          }
+        ]
+      },
+      "failed": true,
+      "error": "vision_specialist failed after 4 attempts: invalid stage result: INVALID_VISUAL_QUALITY, INVALID_OBSERVATIONS, INVALID_MISSING_OR_AMBIGUOUS, MISSING_CROP_REVIEW"
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.1",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.1",
+      "confidence": 0.9,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "VISUAL_QUALITY_RISK",
+        "AI_CROP_REVIEW_REJECTED",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REJECTED",
+      "VISION_SPECIALIST_FAILED"
+    ]
+  }
+}

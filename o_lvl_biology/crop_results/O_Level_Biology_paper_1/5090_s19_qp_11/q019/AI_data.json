@@ -1,0 +1,256 @@
+{
+  "question_id": "o_level.biology.5090.2019.s.11.q019",
+  "status": "ok",
+  "question_explanation": "Identify the labelled parts of a diagram of the human urinary system (kidney, ureter, bladder, urethra) and choose the option that correctly lists them.",
+  "classified_topics": {
+    "topic_id": "O-BIO-13",
+    "topic_name": "Excretion",
+    "subtopic_id": "O-BIO-13.2",
+    "subtopic_name": "Urinary system",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Diagram labels P as kidney, Q as ureter, R as bladder, S as urethra",
+      "Option table requires matching these structures",
+      "Syllabus O-BIO-13.2 explicitly covers identification of kidneys, ureters, bladder and urethra"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The task only requires recognising and naming anatomical structures shown in a clear diagram.",
+    "drivers": [
+      "diagram_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard identification question with no extraction or ambiguity issues.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recognition of urinary system anatomy",
+      "mapping diagram labels to anatomical terms"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing the bladder with the urethra",
+      "mistaking the ureter for the urethra",
+      "identifying the kidney as the bladder"
+    ],
+    "keywords": [
+      "kidney",
+      "ureter",
+      "bladder",
+      "urethra",
+      "urinary system",
+      "excretion"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The diagram shows P = kidney, Q = ureter, R = bladder, S = urethra, which matches option C.",
+    "solution_steps": [
+      "Examine the diagram and note the structures each label (P, Q, R, S) points to.",
+      "Identify P as the kidney, Q as the ureter, R as the bladder, and S as the urethra.",
+      "Compare this sequence with the options in the table.",
+      "Option C lists kidney, ureter, bladder, urethra in the correct order."
+    ],
+    "option_explanations": {
+      "A": "Lists bladder, ureter, urethra, kidney – order does not match the diagram.",
+      "B": "Lists bladder, urethra, kidney, ureter – misplaced urethra and kidney.",
+      "C": "Correctly lists kidney, ureter, bladder, urethra – matches the diagram.",
+      "D": "Lists kidney, urethra, bladder, ureter – urethra and ureter are swapped."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "Answer: C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Contains full diagram and option table",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Shows clear labels P, Q, R, S corresponding to kidney, ureter, bladder, urethra respectively",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 2.5,
+          "matched_terms": [
+            "associated",
+            "bladder",
+            "kidney",
+            "kidneys",
+            "urethra"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 1.0,
+          "matched_terms": [
+            "structures",
+            "their"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.2",
+          "subtopic_name": "Mammalian sense organs",
+          "score": 1.0,
+          "matched_terms": [
+            "diagram",
+            "structures"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 1.0,
+          "matched_terms": [
+            "their",
+            "urethra"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 0.5,
+          "matched_terms": [
+            "their"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram labels P (kidney), Q (ureter), R (bladder), S (urethra) and option table identifying these structures.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Contains full diagram and option table",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Shows clear labels P, Q, R, S corresponding to kidney, ureter, bladder, urethra respectively",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.2",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": "O-BIO-13.1",
+      "second_choice_confidence": 0.85,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.1",
+      "confidence": 0.99,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

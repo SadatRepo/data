@@ -1,0 +1,194 @@
+{
+  "question_id": "o_level.biology.5090.2022.w.11.q014",
+  "status": "ok",
+  "question_explanation": "The question asks which blood vessel receives reduced flow when the left ventricle is under‑developed.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.2",
+    "subtopic_name": "Heart",
+    "confidence": 1,
+    "alternate_topics": [],
+    "evidence": [
+      "Stem mentions the lower left chamber of the heart (left ventricle).",
+      "The left ventricle pumps blood into the aorta; a smaller ventricle reduces flow into the aorta."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The candidate only needs to recall the normal pathway of blood from the left ventricle to the aorta.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Straightforward recall question with no ambiguity or visual data.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing pulmonary vessels (artery/vein) with the systemic aorta."
+    ],
+    "keywords": [
+      "left ventricle",
+      "aorta",
+      "blood flow",
+      "heart chamber"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The left ventricle (lower left chamber) pumps blood into the aorta; a smaller ventricle reduces aortic flow.",
+    "solution_steps": [
+      "Identify the lower left chamber as the left ventricle.",
+      "Recall that the left ventricle ejects blood into the aorta.",
+      "Therefore a reduction in left‑ventricle size leads to reduced blood flow into the aorta."
+    ],
+    "option_explanations": {
+      "A": "Correct – the aorta receives blood directly from the left ventricle.",
+      "B": "Incorrect – the pulmonary artery carries blood from the right ventricle to the lungs.",
+      "C": "Incorrect – the pulmonary vein returns oxygen‑rich blood from the lungs to the left atrium.",
+      "D": "Incorrect – the vena cava returns deoxygenated blood to the right atrium."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 5.65,
+          "matched_terms": [
+            "aorta",
+            "artery",
+            "blood",
+            "cava",
+            "heart",
+            "pulmonary",
+            "vein",
+            "vena"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 3.15,
+          "matched_terms": [
+            "blood",
+            "heart",
+            "left"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.1",
+          "subtopic_name": "Energy flow",
+          "score": 2.65,
+          "matched_terms": [
+            "flow",
+            "than"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.3,
+          "matched_terms": [
+            "blood",
+            "flow",
+            "heart",
+            "into"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 2.15,
+          "matched_terms": [
+            "into",
+            "lower",
+            "result"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-11.3",
+      "second_choice_confidence": 0.7,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.2",
+      "confidence": 1,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "question_id": "o_level.biology.5090.2006.w.1.q028",
+  "status": "ok",
+  "question_explanation": "The candidate must use a diagnostic key to determine which of the four illustrated organisms is a virus based on presence/absence of a cell wall and presence of a protein coat.",
+  "classified_topics": {
+    "topic_id": "O-BIO-02",
+    "topic_name": "Classification",
+    "subtopic_id": "O-BIO-02.1",
+    "subtopic_name": "Classification systems",
+    "confidence": 0.92,
+    "evidence": [
+      "The question requires the candidate to follow a diagnostic key to identify a virus.",
+      "The key uses structural characteristics (cell wall, protein coat) to separate organisms, which is an example of a classification system.",
+      "Syllabus subtopic O-BIO-02.1 explicitly covers classification systems, including the use of keys."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires interpretation of a key and visual diagram to apply knowledge of virus structure; not purely recall.",
+    "drivers": [
+      "diagram_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The task is straightforward and well‑defined; no ambiguity or complex calculation involved.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "using_classification_key",
+      "identifying_viruses"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "procedure",
+    "common_misconceptions": [
+      "Confusing a cell membrane with a protein coat",
+      "Assuming viruses possess a cell wall"
+    ],
+    "keywords": [
+      "virus",
+      "cell wall",
+      "protein coat",
+      "diagnostic key",
+      "classification"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Option C shows an organism with a protein coat and no cell wall, matching the defining features of a virus.",
+    "solution_steps": [
+      "Check whether the organism has a cell wall.",
+      "If it does not have a cell wall, proceed to step 3 of the key.",
+      "Step 3 asks whether the organism has a protein coat; the organism with a protein coat is the virus.",
+      "Select the diagram that matches this description (option C)."
+    ],
+    "option_explanations": {
+      "A": "Has a cell wall made of chitin – characteristic of fungi, not a virus.",
+      "B": "Has a cell wall made of cellulose – characteristic of plants, not a virus.",
+      "C": "Lacks a cell wall and possesses a protein coat – the defining features of a virus.",
+      "D": "Has a cell membrane but no protein coat – typical of a simple eukaryotic cell, not a virus."
+    },
+    "answer_confidence": 0.96,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete key text visible"
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Diagram present and complete"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 4.65,
+          "matched_terms": [
+            "cell",
+            "cellulose",
+            "made",
+            "organism",
+            "using",
+            "wall"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 2.0,
+          "matched_terms": [
+            "cell",
+            "cellulose",
+            "made",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.2",
+          "subtopic_name": "DNA",
+          "score": 2.0,
+          "matched_terms": [
+            "cell",
+            "made",
+            "not",
+            "protein"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-02",
+          "topic_name": "Classification",
+          "subtopic_id": "O-BIO-02.2",
+          "subtopic_name": "Features of organisms",
+          "score": 1.5,
+          "matched_terms": [
+            "coat",
+            "protein",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 1.5,
+          "matched_terms": [
+            "cell",
+            "using",
+            "wall"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Key-based classification steps for identifying a virus",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete key text visible"
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Diagram present and complete"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-02",
+      "subtopic_id": "O-BIO-02.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-02",
+      "subtopic_id": "O-BIO-02.1",
+      "confidence": 0.9,
+      "correct_option": "C",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

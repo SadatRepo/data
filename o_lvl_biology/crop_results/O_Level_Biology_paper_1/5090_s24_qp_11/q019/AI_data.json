@@ -1,0 +1,264 @@
+{
+  "question_id": "o_level.biology.5090.2024.s.11.q019",
+  "status": "warning",
+  "question_explanation": "Interpret a line graph showing a steady decline in smoking‑related deaths per 100 000 people and extrapolate to determine the year when the deaths would reach zero.",
+  "classified_topics": {
+    "topic_id": "O-BIO-09",
+    "topic_name": "Human gas exchange",
+    "subtopic_id": "O-BIO-09.3",
+    "subtopic_name": "Effects of smoking",
+    "confidence": 0.96,
+    "alternate_topics": [],
+    "evidence": [
+      "Question refers to fatal diseases associated with smoking and asks for year when smoking‑related deaths reach zero.",
+      "Syllabus subtopic O-BIO-09.3 specifically covers the effects of smoking on health."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires reading data points from a graph, calculating the constant rate of decline, and projecting that rate forward to zero.",
+    "drivers": [
+      "graph_interpretation",
+      "data_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard data‑interpretation question; no safety or content concerns.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "graph_interpretation",
+      "data_interpretation"
+    ],
+    "cognitive_level": "analysis",
+    "knowledge_type": "data_handling",
+    "common_misconceptions": [
+      "Assuming the trend is non‑linear",
+      "Overlooking the units on the y‑axis"
+    ],
+    "keywords": [
+      "smoking",
+      "mortality",
+      "linear trend",
+      "graph"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The graph shows a linear decline of about 5 deaths per 100 000 each year; from 75 deaths in 2015 it would take 15 more years to reach zero, i.e., 2030.",
+    "solution_steps": [
+      "Read the approximate values from the graph: 1995 ≈ 180, 2000 ≈ 150, 2005 ≈ 125, 2010 ≈ 100, 2015 ≈ 75 deaths per 100 000.",
+      "Determine the annual decrease: (150‑125) ÷ 5 years = 5 deaths per year (same between each successive 5‑year interval).",
+      "From the 2015 value (75 deaths) calculate years to reach zero: 75 ÷ 5 = 15 years.",
+      "Add 15 years to 2015 → 2030.",
+      "Select the option that matches this year."
+    ],
+    "option_explanations": {
+      "A": "2020 would still have about 25 deaths per 100 000 if the trend continues.",
+      "B": "2025 would still have about 10 deaths per 100 000.",
+      "C": "2030 is the year when the extrapolated linear decline reaches zero deaths.",
+      "D": "2035 would be after the deaths have already reached zero."
+    },
+    "answer_confidence": 0.97,
+    "final_answer_text": "Answer: C – 2030"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": true,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "rejected",
+    "question_complete": "true",
+    "all_required_visuals_present": "true",
+    "issues": [
+      "REQUIRED_CROP_CONTENT_MISSING"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "notes": "Full question text and options visible.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "notes": "Complete graph visible with axes, labels, and data points.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.3",
+          "subtopic_name": "Inheritance",
+          "score": 2.5,
+          "matched_terms": [
+            "number",
+            "numbers",
+            "rate",
+            "some",
+            "there"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.1",
+          "subtopic_name": "Variation",
+          "score": 2.0,
+          "matched_terms": [
+            "caused",
+            "no",
+            "number",
+            "same"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.3",
+          "subtopic_name": "Effects of smoking",
+          "score": 1.8,
+          "matched_terms": [
+            "smoking"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.5,
+          "matched_terms": [
+            "data",
+            "graph",
+            "number"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 1.5,
+          "matched_terms": [
+            "continued",
+            "smoking",
+            "tobacco"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing number of deaths due to smoking-related illness per 100,000 people from 1995 to 2035. Y-axis ranges 0-200. X-axis ranges 1995-2035. Data points show a downward trend. Options A-D are years 2020, 2025, 2030, 2035.",
+      "missing_or_ambiguous": [
+        "The graph does not explicitly show data for 1990 as stated in the text, but the trend starts around 1995. The question asks for the year with *no* deaths (0 on y-axis)."
+      ],
+      "crop_review": {
+        "overall_status": "rejected",
+        "question_complete": "true",
+        "all_required_visuals_present": "true",
+        "issues": [
+          "REQUIRED_CROP_CONTENT_MISSING"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "notes": "Full question text and options visible.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "notes": "Complete graph visible with axes, labels, and data points.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.3",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-12.1",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.3",
+      "confidence": 0.95,
+      "correct_option": "C",
+      "answer_confidence": 0.97
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "AI_CROP_REVIEW_REJECTED"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REJECTED"
+    ]
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "question_id": "o_level.biology.5090.2014.w.11.q010",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of the fate of dietary fat in the digestive tract – what reaches the stomach and what is absorbed in the ileum.",
+  "classified_topics": {
+    "topic_id": "O-BIO-08",
+    "topic_name": "Human nutrition",
+    "subtopic_id": "O-BIO-08.3",
+    "subtopic_name": "Digestion and absorption",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "The stem asks which chemicals are present in the stomach and ileum after swallowing a piece of butter (fat).",
+      "This requires knowledge of the digestion of dietary fats and where the digestion products are absorbed, which is covered by O-BIO-08.3."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must recall the sequence of fat digestion and recognise that fats are not broken down in the stomach but are hydrolysed in the small intestine, with the resulting fatty acids and glycerol absorbed in the ileum.",
+    "drivers": [
+      "recall",
+      "conceptual",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is straightforward, with a clear table and no ambiguity; the answer is directly supported by the syllabus.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall of fat digestion steps",
+      "understanding of absorption of fatty acids and glycerol in the ileum"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Believing that fats are broken down in the stomach",
+      "Thinking that glucose is a product of fat digestion"
+    ],
+    "keywords": [
+      "fat",
+      "stomach",
+      "ileum",
+      "fatty acids",
+      "glycerol",
+      "digestion",
+      "absorption"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Fat remains largely undigested in the stomach; in the small intestine it is hydrolysed to fatty acids and glycerol, which are absorbed in the ileum.",
+    "solution_steps": [
+      "Butter is ingested and reaches the stomach as intact fat globules.",
+      "The stomach does not contain enzymes that break down triglycerides, so the chemical entering the stomach is still fat.",
+      "When the chyme enters the small intestine, pancreatic lipase (with bile salts) hydrolyses triglycerides into fatty acids and glycerol.",
+      "These digestion products form micelles, are taken up by the intestinal mucosa, and are absorbed primarily in the ileum.",
+      "Therefore the ileum receives fatty acids and glycerol."
+    ],
+    "option_explanations": {
+      "A": "Stomach contains fat (undigested); ileum contains fatty acids and glycerol – correct.",
+      "B": "Fatty acids are not present in the stomach and glucose is not a product of fat digestion – incorrect.",
+      "C": "Fat is not broken down in the stomach; fatty acids and glycerol appear only after intestinal digestion – incorrect.",
+      "D": "Glucose does not result from fat digestion and fat is not absorbed in the ileum – incorrect."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "The table is fully visible and contains all necessary information for solving the MCQ.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.15,
+          "matched_terms": [
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 1.5,
+          "matched_terms": [
+            "containing",
+            "ileum",
+            "stomach"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 1.5,
+          "matched_terms": [
+            "acids",
+            "glucose",
+            "stomach"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 1.5,
+          "matched_terms": [
+            "acids",
+            "containing",
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.0,
+          "matched_terms": [
+            "after",
+            "glucose"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "A table with columns 'stomach' and 'ileum' and rows for options A to D, showing the chemicals entering each part of the digestive system after swallowing fat.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "The table is fully visible and contains all necessary information for solving the MCQ.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-08.3",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.3",
+      "confidence": 1,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

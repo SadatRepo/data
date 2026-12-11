@@ -1,0 +1,238 @@
+{
+  "question_id": "o_level.biology.5090.2018.w.12.q036",
+  "status": "ok",
+  "question_explanation": "Interpret a table of average iron requirements and identify the physiological reason a 20‑year‑old female needs the highest amount.",
+  "classified_topics": {
+    "topic_id": "O-BIO-08",
+    "topic_name": "Human nutrition",
+    "subtopic_id": "O-BIO-08.1",
+    "subtopic_name": "Diet",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks why a 20‑year‑old female has the highest iron requirement.",
+      "Iron requirement is linked to dietary needs and menstrual loss, which is covered under the diet subtopic of human nutrition."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "Requires reading the table, recalling that menstruation causes iron loss, and selecting the appropriate reason.",
+    "drivers": [
+      "recall",
+      "data_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question and answer are clear; no ambiguity or extraction issues detected.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "data_interpretation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Believing the higher iron requirement is for pregnancy storage",
+      "Thinking it is needed for milk production at this age"
+    ],
+    "keywords": [
+      "iron",
+      "dietary requirement",
+      "menstrual loss",
+      "female nutrition",
+      "diet"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Menstrual blood loss removes iron each month, so women of reproductive age need a higher dietary intake.",
+    "solution_steps": [
+      "Read the table: a 20‑year‑old female requires 15 mg iron per day, the highest value.",
+      "Recall that women of reproductive age lose iron through menstruation.",
+      "Recognise that this loss explains the increased requirement.",
+      "Select the option that states iron is needed to make up for menstrual blood loss."
+    ],
+    "option_explanations": {
+      "A": "Pregnancy stores iron later in life; not the reason for a 20‑year‑old.",
+      "B": "Correct – menstrual loss accounts for the higher requirement.",
+      "C": "Protein synthesis does not vary by age/gender in this way.",
+      "D": "Milk production (lactation) occurs after childbirth, not at age 20."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question text and table are visible and complete."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 4.15,
+          "matched_terms": [
+            "10",
+            "11",
+            "blood",
+            "loss",
+            "production"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.65,
+          "matched_terms": [
+            "15",
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.5,
+          "matched_terms": [
+            "10",
+            "11",
+            "blood",
+            "up",
+            "why"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 2.5,
+          "matched_terms": [
+            "10",
+            "11",
+            "blood",
+            "female",
+            "menstrual"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table showing average dietary requirements of iron (mg/day) for females and males across ages 1, 10, 20, and 60 years. The value for females at age 20 is 15, which is the highest value in the 'females' column.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question text and table are visible and complete."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.1",
+      "confidence": 0.92,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.1",
+      "confidence": 0.99,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

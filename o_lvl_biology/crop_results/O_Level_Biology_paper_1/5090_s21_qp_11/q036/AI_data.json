@@ -1,0 +1,187 @@
+{
+  "question_id": "o_level.biology.5090.2021.s.11.q036",
+  "status": "ok",
+  "question_explanation": "Tests knowledge that antibiotics target bacterial infections and are ineffective against viral infections such as HIV.",
+  "classified_topics": {
+    "topic_id": "O-BIO-12",
+    "topic_name": "Disease and immunity",
+    "subtopic_id": "O-BIO-12.2",
+    "subtopic_name": "Antibiotics",
+    "confidence": 0.99,
+    "evidence": [
+      "Concept that antibiotics act on bacteria, not viruses."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Straight recall of antibiotic mechanism of action.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "No apparent issues, straightforward.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Believing antibiotics treat all infections"
+    ],
+    "keywords": [
+      "antibiotics",
+      "HIV",
+      "virus",
+      "bacteria"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Antibiotics only work against bacterial cells; HIV is a virus and therefore not affected.",
+    "solution_steps": [
+      "Identify that HIV is a virus.",
+      "Recall that antibiotics target bacterial structures/processes.",
+      "Conclude antibiotics will not cure HIV."
+    ],
+    "option_explanations": {
+      "A": "Viruses are smaller than bacteria, but that alone does not explain antibiotic ineffectiveness.",
+      "B": "Correct – antibiotics act on bacteria, not viruses.",
+      "C": "The composition of viruses is not the reason antibiotics fail.",
+      "D": "Viruses are indeed pathogens; this is incorrect."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 4.15,
+          "matched_terms": [
+            "antibiotics",
+            "bacteria",
+            "infection",
+            "not",
+            "viruses"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.2",
+          "subtopic_name": "DNA",
+          "score": 3.65,
+          "matched_terms": [
+            "dna",
+            "made",
+            "not",
+            "protein"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.3",
+          "subtopic_name": "Immunity",
+          "score": 2.0,
+          "matched_terms": [
+            "hiv",
+            "infection",
+            "not",
+            "pathogens"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.3",
+          "subtopic_name": "DNA as genetic material",
+          "score": 1.8,
+          "matched_terms": [
+            "dna"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.5,
+          "matched_terms": [
+            "made",
+            "present",
+            "why"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.2",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": "O-BIO-12.3",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.2",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

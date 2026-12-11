@@ -1,0 +1,212 @@
+{
+  "question_id": "o_level.biology.5090.2015.s.11.q026",
+  "status": "ok",
+  "question_explanation": "Identify the type of spherical unicellular organism described by its size, presence of cytoplasm, nucleus and vacuole.",
+  "classified_topics": {
+    "topic_id": "O-BIO-02",
+    "topic_name": "Classification",
+    "subtopic_id": "O-BIO-02.2",
+    "subtopic_name": "Features of organisms",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "Presence of a nucleus indicates a eukaryote",
+      "Presence of a vacuole is typical of fungal yeast or plant cells",
+      "Size 0.01 mm (10 µm) matches common yeast dimensions",
+      "Options A (bacterium) and D (virus) lack nuclei and vacuoles"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The answer requires simple recall of characteristic features of major groups of organisms.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard classification question with a clear, unambiguous answer.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "classification",
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing bacteria with unicellular eukaryotes that have a nucleus",
+      "Assuming all very small organisms are viruses"
+    ],
+    "keywords": [
+      "unicellular",
+      "spherical",
+      "0.01 mm",
+      "nucleus",
+      "vacuole",
+      "fungus",
+      "yeast",
+      "light microscope"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The organism is a unicellular eukaryote with a nucleus and vacuole, matching the description of a fungal yeast.",
+    "solution_steps": [
+      "Identify that a nucleus is present → organism is eukaryotic.",
+      "Identify a vacuole is present → typical of fungal yeast or plant cells.",
+      "Size of 0.01 mm (10 µm) fits common yeast dimensions.",
+      "Eliminate bacterium (no nucleus/vacuole) and virus (no cellular structure, much smaller).",
+      "Plant cells would show a cell wall and often chloroplasts, which are not mentioned.",
+      "Therefore the best match is a fungal yeast."
+    ],
+    "option_explanations": {
+      "A": "Bacteria are prokaryotes; they lack a membrane‑bound nucleus and vacuole and are usually smaller than 10 µm.",
+      "B": "Yeast (fungal cells) are spherical, unicellular eukaryotes about 10 µm in diameter, containing a nucleus and a vacuole.",
+      "C": "Plant cells have a cell wall and chloroplasts; the description gives no evidence of these features.",
+      "D": "Viruses are non‑cellular, far smaller than 0.01 mm and lack a nucleus or vacuole."
+    },
+    "answer_confidence": 0.97,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 5.0,
+          "matched_terms": [
+            "can",
+            "cytoplasm",
+            "microscope",
+            "nucleus",
+            "observations",
+            "organisms",
+            "plant",
+            "staining",
+            "they",
+            "vacuole"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-02",
+          "topic_name": "Classification",
+          "subtopic_id": "O-BIO-02.2",
+          "subtopic_name": "Features of organisms",
+          "score": 3.65,
+          "matched_terms": [
+            "can",
+            "fungus",
+            "organisms",
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.5,
+          "matched_terms": [
+            "can",
+            "light",
+            "microscope",
+            "seen",
+            "virus"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.1",
+          "subtopic_name": "Nuclear division",
+          "score": 2.3,
+          "matched_terms": [
+            "can",
+            "not",
+            "nucleus",
+            "organisms"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 2.3,
+          "matched_terms": [
+            "can",
+            "not",
+            "organisms",
+            "some"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-02",
+      "subtopic_id": "O-BIO-02.2",
+      "confidence": 0.97,
+      "second_choice_subtopic_id": "O-BIO-02.3",
+      "second_choice_confidence": 0.73,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-02",
+      "subtopic_id": "O-BIO-02.2",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

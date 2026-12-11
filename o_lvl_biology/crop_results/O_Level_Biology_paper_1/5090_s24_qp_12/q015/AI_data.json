@@ -1,0 +1,186 @@
+{
+  "question_id": "o_level.biology.5090.2024.s.12.q015",
+  "status": "ok",
+  "question_explanation": "The question tests recall of the product of anaerobic respiration in muscle tissue.",
+  "classified_topics": {
+    "topic_id": "O-BIO-10",
+    "topic_name": "Respiration",
+    "subtopic_id": "O-BIO-10.3",
+    "subtopic_name": "Anaerobic respiration",
+    "confidence": 0.99,
+    "evidence": [
+      "Anaerobic glycolysis in muscle cells produces lactate (lactic acid) and ATP, without release of carbon dioxide"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Recall of a factual statement",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard factual question, low priority for review",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Assuming that anaerobic respiration also releases CO2"
+    ],
+    "keywords": [
+      "anaerobic respiration",
+      "muscle",
+      "lactic acid"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Anaerobic respiration in muscle produces lactic acid (lactate) and no CO2.",
+    "solution_steps": [],
+    "option_explanations": {
+      "A": "Alcohol, CO2 and water are produced in alcoholic fermentation, not in muscle anaerobic respiration.",
+      "B": "CO2 is not produced during anaerobic respiration in muscles; lactate is the only metabolic end‑product.",
+      "C": "CO2 is not produced in muscle anaerobic metabolism.",
+      "D": "Correct – lactate (lactic acid) is produced and ATP is regenerated via lactate dehydrogenase."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "lactic acid only"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 4.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 12.1986,
+          "matched_terms": [
+            "Anaerobic respiration",
+            "acid",
+            "anaerobic",
+            "during",
+            "lactic",
+            "muscles",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.2",
+          "subtopic_name": "Aerobic respiration",
+          "score": 8.0486,
+          "matched_terms": [
+            "Aerobic respiration",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 3.0,
+          "matched_terms": [
+            "acid",
+            "anaerobic",
+            "during",
+            "lactic",
+            "muscles",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.1",
+          "subtopic_name": "Respiration",
+          "score": 2.8,
+          "matched_terms": [
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 2.5,
+          "matched_terms": [
+            "alcohol",
+            "carbon",
+            "during",
+            "not",
+            "water"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.3",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.3",
+      "confidence": 0.99,
+      "correct_option": "D",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

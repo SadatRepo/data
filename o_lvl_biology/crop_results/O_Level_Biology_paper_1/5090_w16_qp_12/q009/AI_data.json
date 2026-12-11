@@ -1,0 +1,258 @@
+{
+  "question_id": "o_level.biology.5090.2016.w.12.q009",
+  "status": "ok",
+  "question_explanation": "Identify which structure in the small‑intestinal villus is responsible for the absorption of most lipid components into the body.",
+  "classified_topics": {
+    "topic_id": "O-BIO-08",
+    "topic_name": "Human nutrition",
+    "subtopic_id": "O-BIO-08.3",
+    "subtopic_name": "Digestion and absorption",
+    "confidence": 1,
+    "alternate_topics": [],
+    "evidence": [
+      "Diagram of small intestine villus shows a central lacteal labelled A.",
+      "Lipid digestion products are absorbed into lymphatic lacteals, not blood capillaries.",
+      "Mark scheme lists option A as correct."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The question requires recall of the site of lipid absorption and simple interpretation of a labelled diagram.",
+    "drivers": [
+      "recall",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The answer is clearly indicated by the mark scheme and the diagram; no ambiguity or extraction issues.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "diagram_interpretation"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Students may think lipids are absorbed directly into blood capillaries rather than lymphatic lacteals."
+    ],
+    "keywords": [
+      "small intestine",
+      "villus",
+      "lacteal",
+      "lipid absorption",
+      "lymphatic system"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Lipids are absorbed into the lacteal (a lymphatic capillary) located in the centre of each villus.",
+    "solution_steps": [
+      "Bile salts form micelles that deliver digested lipids to the surface of enterocytes.",
+      "Enterocytes re‑esterify the lipids and package them into chylomicrons.",
+      "Chylomicrons are exocytosed into the central lacteal of the villus.",
+      "The lacteal drains into the lymphatic system, which eventually empties into the bloodstream."
+    ],
+    "option_explanations": {
+      "A": "Correct – the labelled structure is the lacteal, the lymphatic vessel that absorbs lipids.",
+      "B": "Incorrect – this is a blood capillary; it absorbs amino acids, sugars, and most other nutrients but not bulk lipids.",
+      "C": "Incorrect – this represents the outer muscular layer/serosa, not involved in nutrient absorption.",
+      "D": "Incorrect – this is part of the connective tissue/basement membrane, not a site of lipid uptake."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and diagram visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete diagram visible."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.8,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 3.95,
+          "matched_terms": [
+            "body",
+            "into",
+            "small",
+            "transport"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 3.15,
+          "matched_terms": [
+            "into",
+            "structure",
+            "wall"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 3.0,
+          "matched_terms": [
+            "absorbed",
+            "intestine",
+            "into",
+            "most",
+            "small",
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.2",
+          "subtopic_name": "Leaf structure",
+          "score": 2.3,
+          "matched_terms": [
+            "most",
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 2.15,
+          "matched_terms": [
+            "into",
+            "transport",
+            "wall"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of small intestine wall with labels A, B, C, D pointing to different structures within villi.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and diagram visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete diagram visible."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-08.2",
+      "second_choice_confidence": 0.35,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.3",
+      "confidence": 1,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "question_id": "o_level.biology.5090.2021.w.11.q023",
+  "status": "ok",
+  "question_explanation": "The question asks which of three statements about the hormones insulin and adrenaline, and the therapeutic use of insulin, are correct.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.3",
+    "subtopic_name": "Mammalian hormones",
+    "confidence": 0.98,
+    "alternate_topics": [],
+    "evidence": [
+      "Insulin is a hormone produced by the pancreas that lowers blood glucose concentration.",
+      "Adrenaline (epinephrine) is a hormone produced by the adrenal glands that raises blood glucose concentration.",
+      "Insulin is administered as a treatment for diabetes mellitus (especially type 1)."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires simple factual recall of hormone actions and medical use.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward, with no ambiguity or extraction issues.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "understanding"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Insulin increases blood glucose concentration",
+      "Adrenaline lowers blood glucose concentration"
+    ],
+    "keywords": [
+      "insulin",
+      "adrenaline",
+      "blood glucose",
+      "diabetes"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Only statement 3 is correct: insulin is used to treat diabetes mellitus.",
+    "solution_steps": [
+      "Recall that insulin lowers blood glucose; therefore statement 1 (insulin increases glucose) is false.",
+      "Recall that adrenaline raises blood glucose; therefore statement 2 (adrenaline lowers glucose) is false.",
+      "Recognise that insulin is administered as a treatment for diabetes mellitus; statement 3 is true.",
+      "Since only statement 3 is correct, the correct answer is option D (3 only)."
+    ],
+    "option_explanations": {
+      "A": "All three statements are listed, but statements 1 and 2 are incorrect.",
+      "B": "Lists statements 1 and 2 only; both are incorrect.",
+      "C": "Lists statement 2 only; it is incorrect.",
+      "D": "Lists statement 3 only; it is the only correct statement."
+    },
+    "answer_confidence": 0.96,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 6.8,
+          "matched_terms": [
+            "blood",
+            "concentration",
+            "diabetes",
+            "glucose",
+            "insulin",
+            "made",
+            "pancreas"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.3",
+          "subtopic_name": "Mammalian hormones",
+          "score": 5.15,
+          "matched_terms": [
+            "adrenaline",
+            "blood",
+            "concentration",
+            "glucose",
+            "hormones",
+            "insulin",
+            "pancreas"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 3.15,
+          "matched_terms": [
+            "blood",
+            "glucose",
+            "hormones"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.0,
+          "matched_terms": [
+            "after",
+            "amount",
+            "blood",
+            "glucose"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.3",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-14.6",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.3",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

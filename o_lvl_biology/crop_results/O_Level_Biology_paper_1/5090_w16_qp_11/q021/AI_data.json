@@ -1,0 +1,205 @@
+{
+  "question_id": "o_level.biology.5090.2016.w.11.q021",
+  "status": "ok",
+  "question_explanation": "The question asks which part of the skin is chiefly responsible for insulating the human body.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.5",
+    "subtopic_name": "Temperature control",
+    "confidence": 0.98,
+    "evidence": [
+      "The syllabus for O-BIO-14.5 explicitly requires students to describe the role of insulation in maintaining body temperature and to identify fatty tissue in the skin diagram.",
+      "Fatty (subcutaneous) tissue is the primary thermal insulator of the skin, whereas blood vessels, hair follicles and sweat glands have other functions.",
+      "Mark scheme confirms answer B (fatty tissue)."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The answer requires simple recall of the function of subcutaneous fatty tissue in temperature regulation.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Content is straightforward and unambiguous; the mark‑scheme answer matches the syllabus.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing hair follicles or sweat glands as the main insulators",
+      "Thinking blood vessels provide insulation"
+    ],
+    "keywords": [
+      "skin",
+      "fatty tissue",
+      "insulation",
+      "temperature control",
+      "subcutaneous"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Fatty tissue in the subcutaneous layer acts as the major thermal insulator of the skin.",
+    "solution_steps": [
+      "Identify the structures listed in the options that are part of the skin.",
+      "Recall that subcutaneous fatty tissue reduces heat loss and therefore provides insulation.",
+      "Select the option that corresponds to fatty tissue."
+    ],
+    "option_explanations": {
+      "A": "Blood vessels transport blood and can actually increase heat loss; they are not an insulator.",
+      "B": "Fatty tissue (subcutaneous fat) is the main insulating layer of the skin.",
+      "C": "Hair follicles provide only minimal insulation compared with fatty tissue.",
+      "D": "Sweat glands produce sweat for cooling, not for insulation."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "The correct answer is B – fatty tissue."
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 5.0486,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 10.0486,
+          "matched_terms": [
+            "Blood vessels",
+            "blood",
+            "tissue",
+            "vessels"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.5",
+          "subtopic_name": "Temperature control",
+          "score": 5.0,
+          "matched_terms": [
+            "blood",
+            "body",
+            "fatty",
+            "glands",
+            "hair",
+            "role",
+            "skin",
+            "sweat",
+            "tissue",
+            "vessels"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 4.65,
+          "matched_terms": [
+            "blood",
+            "body",
+            "human",
+            "role",
+            "skin",
+            "tissue"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "role"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 2.5,
+          "matched_terms": [
+            "blood",
+            "not",
+            "part",
+            "role",
+            "vessels"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.5",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01.2",
+      "subtopic_id": "O-BIO-01.2",
+      "confidence": 0.97,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "EXPERT_CLASSIFIER_TAXONOMY_INVALID",
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

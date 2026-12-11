@@ -1,0 +1,255 @@
+{
+  "question_id": "o_level.biology.5090.2013.w.12.q001",
+  "status": "ok",
+  "question_explanation": "Identify which organelle in a leaf cell will turn blue/black when the leaf is stained with iodine solution.",
+  "classified_topics": {
+    "topic_id": "O-BIO-01",
+    "topic_name": "Cells",
+    "subtopic_id": "O-BIO-01.1",
+    "subtopic_name": "Cell structure and function",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "Diagram of a plant cell showing nucleus (A), cell wall (B), chloroplast (C), vacuole (D).",
+      "Iodine stains starch blue/black; starch is stored in chloroplasts of leaf cells grown in bright sunlight."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "Requires interpretation of a cell diagram and application of the concept that iodine stains starch, which is stored in chloroplasts.",
+    "drivers": [
+      "diagram_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Question is clear, image is legible and directly tests a standard concept; no ambiguity detected.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identify cell organelles",
+      "understand iodine staining of starch"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing chlorophyll (green) with starch staining (blue/black)."
+    ],
+    "keywords": [
+      "iodine staining",
+      "starch",
+      "chloroplast",
+      "plant cell"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Iodine reacts with starch to produce a blue/black colour; starch is stored in chloroplasts of leaf cells.",
+    "solution_steps": [
+      "Recall that iodine is a starch test that gives a blue/black colour.",
+      "Recognise that in a leaf grown in bright sunlight, starch is synthesized and stored in chloroplasts.",
+      "Identify the chloroplast in the diagram (label C).",
+      "Select the option corresponding to the chloroplast."
+    ],
+    "option_explanations": {
+      "A": "Nucleus – does not contain starch; iodine will not stain it blue/black.",
+      "B": "Cell wall – contains cellulose, not starch; remains colourless.",
+      "C": "Chloroplast – stores starch produced by photosynthesis; will be stained blue/black by iodine.",
+      "D": "Vacuole – may contain water and other substances but not starch; will not be stained."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and diagram visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete diagram visible."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.7,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 5.15,
+          "matched_terms": [
+            "blue",
+            "cell",
+            "iodine",
+            "microscope",
+            "plant",
+            "solution",
+            "under"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.2",
+          "subtopic_name": "Leaf structure",
+          "score": 3.45,
+          "matched_terms": [
+            "leaf",
+            "plant",
+            "seen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 2.15,
+          "matched_terms": [
+            "cell",
+            "plant",
+            "solution"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-15",
+          "topic_name": "Coordination and response in plants",
+          "subtopic_id": "O-BIO-15.1",
+          "subtopic_name": "Plant hormones and tropisms",
+          "score": 1.8,
+          "matched_terms": [
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 1.5,
+          "matched_terms": [
+            "microscope",
+            "seen",
+            "under"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of a plant cell with labels A (nucleus), B (cell wall), C (chloroplast), D (vacuole).",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and diagram visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete diagram visible."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.1",
+      "confidence": 0.92,
+      "second_choice_subtopic_id": "O-BIO-01.1",
+      "second_choice_confidence": 0.08,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 1,
+      "correct_option": "C",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

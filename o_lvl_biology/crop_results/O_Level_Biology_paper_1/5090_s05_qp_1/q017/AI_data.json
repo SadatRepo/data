@@ -1,0 +1,253 @@
+{
+  "question_id": "o_level.biology.5090.2005.s.1.q017",
+  "status": "ok",
+  "question_explanation": "The question tests a candidate’s knowledge of fermentation: what observation will be made in a U‑tube when yeast turns glucose anaerobically, and which explanation correctly accounts for that observation.",
+  "classified_topics": {
+    "topic_id": "O-BIO-10",
+    "topic_name": "Respiration",
+    "subtopic_id": "O-BIO-10.3",
+    "subtopic_name": "Anaerobic respiration",
+    "confidence": 0.99,
+    "evidence": [
+      "yeast respires anaerobically",
+      "fermentation produces carbon dioxide",
+      "closed test tube, U-tube liquid level indicates pressure change"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must know the biochemical pathway of anaerobic yeast respiration, identify gas production, and interpret how it affects a liquid level in a manometer.",
+    "drivers": [
+      "recall",
+      "conceptual",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "All visual information is clear and the required information is present; no human review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "conceptual"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing anaerobic respiration with aerobic respiration",
+      "thinking oxygen is used in fermentation"
+    ],
+    "keywords": [
+      "yeast",
+      "glucose",
+      "fermentation",
+      "carbon dioxide",
+      "manometer",
+      "anaerobic respiration"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Fermentation produces CO₂, which decreases the liquid level in the U‑tube.",
+    "solution_steps": [
+      "Recall that anaerobic yeast respiration produces CO₂ (fermentation).",
+      "Understand that CO₂ gas increases pressure in the sealed test-tube causing the liquid level to drop on that side of the U‑tube.",
+      "Match this observation (liquid level falls) with the explanation (CO₂ produced)."
+    ],
+    "option_explanations": {
+      "A": "Liquid level falls because CO₂ is produced — the correct explanation.",
+      "B": "Liquid level falls because oxygen is used — incorrect as no oxygen is consumed in fermentation.",
+      "C": "Liquid level rises because CO₂ is produced — incorrect; gas production actually reduces the liquid level.",
+      "D": "Liquid level rises because oxygen is used — incorrect, oxygen is not used anaerobically."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full question text and table visible",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full diagram visible in question image",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.15,
+          "matched_terms": [
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 2.0,
+          "matched_terms": [
+            "carbon",
+            "dioxide",
+            "glucose",
+            "used"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.0,
+          "matched_terms": [
+            "carbon",
+            "dioxide",
+            "glucose",
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.4",
+          "subtopic_name": "Effects of humans on ecosystems",
+          "score": 2.0,
+          "matched_terms": [
+            "carbon",
+            "dioxide",
+            "oxygen",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.2",
+          "subtopic_name": "Water uptake and transpiration",
+          "score": 1.8,
+          "matched_terms": [
+            "water"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram shows test tube with glucose/yeast/water, tap closed, U-tube manometer with 'X' marking liquid level in left arm and 'coloured liquid' in right arm. Table lists observations (liquid level falls/rises) and explanations (carbon dioxide produced/oxygen used) for options A-D.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full question text and table visible",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full diagram visible in question image",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-10.1",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.3",
+      "confidence": 0.99,
+      "correct_option": "A",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

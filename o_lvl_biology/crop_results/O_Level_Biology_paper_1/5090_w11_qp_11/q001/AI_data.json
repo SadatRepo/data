@@ -1,0 +1,205 @@
+{
+  "question_id": "o_level.biology.5090.2011.w.11.q001",
+  "status": "ok",
+  "question_explanation": "Tests recognition of common cellular components seen in a human epithelial cell and a plant mesophyll cell.",
+  "classified_topics": {
+    "topic_id": "O-BIO-01",
+    "topic_name": "Cells",
+    "subtopic_id": "O-BIO-01.1",
+    "subtopic_name": "Cell structure and function",
+    "confidence": 0.99,
+    "evidence": [
+      "cell membrane present in both human cheek cells and plant mesophyll cells",
+      "nucleus present in both eukaryotic cells",
+      "cytoplasm present in both"
+    ],
+    "alternate_topics": []
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Simple recall of basic cell structures",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Low risk of error; straightforward answer",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall of cellular structures"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing plant cell with non-plant cell structures",
+      "believing all cells have cell walls"
+    ],
+    "keywords": [
+      "cell membrane",
+      "nucleus",
+      "cytoplasm",
+      "human cheek cell",
+      "spongy mesophyll cell"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Both human cheek cells and plant mesophyll cells are eukaryotic and contain a nucleus, cytoplasm and a plasma membrane.",
+    "solution_steps": [
+      "Identify components common to eukaryotic cells: nucleus, cytoplasm, plasma membrane",
+      "Confirm that plant cell has cell wall but cheek cell does not"
+    ],
+    "option_explanations": {
+      "A": "Correct – all three are present in both cells",
+      "B": "Incorrect – plant cells have cell wall, but cheek cells do not",
+      "C": "Incorrect – cell wall is absent in cheek cells",
+      "D": "Incorrect – cell wall is absent in cheek cells"
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 7.3,
+          "matched_terms": [
+            "cell",
+            "cells",
+            "cytoplasm",
+            "examined",
+            "membrane",
+            "microscope",
+            "nucleus",
+            "structures",
+            "under",
+            "wall"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.2",
+          "subtopic_name": "Leaf structure",
+          "score": 4.65,
+          "matched_terms": [
+            "cells",
+            "leaf",
+            "mesophyll",
+            "seen",
+            "spongy",
+            "structures"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 2.65,
+          "matched_terms": [
+            "cell",
+            "cells",
+            "membrane",
+            "wall"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.3",
+          "subtopic_name": "Translocation",
+          "score": 2.5,
+          "matched_terms": [
+            "cell",
+            "cells",
+            "human",
+            "not",
+            "seen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.5,
+          "matched_terms": [
+            "cells",
+            "human",
+            "microscope",
+            "seen",
+            "under"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.97,
+      "second_choice_subtopic_id": "O-BIO-01.2",
+      "second_choice_confidence": 0.23,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 1,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

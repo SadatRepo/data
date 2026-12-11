@@ -1,0 +1,187 @@
+{
+  "question_id": "o_level.biology.5090.2007.w.1.q005",
+  "status": "ok",
+  "question_explanation": "The item asks which biological function magnesium is essential for, focusing on its role in chlorophyll formation.",
+  "classified_topics": {
+    "topic_id": "O-BIO-06",
+    "topic_name": "Plant nutrition",
+    "subtopic_id": "O-BIO-06.3",
+    "subtopic_name": "Mineral nutrition",
+    "confidence": 0.96,
+    "alternate_topics": [],
+    "evidence": [
+      "Syllabus O-BIO-06.3 states: Explain the importance of magnesium ions for making chlorophyll.",
+      "The question asks which essential element magnesium is required for; the correct answer is formation of chlorophyll, a mineral nutrition concept."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires simple factual recall of magnesium's role in chlorophyll synthesis.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Mark scheme provides a clear answer; no ambiguity or special handling needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Magnesium is needed for protein synthesis"
+    ],
+    "keywords": [
+      "magnesium",
+      "chlorophyll",
+      "mineral nutrition",
+      "photosynthesis"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Magnesium is the central metal ion in chlorophyll and is required for its synthesis.",
+    "solution_steps": [
+      "Identify the biological component that requires magnesium.",
+      "Recall that magnesium is a key component of the chlorophyll molecule.",
+      "Select the option that states formation of chlorophyll."
+    ],
+    "option_explanations": {
+      "A": "Cell walls are mainly cellulose and pectin; magnesium is not essential for their formation.",
+      "B": "Correct – magnesium is required to form chlorophyll.",
+      "C": "Proteins are built from amino acids; magnesium is not directly required for protein synthesis.",
+      "D": "Cell division depends on DNA replication and other factors, not specifically on magnesium."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.1",
+          "subtopic_name": "Nuclear division",
+          "score": 3.15,
+          "matched_terms": [
+            "cell",
+            "division",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 2.5,
+          "matched_terms": [
+            "cell",
+            "chlorophyll",
+            "formation",
+            "process",
+            "walls"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 2.15,
+          "matched_terms": [
+            "cell"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.1",
+          "subtopic_name": "Carbohydrates, proteins and lipids",
+          "score": 1.8,
+          "matched_terms": [
+            "proteins"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 1.5,
+          "matched_terms": [
+            "chlorophyll",
+            "magnesium",
+            "proteins"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-06.1",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.1",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

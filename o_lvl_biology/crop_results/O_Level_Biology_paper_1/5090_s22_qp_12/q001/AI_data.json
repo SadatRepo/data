@@ -1,0 +1,256 @@
+{
+  "question_id": "o_level.biology.5090.2022.s.12.q001",
+  "status": "ok",
+  "question_explanation": "The question asks which colours are observed for the cell wall and the starch grain of a plant cell after staining with iodine solution.",
+  "classified_topics": {
+    "topic_id": "O-BIO-04",
+    "topic_name": "Biological molecules",
+    "subtopic_id": "O-BIO-04.2",
+    "subtopic_name": "Food tests",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Iodine test for starch produces blue‑black colour",
+      "Cell wall contains no starch so remains orange‑brown",
+      "The question asks for colours after iodine staining, which is a food test"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The answer requires simple recall of the colour change produced by the iodine test for starch.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard factual recall question with low risk of mis‑classification.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing colour of starch with cell wall",
+      "Mistaking cell wall colour for blue‑black"
+    ],
+    "keywords": [
+      "iodine test",
+      "starch",
+      "cell wall",
+      "blue‑black",
+      "orange‑brown"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Iodine reacts with starch to give a blue‑black colour, while the cell wall (which contains no starch) remains orange‑brown.",
+    "solution_steps": [
+      "Recognise that iodine is used as a test for starch.",
+      "Recall that iodine + starch → blue‑black colour.",
+      "Understand that the cell wall does not contain starch and therefore does not change colour, staying orange‑brown."
+    ],
+    "option_explanations": {
+      "A": "Both cell wall and starch grain would be blue‑black – incorrect because the cell wall does not contain starch.",
+      "B": "Cell wall orange‑brown and starch grain blue‑black – colours are correct but the order is reversed in the option.",
+      "C": "Cell wall orange‑brown, starch grain blue‑black – correct.",
+      "D": "Both structures orange‑brown – incorrect because starch grain turns blue‑black."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and diagram visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete cell diagram visible."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 5.15,
+          "matched_terms": [
+            "blue",
+            "cell",
+            "iodine",
+            "plant",
+            "solution",
+            "staining",
+            "wall"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 2.65,
+          "matched_terms": [
+            "cell",
+            "plant",
+            "solution",
+            "starch"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-15",
+          "topic_name": "Coordination and response in plants",
+          "subtopic_id": "O-BIO-15.1",
+          "subtopic_name": "Plant hormones and tropisms",
+          "score": 1.8,
+          "matched_terms": [
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 1.5,
+          "matched_terms": [
+            "cell",
+            "plant",
+            "wall"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.2",
+          "subtopic_name": "Mammalian sense organs",
+          "score": 1.0,
+          "matched_terms": [
+            "colours",
+            "diagram"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Plant cell diagram with labels 'nucleus', 'cell wall', 'starch grain' and a multiple choice table showing colour options for cell wall and starch grain after iodine staining.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and diagram visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete cell diagram visible."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.2",
+      "confidence": 0.99,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

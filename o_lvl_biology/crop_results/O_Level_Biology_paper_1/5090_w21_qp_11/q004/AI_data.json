@@ -1,0 +1,327 @@
+{
+  "question_id": "o_level.biology.5090.2021.w.11.q004",
+  "status": "ok",
+  "question_explanation": "Students must identify which substrate diagram will fit into a given enzyme active site based on shape complementarity.",
+  "classified_topics": {
+    "topic_id": "O-BIO-05",
+    "topic_name": "Enzymes",
+    "subtopic_id": "O-BIO-05.1",
+    "subtopic_name": "Enzyme action",
+    "confidence": 0.99,
+    "evidence": [
+      "Diagrams illustrate an enzyme active site with two distinct pockets (V‑shaped and rectangular).",
+      "The correct substrate diagram (Option A) presents a complementary shape that fits into both pockets."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "Requires understanding of the lock‑and‑key model and visual comparison of shapes.",
+    "drivers": [
+      "diagram_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Clear information with no extraction errors; standard difficulty.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "diagram interpretation",
+      "conceptual understanding of enzyme specificity"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing the shape of the substrate with the shape of the catalytic group",
+      "assuming all substrates bind in the same way"
+    ],
+    "keywords": [
+      "enzyme",
+      "active site",
+      "substrate specificity",
+      "lock-and-key"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Option A shows a shape that fits precisely into both the V‑shaped and rectangular pockets of the enzyme’s active site.",
+    "solution_steps": [
+      "Identify the two distinct pockets on the enzyme diagram.",
+      "Check each substrate option for complementary shapes.",
+      "Select the substrate that matches both pockets."
+    ],
+    "option_explanations": {
+      "A": "Matches the active site shape – features a complementary V‑shaped pocket and a rectangular notch.",
+      "B": "Contains two V‑shaped pockets, incompatible with the enzyme’s rectangular pocket.",
+      "C": "Shows a curved pocket and rectangular pocket, but the curved shape does not fit the enzyme’s V‑shaped pocket.",
+      "D": "Only a rectangular pocket; missing the V‑shaped fit."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question text and enzyme diagram visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Enzyme diagram clearly shows the active site shape.",
+        "missing_content": []
+      },
+      {
+        "label": "Option A",
+        "filename": "option_A.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Option A diagram visible.",
+        "missing_content": []
+      },
+      {
+        "label": "Option B",
+        "filename": "option_B.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Option B diagram visible.",
+        "missing_content": []
+      },
+      {
+        "label": "Option C",
+        "filename": "option_C.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Option C diagram visible.",
+        "missing_content": []
+      },
+      {
+        "label": "Option D",
+        "filename": "option_D.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Option D diagram visible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.1",
+          "subtopic_name": "Enzyme action",
+          "score": 2.65,
+          "matched_terms": [
+            "enzyme",
+            "substrate"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.3,
+          "matched_terms": [
+            "diagrams",
+            "molecules"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 1.0,
+          "matched_terms": [
+            "diagrams",
+            "enzyme"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 1.0,
+          "matched_terms": [
+            "diagrams",
+            "some"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.1",
+          "subtopic_name": "Mammalian nervous system",
+          "score": 1.0,
+          "matched_terms": [
+            "diagrams",
+            "molecules"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Enzyme diagram shows a key-like shape with two distinct indentations (a V-shape and a rectangular notch). Question asks which option diagram represents the complementary substrate shape for binding.",
+      "missing_or_ambiguous": [
+        "None"
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question text and enzyme diagram visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Enzyme diagram clearly shows the active site shape.",
+            "missing_content": []
+          },
+          {
+            "label": "Option A",
+            "filename": "option_A.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Option A diagram visible.",
+            "missing_content": []
+          },
+          {
+            "label": "Option B",
+            "filename": "option_B.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Option B diagram visible.",
+            "missing_content": []
+          },
+          {
+            "label": "Option C",
+            "filename": "option_C.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Option C diagram visible.",
+            "missing_content": []
+          },
+          {
+            "label": "Option D",
+            "filename": "option_D.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Option D diagram visible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-05",
+      "subtopic_id": "O-BIO-05.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-05",
+      "subtopic_id": "O-BIO-05.1",
+      "confidence": 1,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "question_id": "o_level.biology.5090.2020.s.12.q017",
+  "status": "ok",
+  "question_explanation": "The item asks which of the listed body structures possesses a ciliated epithelial lining.",
+  "classified_topics": {
+    "topic_id": "O-BIO-09",
+    "topic_name": "Human gas exchange",
+    "subtopic_id": "O-BIO-09.1",
+    "subtopic_name": "Gas exchange surfaces",
+    "confidence": 0.95,
+    "alternate_topics": [],
+    "evidence": [
+      "Bronchus is lined by ciliated columnar epithelial cells that sweep mucus upward.",
+      "Alveoli are lined by flattened type I pneumocytes and type II cells; they lack motile cilia.",
+      "Oesophagus has stratified squamous epithelium, which is non‑ciliated.",
+      "Small intestine epithelium possesses microvilli, not motile cilia."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Requires simple recall of which organ in the respiratory tract has cilia.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Mark‑scheme answer is clear and matches the evidence; no further review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Alveoli are lined with cilia",
+      "Small intestine has motile cilia"
+    ],
+    "keywords": [
+      "cilia",
+      "bronchus",
+      "respiratory epithelium",
+      "ciliated columnar cells",
+      "airway anatomy"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The bronchus is lined with ciliated columnar epithelium that helps move mucus.",
+    "solution_steps": [
+      "Recall which listed structures have a ciliated epithelial lining.",
+      "Recognise that only the bronchus in the respiratory tract possesses motile cilia.",
+      "Select the corresponding option."
+    ],
+    "option_explanations": {
+      "A": "Alveoli are lined by thin type I pneumocytes and lack cilia.",
+      "B": "Bronchus is lined with ciliated columnar epithelial cells.",
+      "C": "Oesophagus has non‑ciliated stratified squamous epithelium.",
+      "D": "Small intestine has microvilli, not motile cilia."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 2.15,
+          "matched_terms": [
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 2.0,
+          "matched_terms": [
+            "intestine",
+            "oesophagus",
+            "small",
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.2",
+          "subtopic_name": "Leaf structure",
+          "score": 1.8,
+          "matched_terms": [
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 1.5,
+          "matched_terms": [
+            "intestine",
+            "not",
+            "small"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.3",
+          "subtopic_name": "Translocation",
+          "score": 1.0,
+          "matched_terms": [
+            "not",
+            "structure"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.2",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-09.1",
+      "second_choice_confidence": 0.4,
+      "uncertainty_reason": "question not explicitly listed in syllabus but inferred from respiratory anatomy"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.3",
+      "confidence": 0.95,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "question_id": "o_level.biology.5090.2019.w.12.q023",
+  "status": "ok",
+  "question_explanation": "The question asks which situation leads to the greatest insulin release, testing knowledge of factors that raise blood glucose and thus stimulate insulin secretion.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.6",
+    "subtopic_name": "Blood glucose control",
+    "confidence": 0.97,
+    "evidence": [
+      "Insulin secretion is directly linked to blood glucose concentration.",
+      "The syllabus subtopic O-BIO-14.6 specifically covers the control of blood glucose by insulin and glucagon."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The candidate only needs to recall that a carbohydrate‑rich meal raises blood glucose, prompting maximal insulin release.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward, with a clear single‑best answer and no ambiguous wording or visual data.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Identify the physiological stimulus for insulin secretion"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Thinking that exercise causes the highest insulin release"
+    ],
+    "keywords": [
+      "insulin",
+      "blood glucose",
+      "pancreas",
+      "carbohydrate meal",
+      "blood glucose control"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "A carbohydrate‑rich meal (rice) raises blood glucose, causing the pancreas to secrete the greatest amount of insulin.",
+    "solution_steps": [
+      "After eating a high‑carbohydrate meal, blood glucose concentration rises sharply.",
+      "Pancreatic β‑cells detect the rise and release insulin to promote glucose uptake by cells.",
+      "Insulin release is therefore highest after the meal compared with exercise, fasting, or cold exposure."
+    ],
+    "option_explanations": {
+      "A": "During exercise, muscles take up glucose but insulin levels are relatively low.",
+      "B": "A meal of rice provides a large glucose load, stimulating maximal insulin secretion.",
+      "C": "In the early morning (fasting state) blood glucose is low, so insulin secretion is minimal.",
+      "D": "Cold exposure reduces metabolic rate and does not increase insulin release."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.8,
+          "matched_terms": [
+            "amount",
+            "blood",
+            "during",
+            "into",
+            "up"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "insulin"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 2.0,
+          "matched_terms": [
+            "amount",
+            "blood",
+            "during",
+            "up"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.6",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-14.3",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.3",
+      "confidence": 0.99,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

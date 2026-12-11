@@ -1,0 +1,189 @@
+{
+  "question_id": "o_level.biology.5090.2015.s.11.q008",
+  "status": "ok",
+  "question_explanation": "The item tests recall that nitrogen is required to form proteins.",
+  "classified_topics": {
+    "topic_id": "O-BIO-04",
+    "topic_name": "Biological molecules",
+    "subtopic_id": "O-BIO-04.1",
+    "subtopic_name": "Carbohydrates, proteins and lipids",
+    "confidence": 1.0,
+    "alternate_topics": [
+      "O-BIO-19.2"
+    ],
+    "evidence": [
+      "The question asks which macromolecule requires nitrogen for its formation.",
+      "Nitrogen is a constituent of the amino group in amino acids, the building blocks of proteins.",
+      "Fats, starch and sugars contain only C, H and O and do not require nitrogen."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Straight recall of the chemical constituent of proteins; no calculation or interpretation needed.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard O‑Level multiple‑choice question with a clear mark‑scheme answer and no ambiguity.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Students may think nitrogen is needed for fats or sugars."
+    ],
+    "keywords": [
+      "nitrogen",
+      "protein",
+      "amino acids"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Nitrogen is present in the amino group of amino acids, which polymerise to form proteins.",
+    "solution_steps": [
+      "Identify that nitrogen is a non‑metal element found in the amino group (‑NH2) of amino acids.",
+      "Recognise that amino acids link together via peptide bonds to produce proteins.",
+      "Recall that fats, starch and sugars are composed only of carbon, hydrogen and oxygen and contain no nitrogen."
+    ],
+    "option_explanations": {
+      "A": "Fats are made of fatty acids that contain only C, H and O; they do not require nitrogen.",
+      "B": "Proteins are polymers of amino acids, each of which contains nitrogen in its amino group.",
+      "C": "Starch is a polysaccharide of glucose units, containing only C, H and O.",
+      "D": "Sugars such as glucose also contain only C, H and O and no nitrogen."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "Protein"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.2",
+          "subtopic_name": "DNA",
+          "score": 2.0,
+          "matched_terms": [
+            "form",
+            "needed",
+            "not",
+            "protein"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.2",
+          "subtopic_name": "Nutrient cycles",
+          "score": 1.5,
+          "matched_terms": [
+            "nitrogen",
+            "not",
+            "protein"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.0,
+          "matched_terms": [
+            "form",
+            "present"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.3",
+          "subtopic_name": "Translocation",
+          "score": 1.0,
+          "matched_terms": [
+            "form",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 1.0,
+          "matched_terms": [
+            "protein",
+            "starch"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.1",
+      "confidence": 1.0,
+      "correct_option": "B",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

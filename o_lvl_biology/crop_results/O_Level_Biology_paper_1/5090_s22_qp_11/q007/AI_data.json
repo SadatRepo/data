@@ -1,0 +1,274 @@
+{
+  "question_id": "o_level.biology.5090.2022.s.11.q007",
+  "status": "ok",
+  "question_explanation": "Identify which leaf discs contain starch after a 24 h light period by interpreting iodine test results.",
+  "classified_topics": {
+    "topic_id": "O-BIO-04",
+    "topic_name": "Biological molecules",
+    "subtopic_id": "O-BIO-04.2",
+    "subtopic_name": "Food tests",
+    "confidence": 0.95,
+    "alternate_topics": [
+      "O-BIO-06.1"
+    ],
+    "evidence": [
+      "Iodine test for starch gives a blue‑black colour",
+      "Starch is produced in green leaf tissue that receives light via photosynthesis",
+      "Aluminium foil blocks light, preventing starch formation under it",
+      "The question asks which leaf discs turn blue‑black after iodine staining"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "Requires applying knowledge of photosynthesis (light‑dependent starch formation) and the iodine test for starch to a diagram.",
+    "drivers": [
+      "conceptual",
+      "diagram_interpretation",
+      "data_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard O‑Level question; no ambiguities or errors detected.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identify starch using iodine test",
+      "relate light exposure to starch production",
+      "interpret leaf colouration and diagram"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Green colour automatically means starch is present",
+      "White leaf areas can produce starch like green areas"
+    ],
+    "keywords": [
+      "iodine test",
+      "starch",
+      "photosynthesis",
+      "light dependence",
+      "leaf disc",
+      "blue‑black colour"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Only the illuminated green disc (Y) contains starch, which stains blue‑black with iodine.",
+    "solution_steps": [
+      "After 24 h under a lamp, only leaf tissue that receives light can perform photosynthesis and synthesize starch.",
+      "The aluminium foil blocks light from the green area underneath it, so discs X, W, Z (under foil) cannot produce starch.",
+      "The white area lacks chlorophyll, so it cannot photosynthesise even if illuminated; disc W (white under foil) also lacks starch.",
+      "Disc Y is in the green area that is not covered by foil and therefore receives light, allowing starch formation.",
+      "Iodine reacts with starch to give a blue‑black colour; thus only disc Y shows this colour."
+    ],
+    "option_explanations": {
+      "A": "W (white area) and X (shaded green) both lack starch; false.",
+      "B": "X is shaded by foil, so no starch; false.",
+      "C": "Y contains starch but Z is shaded; false.",
+      "D": "Y is the only illuminated green disc that produced starch; correct."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and diagram visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete diagram showing leaf, foil, and regions X, W, Y, Z."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.2",
+          "subtopic_name": "Leaf structure",
+          "score": 3.45,
+          "matched_terms": [
+            "leaf",
+            "leaves",
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 3.3,
+          "matched_terms": [
+            "cut",
+            "leaf",
+            "leaves",
+            "light",
+            "plant",
+            "then"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 3.0,
+          "matched_terms": [
+            "blue",
+            "covered",
+            "iodine",
+            "plant",
+            "solution",
+            "under"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 2.65,
+          "matched_terms": [
+            "green",
+            "light",
+            "plant",
+            "solution"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 2.5,
+          "matched_terms": [
+            "cut",
+            "leaf",
+            "leaves",
+            "light",
+            "then"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram shows a leaf with a grey 'aluminium foil' strip covering part of it. Labels indicate 'green area of leaf' (under foil) and 'white area of leaf' (uncovered). Bottom diagram shows four regions labeled X, W, Y, Z. X is in the green area under foil. W is in the white area under foil. Y is in the green area under foil (below foil). Z is in the green area under foil (below foil).",
+      "missing_or_ambiguous": [
+        "The exact location of region X relative to the foil edge is slightly ambiguous but clearly in the green area under the foil based on the label 'green area of leaf' pointing to the shaded region under the foil."
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and diagram visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete diagram showing leaf, foil, and regions X, W, Y, Z."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.2",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

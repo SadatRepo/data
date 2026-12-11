@@ -1,0 +1,261 @@
+{
+  "question_id": "o_level.biology.5090.2016.s.11.q018",
+  "status": "ok",
+  "question_explanation": "Interpret a lung‑volume time graph and identify the physiological change (activity level) that causes the increased amplitude of breathing between points X and Y.",
+  "classified_topics": {
+    "topic_id": "O-BIO-09",
+    "topic_name": "Human gas exchange",
+    "subtopic_id": "O-BIO-09.1",
+    "subtopic_name": "Gas exchange surfaces",
+    "confidence": 0.92,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks what could cause the change in the pattern of a lung‑volume vs time graph between points X and Y.",
+      "The graph shows an increase in the amplitude of lung volume swings, indicating a larger tidal volume during the later period.",
+      "Option B (changing from walking to running) correctly explains the increase in tidal volume that occurs when activity level rises.",
+      "The syllabus for O‑BIO‑09 includes the point: “Explain the role of the ribs, the internal and external intercostal muscles and the diaphragm in producing volume and pressure changes in the thorax”, which is the aspect of breathing mechanics tested here.",
+      "Although the subtopic list under O‑BIO‑09 only contains O‑BIO‑09.1 (Gas exchange surfaces), this is the narrowest allowed subtopic that encompasses the breathing‑mechanics content of the question."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires interpreting a graph of tidal volume changes and linking it to the effect of increased physical activity on breathing depth.",
+    "drivers": [
+      "graph_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is clear, answer is provided in the mark scheme, and there is no ambiguity or extraction issue.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "graph_interpretation",
+      "conceptual_understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing increased breathing frequency with increased tidal volume",
+      "Assuming muscle strength alone explains the change without considering activity level"
+    ],
+    "keywords": [
+      "lung volume",
+      "tidal volume",
+      "physical activity",
+      "intercostal muscles",
+      "breathing pattern"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The increase in amplitude of the lung‑volume graph corresponds to a switch from walking to running, which raises tidal volume.",
+    "solution_steps": [
+      "Observe that the graph shows a larger swing in lung volume after point X.",
+      "Recognise that a larger swing indicates a greater tidal volume (deeper breaths).",
+      "Recall that deeper breaths occur when a person moves from a lower to a higher level of activity (walking → running).",
+      "Select the option that describes this change in activity level.",
+      "Confirm that other options (changing from running to walking, changes in frequency or strength of intercostal muscles) do not directly explain the observed increase in tidal volume."
+    ],
+    "option_explanations": {
+      "A": "Changing from running to walking would reduce tidal volume, opposite to the observed increase.",
+      "B": "Walking to running increases the demand for oxygen, leading to deeper breaths and a larger lung‑volume swing, matching the graph.",
+      "C": "Increasing the frequency of intercostal contractions would raise breathing rate but not necessarily increase the depth of each breath as shown.",
+      "D": "Greater strength of intercostal muscles could increase depth, but the question is testing the effect of activity level rather than isolated muscle strength."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full question text, diagram, and options visible",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Diagram clearly shows increasing amplitude of lung volume oscillations from X to Y",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 3.5,
+          "matched_terms": [
+            "between",
+            "changes",
+            "intercostal",
+            "internal",
+            "lungs",
+            "muscles",
+            "volume"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.5",
+          "subtopic_name": "Temperature control",
+          "score": 1.5,
+          "matched_terms": [
+            "diagram",
+            "internal",
+            "muscles"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.0,
+          "matched_terms": [
+            "lungs",
+            "muscles"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.2",
+          "subtopic_name": "Effects of temperature and pH",
+          "score": 1.0,
+          "matched_terms": [
+            "changes",
+            "frequency"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.1",
+          "subtopic_name": "Mammalian nervous system",
+          "score": 1.0,
+          "matched_terms": [
+            "between",
+            "muscles"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Line graph showing volume of air in lungs (litres) vs time (minutes) with increasing amplitude of oscillation from point X to point Y.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full question text, diagram, and options visible",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Diagram clearly shows increasing amplitude of lung volume oscillations from X to Y",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-09.1",
+      "second_choice_confidence": 0.2,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.1",
+      "confidence": 0.95,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

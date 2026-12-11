@@ -1,0 +1,175 @@
+{
+  "question_id": "o_level.biology.5090.2025.s.11.q004",
+  "status": "ok",
+  "question_explanation": "Tests recall of the definition of an organ by asking for an example.",
+  "classified_topics": {
+    "topic_id": "O-BIO-01",
+    "topic_name": "Cells",
+    "subtopic_id": "O-BIO-01.1",
+    "subtopic_name": "Cell structure and function",
+    "confidence": 0.8925,
+    "evidence": [
+      "organ refers to a functional unit made up of tissues; eye is a classic organ"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "simple recall of basic term definition",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "No ambiguity, textbook answer provided",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recognise definition of organ"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "definition",
+    "common_misconceptions": [],
+    "keywords": [
+      "organ",
+      "example",
+      "eye"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "An eye is a single, functional organ composed of tissues.",
+    "solution_steps": [
+      "Identify that an organ is a single functional unit."
+    ],
+    "option_explanations": {
+      "A": "A digestive system is a system of organs, not a single organ.",
+      "B": "Eye is a single organ composed of tissues such as retina, lens, cornea.",
+      "C": "Blood is a fluid, not an organ.",
+      "D": "Neurone (neuron) is a cell type, not an organ."
+    },
+    "answer_confidence": 0.97,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 2.8,
+          "matched_terms": [
+            "blood",
+            "not",
+            "system"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.1",
+          "subtopic_name": "Circulatory system",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "system"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "example"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.1",
+          "subtopic_name": "Mammalian nervous system",
+          "score": 2.65,
+          "matched_terms": [
+            "neurone",
+            "system"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.7,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": "generic organ definition not tied to a more specific subtopic"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.95,
+      "correct_option": "B",
+      "answer_confidence": 0.97
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

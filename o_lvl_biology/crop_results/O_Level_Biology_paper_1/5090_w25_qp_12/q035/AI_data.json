@@ -1,0 +1,197 @@
+{
+  "question_id": "o_level.biology.5090.2025.w.12.q035",
+  "status": "ok",
+  "question_explanation": "The question asks which biochemical process carried out by yeast causes bread dough to rise.",
+  "classified_topics": {
+    "topic_id": "O-BIO-10",
+    "topic_name": "Respiration",
+    "subtopic_id": "O-BIO-10.3",
+    "subtopic_name": "Anaerobic respiration",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "Yeast ferments sugar anaerobically producing carbon dioxide that inflates dough, which is covered under anaerobic respiration (O-BIO-10.3).",
+      "The syllabus for O-BIO-10.3 includes the process of fermentation in yeast."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The candidate only needs to recall that yeast fermentation produces CO₂, which makes the dough rise.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Standard factual recall question with little risk of ambiguity.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Thinking that yeast growth or reproduction, not CO₂ production, makes the dough rise.",
+      "Believing that alcohol production is the cause of rising rather than CO₂."
+    ],
+    "keywords": [
+      "yeast",
+      "fermentation",
+      "anaerobic respiration",
+      "carbon dioxide",
+      "bread"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Yeast ferments sugar anaerobically, releasing CO₂ that expands the dough and makes the bread rise.",
+    "solution_steps": [
+      "Yeast consumes the sugar present in the dough.",
+      "Through anaerobic respiration (fermentation) it converts sugar into ethanol and carbon dioxide.",
+      "The carbon dioxide forms gas bubbles that inflate the dough.",
+      "The dough rises before baking."
+    ],
+    "option_explanations": {
+      "A": "Yeast does feed on the flour, but growth alone does not cause the dough to rise.",
+      "B": "Yeast reproduction may occur, but it does not directly inflate the dough.",
+      "C": "Correct – fermentation produces CO₂, which makes the dough rise.",
+      "D": "Alcohol is produced, but it does not cause the dough to rise; CO₂ is the rising agent."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 2.5,
+          "matched_terms": [
+            "carbon",
+            "dioxide",
+            "made",
+            "make",
+            "process"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 2.5,
+          "matched_terms": [
+            "alcohol",
+            "carbon",
+            "not",
+            "produces",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 2.0,
+          "matched_terms": [
+            "made",
+            "make",
+            "present",
+            "process"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.1",
+          "subtopic_name": "Biotechnology",
+          "score": 2.0,
+          "matched_terms": [
+            "alcohol",
+            "bread",
+            "make",
+            "yeast"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.2",
+          "subtopic_name": "Water uptake and transpiration",
+          "score": 1.8,
+          "matched_terms": [
+            "water"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-10.1",
+      "second_choice_confidence": 0.4,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.3",
+      "confidence": 1,
+      "correct_option": "C",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

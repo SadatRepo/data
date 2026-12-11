@@ -1,0 +1,199 @@
+{
+  "question_id": "o_level.biology.5090.2006.w.1.q018",
+  "status": "ok",
+  "question_explanation": "The item tests recall of the common product of human aerobic respiration and yeast anaerobic fermentation.",
+  "classified_topics": {
+    "topic_id": "O-BIO-10",
+    "topic_name": "Respiration",
+    "subtopic_id": "O-BIO-10.1",
+    "subtopic_name": "Respiration",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks for a substance produced in both aerobic respiration in humans and anaerobic respiration in yeast.",
+      "Knowledge of the word equations for aerobic respiration (produces CO₂ and H₂O) and yeast fermentation (produces CO₂ and ethanol) is required."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Simple factual recall of metabolic end‑products.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward with no ambiguity; the mark‑scheme answer matches the reasoning.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall of metabolic waste products"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing ethanol with human metabolism"
+    ],
+    "keywords": [
+      "aerobic respiration",
+      "anaerobic fermentation",
+      "carbon dioxide"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Both human aerobic respiration and yeast anaerobic fermentation release CO₂ as a product.",
+    "solution_steps": [
+      "Recall that aerobic respiration of glucose in humans yields CO₂ (and H₂O) as waste gases.",
+      "Recall that alcoholic fermentation in yeast converts glucose to ethanol and CO₂.",
+      "Identify the common product between the two processes: carbon dioxide."
+    ],
+    "option_explanations": {
+      "A": "CO₂ is produced in both processes.",
+      "B": "Ethanol is only produced by yeast during anaerobic fermentation, not by humans under normal aerobic conditions.",
+      "C": "Lactic acid is produced by humans during anaerobic respiration, not by yeast.",
+      "D": "Water is produced in aerobic respiration but not as a net product of yeast anaerobic fermentation."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 12.1986,
+          "matched_terms": [
+            "Anaerobic respiration",
+            "acid",
+            "anaerobic",
+            "humans",
+            "lactic",
+            "respiration",
+            "yeast"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.2",
+          "subtopic_name": "Aerobic respiration",
+          "score": 10.1986,
+          "matched_terms": [
+            "Aerobic respiration",
+            "aerobic",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.4",
+          "subtopic_name": "Effects of humans on ecosystems",
+          "score": 5.15,
+          "matched_terms": [
+            "aerobic",
+            "both",
+            "carbon",
+            "dioxide",
+            "humans",
+            "respiration",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 3.5,
+          "matched_terms": [
+            "acid",
+            "aerobic",
+            "anaerobic",
+            "humans",
+            "lactic",
+            "respiration",
+            "yeast"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.1",
+          "subtopic_name": "Respiration",
+          "score": 3.3,
+          "matched_terms": [
+            "respiration",
+            "yeast"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.1",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": "O-BIO-10.2",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.1",
+      "confidence": 0.99,
+      "correct_option": "A",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

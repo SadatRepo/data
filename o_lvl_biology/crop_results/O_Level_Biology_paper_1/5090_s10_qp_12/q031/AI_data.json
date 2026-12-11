@@ -1,0 +1,263 @@
+{
+  "question_id": "o_level.biology.5090.2010.s.12.q031",
+  "status": "ok",
+  "question_explanation": "Testing knowledge of potential risks of genetically modifying bacteria for producing human insulin.",
+  "classified_topics": {
+    "topic_id": "O-BIO-18",
+    "topic_name": "Biotechnology and genetic modification",
+    "subtopic_id": "O-BIO-18.2",
+    "subtopic_name": "Genetic modification",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Bacteria genetically modified to produce human insulin could pose risks if the inserted gene affects other bacterial genes"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Recognising gene interaction risks requires conceptual understanding of genetic modification and biotechnological processes",
+    "drivers": [
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Clear question, no apparent extraction errors, other data available",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "conceptual",
+      "recall"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming inserted genes have no effect on other genes",
+      "Thinking bacterial insulin equals human insulin"
+    ],
+    "keywords": [
+      "genetic modification",
+      "insulin",
+      "bacteria",
+      "gene interaction",
+      "biotechnology"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Insertion of a new gene can affect expression of other genes in the bacteria, altering their behaviour",
+    "solution_steps": [
+      "1. Recognise that the question asks for a possible danger of genetic modification",
+      "2. Evaluate each option against knowledge of gene expression"
+    ],
+    "option_explanations": {
+      "A": "Bacterial insulin is the same as human insulin; its efficacy is not reduced.",
+      "B": "Insulin resistance refers to host cells; bacteria do not become insulin resistant.",
+      "C": "Over‑production is unlikely and not a typical danger reported.",
+      "D": "Gene insertion can alter neighbouring genes via position effect or regulatory interference; this is a recognised risk of genetic modification."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and options visible"
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Genetic diagram present but not required for answer"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.3,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.2",
+          "subtopic_name": "Genetic modification",
+          "score": 5.8,
+          "matched_terms": [
+            "bacteria",
+            "bacterial",
+            "gene",
+            "genes",
+            "genetic",
+            "human",
+            "insulin"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.1",
+          "subtopic_name": "Nuclear division",
+          "score": 3.5,
+          "matched_terms": [
+            "become",
+            "can",
+            "genes",
+            "genetic",
+            "genetically",
+            "human",
+            "produce"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.4",
+          "subtopic_name": "Selection",
+          "score": 3.0,
+          "matched_terms": [
+            "bacteria",
+            "can",
+            "genetic",
+            "produce",
+            "resistant",
+            "than"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.1",
+          "subtopic_name": "Biotechnology",
+          "score": 2.65,
+          "matched_terms": [
+            "bacteria",
+            "can",
+            "genetic",
+            "presence"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 2.5,
+          "matched_terms": [
+            "animal",
+            "bacterial",
+            "become",
+            "can",
+            "produce"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Text-based MCQ with four options (A-D) and a genetic diagram figure (figure_01.png) not required for solving as options are textual",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and options visible"
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Genetic diagram present but not required for answer"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-18.1",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.2",
+      "confidence": 0.99,
+      "correct_option": "D",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

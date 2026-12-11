@@ -1,0 +1,237 @@
+{
+  "question_id": "o_level.biology.5090.2021.s.12.q001",
+  "status": "ok",
+  "question_explanation": "The candidate must select the row that correctly matches a term to each level of biological organization: cell, tissue, organ, and organ system.",
+  "classified_topics": {
+    "topic_id": "O-BIO-02",
+    "topic_name": "Classification",
+    "subtopic_id": "O-BIO-02.1",
+    "subtopic_name": "Classification systems",
+    "confidence": 0.96,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks to place terms into the hierarchical levels cell, tissue, organ, organ system.",
+      "These levels are part of the biological classification hierarchy taught under Classification systems."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The task requires recalling the definitions of cell, tissue, organ and organ system and applying them to a simple table.",
+    "drivers": [
+      "recall",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard recall question with no ambiguity; no urgent review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "classification",
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "definition",
+    "common_misconceptions": [],
+    "keywords": [
+      "cell",
+      "tissue",
+      "organ",
+      "organ system",
+      "classification"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Option D correctly places each term in its proper biological category, whereas the other options mix categories.",
+    "solution_steps": [
+      "Identify ‘neurone’ as a cell (the basic unit of the nervous system).",
+      "Identify ‘vascular bundle’ as a tissue (a collection of vessels that transport water and nutrients).",
+      "Identify ‘leaf’ as an organ (a distinct functional structure of a plant).",
+      "Identify ‘excretory’ as an organ system (the system that removes waste products)."
+    ],
+    "option_explanations": {
+      "A": "Chloroplast is an organelle, not a cell; mesophyll is a tissue, but liver is an organ and ‘digestive’ is not a specific organ system.",
+      "B": "‘Sap vacuole’ is not a cell; ‘red blood cell’ is a cell, not a tissue; blood is a tissue, not an organ; ‘nervous’ is not an organ system.",
+      "C": "‘Red blood cell’ is a cell, not a tissue; ‘sap vacuole’ is not a tissue; ‘stomach’ is an organ, not a tissue; ‘liver’ is an organ, not an organ system.",
+      "D": "Each term matches its correct biological category: neurone (cell), vascular bundle (tissue), leaf (organ), excretory (organ system)."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete table with all rows and columns visible, no missing content"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.1",
+          "subtopic_name": "Mammalian nervous system",
+          "score": 4.8,
+          "matched_terms": [
+            "nervous",
+            "neurone",
+            "system"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 4.65,
+          "matched_terms": [
+            "cell",
+            "organ",
+            "sap",
+            "system",
+            "tissue",
+            "vacuole"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.2",
+          "subtopic_name": "Leaf structure",
+          "score": 3.65,
+          "matched_terms": [
+            "leaf",
+            "mesophyll",
+            "tissue",
+            "vascular"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 3.65,
+          "matched_terms": [
+            "blood",
+            "red",
+            "stomach",
+            "tissue"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 3.15,
+          "matched_terms": [
+            "blood",
+            "liver",
+            "tissue"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "A table with columns cell, tissue, organ, organ system and rows A-D containing biological terms",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete table with all rows and columns visible, no missing content"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.2",
+      "confidence": 0.7,
+      "second_choice_subtopic_id": "O-BIO-01.1",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": "The syllabus does not explicitly label this as a separate subtopic, but it falls under the organisation of cells."
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-02",
+      "subtopic_id": "O-BIO-02.1",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

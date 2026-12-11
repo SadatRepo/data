@@ -1,0 +1,292 @@
+{
+  "question_id": "o_level.biology.5090.2018.s.12.q036",
+  "status": "warning",
+  "question_explanation": "Students must use a basal body temperature graph to determine the day of ovulation, recognising that the post‑ovulatory rise in temperature is caused by increased progesterone.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.3",
+    "subtopic_name": "Mammalian hormones",
+    "confidence": 0.92,
+    "alternate_topics": [
+      "O-BIO-16.4"
+    ],
+    "evidence": [
+      "The question links the rise in basal body temperature to increased blood progesterone concentration.",
+      "Progesterone is a mammalian hormone; the syllabus subtopic O-BIO-14.3 covers hormones and their effects.",
+      "Identifying the day of ovulation requires understanding that progesterone rises after ovulation."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The task requires interpreting a temperature graph and applying knowledge of the hormonal changes of the menstrual cycle.",
+    "drivers": [
+      "graph_interpretation",
+      "data_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The correct answer is known from the mark scheme, but the figure provided is incomplete, so a visual‑context review is advisable.",
+    "recommended_action": "review_visual_context"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "graph interpretation",
+      "data handling",
+      "understanding of hormonal regulation of the menstrual cycle"
+    ],
+    "cognitive_level": "analysis",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming the temperature rise occurs before ovulation rather than after.",
+      "Confusing the day of temperature rise with the day of ovulation."
+    ],
+    "keywords": [
+      "basal body temperature",
+      "ovulation",
+      "progesterone",
+      "luteal phase",
+      "menstrual cycle"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The basal temperature begins to rise after ovulation due to the progesterone surge; this rise is observed at day 11 in the graph.",
+    "solution_steps": [
+      "Identify the baseline temperature during the follicular phase.",
+      "Locate the point where the temperature consistently rises above this baseline.",
+      "Recognise that this rise follows ovulation because progesterone, which causes the rise, is secreted after the ovum is released.",
+      "Match the day of the first rise (day 11) to the answer choice."
+    ],
+    "option_explanations": {
+      "A": "Day 1 is too early; no progesterone‑induced temperature rise is present.",
+      "B": "Day 5 is still within the follicular phase; temperature remains at baseline.",
+      "C": "Day 11 corresponds to the first sustained temperature increase, indicating ovulation occurred shortly before.",
+      "D": "Day 27 is late in the cycle when temperature would have fallen again."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": true,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "rejected",
+    "question_complete": true,
+    "all_required_visuals_present": false,
+    "issues": [
+      "The graph image is missing from the first image; it appears to be in the second image which is a duplicate/crop of the graph area",
+      "REQUIRED_CROP_CONTENT_MISSING"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Text and options are fully visible"
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "review",
+        "complete": false,
+        "contains_required_content": false,
+        "missing_edges": [
+          "left",
+          "top",
+          "bottom",
+          "right"
+        ],
+        "missing_content": [
+          "The graph content is cut off or duplicated; the full graph is needed to determine ovulation day"
+        ],
+        "notes": "Second image is a duplicate crop of the graph area, lacking the full context of the axes and data points needed for analysis without the first image's context"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 3.65,
+          "matched_terms": [
+            "10",
+            "11",
+            "blood",
+            "body"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 3.5,
+          "matched_terms": [
+            "10",
+            "11",
+            "blood",
+            "body",
+            "small",
+            "temperature",
+            "up"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.5",
+          "subtopic_name": "Temperature control",
+          "score": 3.15,
+          "matched_terms": [
+            "blood",
+            "body",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 3.15,
+          "matched_terms": [
+            "15",
+            "blood",
+            "concentration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.3",
+          "subtopic_name": "Inheritance",
+          "score": 3.0,
+          "matched_terms": [
+            "10",
+            "11",
+            "blood",
+            "increase",
+            "small",
+            "when"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing basal body temperature over 28 days with options A-D listing days 1, 5, 11, 27",
+      "missing_or_ambiguous": [
+        "The graph itself is not fully visible in the first image provided, only the text and options are clearly visible in the first crop. The second image is a duplicate/crop of the graph."
+      ],
+      "crop_review": {
+        "overall_status": "rejected",
+        "question_complete": true,
+        "all_required_visuals_present": false,
+        "issues": [
+          "The graph image is missing from the first image; it appears to be in the second image which is a duplicate/crop of the graph area",
+          "REQUIRED_CROP_CONTENT_MISSING"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Text and options are fully visible"
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "review",
+            "complete": false,
+            "contains_required_content": false,
+            "missing_edges": [
+              "left",
+              "top",
+              "bottom",
+              "right"
+            ],
+            "missing_content": [
+              "The graph content is cut off or duplicated; the full graph is needed to determine ovulation day"
+            ],
+            "notes": "Second image is a duplicate crop of the graph area, lacking the full context of the axes and data points needed for analysis without the first image's context"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.3",
+      "confidence": 0.85,
+      "second_choice_subtopic_id": "O-BIO-14.5",
+      "second_choice_confidence": 0.4,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-16",
+      "subtopic_id": "O-BIO-16.4",
+      "confidence": 0.9,
+      "correct_option": "C",
+      "answer_confidence": 0.9
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "AI_CROP_REVIEW_REJECTED"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REJECTED"
+    ]
+  }
+}

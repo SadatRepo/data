@@ -1,0 +1,245 @@
+{
+  "question_id": "o_level.biology.5090.2006.s.1.q030",
+  "status": "ok",
+  "question_explanation": "Which parts of the nitrogen cycle diagram involve bacterial action, including the conversion of dead matter to ammonium ions and ammonium ions to nitrate ions?",
+  "classified_topics": {
+    "topic_id": "O-BIO-19",
+    "topic_name": "Relationships of organisms with one another and with the environment",
+    "subtopic_id": "O-BIO-19.2",
+    "subtopic_name": "Nutrient cycles",
+    "confidence": 0.99,
+    "evidence": [
+      "Nutrient cycles (nitrogen cycle) involve bacterial processes such as ammonification and nitrification which are represented in stages 3 and 4 of the diagram"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Recall of bacterial roles in nitrogen cycling and reading diagram and options",
+    "drivers": [
+      "conceptual",
+      "diagram_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Dataset appears complete and consistent",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Thinking all nitrogen transformations are plant driven"
+    ],
+    "keywords": [
+      "nitrogen cycle",
+      "ammonification",
+      "nitrification",
+      "bacteria"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Stages 3 and 4 are bacterial processes (ammonification and nitrification).",
+    "solution_steps": [
+      "Identify the four stages in the diagram.",
+      "Recall that bacteria perform ammonification (dead matter → ammonium) and nitrification (ammonium → nitrate).",
+      "Match these to stages 3 and 4.",
+      "Choose option C."
+    ],
+    "option_explanations": {
+      "A": "Stages 1 (nitrate to plants) and 2 (plants to animals) involve plant and animal uptake, not bacteria.",
+      "B": "Stage 2 (plants to animals) and stage 3 (dead matter to ammonium) – only stage 3 is bacterial, so not both.",
+      "C": "Both stages 3 (dead matter → ammonium) and 4 (ammonium → nitrate) are bacterial processes.",
+      "D": "Stage 4 is bacterial, but stage 1 is plant uptake, so not both."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": false,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and diagram visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete nitrogen cycle diagram visible with all labels and arrows.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.1",
+          "subtopic_name": "Enzyme action",
+          "score": 2.15,
+          "matched_terms": [
+            "action"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.2",
+          "subtopic_name": "Mammalian sense organs",
+          "score": 1.5,
+          "matched_terms": [
+            "action",
+            "diagram",
+            "part"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.2",
+          "subtopic_name": "Nutrient cycles",
+          "score": 1.5,
+          "matched_terms": [
+            "bacteria",
+            "cycle",
+            "nitrogen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 1.0,
+          "matched_terms": [
+            "animals",
+            "cycle"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 1.0,
+          "matched_terms": [
+            "nitrogen",
+            "part"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of the nitrogen cycle showing stages 1, 2, 3, and 4 connecting ammonium ions, nitrate ions, nitrogen compounds in plants, nitrogen compounds in animals, nitrogen compounds in dead matter, and ammonium ions.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and diagram visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete nitrogen cycle diagram visible with all labels and arrows.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.2",
+      "confidence": 1.0,
+      "correct_option": "C",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "question_id": "o_level.biology.5090.2019.w.12.q032",
+  "status": "ok",
+  "question_explanation": "Candidates must interpret a pie‑chart of pollution sources and select the pollutant type that matches those sources, testing knowledge of the nitrogen cycle.",
+  "classified_topics": {
+    "topic_id": "O-BIO-19",
+    "topic_name": "Relationships of organisms with one another and with the environment",
+    "subtopic_id": "O-BIO-19.2",
+    "subtopic_name": "Nutrient cycles",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "The diagram shows pollutant sources (human sewage, farms and city streams, atmosphere) that are typical contributors of nitrogen compounds such as nitrates, ammonia and nitrogen oxides.",
+      "Identifying the pollutant as nitrogen‑containing chemicals requires knowledge of the nitrogen cycle and its major sources, which is covered under O-BIO-19.2."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The question requires interpreting a simple diagram and linking the listed sources to the appropriate nutrient‑cycle pollutant, which is a conceptual step beyond pure recall.",
+    "drivers": [
+      "data_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The answer is unambiguous and matches the mark scheme; no further review is needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "data interpretation",
+      "conceptual understanding of nutrient cycles"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing carbon‑based pollutants (CO₂, CH₄) with nitrogen‑based pollutants.",
+      "Assuming insecticides are the main pollutant from agricultural runoff."
+    ],
+    "keywords": [
+      "nitrogen",
+      "pollution sources",
+      "nutrient cycles",
+      "human sewage",
+      "agricultural runoff",
+      "atmospheric nitrogen"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "All three listed sources (sewage, agricultural runoff, atmospheric input) are major contributors of nitrogen‑containing chemicals.",
+    "solution_steps": [
+      "Identify the three source categories shown in the pie chart.",
+      "Recall that human sewage and agricultural runoff contain high levels of nitrogen compounds (e.g., nitrates, ammonia).",
+      "Recognise that atmospheric inputs are primarily nitrogen oxides and other nitrogen species.",
+      "Match these sources to the option that describes nitrogen‑containing chemicals."
+    ],
+    "option_explanations": {
+      "A": "Carbon dioxide mainly originates from combustion of fossil fuels, not the sources shown.",
+      "B": "Insecticides are associated with agriculture but are not the primary pollutant type represented by the chart.",
+      "C": "Methane is produced mainly by anaerobic decomposition, which is not highlighted by the given sources.",
+      "D": "Nitrogen‑containing chemicals are consistent with sewage, farm/stream runoff and atmospheric contributions."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and diagram",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete pie chart with all labels and percentages visible",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.4",
+          "subtopic_name": "Effects of humans on ecosystems",
+          "score": 4.0,
+          "matched_terms": [
+            "alkane",
+            "alkanes",
+            "carbon",
+            "containing",
+            "dioxide",
+            "insecticides",
+            "methane",
+            "nitrogen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 1.0,
+          "matched_terms": [
+            "carbon",
+            "dioxide"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 1.0,
+          "matched_terms": [
+            "carbon",
+            "dioxide"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.1",
+          "subtopic_name": "Excretion",
+          "score": 1.0,
+          "matched_terms": [
+            "carbon",
+            "dioxide"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 1.0,
+          "matched_terms": [
+            "containing",
+            "nitrogen"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Pie chart showing three origins of pollutant: human sewage (34%), farms and city streams (34%), atmosphere (32%); options A-D listed below",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and diagram",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete pie chart with all labels and percentages visible",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.4",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-19.2",
+      "second_choice_confidence": 0.35,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.2",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

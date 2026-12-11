@@ -1,0 +1,193 @@
+{
+  "question_id": "o_level.biology.5090.2006.s.1.q013",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of which heart chambers carry oxygen‑rich blood.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.2",
+    "subtopic_name": "Heart",
+    "confidence": 0.98,
+    "alternate_topics": [
+      "O-BIO-11.1"
+    ],
+    "evidence": [
+      "question asks which chambers contain oxygenated blood",
+      "requires knowledge of left atrium and left ventricle",
+      "syllabus O-BIO-11.2 covers identification and function of heart chambers"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The answer is a factual recall of cardiac anatomy.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Mark‑scheme provides the correct answer; no ambiguity or visual data needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Both atria receive blood of the same oxygenation level",
+      "The right ventricle carries oxygenated blood"
+    ],
+    "keywords": [
+      "left atrium",
+      "left ventricle",
+      "oxygenated blood",
+      "heart chambers",
+      "circulatory system"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Oxygenated blood returns from the lungs to the left atrium and is then pumped into the left ventricle before being distributed to the body.",
+    "solution_steps": [
+      "Blood from the lungs enters the pulmonary veins.",
+      "It flows into the left atrium.",
+      "From the left atrium it passes into the left ventricle.",
+      "The left ventricle pumps the oxygen‑rich blood into systemic circulation."
+    ],
+    "option_explanations": {
+      "A": "Correct – both the left atrium and left ventricle contain oxygenated blood.",
+      "B": "Incorrect – the right ventricle carries deoxygenated blood to the lungs.",
+      "C": "Incorrect – the right atrium receives deoxygenated blood from the body.",
+      "D": "Incorrect – both right‑hand chambers contain deoxygenated blood."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 3.65,
+          "matched_terms": [
+            "blood",
+            "heart",
+            "left",
+            "right"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "heart"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "human"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 1.5,
+          "matched_terms": [
+            "blood",
+            "heart",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.2",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": "O-BIO-11.1",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 0.95,
+      "correct_option": "A",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

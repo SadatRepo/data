@@ -1,0 +1,276 @@
+{
+  "question_id": "o_level.biology.5090.2021.w.12.q035",
+  "status": "ok",
+  "question_explanation": "The candidate must determine, from a graph of hormone concentrations over a menstrual cycle, which of the four hormones (FSH, LH, oestrogen, progesterone) is not shown.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.3",
+    "subtopic_name": "Mammalian hormones",
+    "confidence": 0.9,
+    "alternate_topics": [
+      "O-BIO-16.4"
+    ],
+    "evidence": [
+      "The question asks which of the four hormones (FSH, LH, oestrogen, progesterone) is not represented in a graph of hormone concentrations during a menstrual cycle.",
+      "Syllabus O-BIO-14.3 requires identification of hormones produced by the pituitary (FSH, LH) and ovaries (oestrogen, progesterone).",
+      "Interpreting the graph to determine the missing hormone tests knowledge of hormone patterns, which falls under the hormones subtopic rather than the broader sexual reproduction subtopic."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires recall of typical hormone concentration patterns during the menstrual cycle and interpretation of a multi‑line graph to match peaks to hormones.",
+    "drivers": [
+      "data_interpretation",
+      "graph_interpretation",
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "All visual information is clear and the answer is provided in the mark scheme; no ambiguity or extraction issues.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "data interpretation",
+      "graph interpretation",
+      "recall of hormone cycles"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing the estrogen peak with the LH surge",
+      "Assuming all four hormones are displayed in the graph"
+    ],
+    "keywords": [
+      "FSH",
+      "LH",
+      "oestrogen",
+      "progesterone",
+      "menstrual cycle",
+      "hormone concentration",
+      "graph"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The graph displays the characteristic patterns of FSH, LH and progesterone, but no curve corresponding to the typical estrogen rise, so estrogen is the hormone not shown.",
+    "solution_steps": [
+      "Recall the typical hormone profile during a 28‑day menstrual cycle:",
+      "– FSH shows a small rise early in the cycle.",
+      "– LH has a sharp mid‑cycle surge (around day 14).",
+      "– Progesterone rises after ovulation and remains elevated in the luteal phase.",
+      "– Oestrogen rises gradually, peaks just before the LH surge, then falls.",
+      "Examine the graph and match the three visible curves to the above patterns (early small rise = FSH, sharp mid‑cycle spike = LH, sustained luteal rise = progesterone).",
+      "Observe that no curve matches the gradual pre‑ovulatory rise of oestrogen; therefore oestrogen is the hormone not shown."
+    ],
+    "option_explanations": {
+      "A": "FSH is represented by the early small rise in the graph.",
+      "B": "LH is represented by the sharp mid‑cycle surge.",
+      "C": "Oestrogen, which normally shows a gradual rise before the LH surge, is absent from the graph.",
+      "D": "Progesterone is represented by the sustained rise after ovulation."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question text and graph visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full graph visible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.3",
+          "subtopic_name": "Mammalian hormones",
+          "score": 5.65,
+          "matched_terms": [
+            "blood",
+            "concentration",
+            "fsh",
+            "hormone",
+            "hormones",
+            "lh",
+            "oestrogen",
+            "progesterone"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 5.0,
+          "matched_terms": [
+            "blood",
+            "cycle",
+            "during",
+            "fsh",
+            "hormone",
+            "lh",
+            "menstrual",
+            "not",
+            "oestrogen",
+            "progesterone"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 3.15,
+          "matched_terms": [
+            "blood",
+            "cycle",
+            "hormones"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "concentration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing concentration in blood vs time (days 0-28) with four curves representing hormones. Options A-D list FSH, LH, oestrogen, progesterone.",
+      "missing_or_ambiguous": [
+        "The specific labels for the four lines (FSH, LH, oestrogen, progesterone) are not explicitly written next to the lines in the graph itself, requiring inference based on biological knowledge or elimination."
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question text and graph visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full graph visible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-16.4",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-16",
+      "subtopic_id": "O-BIO-16.4",
+      "confidence": 0.85,
+      "correct_option": "C",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

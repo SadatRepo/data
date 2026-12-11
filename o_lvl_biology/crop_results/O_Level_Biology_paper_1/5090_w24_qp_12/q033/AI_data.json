@@ -1,0 +1,185 @@
+{
+  "question_id": "o_level.biology.5090.2024.w.12.q033",
+  "status": "ok",
+  "question_explanation": "The item tests the candidate’s knowledge of the term used to describe discrete functional sections of DNA.",
+  "classified_topics": {
+    "topic_id": "O-BIO-17",
+    "topic_name": "Inheritance",
+    "subtopic_id": "O-BIO-17.2",
+    "subtopic_name": "DNA",
+    "confidence": 0.98,
+    "alternate_topics": [],
+    "evidence": [
+      "The syllabus for O-BIO-17.2 explicitly requires candidates to define a gene as a length of DNA that codes for a protein.",
+      "The question asks for the term used for sections of DNA, which is the definition of a gene."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The question requires simple recall of a definition that is directly stated in the syllabus.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is straightforward, answer is unambiguous and matches the mark scheme.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "definition",
+    "common_misconceptions": [
+      "Genes are chromosomes"
+    ],
+    "keywords": [
+      "DNA",
+      "gene",
+      "genetic unit"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "DNA is divided into sections called genes.",
+    "solution_steps": [
+      "Recall the definition of a gene from the syllabus: a length of DNA that codes for a protein.",
+      "Select the option that matches this definition."
+    ],
+    "option_explanations": {
+      "A": "Chromosomes are whole structures that contain many genes; they are not sections of DNA.",
+      "B": "Genes are the correct term for sections of DNA.",
+      "C": "Nuclei are cellular organelles that contain DNA, not sections of DNA.",
+      "D": "Proteins are the products of genes, not sections of DNA."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.2",
+          "subtopic_name": "DNA",
+          "score": 3.15,
+          "matched_terms": [
+            "dna",
+            "not",
+            "proteins"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.1",
+          "subtopic_name": "Nuclear division",
+          "score": 2.0,
+          "matched_terms": [
+            "chromosomes",
+            "dna",
+            "genes",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.1",
+          "subtopic_name": "Carbohydrates, proteins and lipids",
+          "score": 1.8,
+          "matched_terms": [
+            "proteins"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.3",
+          "subtopic_name": "DNA as genetic material",
+          "score": 1.8,
+          "matched_terms": [
+            "dna"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 1.5,
+          "matched_terms": [
+            "into",
+            "not",
+            "proteins"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-17",
+      "subtopic_id": "O-BIO-17.2",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": "O-BIO-04.3",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.3",
+      "confidence": 0.95,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

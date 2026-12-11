@@ -1,0 +1,259 @@
+{
+  "question_id": "o_level.biology.5090.2009.s.1.q014",
+  "status": "ok",
+  "question_explanation": "Tests understanding of the exchange of oxygen and carbon dioxide across a capillary, and the movement of tissue fluid.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.4",
+    "subtopic_name": "Blood",
+    "confidence": 0.9625,
+    "evidence": [
+      "Diagram shows arterial to venous capillary flow with arrows representing diffusing substances",
+      "Options list exchange of oxygen, carbon dioxide, glucose and tissue fluid"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires diagram interpretation and application of knowledge of gas exchange.",
+    "drivers": [
+      "diagram_interpretation",
+      "table_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "No significant issues detected with extraction or content.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "diagram interpretation",
+      "conceptual understanding of capillary exchange"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing direction of oxygen/CO2 movement",
+      "Thinking glucose also moves this way"
+    ],
+    "keywords": [
+      "capillary",
+      "tissue fluid",
+      "oxygen",
+      "carbon dioxide",
+      "blood flow"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Oxygen diffuses into the tissue from arterial blood at the arterial end, tissue fluid carries it away, and carbon dioxide diffuses from tissue to venous blood at the venous end.",
+    "solution_steps": [
+      "Identify direction of blood flow (arterial to venous).",
+      "Arrow 1 is at arterial end – oxygen enters tissue.",
+      "Arrow 2 in middle – tissue fluid moves away.",
+      "Arrow 3 is at venous end – CO2 leaves tissue to blood.",
+      "Match these to options: tissue fluid (1), oxygen (2), carbon dioxide (3)."
+    ],
+    "option_explanations": {
+      "A": "Glucose does not diffuse into tissue this way; tissue fluid and CO2 are wrong for 1 and 3.",
+      "B": "Oxygen is for 1, but 2 should be tissue fluid, not CO2.",
+      "C": "Tissue fluid matches 1 but 2 and 3 incorrectly swapped; CO2 should be 3.",
+      "D": "Correctly matches tissue fluid, oxygen and CO2 to 1, 2 and 3 respectively."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full diagram and table visible",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Diagram clearly shows tissue, capillary, blood flow direction, and arrows 1, 2, 3",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.85,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 4.0,
+          "matched_terms": [
+            "can",
+            "carbon",
+            "dioxide",
+            "fluid",
+            "glucose",
+            "oxygen",
+            "substances",
+            "tissue"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.15,
+          "matched_terms": [
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 1.5,
+          "matched_terms": [
+            "can",
+            "represent",
+            "tissue"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 1.5,
+          "matched_terms": [
+            "carbon",
+            "dioxide",
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.4",
+          "subtopic_name": "Effects of humans on ecosystems",
+          "score": 1.5,
+          "matched_terms": [
+            "carbon",
+            "dioxide",
+            "oxygen"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram shows tissue cells above a capillary with blood flow from arterial (left) to venous (right). Arrows 1, 2, 3 indicate substance movement. Table lists options for substances 1, 2, 3.",
+      "missing_or_ambiguous": [
+        "none"
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full diagram and table visible",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Diagram clearly shows tissue, capillary, blood flow direction, and arrows 1, 2, 3",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.4",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.4",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

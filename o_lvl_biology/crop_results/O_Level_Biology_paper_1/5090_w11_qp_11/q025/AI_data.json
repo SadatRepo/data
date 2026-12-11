@@ -1,0 +1,195 @@
+{
+  "question_id": "o_level.biology.5090.2011.w.11.q025",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of the primary physiological effect of nicotine in tobacco smoke, namely its role in increasing the desire to smoke.",
+  "classified_topics": {
+    "topic_id": "O-BIO-09",
+    "topic_name": "Human gas exchange",
+    "subtopic_id": "O-BIO-09.3",
+    "subtopic_name": "Effects of smoking",
+    "confidence": 0.97,
+    "alternate_topics": [],
+    "evidence": [
+      "Question asks about nicotine, a component of tobacco smoke.",
+      "Major effect is increased desire to smoke, which is an effect of smoking.",
+      "Syllabus subtopic O-BIO-09.3 specifically covers effects of smoking."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Requires simple recall of the main effect of nicotine; no calculation or complex reasoning needed.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Straightforward recall question with clear mark‑scheme answer.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Nicotine causes lung cancer directly",
+      "Nicotine destroys tracheal cilia"
+    ],
+    "keywords": [
+      "nicotine",
+      "tobacco smoke",
+      "addiction",
+      "desire to smoke",
+      "effects of smoking"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Nicotine’s main effect is to increase the desire to smoke by stimulating the brain’s reward pathways.",
+    "solution_steps": [
+      "Recognise that nicotine acts on nicotinic acetylcholine receptors in the brain.",
+      "Understand that this activation enhances dopamine release, producing a craving for more tobacco.",
+      "Select the option that describes this effect."
+    ],
+    "option_explanations": {
+      "A": "Nicotine does not directly cause lung cancer; carcinogens in the smoke are responsible.",
+      "B": "Destruction of cilia is caused by particulate matter and other chemicals, not nicotine itself.",
+      "C": "Nicotine may have minor effects on mucus, but this is not a major effect.",
+      "D": "Nicotine stimulates the brain’s reward system, increasing the desire to smoke."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D - It increases the desire to smoke."
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 4.5,
+          "matched_terms": [
+            "cancer",
+            "causes",
+            "effect",
+            "lung",
+            "major",
+            "nicotine",
+            "not",
+            "smoke",
+            "tobacco"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 1.5,
+          "matched_terms": [
+            "effect",
+            "mucus",
+            "trachea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 1.0,
+          "matched_terms": [
+            "effect",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.1",
+          "subtopic_name": "Enzyme action",
+          "score": 1.0,
+          "matched_terms": [
+            "increases",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 1.0,
+          "matched_terms": [
+            "mucus",
+            "production"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.3",
+      "confidence": 0.8,
+      "second_choice_subtopic_id": "O-BIO-12.1",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": "Nicotine effect could be classified under disease or smoking effects"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 0.99,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "question_id": "o_level.biology.5090.2021.s.12.q015",
+  "status": "ok",
+  "question_explanation": "Candidates must identify which labelled vessels carry blood with the highest and lowest urea concentrations by interpreting a liver‑kidney blood‑flow diagram.",
+  "classified_topics": {
+    "topic_id": "O-BIO-13",
+    "topic_name": "Excretion",
+    "subtopic_id": "O-BIO-13.2",
+    "subtopic_name": "Urinary system",
+    "confidence": 0.96,
+    "alternate_topics": [
+      "O-BIO-11.3"
+    ],
+    "evidence": [
+      "Diagram of hepatic and renal circulation with vessels labelled 1‑4",
+      "Question asks about urea concentration in those vessels",
+      "Syllabus O-BIO-13.2 explicitly mentions kidney function of removing urea from blood"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires understanding that urea is produced in the liver and removed by the kidneys, and mapping that knowledge onto a simple vascular diagram and a table of options.",
+    "drivers": [
+      "conceptual",
+      "diagram_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard curriculum question; no ambiguity or visual issues detected.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "interpret_vascular_diagram",
+      "understand_urea_transport",
+      "use_table_to_select_answer"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Thinking arterial blood to the liver has the highest urea because it is fresh from the heart",
+      "Assuming the blood entering the kidneys already has the lowest urea concentration"
+    ],
+    "keywords": [
+      "urea",
+      "liver",
+      "kidney",
+      "blood vessels",
+      "excretion",
+      "renal circulation",
+      "hepatic circulation"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Blood leaving the liver (vessel 1) is richest in urea produced by the liver, while blood leaving the kidneys (vessel 4) has the lowest urea after filtration.",
+    "solution_steps": [
+      "Identify that urea is a waste product formed in the liver and released into the hepatic veins.",
+      "Recognise that vessel 1 in the diagram represents the hepatic vein (blood exiting the liver).",
+      "Understand that the kidneys filter urea from the blood; the renal vein (vessel 4) carries blood that has had most urea removed.",
+      "Match the highest urea vessel (1) and the lowest urea vessel (4) to the answer table."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – vessel 2 carries blood out of the liver before it reaches the kidneys; it still contains high urea.",
+      "B": "Correct – vessel 1 (hepatic vein) has the highest urea, vessel 4 (renal vein) has the lowest.",
+      "C": "Incorrect – vessel 3 is the renal artery, supplying blood to the kidneys; it does not have the lowest urea.",
+      "D": "Incorrect – vessel 3 is not the lowest‑urea vessel; the lowest is vessel 4."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete diagram and table visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete diagram visible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 5.3,
+          "matched_terms": [
+            "blood",
+            "kidneys",
+            "liver",
+            "vessels"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "urea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "liver"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 2.5,
+          "matched_terms": [
+            "blood",
+            "kidneys",
+            "liver",
+            "urea",
+            "vessels"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.0,
+          "matched_terms": [
+            "blood",
+            "liver",
+            "supply",
+            "vessels"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram showing blood supply to liver and kidneys with vessels labeled 1, 2, 3, 4. Table lists options for highest and lowest urea concentration.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete diagram and table visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete diagram visible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.2",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-11.3",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.3",
+      "confidence": 0.95,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

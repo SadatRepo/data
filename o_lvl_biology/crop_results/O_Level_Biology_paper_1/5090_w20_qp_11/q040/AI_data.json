@@ -1,0 +1,259 @@
+{
+  "question_id": "o_level.biology.5090.2020.w.11.q040",
+  "status": "ok",
+  "question_explanation": "Which statements about producing human insulin using bacteria are correct?",
+  "classified_topics": {
+    "topic_id": "O-BIO-18",
+    "topic_name": "Biotechnology and genetic modification",
+    "subtopic_id": "O-BIO-18.2",
+    "subtopic_name": "Genetic modification",
+    "confidence": 0.99,
+    "evidence": [
+      "use of bacterial DNA to produce human insulin",
+      "requiring cloning of insulin gene"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires recall of key steps in recombinant DNA technology",
+    "drivers": [
+      "recall",
+      "conceptual",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "High confidence answer; no review required",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "understanding"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "procedure",
+    "common_misconceptions": [
+      "Thinking bacterial DNA is inserted into human cells",
+      "Assuming enzymes cut out the insulin gene"
+    ],
+    "keywords": [
+      "bacterial expression",
+      "insulin gene",
+      "enzyme cutting",
+      "gene transfer"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Only the statement that the human insulin gene is transferred to bacterial DNA is correct.",
+    "solution_steps": [
+      "Identify the correct steps in recombinant DNA production of insulin",
+      "Check each statement against the process"
+    ],
+    "option_explanations": {
+      "A": "All statements incorrect",
+      "B": "Statement 2 correct, 1 & 3 incorrect",
+      "C": "Statement 1 and 3 correct, 2 incorrect",
+      "D": "All statements correct"
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and table visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete crop of the top section containing the statements and table headers.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.2",
+          "subtopic_name": "Genetic modification",
+          "score": 4.0,
+          "matched_terms": [
+            "bacteria",
+            "bacterial",
+            "dna",
+            "gene",
+            "human",
+            "insulin",
+            "into",
+            "use"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 3.65,
+          "matched_terms": [
+            "bacterial",
+            "cells",
+            "dna",
+            "into",
+            "produce",
+            "use"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 3.45,
+          "matched_terms": [
+            "cells",
+            "into",
+            "out"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.2",
+          "subtopic_name": "DNA",
+          "score": 3.15,
+          "matched_terms": [
+            "dna",
+            "enzymes",
+            "gene"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 2.9,
+          "matched_terms": [
+            "cells",
+            "into",
+            "out",
+            "use"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Question 40 asks which statements about using bacteria to produce human insulin are correct. It lists three statements and provides a table with options A-D indicating correctness (✓ or x) for each statement.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and table visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete crop of the top section containing the statements and table headers.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-17.2",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.2",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

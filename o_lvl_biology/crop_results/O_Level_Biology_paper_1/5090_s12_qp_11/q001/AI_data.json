@@ -1,0 +1,192 @@
+{
+  "question_id": "o_level.biology.5090.2012.s.11.q001",
+  "status": "ok",
+  "question_explanation": "Tests recognition of a cell component that is common to both animal and plant cells.",
+  "classified_topics": {
+    "topic_id": "O-BIO-01",
+    "topic_name": "Cells",
+    "subtopic_id": "O-BIO-01.1",
+    "subtopic_name": "Cell structure and function",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "organelles present in both animal and plant cells"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "straight recall of factual information about cellular organelles",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "standard factual recall question",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identification of organelles"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "chloroplast",
+      "cellulose cell wall",
+      "starch grain"
+    ],
+    "keywords": [
+      "vacuole",
+      "cell",
+      "animal",
+      "plant"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Vacuoles are present in both animal and plant cells.",
+    "solution_steps": [
+      "Identify organelles common to all eukaryotic cells.",
+      "Note that vacuoles (single or multiple) are present in both animal and plant cells.",
+      "Exclude options that are unique to either plant or animal cells."
+    ],
+    "option_explanations": {
+      "A": "Cellulose cell walls are only in plant cells.",
+      "B": "Chloroplasts are only in plant cells.",
+      "C": "Starch grains are storage granules mainly in plants.",
+      "D": "Vacuoles occur in both animal and plant cells."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 5.8,
+          "matched_terms": [
+            "animal",
+            "cell",
+            "cells",
+            "cellulose",
+            "plant",
+            "vacuole",
+            "wall"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 3.15,
+          "matched_terms": [
+            "animal",
+            "cell",
+            "cells",
+            "plant",
+            "wall"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 3.15,
+          "matched_terms": [
+            "cell",
+            "cellulose",
+            "found",
+            "plant",
+            "starch"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.2",
+          "subtopic_name": "Organisation of cells",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.3",
+          "subtopic_name": "Specialised cells and microscopy",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": "O-BIO-01.2",
+      "second_choice_confidence": 0.2,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

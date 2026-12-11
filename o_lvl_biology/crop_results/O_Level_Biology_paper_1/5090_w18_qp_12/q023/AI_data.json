@@ -1,0 +1,198 @@
+{
+  "question_id": "o_level.biology.5090.2018.w.12.q023",
+  "status": "ok",
+  "question_explanation": "The question asks the candidate to identify the correct statement about the hormone insulin from four alternatives.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.3",
+    "subtopic_name": "Mammalian hormones",
+    "confidence": 1.0,
+    "evidence": [
+      "Insulin is a peptide hormone secreted by pancreatic beta cells and is degraded mainly by the liver (and kidneys).",
+      "The mark‑scheme for this question lists option B as the correct answer."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires simple factual recall of the source, action and metabolism of insulin.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Mark‑scheme answer is unambiguous and the concept is straightforward; no further review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall of endocrine function",
+      "Understanding hormone degradation"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing insulin with glucagon (thinking insulin converts glycogen to glucose)",
+      "Thinking insulin is produced by the liver",
+      "Believing insulin raises blood glucose levels"
+    ],
+    "keywords": [
+      "insulin",
+      "hormone",
+      "liver",
+      "breakdown",
+      "blood glucose"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Insulin is a peptide hormone that is broken down (cleared) by the liver.",
+    "solution_steps": [
+      "Read each statement and compare with known facts about insulin.",
+      "A: Insulin does not convert glycogen to glucose; glucagon does.",
+      "B: Insulin is degraded mainly by the liver (and kidneys).",
+      "C: Insulin is secreted by pancreatic beta cells, not the liver.",
+      "D: Release of insulin lowers, not raises, blood glucose concentration."
+    ],
+    "option_explanations": {
+      "A": "Glucagon, not insulin, promotes glycogen breakdown to glucose.",
+      "B": "Correct – insulin is cleared primarily by the liver.",
+      "C": "Incorrect – insulin is secreted by the pancreas.",
+      "D": "Incorrect – insulin reduces blood glucose levels."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 5.8,
+          "matched_terms": [
+            "blood",
+            "glucose",
+            "insulin",
+            "its",
+            "liver"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 3.15,
+          "matched_terms": [
+            "blood",
+            "glucose",
+            "its"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "liver"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 2.5,
+          "matched_terms": [
+            "blood",
+            "glucose",
+            "its",
+            "liver",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.0,
+          "matched_terms": [
+            "blood",
+            "glucose",
+            "liver",
+            "release"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-14.6",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.3",
+      "confidence": 1.0,
+      "correct_option": "B",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

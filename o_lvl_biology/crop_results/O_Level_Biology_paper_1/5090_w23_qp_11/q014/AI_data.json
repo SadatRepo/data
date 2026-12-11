@@ -1,0 +1,252 @@
+{
+  "question_id": "o_level.biology.5090.2023.w.11.q014",
+  "status": "ok",
+  "question_explanation": "Determine the increase in inspiratory lung volume from rest to exercise by interpreting a breathing‑volume graph.",
+  "classified_topics": {
+    "topic_id": "O-BIO-09",
+    "topic_name": "Human gas exchange",
+    "subtopic_id": "O-BIO-09.2",
+    "subtopic_name": "Breathing and ventilation",
+    "confidence": 0.98,
+    "evidence": [
+      "Units of volume (dm³) displayed on y‑axis, inhalation amplitudes measured"
+    ],
+    "alternate_topics": []
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires interpreting a time–volume graph and selecting numerical values from a table",
+    "drivers": [
+      "graph_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Straightforward extraction; no special constraints",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "graph_interpretation",
+      "data_handling"
+    ],
+    "cognitive_level": "analysis",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming inhaled volume is constant during exercise",
+      "Confusing peak volume with average tidal volume"
+    ],
+    "keywords": [
+      "lung volume",
+      "breathing",
+      "exercise",
+      "dm³",
+      "graph"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "At rest the peak inspiratory volume is ~0.5 dm³; during exercise it rises to ~3.0 dm³, matching option A.",
+    "solution_steps": [
+      "Identify resting phase on graph, measure peak volume ≈0.5 dm³.",
+      "Identify exercise phase, measure peak volume ≈3.0 dm³.",
+      "Select table entry that matches these values (option A)."
+    ],
+    "option_explanations": {
+      "A": "Correct values from graph: 0.5 dm³ to 3.0 dm³.",
+      "B": "Incorrect y‑value (5.0 dm³ far exceeds observed peak).",
+      "C": "Incorrect x‑value; 2.0 dm³ not observed at rest.",
+      "D": "Duplicate of C; also incorrect."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question text and table visible",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full graph visible showing lung volume trends during rest and exercise",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.5,
+          "matched_terms": [
+            "breathing",
+            "complete",
+            "during",
+            "each",
+            "exercise"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 2.0,
+          "matched_terms": [
+            "air",
+            "breathing",
+            "changes",
+            "volume"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.2",
+          "subtopic_name": "Breathing and ventilation",
+          "score": 1.8,
+          "matched_terms": [
+            "breathing"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 1.5,
+          "matched_terms": [
+            "breathing",
+            "during",
+            "exercise"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 1.5,
+          "matched_terms": [
+            "changes",
+            "during",
+            "numbers"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing lung volume (dm³) vs time (s) with two phases: 'at rest' and 'exercise'. Table below lists options A-D with values for x and y.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question text and table visible",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full graph visible showing lung volume trends during rest and exercise",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.2",
+      "confidence": 0.95,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "question_id": "o_level.biology.5090.2020.s.12.q018",
+  "status": "ok",
+  "question_explanation": "Interpret a lung‑volume vs time graph to identify which change in activity or muscle function could cause the observed increase in breathing frequency and depth between points X and Y.",
+  "classified_topics": {
+    "topic_id": "O-BIO-09",
+    "topic_name": "Human gas exchange",
+    "subtopic_id": "O-BIO-09.2",
+    "subtopic_name": "Breathing and ventilation",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks which change in physical activity would explain the shift in lung volume graph between points X and Y, requiring interpretation of the graph and understanding of breathing changes during exercise."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must recognise the change in both amplitude and frequency of the lung‑volume trace and link it to the physiological differences between walking and running.",
+    "drivers": [
+      "graph_interpretation",
+      "conceptual",
+      "data_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The mark‑scheme answer is clear and matches the reasoning; no conflict or ambiguity detected.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "graph_interpretation",
+      "conceptual_understanding",
+      "data_interpretation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing increased amplitude with increased frequency of breathing",
+      "Assuming walking and running produce the same breathing pattern"
+    ],
+    "keywords": [
+      "lung volume",
+      "breathing",
+      "walking",
+      "running",
+      "frequency",
+      "amplitude"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The graph shows an increase in both the depth (amplitude) and rate (frequency) of breathing, which is characteristic of moving from walking to running.",
+    "solution_steps": [
+      "Observe that between X and Y the lung‑volume trace becomes larger in magnitude and more frequent.",
+      "Recall that walking produces relatively shallow, slower breaths, whereas running requires deeper and faster breaths.",
+      "Match this physiological change to the option describing a transition from walking to running.",
+      "Select option B."
+    ],
+    "option_explanations": {
+      "A": "Changing from running to walking would decrease breathing frequency and depth, opposite to the observed graph change.",
+      "B": "Correct – walking to running increases both the depth and rate of breathing, matching the graph.",
+      "C": "A decreased frequency of internal intercostal muscle contractions would reduce breathing rate, not increase it.",
+      "D": "A decreased strength of internal intercostal muscle contractions would reduce the depth of breathing, not produce the larger amplitude seen."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete graph with axes, labels, and options visible",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Same graph as question image, complete and readable",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 3.5,
+          "matched_terms": [
+            "between",
+            "changes",
+            "intercostal",
+            "internal",
+            "lungs",
+            "muscles",
+            "volume"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.5",
+          "subtopic_name": "Temperature control",
+          "score": 1.5,
+          "matched_terms": [
+            "diagram",
+            "internal",
+            "muscles"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.0,
+          "matched_terms": [
+            "lungs",
+            "muscles"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.2",
+          "subtopic_name": "Effects of temperature and pH",
+          "score": 1.0,
+          "matched_terms": [
+            "changes",
+            "frequency"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.1",
+          "subtopic_name": "Mammalian nervous system",
+          "score": 1.0,
+          "matched_terms": [
+            "between",
+            "muscles"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing lung volume (y-axis: volume of air in lungs/litres, 0-4) vs time (x-axis: 0-2 minutes), with X marking early period (low amplitude, low frequency) and Y marking later period (high amplitude, high frequency). Options A-D describe possible causes.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete graph with axes, labels, and options visible",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Same graph as question image, complete and readable",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.2",
+      "confidence": 0.92,
+      "second_choice_subtopic_id": "O-BIO-09.1",
+      "second_choice_confidence": 0.28,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.2",
+      "confidence": 0.98,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

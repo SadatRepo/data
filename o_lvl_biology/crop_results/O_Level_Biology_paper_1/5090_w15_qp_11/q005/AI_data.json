@@ -1,0 +1,191 @@
+{
+  "question_id": "o_level.biology.5090.2015.w.11.q005",
+  "status": "ok",
+  "question_explanation": "This question tests knowledge of leaf layers, specifically the layer with the fewest chloroplasts.",
+  "classified_topics": {
+    "topic_id": "O-BIO-06",
+    "topic_name": "Plant nutrition",
+    "subtopic_id": "O-BIO-06.2",
+    "subtopic_name": "Leaf structure",
+    "confidence": 0.99,
+    "evidence": [
+      "Leaf structure is covered under O-BIO-06.2"
+    ],
+    "alternate_topics": []
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Requires recall of basic leaf anatomy.",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Straightforward recall, no complex reasoning or calculation.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall of plant anatomy"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing cuticle or stomata with epidermis"
+    ],
+    "keywords": [
+      "chloroplasts",
+      "epidermis",
+      "leaf structure"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The epidermis contains cells but has the lowest chloroplast density among leaf layers.",
+    "solution_steps": [
+      "Identify leaf layers: cuticle, epidermis, mesophyll, stomata.",
+      "Recall chloroplast distribution: epidermal cells have few, mesophyll cells have many, cuticle has none, stomata contain guard cells with many.",
+      "Select epidermis."
+    ],
+    "option_explanations": {
+      "A": "The cuticle is a waxy covering of the leaf surface and contains no cells.",
+      "B": "The epidermis is a single layer of cells with few chloroplasts.",
+      "C": "Spongy mesophyll is rich in chloroplasts for photosynthesis.",
+      "D": "Stomata are pores surrounded by guard cells that contain many chloroplasts."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.2",
+          "subtopic_name": "Leaf structure",
+          "score": 5.65,
+          "matched_terms": [
+            "cells",
+            "chloroplasts",
+            "cuticle",
+            "epidermis",
+            "leaf",
+            "mesophyll",
+            "spongy",
+            "stomata"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 3.0,
+          "matched_terms": [
+            "cells",
+            "chloroplasts",
+            "epidermis",
+            "leaf",
+            "mesophyll",
+            "stomata"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.2",
+          "subtopic_name": "Organisation of cells",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.3",
+          "subtopic_name": "Specialised cells and microscopy",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 2.0,
+          "matched_terms": [
+            "cells",
+            "leaf",
+            "mesophyll",
+            "stomata"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.2",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.2",
+      "confidence": 1.0,
+      "correct_option": "B",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

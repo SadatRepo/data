@@ -1,0 +1,205 @@
+{
+  "question_id": "o_level.biology.5090.2019.s.11.q013",
+  "status": "ok",
+  "question_explanation": "The item tests knowledge of which substances diffuse from the blood plasma into the interstitial fluid of muscle tissue.",
+  "classified_topics": {
+    "topic_id": "O-BIO-03",
+    "topic_name": "Movement into and out of cells",
+    "subtopic_id": "O-BIO-03.1",
+    "subtopic_name": "Diffusion",
+    "confidence": 0.99,
+    "alternate_topics": [
+      "O-BIO-11.4"
+    ],
+    "evidence": [
+      "The question asks which substances move from blood plasma into the tissue fluid of muscle, which is a classic example of diffusion across capillary walls.",
+      "Syllabus O-BIO-03.1 covers diffusion as the net movement of molecules from higher to lower concentration, including movement of oxygen and glucose from plasma into interstitial fluid."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires recall of the substances that move inward (oxygen and glucose) and understanding of diffusion direction.",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard recall question with a clear mark‑scheme answer; no immediate need for further review.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "conceptual"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing the direction of CO₂ diffusion (outward) with O₂ diffusion (inward).",
+      "Assuming lactic acid diffuses into muscle tissue rather than out of it."
+    ],
+    "keywords": [
+      "diffusion",
+      "oxygen",
+      "glucose",
+      "muscle",
+      "tissue fluid",
+      "plasma"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Glucose and oxygen diffuse from the blood plasma into the muscle tissue fluid; CO₂ and lactic acid move in the opposite direction.",
+    "solution_steps": [
+      "Identify the substances involved in muscle metabolism.",
+      "Consider concentration gradients between plasma and interstitial fluid.",
+      "Recognise that oxygen and glucose are higher in plasma and lower in tissue fluid, so they diffuse inward.",
+      "Realise that CO₂ and lactic acid are produced in the tissue and therefore diffuse outward."
+    ],
+    "option_explanations": {
+      "A": "Glucose diffuses inward but CO₂ diffuses outward, so both are not moving into the tissue fluid.",
+      "B": "Both CO₂ and lactic acid are waste products that move from tissue fluid to plasma, not into the tissue.",
+      "C": "Correct – both glucose and oxygen move from plasma into the tissue fluid to support aerobic metabolism.",
+      "D": "Oxygen moves inward but lactic acid moves outward; therefore not both inward."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.9,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 4.5,
+          "matched_terms": [
+            "acid",
+            "carbon",
+            "dioxide",
+            "fluid",
+            "glucose",
+            "oxygen",
+            "plasma",
+            "substances",
+            "tissue"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 3.6,
+          "matched_terms": [
+            "acid",
+            "glucose",
+            "into",
+            "lactic",
+            "movement",
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 2.8,
+          "matched_terms": [
+            "into",
+            "movement",
+            "net"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.15,
+          "matched_terms": [
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 2.1,
+          "matched_terms": [
+            "into",
+            "movement",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.4",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-03.1",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.1",
+      "confidence": 0.99,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

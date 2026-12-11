@@ -1,0 +1,255 @@
+{
+  "question_id": "o_level.biology.5090.2010.s.12.q025",
+  "status": "ok",
+  "question_explanation": "Interpret a mass‑change table to decide which plants had greasy leaf coatings that reduce water loss.",
+  "classified_topics": {
+    "topic_id": "O-BIO-07",
+    "topic_name": "Transport in flowering plants",
+    "subtopic_id": "O-BIO-07.2",
+    "subtopic_name": "Water uptake and transpiration",
+    "confidence": 0.99,
+    "evidence": [
+      "transpiration",
+      "grease reduces transpiration",
+      "mass loss data"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires simple data interpretation and understanding of transpiration effect",
+    "drivers": [
+      "data_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Clear question, correct answer available, no known errors",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "data_handling",
+      "conceptual"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "mistaking evaporative loss for weight loss due to growth"
+    ],
+    "keywords": [
+      "transpiration",
+      "grease",
+      "water loss",
+      "mass change"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Grease coats reduce transpiration, so plants with the smallest weight loss retained grease and lost the least water.",
+    "solution_steps": [
+      "Record initial and final masses for each plant",
+      "Subtract to find loss (105→103 = 2g, 121→97 = 24g, 107→84 = 23g, 111→110 = 1g, 119→93 = 26g)",
+      "Identify the two plants with the smallest loss (2g and 1g) → plants 1 and 4"
+    ],
+    "option_explanations": {
+      "A": "Plants 1 and 2 – plant 2 lost 24g, far more than plant 1, so not protective.",
+      "B": "Correct – plants 1 and 4 had minimal loss, indicating grease coating.",
+      "C": "Plants 2 and 5 – both lost >20g, inconsistent with grease protection.",
+      "D": "Plants 2, 3 and 5 – all lost >20g, inconsistent with grease protection."
+    },
+    "answer_confidence": 0.98,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text, table, and options visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Diagram shows plant in test tube with oil layer preventing evaporation."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 2.8,
+          "matched_terms": [
+            "leaves",
+            "plant",
+            "plants",
+            "their",
+            "transpiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 2.65,
+          "matched_terms": [
+            "leaves",
+            "plants",
+            "their",
+            "transpiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.2",
+          "subtopic_name": "Water uptake and transpiration",
+          "score": 2.6,
+          "matched_terms": [
+            "plants",
+            "transpiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-15",
+          "topic_name": "Coordination and response in plants",
+          "subtopic_id": "O-BIO-15.1",
+          "subtopic_name": "Plant hormones and tropisms",
+          "score": 2.6,
+          "matched_terms": [
+            "plant",
+            "plants"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.2",
+          "subtopic_name": "Asexual and sexual reproduction",
+          "score": 2.5,
+          "matched_terms": [
+            "after",
+            "its",
+            "plants",
+            "their",
+            "tube"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table showing mass changes for 5 plants; diagram of plant in test tube with oil layer.",
+      "missing_or_ambiguous": [
+        "none"
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text, table, and options visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Diagram shows plant in test tube with oil layer preventing evaporation."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-07",
+      "subtopic_id": "O-BIO-07.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-07.1",
+      "second_choice_confidence": 0.2,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-07",
+      "subtopic_id": "O-BIO-07.2",
+      "confidence": 0.98,
+      "correct_option": "B",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

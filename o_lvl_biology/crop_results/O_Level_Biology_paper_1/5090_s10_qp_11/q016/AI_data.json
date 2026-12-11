@@ -1,0 +1,265 @@
+{
+  "question_id": "o_level.biology.5090.2010.s.11.q016",
+  "status": "ok",
+  "question_explanation": "Interpret a pressure‑versus‑time graph for a breathing cycle and identify the physiological process responsible for the pressure change at stage X.",
+  "classified_topics": {
+    "topic_id": "O-BIO-09",
+    "topic_name": "Human gas exchange",
+    "subtopic_id": "O-BIO-09.2",
+    "subtopic_name": "Breathing and ventilation",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks what causes the change in lung air pressure during a specific stage of the breathing cycle.",
+      "Options refer to diaphragm contraction, intercostal muscle relaxation, lung volume change and airflow – all aspects of the mechanics of breathing covered under Breathing and ventilation.",
+      "The syllabus for O-BIO-09.2 includes understanding how pressure changes drive inhalation and exhalation."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires interpreting a graph of lung pressure and linking the observed decrease to the corresponding phase of ventilation.",
+    "drivers": [
+      "graph_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is clear, the mark‑scheme answer is provided and no ambiguity is detected.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "graph interpretation of respiratory pressure changes",
+      "understanding of ventilation mechanics"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Believing that lung pressure must increase during exhalation.",
+      "Confusing diaphragm contraction with the cause of pressure decrease during the final stage of the cycle."
+    ],
+    "keywords": [
+      "lung pressure",
+      "breathing cycle",
+      "exhalation",
+      "diaphragm",
+      "intercostal muscles",
+      "airflow"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "During the final part of the cycle (stage X) the pressure in the lungs falls, allowing air to flow out of the lungs – i.e., exhalation.",
+    "solution_steps": [
+      "Identify that stage X corresponds to the downward‑sloping part of the pressure graph.",
+      "A falling pressure in the lungs indicates that air is moving out of the lungs (exhalation).",
+      "Select the option that describes this process."
+    ],
+    "option_explanations": {
+      "A": "Contraction of the diaphragm occurs during inhalation, which lowers lung pressure; it does not cause the pressure decrease shown at stage X.",
+      "B": "An increase in lung volume would lower pressure, but stage X occurs during exhalation when lung volume is decreasing.",
+      "C": "Correct – the falling pressure drives the outflow of air from the lungs.",
+      "D": "Relaxation of internal intercostal muscles contributes to decreasing lung volume (raising pressure) during exhalation, not to the pressure drop shown."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Complete diagram with axes, labels, curve, and options visible.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Complete graph showing pressure changes.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 5.0,
+          "matched_terms": [
+            "air",
+            "breathing",
+            "changes",
+            "diaphragm",
+            "intercostal",
+            "internal",
+            "lungs",
+            "muscles",
+            "pressure",
+            "volume"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.5,
+          "matched_terms": [
+            "breathing",
+            "during",
+            "lungs",
+            "muscles",
+            "pressure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.2",
+          "subtopic_name": "Mammalian sense organs",
+          "score": 2.0,
+          "matched_terms": [
+            "contraction",
+            "diagram",
+            "muscles",
+            "relaxation"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.5",
+          "subtopic_name": "Temperature control",
+          "score": 2.0,
+          "matched_terms": [
+            "contraction",
+            "diagram",
+            "internal",
+            "muscles"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.2",
+          "subtopic_name": "Breathing and ventilation",
+          "score": 1.8,
+          "matched_terms": [
+            "breathing"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph of air pressure in lungs vs stages in breathing cycle. Y-axis: pressure/kPa (100 marked). X-axis: stages in breathing cycle. Curve shows pressure dropping then rising then falling. Stage X is the final segment where pressure decreases.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Complete diagram with axes, labels, curve, and options visible.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Complete graph showing pressure changes.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-09.1",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.2",
+      "confidence": 1,
+      "correct_option": "C",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

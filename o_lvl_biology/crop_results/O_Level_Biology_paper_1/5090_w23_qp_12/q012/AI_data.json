@@ -1,0 +1,194 @@
+{
+  "question_id": "o_level.biology.5090.2023.w.12.q012",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of which organ in the human digestive system secretes an acidic fluid that destroys bacteria in food.",
+  "classified_topics": {
+    "topic_id": "O-BIO-08",
+    "topic_name": "Human nutrition",
+    "subtopic_id": "O-BIO-08.3",
+    "subtopic_name": "Digestion and absorption",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "The stomach secretes gastric (hydrochloric) acid which kills bacteria in ingested food",
+      "Question asks for organ that produces an acid that kills bacteria in food"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The answer requires simple recall of a well‑known fact about the stomach.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Straightforward factual recall with a clear mark‑scheme answer; low risk of error.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Liver secretes acid",
+      "Pancreas secretes acid",
+      "Salivary glands produce acid"
+    ],
+    "keywords": [
+      "stomach",
+      "gastric acid",
+      "hydrochloric acid",
+      "bacteria",
+      "food"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The stomach produces gastric (hydrochloric) acid which kills bacteria in ingested food.",
+    "solution_steps": [
+      "Identify which organ secretes a strong acidic fluid.",
+      "Recall that the stomach secretes hydrochloric acid for digestion and antimicrobial action.",
+      "Eliminate liver (bile), pancreas (enzymes, bicarbonate) and salivary glands (saliva, not strong acid)."
+    ],
+    "option_explanations": {
+      "A": "The liver secretes bile, not an acid that kills bacteria.",
+      "B": "The pancreas secretes digestive enzymes and bicarbonate, not a strong acid.",
+      "C": "Salivary glands produce saliva containing enzymes but no strong acid.",
+      "D": "The stomach secretes hydrochloric acid, which kills bacteria in food."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "Stomach"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 2.65,
+          "matched_terms": [
+            "food",
+            "present"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 2.5,
+          "matched_terms": [
+            "food",
+            "liver",
+            "pancreas",
+            "salivary",
+            "stomach"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 2.0,
+          "matched_terms": [
+            "food",
+            "liver",
+            "not",
+            "produces"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 1.5,
+          "matched_terms": [
+            "acid",
+            "food",
+            "stomach"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.3",
+          "subtopic_name": "Mammalian hormones",
+          "score": 1.5,
+          "matched_terms": [
+            "gland",
+            "pancreas",
+            "produces"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-08.3",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.3",
+      "confidence": 0.99,
+      "correct_option": "D",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

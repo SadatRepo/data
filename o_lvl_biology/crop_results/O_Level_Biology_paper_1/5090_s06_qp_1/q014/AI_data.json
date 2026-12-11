@@ -1,0 +1,254 @@
+{
+  "question_id": "o_level.biology.5090.2006.s.1.q014",
+  "status": "ok",
+  "question_explanation": "Interpret a pressure‑time graph of the left heart to identify the moment when the aortic (semi‑lunar) valve opens.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.2",
+    "subtopic_name": "Heart",
+    "confidence": 0.98,
+    "alternate_topics": [],
+    "evidence": [
+      "Graph shows pressure in atrium, ventricle and aorta over time.",
+      "Semi‑lunar (aortic) valve opens when ventricular pressure exceeds aortic pressure.",
+      "The question asks for the point on the graph where this occurs."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires reading a graph and applying knowledge of cardiac pressure relationships to determine valve opening.",
+    "drivers": [
+      "graph_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The answer is clearly indicated in the mark scheme and the visual information is unambiguous.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "graph interpretation",
+      "knowledge of cardiac valve function"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing atrial valve opening with ventricular valve opening.",
+      "Thinking the semi‑lunar valve opens when atrial pressure exceeds aortic pressure."
+    ],
+    "keywords": [
+      "pressure",
+      "ventricle",
+      "aorta",
+      "semi-lunar valve",
+      "cardiac cycle",
+      "heart"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The aortic (semi‑lunar) valve opens when the pressure in the left ventricle rises above the pressure in the aorta; this occurs at point B on the graph.",
+    "solution_steps": [
+      "Identify the curves representing ventricular pressure and aortic pressure.",
+      "Locate the point where the ventricular pressure curve crosses and becomes higher than the aortic pressure curve.",
+      "Recognise that the valve opens immediately after this intersection.",
+      "Match this point to the labelled option on the graph (B)."
+    ],
+    "option_explanations": {
+      "A": "At point A the ventricular pressure is still below aortic pressure, so the semi‑lunar valve remains closed.",
+      "B": "At point B the ventricular pressure exceeds aortic pressure, causing the aortic (semi‑lunar) valve to open.",
+      "C": "At point C the ventricular pressure is already falling; the valve opened earlier at point B.",
+      "D": "At point D the ventricle is relaxing and pressure is low, the valve is closed."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question text and graph visible",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete graph with all labels, axes, and key visible",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 2.65,
+          "matched_terms": [
+            "heart",
+            "left"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.5,
+          "matched_terms": [
+            "during",
+            "heart",
+            "pressure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 1.0,
+          "matched_terms": [
+            "during",
+            "pressure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 1.0,
+          "matched_terms": [
+            "changes",
+            "pressure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 1.0,
+          "matched_terms": [
+            "during",
+            "heart"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing pressure changes in left heart with key, axes, and options A-D",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question text and graph visible",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete graph with all labels, axes, and key visible",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-11.1",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 0.95,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

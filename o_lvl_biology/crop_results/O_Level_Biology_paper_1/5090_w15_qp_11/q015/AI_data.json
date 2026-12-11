@@ -1,0 +1,189 @@
+{
+  "question_id": "o_level.biology.5090.2015.w.11.q015",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of which heart chamber receives nicotine-rich blood from the lungs.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.2",
+    "subtopic_name": "Heart",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Blood flows from lungs through pulmonary veins directly into the left atrium; nicotine enters bloodstream via these veins"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Recall of circulatory anatomy",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 2,
+    "reasoning": "Question is straightforward with marked answer matching dataset",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall of heart chambers and blood flow"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing which atrium receives oxygenated blood",
+      "Thinking pulmonary veins carry deoxygenated blood"
+    ],
+    "keywords": [
+      "left atrium",
+      "pulmonary veins",
+      "nicotine",
+      "lungs"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Nicotine is absorbed into the blood in the lungs and carried by the pulmonary veins directly to the left atrium.",
+    "solution_steps": [
+      "Nicotine enters alveolar capillaries in lungs",
+      "Blood enters pulmonary veins (oxygenated) carrying nicotine",
+      "Pulmonary veins empty into the left atrium—the first chamber to receive it"
+    ],
+    "option_explanations": {
+      "A": "Pulmonary veins deliver nicotine-rich blood to left atrium, so this is the first chamber.",
+      "B": "Left ventricle receives blood after it leaves the left atrium via the mitral valve.",
+      "C": "Right atrium receives deoxygenated blood from systemic veins, not nicotine from lungs.",
+      "D": "Right ventricle receives blood from right atrium; nicotine arrives earlier in left atrium."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 3.65,
+          "matched_terms": [
+            "blood",
+            "heart",
+            "left",
+            "right"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 3.15,
+          "matched_terms": [
+            "blood",
+            "heart",
+            "lungs"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 2.5,
+          "matched_terms": [
+            "blood",
+            "heart",
+            "into",
+            "nicotine",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.3,
+          "matched_terms": [
+            "blood",
+            "heart",
+            "into",
+            "lungs"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-11.1",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.2",
+      "confidence": 1,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

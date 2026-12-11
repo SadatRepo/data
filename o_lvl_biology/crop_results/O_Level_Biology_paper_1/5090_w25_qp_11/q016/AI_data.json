@@ -1,0 +1,234 @@
+{
+  "question_id": "o_level.biology.5090.2025.w.11.q016",
+  "status": "ok",
+  "question_explanation": "Tests the student's ability to interpret a data table and match blood flow rates to vessel types.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.3",
+    "subtopic_name": "Blood vessels",
+    "confidence": 0.98,
+    "evidence": [
+      "Mean rate of blood flow differs between vessel types; capillaries have lowest flow, main arteries highest; values 0.4<5.0<15.0<1200.0 correspond to capillary, small artery, small vein, main artery"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires table reading and ranking of values along with knowledge of relative flow in different vessels.",
+    "drivers": [
+      "table_interpretation",
+      "data_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Matched with mark scheme answer; straightforward content; no urgent review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "data interpretation",
+      "conceptual understanding"
+    ],
+    "cognitive_level": "analysis",
+    "knowledge_type": "data_handling",
+    "common_misconceptions": [
+      "confusing direction of flow with speed, assuming higher flow in smaller vessels"
+    ],
+    "keywords": [
+      "mean rate of blood flow",
+      "capillary",
+      "small artery",
+      "small vein",
+      "main artery"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Flow rates increase from capillary to small artery, small vein, then main artery.",
+    "solution_steps": [
+      "Identify which vessel type correlates with each flow rate based on physiological knowledge.",
+      "Order the given flow rates: 0.4 < 5.0 < 15.0 < 1200.0.",
+      "Match lowest rate 0.4 to capillary, next 5.0 to small artery, 15.0 to small vein, highest 1200.0 to main artery.",
+      "Select row C which lists capillary, small vein, small artery, main artery in that order."
+    ],
+    "option_explanations": {
+      "A": "Orders main artery highest, but places small vein before small artery, incorrect.",
+      "B": "Puts main artery before small vein, inconsistent with flow ranking.",
+      "C": "Matches the increasing flow rates correctly.",
+      "D": "Sense of order is wrong: capillary correct but small artery before small vein incorrect."
+    },
+    "answer_confidence": 0.98,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete table and options visible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 7.8986,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 11.0486,
+          "matched_terms": [
+            "Blood vessels",
+            "artery",
+            "blood",
+            "main",
+            "vein",
+            "vessels"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 3.15,
+          "matched_terms": [
+            "15",
+            "blood",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 3.0,
+          "matched_terms": [
+            "blood",
+            "flow",
+            "rate",
+            "small",
+            "through",
+            "vessels"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.1",
+          "subtopic_name": "Energy flow",
+          "score": 2.65,
+          "matched_terms": [
+            "flow",
+            "through"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table showing mean rate of blood flow for vessels W (0.4), X (5.0), Y (15.0), Z (1200.0). Options table listing vessel types for W, X, Y, Z.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete table and options visible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.3",
+      "confidence": 0.95,
+      "correct_option": "C",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

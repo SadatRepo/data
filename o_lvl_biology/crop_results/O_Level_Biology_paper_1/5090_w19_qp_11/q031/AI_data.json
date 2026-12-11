@@ -1,0 +1,191 @@
+{
+  "question_id": "o_level.biology.5090.2019.w.11.q031",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of the malaria transmission cycle, specifically how many blood meals an uninfected mosquito needs to take to become capable of transmitting the parasite to humans.",
+  "classified_topics": {
+    "topic_id": "O-BIO-12",
+    "topic_name": "Disease and immunity",
+    "subtopic_id": "O-BIO-12.1",
+    "subtopic_name": "Disease",
+    "confidence": 0.95,
+    "alternate_topics": [
+      "O-BIO-11"
+    ],
+    "evidence": [
+      "malaria transmission involves a mosquito vector feeding on human blood",
+      "question asks about number of blood meals required for parasite transmission"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Recall of the basic malaria life cycle and vector transmission.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Mark scheme provides a clear answer; no ambiguity or special review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "One blood meal is enough for transmission"
+    ],
+    "keywords": [
+      "malaria",
+      "mosquito",
+      "blood feeding",
+      "transmission",
+      "vector"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "A mosquito must first acquire the parasite in one feeding and then transmit it in a second feeding.",
+    "solution_steps": [
+      "1. An uninfected mosquito feeds on an infected human and ingests the malaria parasites.",
+      "2. The parasites develop and multiply inside the mosquito (sporogony).",
+      "3. After this development, the mosquito must feed again on a human to inject the infectious sporozoites."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – the parasite is not transmitted on the first blood meal.",
+      "B": "Correct – at least two feeds are required: one to acquire the parasite and a second to transmit it.",
+      "C": "Incorrect – three or more feeds are not necessary for transmission.",
+      "D": "Incorrect – more than two feeds exceed the minimum required."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B at least twice"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 4.15,
+          "matched_terms": [
+            "blood",
+            "human",
+            "malarial",
+            "mosquito",
+            "parasite"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 2.15,
+          "matched_terms": [
+            "human",
+            "must",
+            "only"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 1.5,
+          "matched_terms": [
+            "blood",
+            "not",
+            "times"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.4",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-11.1",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 0.9,
+      "correct_option": "B",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

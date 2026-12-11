@@ -1,0 +1,257 @@
+{
+  "question_id": "o_level.biology.5090.2022.s.12.q017",
+  "status": "ok",
+  "question_explanation": "Identify the cellular process illustrated by the flow of oxygen, glucose, carbon dioxide and water in the diagram.",
+  "classified_topics": {
+    "topic_id": "O-BIO-10",
+    "topic_name": "Respiration",
+    "subtopic_id": "O-BIO-10.2",
+    "subtopic_name": "Aerobic respiration",
+    "confidence": 0.98,
+    "alternate_topics": [],
+    "evidence": [
+      "Diagram shows O₂ and C₆H₁₂O₆ entering the cell and CO₂ and H₂O exiting.",
+      "This direction of flow matches the overall equation for aerobic respiration:",
+      "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Candidate must interpret the diagram and match the substance flow to the correct biochemical equation.",
+    "drivers": [
+      "diagram_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The diagram is clear and the answer is directly stated in the syllabus; no ambiguity.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "diagram_interpretation",
+      "conceptual_understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing photosynthesis with respiration"
+    ],
+    "keywords": [
+      "aerobic respiration",
+      "glucose",
+      "oxygen",
+      "carbon dioxide",
+      "water"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The diagram shows glucose and oxygen entering the cell and carbon dioxide and water leaving, which is the overall reaction for aerobic respiration.",
+    "solution_steps": [
+      "Identify the substances entering the cell: C₆H₁₂O₆ (glucose) and 6O₂.",
+      "Identify the substances leaving the cell: 6CO₂ and 6H₂O.",
+      "Compare this flow with known equations: photosynthesis is the reverse (CO₂ + H₂O → glucose + O₂).",
+      "Therefore the process shown is aerobic respiration, which uses O₂ and glucose to produce CO₂ and H₂O.",
+      "Select option A."
+    ],
+    "option_explanations": {
+      "A": "Correct; matches the overall equation for aerobic respiration.",
+      "B": "Anaerobic respiration does not use O₂ and produces different end‑products (e.g., lactic acid).",
+      "C": "Assimilation refers to incorporation of nutrients into biomolecules, not the specific gas exchange shown.",
+      "D": "Photosynthesis produces glucose and O₂ from CO₂ and H₂O; the diagram shows the opposite direction."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question text and diagram visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Diagram clearly shows cell structure and substance flow."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.2",
+          "subtopic_name": "Aerobic respiration",
+          "score": 10.1986,
+          "matched_terms": [
+            "Aerobic respiration",
+            "aerobic",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 10.1986,
+          "matched_terms": [
+            "Anaerobic respiration",
+            "anaerobic",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 3.65,
+          "matched_terms": [
+            "cell",
+            "photosynthesis",
+            "process",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.1",
+          "subtopic_name": "Respiration",
+          "score": 3.3,
+          "matched_terms": [
+            "cell",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.3,
+          "matched_terms": [
+            "aerobic",
+            "anaerobic",
+            "movement",
+            "respiration"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of a cell showing inputs (6O2, C6H12O6) and outputs (6CO2, 6H2O).",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question text and diagram visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Diagram clearly shows cell structure and substance flow."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-10.1",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.1",
+      "confidence": 1.0,
+      "correct_option": "A",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "question_id": "o_level.biology.5090.2006.w.1.q013",
+  "status": "ok",
+  "question_explanation": "Identify the expected results of Benedict’s reagent and iodine tests for the contents of a labelled plant cell shown in a photomicrograph.",
+  "classified_topics": {
+    "topic_id": "O-BIO-04",
+    "topic_name": "Biological molecules",
+    "subtopic_id": "O-BIO-04.2",
+    "subtopic_name": "Food tests",
+    "confidence": 0.96,
+    "alternate_topics": [
+      "O-BIO-01"
+    ],
+    "evidence": [
+      "The question asks which biochemical test results (Benedict’s reagent for reducing sugars and iodine for starch) are expected for the contents of a labelled plant cell.",
+      "Interpretation of the photomicrograph is required to infer what type of carbohydrate (if any) is present in the cell.",
+      "The syllabus subtopic O-BIO-04.2 specifically covers food tests such as Benedict’s reagent and iodine, which are the focus of the answer."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must interpret a cell diagram, recognise the type of material present, and apply knowledge of two carbohydrate tests to choose the correct option.",
+    "drivers": [
+      "diagram_interpretation",
+      "table_interpretation",
+      "data_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard O‑Level multiple‑choice question with a clear mark‑scheme answer; no special review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "application",
+      "data interpretation"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing reducing sugars with starch",
+      "Assuming all plant cells contain detectable carbohydrates"
+    ],
+    "keywords": [
+      "Benedict’s reagent",
+      "iodine",
+      "starch",
+      "reducing sugars",
+      "plant cell"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Cell X contains neither starch nor reducing sugars, so both the iodine test (for starch) and Benedict’s test (for reducing sugars) give negative results.",
+    "solution_steps": [
+      "1. Examine the photomicrograph: the labelled cell X shows no visible starch granules or chloroplasts, indicating it is a non‑photosynthetic cell (e.g., a xylem vessel element).",
+      "2. Recognise that xylem cells contain mainly water and mineral ions, not carbohydrates.",
+      "3. Iodine gives a blue‑black colour only in the presence of starch; absence of starch → negative result.",
+      "4. Benedict’s reagent turns orange/red only in the presence of reducing sugars; absence of such sugars → negative result.",
+      "5. Therefore both tests are negative, corresponding to option D."
+    ],
+    "option_explanations": {
+      "A": "Both tests positive – would require the cell to contain both starch and reducing sugars, which is not the case.",
+      "B": "+ for Benedict’s, – for iodine – indicates reducing sugars but no starch; the cell shown lacks reducing sugars.",
+      "C": "– for Benedict’s, + for iodine – indicates starch but no reducing sugars; the cell shown lacks starch.",
+      "D": "– for both tests – matches the observed lack of both starch and reducing sugars in the cell."
+    },
+    "answer_confidence": 0.94,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and table visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete photomicrograph visible with cell X label."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 3.15,
+          "matched_terms": [
+            "cell",
+            "iodine",
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-15",
+          "topic_name": "Coordination and response in plants",
+          "subtopic_id": "O-BIO-15.1",
+          "subtopic_name": "Plant hormones and tropisms",
+          "score": 1.8,
+          "matched_terms": [
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 1.65,
+          "matched_terms": [
+            "cell",
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 1.5,
+          "matched_terms": [
+            "cell",
+            "plant",
+            "result"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.5,
+          "matched_terms": [
+            "expected",
+            "results",
+            "table"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Photomicrograph of plant tissue showing cell X containing chloroplasts (dark granules). Table lists Benedict's reagent and iodine test results for options A, B, C, D.",
+      "missing_or_ambiguous": [
+        "None clearly missing, though cell X content identification relies on biological knowledge not explicitly in the text"
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and table visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete photomicrograph visible with cell X label."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.92,
+      "second_choice_subtopic_id": "O-BIO-06.1",
+      "second_choice_confidence": 0.35,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.2",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 0.92
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

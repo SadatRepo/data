@@ -1,0 +1,257 @@
+{
+  "question_id": "o_level.biology.5090.2009.w.1.q002",
+  "status": "ok",
+  "question_explanation": "The question asks candidates to identify the type of cell shown in an electron microscope diagram by recognising structural features such as the presence or absence of a cell wall and the cell membrane.",
+  "classified_topics": {
+    "topic_id": "O-BIO-01",
+    "topic_name": "Cells",
+    "subtopic_id": "O-BIO-01.1",
+    "subtopic_name": "Cell structure and function",
+    "confidence": 0.98,
+    "evidence": [
+      "Outer boundary is a membrane",
+      "No cell wall is visible",
+      "Microscopy shows nucleus and mitochondria"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Candidate must interpret a micrograph and match features to cell types; moderate difficulty for prepared students.",
+    "drivers": [
+      "diagram_interpretation",
+      "table_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Clear information, no extraction issues, low risk of error.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "interpret_diagrams",
+      "recognise_cell_structure"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing plant and animal cells",
+      "assuming all cells have cell walls"
+    ],
+    "keywords": [
+      "cell membrane",
+      "cell wall",
+      "nucleus",
+      "mitochondria"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The cell shows a membrane only, with no cell wall, matching an animal cell.",
+    "solution_steps": [
+      "Identify outer boundary as a membrane; no cell wall present.",
+      "Observe nucleus and mitochondria typical of animal cells.",
+      "Exclude bacterium (no chromosomes visible) and plant cells (either cytoplasm or cell wall visible)."
+    ],
+    "option_explanations": {
+      "A": "Animal cell – outer layer is a cell membrane; no cell wall visible.",
+      "B": "Bacterium – would lack visible chromosomes but also has no cell membrane like an animal cell, not shown.",
+      "C": "Plant cell – cytoplasm would typically be more visible; also plant cells usually have a cell wall.",
+      "D": "Plant cell – cell wall would be visible; not present in diagram."
+    },
+    "answer_confidence": 0.98,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question, diagram, and table are visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full cell diagram is visible."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 6.15,
+          "matched_terms": [
+            "animal",
+            "cell",
+            "cytoplasm",
+            "electron",
+            "membrane",
+            "microscope",
+            "plant",
+            "under",
+            "wall"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 2.5,
+          "matched_terms": [
+            "animal",
+            "cell",
+            "membrane",
+            "plant",
+            "wall"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-15",
+          "topic_name": "Coordination and response in plants",
+          "subtopic_id": "O-BIO-15.1",
+          "subtopic_name": "Plant hormones and tropisms",
+          "score": 1.8,
+          "matched_terms": [
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 1.65,
+          "matched_terms": [
+            "cell",
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.3",
+          "subtopic_name": "Translocation",
+          "score": 1.5,
+          "matched_terms": [
+            "cell",
+            "no",
+            "seen"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of a cell with organelles (mitochondria, ER, nucleus) and a table listing cell types (animal cell, bacterium, plant cell) with reasons.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question, diagram, and table are visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full cell diagram is visible."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-01.2",
+      "second_choice_confidence": 0.05,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.95,
+      "correct_option": "A",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

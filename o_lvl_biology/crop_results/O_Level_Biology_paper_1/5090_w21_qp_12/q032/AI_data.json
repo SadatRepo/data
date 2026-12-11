@@ -1,0 +1,247 @@
+{
+  "question_id": "o_level.biology.5090.2021.w.12.q032",
+  "status": "ok",
+  "question_explanation": "Tests the candidate’s ability to match air pollutants to their sources and environmental effects using a tabular question.",
+  "classified_topics": {
+    "topic_id": "O-BIO-19",
+    "topic_name": "Relationships of organisms with one another and with the environment",
+    "subtopic_id": "O-BIO-19.4",
+    "subtopic_name": "Effects of humans on ecosystems",
+    "confidence": 0.9475,
+    "evidence": [
+      "source-effect mapping",
+      "table interpretation"
+    ],
+    "alternate_topics": []
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Candidate must interpret a table and recall which pollutant is associated with each source and effect.",
+    "drivers": [
+      "table_interpretation",
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard difficulty, no immediate risk of confusion.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "table_interpretation"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing greenhouse gases with acid rain gases",
+      "Mixing up the effect of different pollutants"
+    ],
+    "keywords": [
+      "air pollution",
+      "source",
+      "effect",
+      "acid rain",
+      "greenhouse effect",
+      "sulfur dioxide",
+      "carbon dioxide",
+      "methane",
+      "nitrogen oxides",
+      "fossil fuels",
+      "motor vehicles",
+      "rice fields"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Sulfur dioxide is produced by fossil fuels and motor vehicles and causes acid rain; carbon dioxide from fossil fuels causes greenhouse effect; methane from rice fields causes greenhouse effect; nitrogen oxides from motor vehicles cause acid rain.",
+    "solution_steps": [
+      "Determine typical pollutant for each source-effect pair",
+      "Assign pollutants to columns 1-4 in order"
+    ],
+    "option_explanations": {
+      "A": "Carbon dioxide does not cause acid rain, and methane does not come from fossil fuels",
+      "B": "Matches source-effect pairs correctly",
+      "C": "Methane would not be linked to fossil fuels or acid rain",
+      "D": "Incorrect order of pollutants for the given sources and effects"
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question text, first table with pollutants 1-4, and options table A-D are all clearly visible and complete."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.4",
+          "subtopic_name": "Effects of humans on ecosystems",
+          "score": 4.0,
+          "matched_terms": [
+            "air",
+            "alkane",
+            "alkanes",
+            "carbon",
+            "dioxide",
+            "greenhouse",
+            "methane",
+            "nitrogen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.0,
+          "matched_terms": [
+            "acid",
+            "air",
+            "carbon",
+            "dioxide"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.2",
+          "subtopic_name": "Nutrient cycles",
+          "score": 2.0,
+          "matched_terms": [
+            "carbon",
+            "fossil",
+            "fuels",
+            "nitrogen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 1.5,
+          "matched_terms": [
+            "carbon",
+            "dioxide",
+            "effect"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.0,
+          "matched_terms": [
+            "acid",
+            "effect"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table showing source and effect of four air pollutants (1-4) and multiple choice options (A-D) listing potential pollutants.",
+      "missing_or_ambiguous": [
+        "None",
+        "All text and tables are fully visible and legible."
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question text, first table with pollutants 1-4, and options table A-D are all clearly visible and complete."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.4",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.4",
+      "confidence": 0.9,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

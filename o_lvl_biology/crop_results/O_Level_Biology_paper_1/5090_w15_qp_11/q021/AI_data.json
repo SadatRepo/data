@@ -1,0 +1,236 @@
+{
+  "question_id": "o_level.biology.5090.2015.w.11.q021",
+  "status": "ok",
+  "question_explanation": "The item tests knowledge of the characteristic symptoms of diabetes – elevated blood glucose and glucosuria – by interpreting a simple table.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.6",
+    "subtopic_name": "Blood glucose control",
+    "confidence": 0.97,
+    "alternate_topics": [
+      "O-BIO-12.1"
+    ],
+    "evidence": [
+      "The question asks for the symptoms of diabetes and provides a table of glucose concentration in blood and urine.",
+      "Syllabus O-BIO-14.6 explicitly lists the signs of Type 1 diabetes as increased blood glucose concentration and glucose in urine.",
+      "Option A matches the described signs (both increased), making it the correct answer."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The candidate only needs to recall the classic symptom pattern for diabetes and read the table; no calculation or deep reasoning required.",
+    "drivers": [
+      "table_interpretation",
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question is clear, the answer is unambiguous and matches the mark‑scheme; no further review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing transient hyperglycaemia with diabetes"
+    ],
+    "keywords": [
+      "diabetes",
+      "symptoms",
+      "blood glucose",
+      "urine glucose",
+      "hyperglycaemia",
+      "glucosuria"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Diabetes is characterised by increased glucose in the blood and glucose appearing in the urine.",
+    "solution_steps": [
+      "Recall that diabetes causes hyperglycaemia (high blood glucose).",
+      "Recall that excess glucose is excreted in urine (glucosuria).",
+      "Match the table row that shows '+' (increased) for both blood and urine – this is option A."
+    ],
+    "option_explanations": {
+      "A": "Correct – both blood and urine glucose concentrations are increased, matching the classic signs of diabetes.",
+      "B": "Incorrect – urine glucose would not be decreased in diabetes.",
+      "C": "Incorrect – blood glucose would not be decreased in diabetes.",
+      "D": "Incorrect – both values would be decreased, which does not describe diabetes."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "Option A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question and table visible."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 5.8,
+          "matched_terms": [
+            "blood",
+            "concentration",
+            "diabetes",
+            "glucose",
+            "urine"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 1.5,
+          "matched_terms": [
+            "blood",
+            "glucose",
+            "urine"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.3",
+          "subtopic_name": "Mammalian hormones",
+          "score": 1.5,
+          "matched_terms": [
+            "blood",
+            "concentration",
+            "glucose"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table showing concentration of glucose in blood and urine for options A-D, with a key defining '+' as increased and '-' as decreased.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question and table visible."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.6",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-13.2",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 0.98,
+      "correct_option": "A",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

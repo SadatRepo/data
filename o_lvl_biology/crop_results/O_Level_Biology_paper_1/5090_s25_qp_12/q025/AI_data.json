@@ -1,0 +1,246 @@
+{
+  "question_id": "o_level.biology.5090.2025.s.12.q025",
+  "status": "review",
+  "question_explanation": "Identify the organ in the diagram that is associated with urea production (as indicated by the exam's wording).",
+  "classified_topics": {
+    "topic_id": "O-BIO-13",
+    "topic_name": "Excretion",
+    "subtopic_id": "O-BIO-13.2",
+    "subtopic_name": "Urinary system",
+    "confidence": 0.88,
+    "evidence": [
+      "The diagram labels the kidney as D.",
+      "Mark scheme identifies D as the correct answer.",
+      "Syllabus states the kidney removes urea from the blood as urine."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires recall of where urea is dealt with in the body and interpretation of a labelled diagram.",
+    "drivers": [
+      "recall",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Mark scheme answer conflicts with the biological fact that urea is produced in the liver; human review is needed to confirm the intended answer.",
+    "recommended_action": "review_answer"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identify function of organ",
+      "interpret labelled diagram"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Urea is produced in the kidneys rather than the liver",
+      "Urea cycle occurs in the urinary system"
+    ],
+    "keywords": [
+      "urea",
+      "kidney",
+      "liver",
+      "excretion",
+      "urinary system"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The mark scheme states that the kidney (label D) is the correct location for urea in this question.",
+    "solution_steps": [
+      "Examine the diagram and note the organ labelled D.",
+      "Recall that the kidney is the organ that removes urea from the blood (as per syllabus).",
+      "Select the option corresponding to the kidney, which is D."
+    ],
+    "option_explanations": {
+      "A": "Stomach – not involved in urea production or removal.",
+      "B": "Small intestine – not involved in urea production or removal.",
+      "C": "Large intestine – not involved in urea production or removal.",
+      "D": "Kidney – the organ shown as D; according to the mark scheme this is the answer."
+    },
+    "answer_confidence": 0.8,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Question text and diagram labels are fully visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full diagram visible with all labels A, B, C, D clearly pointing to anatomical structures."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.1",
+          "subtopic_name": "Excretion",
+          "score": 1.0,
+          "matched_terms": [
+            "produced",
+            "urea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.3",
+          "subtopic_name": "Mammalian hormones",
+          "score": 1.0,
+          "matched_terms": [
+            "diagram",
+            "produced"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 0.5,
+          "matched_terms": [
+            "where"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 0.5,
+          "matched_terms": [
+            "where"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 0.5,
+          "matched_terms": [
+            "urea"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of human digestive and urinary systems with labels A (stomach), B (small intestine), C (large intestine), D (kidney).",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Question text and diagram labels are fully visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full diagram visible with all labels A, B, C, D clearly pointing to anatomical structures."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.1",
+      "confidence": 0.88,
+      "second_choice_subtopic_id": "O-BIO-13.2",
+      "second_choice_confidence": 0.65,
+      "uncertainty_reason": "Question wording refers to production but answer indicates excretion location"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.2",
+      "confidence": 0.75,
+      "correct_option": "D",
+      "answer_confidence": 0.8
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

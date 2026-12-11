@@ -1,0 +1,194 @@
+{
+  "question_id": "o_level.biology.5090.2025.w.11.q023",
+  "status": "ok",
+  "question_explanation": "Recall which hormone is administered as therapy for Type 1 diabetes.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.6",
+    "subtopic_name": "Blood glucose control",
+    "confidence": 0.98,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks which hormone is used to treat Type 1 diabetes, linking the hormone to blood‑glucose regulation.",
+      "Syllabus O‑BIO‑14.6 specifically covers control of blood glucose concentration by the pancreas and the roles of insulin and glucagon, including treatment of Type 1 diabetes with insulin."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The item requires simple factual recall of a single hormone associated with diabetes treatment.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question is clear, answer is unambiguous and matches the mark scheme; no further review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing glucagon (which raises blood glucose) with insulin.",
+      "Assuming adrenaline or oestrogen are used in diabetes treatment."
+    ],
+    "keywords": [
+      "insulin",
+      "type 1 diabetes",
+      "blood glucose",
+      "hormone"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Insulin lowers blood glucose and is the standard therapeutic hormone for Type 1 diabetes.",
+    "solution_steps": [
+      "Recall that Type 1 diabetes results from the pancreas not producing insulin.",
+      "Identify insulin as the hormone that reduces blood glucose concentration.",
+      "Recognise that administering insulin replaces the missing hormone, treating the condition."
+    ],
+    "option_explanations": {
+      "A": "Adrenaline raises blood glucose; it is not used to treat diabetes.",
+      "B": "Oestrogen has no role in blood‑glucose regulation or diabetes treatment.",
+      "C": "Glucagon raises blood glucose; it would worsen hyperglycaemia, not treat diabetes.",
+      "D": "Insulin decreases blood glucose and is the therapeutic hormone for Type 1 diabetes."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D insulin"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.3",
+          "subtopic_name": "Mammalian hormones",
+          "score": 2.5,
+          "matched_terms": [
+            "adrenaline",
+            "glucagon",
+            "hormone",
+            "insulin",
+            "oestrogen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.0,
+          "matched_terms": [
+            "diabetes",
+            "glucagon",
+            "insulin",
+            "type"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 2.0,
+          "matched_terms": [
+            "can",
+            "hormone",
+            "not",
+            "oestrogen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.1",
+          "subtopic_name": "Nuclear division",
+          "score": 1.5,
+          "matched_terms": [
+            "can",
+            "not",
+            "type"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.5",
+          "subtopic_name": "Conservation",
+          "score": 1.5,
+          "matched_terms": [
+            "can",
+            "not",
+            "type"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.6",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-14.3",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.3",
+      "confidence": 0.99,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

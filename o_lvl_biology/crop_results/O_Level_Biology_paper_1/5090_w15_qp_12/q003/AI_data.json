@@ -1,0 +1,251 @@
+{
+  "question_id": "o_level.biology.5090.2015.w.12.q003",
+  "status": "ok",
+  "question_explanation": "The candidate must interpret a diagram of four adjacent cells showing the direction of water movement by osmosis and identify which cell has the highest water potential.",
+  "classified_topics": {
+    "topic_id": "O-BIO-03",
+    "topic_name": "Movement into and out of cells",
+    "subtopic_id": "O-BIO-03.2",
+    "subtopic_name": "Osmosis",
+    "confidence": 0.99,
+    "evidence": [
+      "Diagram shows arrows indicating net water movement; water moves from high water potential to low water potential.",
+      "Arrows originate from cell C, indicating it has the highest water potential."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires interpretation of a diagram and understanding that water moves from higher to lower water potential.",
+    "drivers": [
+      "diagram_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard O‑Level question; no ambiguity or unusual context detected.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "diagram_interpretation",
+      "conceptual_understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing the direction of water flow with the sign of water potential.",
+      "Assuming the cell receiving water has the higher water potential."
+    ],
+    "keywords": [
+      "osmosis",
+      "water potential",
+      "cell diagram",
+      "arrow direction"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Water flows out of cell C, so it must have the highest water potential.",
+    "solution_steps": [
+      "Observe the arrows: water moves from C to D and B, from D to B and A, and from B to A.",
+      "Water moves from higher to lower water potential.",
+      "Cell C is the only cell from which water leaves to two other cells, indicating it has the highest water potential."
+    ],
+    "option_explanations": {
+      "A": "Water only enters A; therefore A has the lowest water potential.",
+      "B": "Water enters B from C and D, so B has lower potential than C and D but higher than A.",
+      "C": "Water leaves C to both D and B, indicating C has the highest water potential.",
+      "D": "Water leaves D to B and A, but also receives from C, so D’s potential is between C and B."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and diagram visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete diagram visible with all labels and arrows."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.4,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 4.8,
+          "matched_terms": [
+            "cell",
+            "cells",
+            "movement",
+            "net",
+            "osmosis",
+            "potential",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 3.4,
+          "matched_terms": [
+            "cells",
+            "movement",
+            "osmosis"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 3.3,
+          "matched_terms": [
+            "cell",
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.2",
+          "subtopic_name": "Organisation of cells",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.3",
+          "subtopic_name": "Specialised cells and microscopy",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram showing net water movement arrows between four cells (A, B, C, D).",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and diagram visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete diagram visible with all labels and arrows."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-03.1",
+      "second_choice_confidence": 0.2,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.2",
+      "confidence": 0.99,
+      "correct_option": "C",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

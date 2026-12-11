@@ -1,0 +1,188 @@
+{
+  "question_id": "o_level.biology.5090.2014.w.11.q024",
+  "status": "ok",
+  "question_explanation": "The question asks which muscle action occurs when the elbow is extended, i.e., which muscle pulls on which bone to straighten the arm.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.1",
+    "subtopic_name": "Mammalian nervous system",
+    "confidence": 0.92,
+    "evidence": [
+      "Elbow extension is performed by the triceps brachii muscle contracting and pulling on the ulna.",
+      "The nervous system controls skeletal muscle contraction; therefore the question tests knowledge of muscle action under the coordination and control syllabus."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The candidate only needs to recall the agonist muscle for elbow extension and its insertion point.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The item is a straightforward recall question with a single correct answer; no ambiguity or complex reasoning required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "muscle function",
+      "joint movement",
+      "agonist/antagonist identification"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Believing the biceps is responsible for straightening the elbow",
+      "Thinking the triceps pushes rather than pulls on the bone"
+    ],
+    "keywords": [
+      "triceps",
+      "biceps",
+      "elbow extension",
+      "ulna",
+      "radius",
+      "muscle action",
+      "pull",
+      "push"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The triceps contracts and pulls on the ulna, extending the elbow.",
+    "solution_steps": [
+      "Identify the muscle that extends the elbow (triceps brachii).",
+      "Recall that the triceps inserts on the olecranon process of the ulna.",
+      "Understand that muscle contraction generates a pulling force on its insertion point.",
+      "Therefore, when the arm is straightened, the triceps pulls on the ulna."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – the biceps is a flexor and acts on the radius, not a push during extension.",
+      "B": "Incorrect – the biceps does not act on the ulna and does not push during extension.",
+      "C": "Incorrect – the triceps pulls (does not push) and acts on the ulna, not the radius.",
+      "D": "Correct – the triceps pulls on the ulna to extend the elbow."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 1.0,
+          "matched_terms": [
+            "not",
+            "when"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 0.5,
+          "matched_terms": [
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 0.5,
+          "matched_terms": [
+            "present"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.1",
+          "subtopic_name": "Enzyme action",
+          "score": 0.5,
+          "matched_terms": [
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.3",
+          "subtopic_name": "Translocation",
+          "score": 0.5,
+          "matched_terms": [
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-05",
+      "subtopic_id": "O-BIO-05.1",
+      "confidence": 0.3,
+      "second_choice_subtopic_id": "O-BIO-05.2",
+      "second_choice_confidence": 0.2,
+      "uncertainty_reason": "muscle action not explicitly covered in listed subtopics"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.1",
+      "confidence": 0.8,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "LOW_FAST_CLASSIFIER_CONFIDENCE"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "question_id": "o_level.biology.5090.2007.w.1.q026",
+  "status": "ok",
+  "question_explanation": "The item tests recall of the main fermentation products released by microorganisms when making bread and cheese.",
+  "classified_topics": {
+    "topic_id": "O-BIO-18",
+    "topic_name": "Biotechnology and genetic modification",
+    "subtopic_id": "O-BIO-18.1",
+    "subtopic_name": "Biotechnology",
+    "confidence": 0.97,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks what microorganisms release during bread and cheese production, which directly tests knowledge of the role of yeast (producing alcohol) and bacteria (producing acid) in food biotechnology."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The candidate only needs to remember the typical products of yeast fermentation (alcohol) and bacterial fermentation in cheese (acid) and match them to the table.",
+    "drivers": [
+      "recall",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is a straightforward factual recall with a simple table; no ambiguity or complex reasoning required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "believing bread fermentation only produces CO₂",
+      "thinking cheese fermentation produces alcohol"
+    ],
+    "keywords": [
+      "microorganisms",
+      "bread",
+      "cheese",
+      "fermentation",
+      "alcohol",
+      "acid"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Yeast used in bread fermentation releases alcohol (ethanol), whereas lactic acid bacteria used in cheese production release acid.",
+    "solution_steps": [
+      "Identify that bread is made by yeast fermentation, which produces ethanol (alcohol) and CO₂.",
+      "Identify that cheese is produced by lactic acid bacteria, which convert lactose to lactic acid.",
+      "Match these products to the table: alcohol for bread, acid for cheese → option A."
+    ],
+    "option_explanations": {
+      "A": "Correct – bread fermentation gives alcohol; cheese fermentation gives acid.",
+      "B": "Incorrect – cheese does not primarily release alcohol.",
+      "C": "Incorrect – bread does not primarily release water; cheese does not release water.",
+      "D": "Incorrect – cheese produces acid, not alcohol."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full table visible, all text readable.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.3,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.2",
+          "subtopic_name": "Water uptake and transpiration",
+          "score": 1.8,
+          "matched_terms": [
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.5,
+          "matched_terms": [
+            "acid",
+            "during",
+            "release"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 1.5,
+          "matched_terms": [
+            "acid",
+            "during",
+            "release"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 1.5,
+          "matched_terms": [
+            "alcohol",
+            "during",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.1",
+          "subtopic_name": "Biotechnology",
+          "score": 1.5,
+          "matched_terms": [
+            "alcohol",
+            "bread",
+            "production"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "A table with columns 'bread' and 'cheese' listing options A through D with corresponding substances.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full table visible, all text readable.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-05",
+      "subtopic_id": "O-BIO-05.1",
+      "confidence": 0.98,
+      "correct_option": "A",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

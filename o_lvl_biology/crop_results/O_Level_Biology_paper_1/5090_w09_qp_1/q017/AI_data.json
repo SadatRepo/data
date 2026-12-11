@@ -1,0 +1,259 @@
+{
+  "question_id": "o_level.biology.5090.2009.w.1.q017",
+  "status": "ok",
+  "question_explanation": "Identify the anatomical structures labelled W, X, Y and Z in a diagram of the human respiratory tract by matching them to bronchus, bronchiole, larynx and trachea.",
+  "classified_topics": {
+    "topic_id": "O-BIO-09",
+    "topic_name": "Human gas exchange",
+    "subtopic_id": "O-BIO-09.1",
+    "subtopic_name": "Gas exchange surfaces",
+    "confidence": 0.97,
+    "alternate_topics": [],
+    "evidence": [
+      "The diagram asks to identify parts of the respiratory tract (larynx, trachea, bronchus, bronchiole).",
+      "Syllabus O-BIO-09.1 requires identification of larynx, trachea, bronchi, bronchioles on diagrams.",
+      "Mark‑scheme lists option D as the correct answer."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The task is simple recall of airway anatomy combined with reading a table of options.",
+    "drivers": [
+      "recall",
+      "diagram_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question is straightforward with clear visual and tabular information; no immediate review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "label identification",
+      "anatomical knowledge"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing the larynx with the trachea",
+      "Mixing up bronchi and bronchioles"
+    ],
+    "keywords": [
+      "larynx",
+      "trachea",
+      "bronchus",
+      "bronchiole",
+      "respiratory system"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Option D correctly assigns W = larynx, X = trachea, Y = bronchiole, Z = bronchus as shown in the diagram.",
+    "solution_steps": [
+      "Observe the diagram and note that the top label (W) corresponds to the larynx, the next (X) to the trachea, the following (Y) to the bronchiole, and the lowest (Z) to the bronchus.",
+      "Match these observations to the table of options.",
+      "Option D lists Z under bronchus, Y under bronchiole, W under larynx and X under trachea, which aligns with the diagram."
+    ],
+    "option_explanations": {
+      "A": "Maps bronchus to W and bronchiole to X, reversing their positions.",
+      "B": "Places bronchioles in the larynx position and bronchi in the larynx position.",
+      "C": "Swaps the larynx and trachea and also interchanges bronchi and bronchioles.",
+      "D": "Correctly matches each label to its anatomical structure."
+    },
+    "answer_confidence": 0.97,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full question text, diagram, and table visible.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Diagram crop is clear and contains all necessary labels W, X, Y, Z.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 5.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 10.05,
+          "matched_terms": [
+            "Human gas exchange",
+            "exchange",
+            "gas",
+            "human",
+            "larynx",
+            "system",
+            "trachea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.2",
+          "subtopic_name": "Breathing and ventilation",
+          "score": 4.55,
+          "matched_terms": [
+            "Human gas exchange",
+            "exchange",
+            "gas",
+            "human"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.3",
+          "subtopic_name": "Effects of smoking",
+          "score": 4.55,
+          "matched_terms": [
+            "Human gas exchange",
+            "exchange",
+            "gas",
+            "human"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 2.3,
+          "matched_terms": [
+            "part",
+            "system"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.1",
+          "subtopic_name": "Circulatory system",
+          "score": 2.15,
+          "matched_terms": [
+            "system"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of human lungs with labels W, X, Y, Z pointing to trachea, bronchi, bronchioles, and alveoli respectively. Table below lists options A-D mapping these letters to anatomical terms (bronchus, bronchiole, larynx, trachea).",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full question text, diagram, and table visible.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Diagram crop is clear and contains all necessary labels W, X, Y, Z.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.2",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-09.1",
+      "second_choice_confidence": 0.1,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.2",
+      "confidence": 0.9,
+      "correct_option": "D",
+      "answer_confidence": 0.97
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

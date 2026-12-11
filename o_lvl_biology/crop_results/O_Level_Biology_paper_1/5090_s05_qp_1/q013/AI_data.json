@@ -1,0 +1,259 @@
+{
+  "question_id": "o_level.biology.5090.2005.s.1.q013",
+  "status": "ok",
+  "question_explanation": "Identify which heart valves are open and which are closed when the two upper chambers (X and Y) are emptying blood.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.2",
+    "subtopic_name": "Heart",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Heart diagram showing chambers X and Y and labelled valves 1‑4",
+      "Question asks which valves are open/closed while chambers X and Y empty",
+      "Syllabus O‑BIO‑11.2 requires identification of heart structures and their function"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must interpret the diagram to recognise X and Y as atria, recall that atrioventricular valves open during atrial contraction while semilunar valves stay closed, and map this to the answer table.",
+    "drivers": [
+      "diagram_interpretation",
+      "table_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "All necessary information is clearly presented; no ambiguity or extraction issues.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recognise heart valve positions",
+      "associate valve operation with chamber activity"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "believing atrioventricular valves are closed when atria empty",
+      "confusing atrial and ventricular valve function"
+    ],
+    "keywords": [
+      "heart",
+      "valves",
+      "atria",
+      "ventricles",
+      "atrioventricular valves",
+      "semilunar valves",
+      "blood flow"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "When chambers X and Y (the atria) contract to empty blood, the atrioventricular valves (1 and 2) are open, while the semilunar valves (3 and 4) remain closed.",
+    "solution_steps": [
+      "Identify chambers X and Y as the atria from their position in the diagram.",
+      "Recall that atrial contraction opens the atrioventricular (AV) valves to allow blood into the ventricles.",
+      "Remember that the semilunar valves lie between the ventricles and the arteries and stay closed during atrial contraction to prevent back‑flow.",
+      "Match this valve state to the answer options: AV valves open, semilunar valves closed corresponds to option C."
+    ],
+    "option_explanations": {
+      "A": "Both valve groups closed – incorrect because the AV valves must be open for atrial emptying.",
+      "B": "AV valves closed, semilunar valves open – incorrect; semilunar valves open only when ventricles contract.",
+      "C": "AV valves open, semilunar valves closed – correct for the described phase.",
+      "D": "Both valve groups open – impossible due to opposing pressure gradients."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full diagram and table visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full heart diagram visible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 3.15,
+          "matched_terms": [
+            "blood",
+            "heart",
+            "valves"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 3.15,
+          "matched_terms": [
+            "blood",
+            "heart",
+            "valves"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.0,
+          "matched_terms": [
+            "blood",
+            "heart",
+            "through",
+            "valves"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Heart diagram showing chambers X and Y at the bottom, valves 1, 2, 3, 4 in the center, and a table with options A-D regarding valve states.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full diagram and table visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full heart diagram visible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-11.1",
+      "second_choice_confidence": 0.4,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11.2",
+      "subtopic_id": "O-BIO-11.2",
+      "confidence": 0.99,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "EXPERT_CLASSIFIER_TAXONOMY_INVALID",
+        "FAST_EXPERT_TOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "question_id": "o_level.biology.5090.2008.w.1.q001",
+  "status": "ok",
+  "question_explanation": "Candidates must recognise which labelled part of a leaf diagram represents a single cell, a tissue and the whole leaf (organ).",
+  "classified_topics": {
+    "topic_id": "O-BIO-06",
+    "topic_name": "Plant nutrition",
+    "subtopic_id": "O-BIO-06.2",
+    "subtopic_name": "Leaf structure",
+    "confidence": 0.96,
+    "alternate_topics": [
+      "O-BIO-01.2"
+    ],
+    "evidence": [
+      "The question asks the candidate to identify a cell, a tissue and an organ from a leaf cross‑section diagram.",
+      "Leaf structure subtopic explicitly requires identification of cellular and tissue structures within a leaf and recognising the leaf as an organ."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The task only requires visual identification and matching to the provided table; no calculation or multi‑step reasoning is needed.",
+    "drivers": [
+      "diagram_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question is clear, the visual and tabular information are correctly extracted, and there is no ambiguity.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identifying plant cell, tissue and organ from a diagram"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing a single cell with a tissue",
+      "mistaking a vascular bundle for a cell",
+      "thinking the leaf itself is a tissue rather than an organ"
+    ],
+    "keywords": [
+      "leaf",
+      "cell",
+      "tissue",
+      "organ",
+      "diagram"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Label 4 points to a single palisade mesophyll cell (cell), label 1 to a group of cells forming tissue, and label 2 to the vascular bundle (organ).",
+    "solution_steps": [
+      "Examine the leaf cross‑section and note what each label (1‑4) refers to.",
+      "Label 4 is a single elongated cell – therefore the cell.",
+      "Label 1 encloses a group of similar cells – this is a tissue.",
+      "Label 2 shows the vascular bundle (xylem/phloem) which is part of the leaf organ; the leaf as a whole is the organ being identified.",
+      "Match these observations to the table: cell = 4, tissue = 1, organ = 2, which corresponds to option C."
+    ],
+    "option_explanations": {
+      "A": "Assigns label 3 to the cell; label 3 is a vein, not a single cell.",
+      "B": "Assigns label 1 to the cell; label 1 is a tissue, not a single cell.",
+      "C": "Correct – 4 = cell, 1 = tissue, 2 = organ.",
+      "D": "Assigns label 2 to the cell and label 1 to the organ; both are incorrect."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full page visible with diagram and table",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Diagram clearly shows labels 1, 2, 3, 4 corresponding to the table options",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.85,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 5.3,
+          "matched_terms": [
+            "cell",
+            "organ",
+            "structure",
+            "tissue"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.2",
+          "subtopic_name": "Leaf structure",
+          "score": 4.45,
+          "matched_terms": [
+            "leaf",
+            "structure",
+            "tissue"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 1.0,
+          "matched_terms": [
+            "leaf",
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 1.0,
+          "matched_terms": [
+            "leaf",
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.3",
+          "subtopic_name": "Translocation",
+          "score": 1.0,
+          "matched_terms": [
+            "cell",
+            "structure"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of a leaf cross-section with labels 1, 2, 3, 4 and a table of options A-D mapping these labels to cell, tissue, and organ.",
+      "missing_or_ambiguous": [
+        "none"
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full page visible with diagram and table",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Diagram clearly shows labels 1, 2, 3, 4 corresponding to the table options",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-06.1",
+      "second_choice_confidence": 0.35,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.2",
+      "confidence": 0.9,
+      "correct_option": "C",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

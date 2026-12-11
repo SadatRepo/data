@@ -1,0 +1,229 @@
+{
+  "question_id": "o_level.biology.5090.2012.s.12.q004",
+  "status": "ok",
+  "question_explanation": "Identify which component (enzyme or substrate) corresponds to the ‘key’ and which to the ‘lock’ in the lock‑and‑key model for amylase acting on starch.",
+  "classified_topics": {
+    "topic_id": "O-BIO-05",
+    "topic_name": "Enzymes",
+    "subtopic_id": "O-BIO-05.1",
+    "subtopic_name": "Enzyme action",
+    "confidence": 0.97,
+    "alternate_topics": [],
+    "evidence": [
+      "lock and key hypothesis",
+      "enzyme amylase acts on substrate starch"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The question requires recall of the standard lock‑and‑key analogy and simple identification of enzyme vs substrate.",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward, no extraction or visual ambiguity, and the correct answer is clear from the syllabus.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "conceptual"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing which side of the analogy (enzyme or substrate) is the key."
+    ],
+    "keywords": [
+      "enzyme",
+      "amylase",
+      "starch",
+      "lock and key",
+      "substrate"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "In the lock‑and‑key model the enzyme (amylase) provides the ‘lock’ (active site) and the substrate (starch) is the ‘key’ that fits it.",
+    "solution_steps": [
+      "Identify the enzyme involved: amylase.",
+      "Identify the substrate that is acted upon: starch.",
+      "Recall the lock‑and‑key analogy: enzyme = lock, substrate = key.",
+      "Match the key‑lock pairing to the options: key = starch, lock = amylase corresponds to option C."
+    ],
+    "option_explanations": {
+      "A": "Key = amylase, lock = maltose – maltose is a product, not the substrate.",
+      "B": "Key = amylase, lock = starch – reverses the lock‑and‑key roles.",
+      "C": "Key = starch, lock = amylase – correctly follows the lock‑and‑key analogy.",
+      "D": "Key = starch, lock = maltose – maltose is a product, not the enzyme."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete table with all options and headers visible",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.1",
+          "subtopic_name": "Enzyme action",
+          "score": 3.65,
+          "matched_terms": [
+            "enzyme",
+            "hypothesis",
+            "key",
+            "lock"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 1.5,
+          "matched_terms": [
+            "amylase",
+            "digested",
+            "starch"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 0.5,
+          "matched_terms": [
+            "enzyme"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 0.5,
+          "matched_terms": [
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.2",
+          "subtopic_name": "Effects of temperature and pH",
+          "score": 0.5,
+          "matched_terms": [
+            "enzyme"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "A table with options A-D, columns 'key' and 'lock', containing amylase, maltose, starch as values",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete table with all options and headers visible",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-05",
+      "subtopic_id": "O-BIO-05.1",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-05",
+      "subtopic_id": "O-BIO-05.1",
+      "confidence": 0.95,
+      "correct_option": "C",
+      "answer_confidence": 0.4
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "LOW_EXPERT_ANSWER_CONFIDENCE"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "question_id": "o_level.biology.5090.2022.w.12.q011",
+  "status": "ok",
+  "question_explanation": "The item tests recall of the physiological functions of the human liver to identify the activity it does not perform.",
+  "classified_topics": {
+    "topic_id": "O-BIO-13",
+    "topic_name": "Excretion",
+    "subtopic_id": "O-BIO-13.1",
+    "subtopic_name": "Excretion",
+    "confidence": 0.99,
+    "alternate_topics": [
+      "O-BIO-05"
+    ],
+    "evidence": [
+      "The syllabus for O-BIO-13.1 lists liver functions such as breakdown of alcohol and formation of urea.",
+      "The question asks which function is NOT performed by the liver, requiring knowledge of liver-specific roles.",
+      "Option D (secretion of digestive enzymes) is a function of the pancreas, not the liver."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires simple factual recall of liver functions; no reasoning or calculation is needed.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward, answer is unambiguous and matches the mark scheme.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing liver with pancreas for digestive enzyme secretion"
+    ],
+    "keywords": [
+      "liver",
+      "alcohol metabolism",
+      "glycogenolysis",
+      "urea formation",
+      "digestive enzymes"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The liver does not secrete digestive enzymes; these are secreted by the pancreas.",
+    "solution_steps": [
+      "Recall the main functions of the liver: breakdown of alcohol, conversion of glycogen to glucose, and formation of urea.",
+      "Recall that digestive enzymes are produced by the pancreas, not the liver.",
+      "Eliminate options A, B and C as true liver functions; therefore the remaining option D is the correct answer."
+    ],
+    "option_explanations": {
+      "A": "The liver metabolises alcohol via the enzyme alcohol dehydrogenase.",
+      "B": "The liver converts glycogen to glucose through glycogenolysis and gluconeogenesis.",
+      "C": "The liver synthesises urea in the urea cycle to detoxify ammonia.",
+      "D": "Digestive enzymes are secreted by the pancreas, not the liver."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 3.0,
+          "matched_terms": [
+            "formation",
+            "function",
+            "glucose",
+            "liver",
+            "not",
+            "urea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.65,
+          "matched_terms": [
+            "glucose",
+            "liver"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 2.5,
+          "matched_terms": [
+            "breakdown",
+            "digestive",
+            "enzymes",
+            "liver",
+            "secretion"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.3,
+          "matched_terms": [
+            "breakdown",
+            "glucose",
+            "liver",
+            "out"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.1",
+          "subtopic_name": "Enzyme action",
+          "score": 2.15,
+          "matched_terms": [
+            "enzymes",
+            "function",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.1",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-05",
+      "subtopic_id": "O-BIO-05.1",
+      "confidence": 0.99,
+      "correct_option": "D",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

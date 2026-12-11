@@ -1,0 +1,251 @@
+{
+  "question_id": "o_level.biology.5090.2021.s.12.q030",
+  "status": "ok",
+  "question_explanation": "Tests the identification of processes in the carbon cycle depicted in a diagram.",
+  "classified_topics": {
+    "topic_id": "O-BIO-19",
+    "topic_name": "Relationships of organisms with one another and with the environment",
+    "subtopic_id": "O-BIO-19.2",
+    "subtopic_name": "Nutrient cycles",
+    "confidence": 0.99,
+    "evidence": [
+      "diagram shows arrows X, Y and Z representing flow of carbon between CO2, green plants, animals and dead matter"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires recalling the four key processes of the carbon cycle and interpreting the diagram and table.",
+    "drivers": [
+      "recall",
+      "diagram_interpretation",
+      "table_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Standard matching question, no unusual aspects.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "diagram interpretation",
+      "conceptual understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing ingestion with respiration",
+      "mixing combustion and respiration"
+    ],
+    "keywords": [
+      "carbon cycle",
+      "photosynthesis",
+      "respiration",
+      "combustion",
+      "diagram"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "X represents photosynthesis, Y represents respiration and Z represents combustion.",
+    "solution_steps": [
+      "Identify arrow X from CO2 to green plants → photosynthesis.",
+      "Identify arrow Y from green plants to CO2 → respiration.",
+      "Identify arrow Z from fossilisation/decay to CO2 → combustion."
+    ],
+    "option_explanations": {
+      "A": "X: combustion (incorrect, should be photosynthesis), Y: respiration (correct), Z: ingestion (incorrect).",
+      "B": "X: combustion (incorrect), Y: ingestion (incorrect), Z: respiration (incorrect).",
+      "C": "X: photosynthesis (correct), Y: respiration (correct), Z: combustion (correct).",
+      "D": "X: photosynthesis (correct), Y: combustion (incorrect), Z: respiration (incorrect)."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full diagram and table visible",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Diagram clearly shows connections for X, Y, Z",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 3.15,
+          "matched_terms": [
+            "carbon",
+            "photosynthesis",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.1",
+          "subtopic_name": "Respiration",
+          "score": 2.8,
+          "matched_terms": [
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.2",
+          "subtopic_name": "Aerobic respiration",
+          "score": 2.8,
+          "matched_terms": [
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 2.8,
+          "matched_terms": [
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.2",
+          "subtopic_name": "Nutrient cycles",
+          "score": 2.5,
+          "matched_terms": [
+            "carbon",
+            "combustion",
+            "cycle",
+            "photosynthesis",
+            "respiration"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram showing carbon cycle with arrows X, Y, Z and a table of options A-D defining X, Y, Z as biological processes.",
+      "missing_or_ambiguous": [
+        "None clearly missing, full diagram and table visible"
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full diagram and table visible",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Diagram clearly shows connections for X, Y, Z",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.2",
+      "confidence": 0.98,
+      "second_choice_subtopic_id": "O-BIO-19.1",
+      "second_choice_confidence": 0.45,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.2",
+      "confidence": 1.0,
+      "correct_option": "C",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

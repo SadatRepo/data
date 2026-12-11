@@ -1,0 +1,196 @@
+{
+  "question_id": "o_level.biology.5090.2013.s.12.q031",
+  "status": "ok",
+  "question_explanation": "Identify which listed characteristic of mosquitoes does NOT contribute to their effectiveness as a malaria vector.",
+  "classified_topics": {
+    "topic_id": "O-BIO-12",
+    "topic_name": "Disease and immunity",
+    "subtopic_id": "O-BIO-12.1",
+    "subtopic_name": "Disease",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "Mosquitoes transmit malaria; factors that aid transmission are host attraction, anticoagulant saliva and presence of Plasmodium in salivary glands.",
+      "Egg‑laying in water is a reproductive behaviour and does not affect the mosquito's ability to act as a vector."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The question requires simple recall of the role of mosquito traits in malaria transmission.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard factual recall question; no special review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Students may think that the mosquito's breeding habit (laying eggs in water) helps it transmit malaria."
+    ],
+    "keywords": [
+      "malaria",
+      "mosquito vector",
+      "anticoagulant saliva",
+      "host attraction",
+      "salivary glands",
+      "egg laying"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Laying eggs in water is a reproductive behaviour and does not aid malaria transmission.",
+    "solution_steps": [
+      "Consider each option and decide whether it directly assists the mosquito in acquiring or delivering the malaria parasite.",
+      "A – Attraction to warmth and CO₂ helps the mosquito locate a host, enabling parasite uptake and injection.",
+      "C – Mosquito saliva contains anticoagulants that prevent blood clotting, allowing the mosquito to feed long enough for parasite transmission.",
+      "D – The malaria parasite (Plasmodium) must develop in the mosquito’s salivary glands to be injected into the next human host.",
+      "B – Egg‑laying in water is unrelated to the parasite’s life‑cycle or the mosquito’s ability to transmit malaria."
+    ],
+    "option_explanations": {
+      "A": "Attraction to warmth and carbon dioxide enables the mosquito to find a human host, a prerequisite for picking up and later transmitting the parasite.",
+      "B": "Egg‑laying in water is part of the mosquito’s reproductive cycle and does not influence its capacity to act as a disease vector.",
+      "C": "Saliva contains anticoagulant substances that keep the blood flowing, allowing the mosquito to feed long enough for the parasite to be transferred.",
+      "D": "The malaria parasite must reside in the mosquito’s salivary glands so that it can be injected into the human bloodstream during a bite."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 5.65,
+          "matched_terms": [
+            "blood",
+            "carbon",
+            "clotting",
+            "dioxide",
+            "malaria",
+            "mosquito",
+            "pathogens",
+            "vector"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 2.0,
+          "matched_terms": [
+            "glands",
+            "saliva",
+            "salivary",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 2.0,
+          "matched_terms": [
+            "blood",
+            "carbon",
+            "not",
+            "water"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

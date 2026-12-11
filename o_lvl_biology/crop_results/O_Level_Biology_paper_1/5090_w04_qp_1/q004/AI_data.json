@@ -1,0 +1,225 @@
+{
+  "question_id": "o_level.biology.5090.2004.w.1.q004",
+  "status": "ok",
+  "question_explanation": "Students must identify which molecule acts as the lock (enzyme) and which as the key (substrate) for lipase using the lock and key model.",
+  "classified_topics": {
+    "topic_id": "O-BIO-05",
+    "topic_name": "Enzymes",
+    "subtopic_id": "O-BIO-05.1",
+    "subtopic_name": "Enzyme action",
+    "confidence": 0.99,
+    "evidence": [
+      "lock and key hypothesis",
+      "enzyme-lipase",
+      "substrate and product"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Direct recall of the lock and key model and simple table reading",
+    "drivers": [
+      "recall",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Clear, unambiguous question with no extraction errors",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "table_interpretation"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "definition",
+    "common_misconceptions": [
+      "confusing enzyme with substrate",
+      "mischathing key and lock labels"
+    ],
+    "keywords": [
+      "lipase",
+      "lock and key hypothesis",
+      "substrate",
+      "enzyme"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "In the lock and key model the lock is the enzyme and the key is its substrate.  Lipase is the enzyme (lock) and it acts on lipids (key).",
+    "solution_steps": [
+      "Recall definition of lock and key hypothesis",
+      "Identify lipase as the enzyme acting on lipids",
+      "Determine lipids as the substrate/key",
+      "Match this to option D (key lipids, lock lipase)"
+    ],
+    "option_explanations": {
+      "A": "Incorrect: fatty acids are products, not substrates; lipids are substrates",
+      "B": "Incorrect: lipase cannot be key, it is the lock",
+      "C": "Incorrect: both entries are the enzyme, no substrate",
+      "D": "Correct: lipase is the lock, lipids are the key"
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question and table are visible and readable."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.85,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.1",
+          "subtopic_name": "Enzyme action",
+          "score": 3.65,
+          "matched_terms": [
+            "enzyme",
+            "hypothesis",
+            "key",
+            "lock"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.1",
+          "subtopic_name": "Carbohydrates, proteins and lipids",
+          "score": 1.8,
+          "matched_terms": [
+            "lipids"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 0.5,
+          "matched_terms": [
+            "enzyme"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 0.5,
+          "matched_terms": [
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.2",
+          "subtopic_name": "Effects of temperature and pH",
+          "score": 0.5,
+          "matched_terms": [
+            "enzyme"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "A table with columns 'key' and 'lock' listing options A through D.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question and table are visible and readable."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-05",
+      "subtopic_id": "O-BIO-05.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-05",
+      "subtopic_id": "O-BIO-05.1",
+      "confidence": 0.99,
+      "correct_option": "D",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

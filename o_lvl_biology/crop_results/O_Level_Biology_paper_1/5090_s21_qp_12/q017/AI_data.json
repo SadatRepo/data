@@ -1,0 +1,254 @@
+{
+  "question_id": "o_level.biology.5090.2021.s.12.q017",
+  "status": "ok",
+  "question_explanation": "The question tests recognition of the blood concentration change of lactic acid during exercise, requiring interpretation of a graph that shows a rise during activity and a fall after rest.",
+  "classified_topics": {
+    "topic_id": "O-BIO-10",
+    "topic_name": "Respiration",
+    "subtopic_id": "O-BIO-10.3",
+    "subtopic_name": "Anaerobic respiration",
+    "confidence": 0.9695,
+    "evidence": [
+      "Graph shows a peak concentration during exercise typical of lactic acid buildup.",
+      "Lactic acid accumulates during anaerobic glycolysis and falls after exercise."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The test requires straightforward graph interpretation and recall of lactic acid dynamics during exercise.",
+    "drivers": [
+      "graph_interpretation",
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "No evidence of incorrect extraction or ambiguity; question is clear and correctly classified.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "data_interpretation",
+      "graph_interpretation"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Glycogen is present in bloodstream during exercise",
+      "Lactic acid directly causes muscle pain"
+    ],
+    "keywords": [
+      "lactic acid",
+      "exercise",
+      "anaerobic respiration",
+      "blood concentration"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Lactic acid rises in blood during intense, anaerobic exercise and falls back to resting levels afterward.",
+    "solution_steps": [
+      "Identify the time phases – rest, exercise start and stop.",
+      "Observe that concentration rises during exercise and falls after and during rest.",
+      "Match this pattern to the known kinetics of lactic acid in anaerobic glycolysis.",
+      "Choose lactic acid (option C)."
+    ],
+    "option_explanations": {
+      "A": "Alcohol is not produced in the bloodstream in the amounts shown during exercise.",
+      "B": "Glycogen is stored in muscle cells, not found in blood in this pattern.",
+      "C": "Lactic acid accumulates during anaerobic glycolysis, peaks during exercise and then decreases after exercise.",
+      "D": "Urea is a waste product of protein metabolism and does not rise in the pattern presented by exercise."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question with graph and options visible",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete crop of the graph showing concentration axis and peak curve",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 3.15,
+          "matched_terms": [
+            "acid",
+            "blood",
+            "urea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 3.0,
+          "matched_terms": [
+            "acid",
+            "after",
+            "blood",
+            "during",
+            "exercise",
+            "lactic"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 3.0,
+          "matched_terms": [
+            "acid",
+            "after",
+            "blood",
+            "during",
+            "exercise",
+            "lactic"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "concentration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing concentration of substance X in blood over time with annotations for rest, exercise start, and exercise stop.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question with graph and options visible",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete crop of the graph showing concentration axis and peak curve",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.3",
+      "confidence": 0.92,
+      "second_choice_subtopic_id": "O-BIO-11.4",
+      "second_choice_confidence": 0.35,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.3",
+      "confidence": 0.95,
+      "correct_option": "C",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

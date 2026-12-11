@@ -1,0 +1,249 @@
+{
+  "question_id": "o_level.biology.5090.2017.w.12.q003",
+  "status": "ok",
+  "question_explanation": "Interpret a table showing length changes of potato pieces in different sugar solutions to determine which solution has the lowest water potential.",
+  "classified_topics": {
+    "topic_id": "O-BIO-03",
+    "topic_name": "Movement into and out of cells",
+    "subtopic_id": "O-BIO-03.2",
+    "subtopic_name": "Osmosis",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Potato pieces change length when placed in sugar solutions, indicating water movement due to water potential differences.",
+      "Length decrease in solution Y shows water left the potato, meaning solution Y has lower water potential than the potato."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must analyse a small data set and apply the concept of osmosis/water potential, not just recall facts.",
+    "drivers": [
+      "table_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard multiple‑choice question with clear wording and no ambiguities.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "data interpretation",
+      "conceptual understanding of water potential and osmosis"
+    ],
+    "cognitive_level": "analysis",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Believing the potato gains/loses sugar rather than water.",
+      "Confusing increase in size with sugar uptake."
+    ],
+    "keywords": [
+      "water potential",
+      "osmosis",
+      "potato",
+      "sugar solution",
+      "turgor"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Solution Y caused the potato to lose water (length decreased), indicating its water potential is lower than that of the potato.",
+    "solution_steps": [
+      "Initial length of each potato piece = 5 cm (given).",
+      "After 2 h: X = 5.2 cm (increase → water entered the piece).",
+      "Y = 4.7 cm (decrease → water left the piece).",
+      "Z = 5.3 cm (increase → water entered the piece).",
+      "Only Y shows a decrease, so the solution Y must have a lower water potential than the potato.",
+      "Therefore statement A is correct; the other statements misinterpret the cause of the change."
+    ],
+    "option_explanations": {
+      "A": "Correct – the decrease in length shows water moved out of the potato because solution Y has lower water potential.",
+      "B": "Incorrect – the potato in Z increased in length, so Z has a higher (not lower) water potential than the potato.",
+      "C": "Incorrect – the increase in X is due to water moving into the cell, not sugar uptake.",
+      "D": "Incorrect – Y does lose water, but the statement attributes the loss to sugar, which is not the mechanism."
+    },
+    "answer_confidence": 0.97,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full question text and table visible.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 4.15,
+          "matched_terms": [
+            "different",
+            "into",
+            "lower",
+            "potential",
+            "solutions",
+            "their",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 2.5,
+          "matched_terms": [
+            "can",
+            "into",
+            "solution",
+            "their",
+            "up"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 2.5,
+          "matched_terms": [
+            "into",
+            "lower",
+            "their",
+            "up",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 2.5,
+          "matched_terms": [
+            "can",
+            "increases",
+            "into",
+            "pieces",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.2",
+          "subtopic_name": "Asexual and sexual reproduction",
+          "score": 2.5,
+          "matched_terms": [
+            "after",
+            "different",
+            "into",
+            "potential",
+            "their"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Text describes potato pieces placed in sugar solutions. Table shows initial lengths (implied 5cm) and final lengths after 2 hours for solutions X (5.2), Y (4.7), Z (5.3). Options A-D are text statements.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full question text and table visible.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-03.1",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.2",
+      "confidence": 0.98,
+      "correct_option": "A",
+      "answer_confidence": 0.97
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

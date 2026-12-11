@@ -1,0 +1,228 @@
+{
+  "question_id": "o_level.biology.5090.2013.w.11.q021",
+  "status": "review",
+  "question_explanation": "The item tests knowledge of which bones form the shoulder joint, the type of joint, and the movement it allows.",
+  "classified_topics": {
+    "topic_id": "O-BIO-01",
+    "topic_name": "Cells",
+    "subtopic_id": "O-BIO-01.1",
+    "subtopic_name": "Cell structure and function",
+    "confidence": 0.18,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks about the anatomical features of the shoulder joint (bones, joint type, action).",
+      "No subtopic in the provided O-Level Biology syllabus explicitly covers the musculoskeletal system or joints.",
+      "The closest (though still unrelated) syllabus area is the general biology topic of Cells, which is why a low‑confidence assignment to O-BIO-01.1 is made."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Requires simple recall of the shoulder joint's structure and function.",
+    "drivers": [
+      "recall",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard factual recall question; however the syllabus mapping is uncertain and should be reviewed.",
+    "recommended_action": "review_topic"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing the shoulder joint with the elbow joint",
+      "Assuming the ulna or radius are part of the shoulder"
+    ],
+    "keywords": [
+      "shoulder joint",
+      "ball-and-socket",
+      "humerus",
+      "scapula",
+      "rotation"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The shoulder joint is formed by the humerus and scapula, is a ball‑and‑socket joint, and allows rotational movement.",
+    "solution_steps": [
+      "Identify the two bones that articulate at the shoulder: humerus (upper arm bone) and scapula (shoulder blade).",
+      "Recognise that the shoulder joint is a ball‑and‑socket joint, which permits a wide range of movements, especially rotation.",
+      "Match these facts to the answer choices; only option B lists humerus, ball‑and‑socket, and rotation."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – the ulna is a forearm bone, not part of the shoulder; joint type and action are also wrong.",
+      "B": "Correct – humerus and scapula form the shoulder joint, which is a ball‑and‑socket joint allowing rotation.",
+      "C": "Incorrect – the radius is a forearm bone; the shoulder is not a hinge joint and does not only perform extension.",
+      "D": "Incorrect – provides no information on joint type or action."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete table with all necessary information for answering the MCQ.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.1",
+          "subtopic_name": "Enzyme action",
+          "score": 2.15,
+          "matched_terms": [
+            "action"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 0.5,
+          "matched_terms": [
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 0.5,
+          "matched_terms": [
+            "action"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 0.5,
+          "matched_terms": [
+            "action"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.1",
+          "subtopic_name": "Mammalian nervous system",
+          "score": 0.5,
+          "matched_terms": [
+            "action"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table with rows A-D describing shoulder joint bones, joint type, and action.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete table with all necessary information for answering the MCQ.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.2,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": "No matching subtopic in syllabus"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01.2",
+      "subtopic_id": "O-BIO-01.2",
+      "confidence": 0.15,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "EXPERT_CLASSIFIER_TAXONOMY_INVALID",
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "LOW_FAST_CLASSIFIER_CONFIDENCE",
+        "LOW_EXPERT_CLASSIFICATION_CONFIDENCE",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

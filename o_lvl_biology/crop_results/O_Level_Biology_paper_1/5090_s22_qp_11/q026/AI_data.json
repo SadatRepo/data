@@ -1,0 +1,187 @@
+{
+  "question_id": "o_level.biology.5090.2022.s.11.q026",
+  "status": "ok",
+  "question_explanation": "The item tests knowledge of the action of the triceps muscle and its antagonistic relationship with the biceps during elbow movement.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.1",
+    "subtopic_name": "Mammalian nervous system",
+    "confidence": 0.9,
+    "alternate_topics": [
+      "O-BIO-01.1"
+    ],
+    "evidence": [
+      "The question asks about the effect of a muscle (triceps) contracting, which involves the nervous system signalling to skeletal muscle and the antagonistic action of the biceps.",
+      "Muscle contraction and antagonistic muscle action are covered under the syllabus topic \"Coordination and control\" (O-BIO-14), specifically the subtopic on the mammalian nervous system which includes control of skeletal muscles."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The candidate only needs to recall which muscle extends the elbow and that the antagonist relaxes.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Standard recall question with no complex reasoning or trick distractors.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Triceps contraction bends the elbow"
+    ],
+    "keywords": [
+      "triceps",
+      "biceps",
+      "elbow extension",
+      "antagonist muscle"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "When the triceps contracts it extends the forearm, so the antagonist biceps relaxes.",
+    "solution_steps": [
+      "Identify that the triceps is the primary extensor of the elbow joint.",
+      "Recall that the biceps is the antagonist muscle that flexes the elbow.",
+      "When the triceps contracts, the biceps must relax to allow extension.",
+      "Select the option stating that the biceps relaxes."
+    ],
+    "option_explanations": {
+      "A": "Correct – the biceps relaxes as it is antagonistic to the contracting triceps.",
+      "B": "Incorrect – the triceps pulls the forearm downwards (extends), not upwards, and the radius moves posteriorly.",
+      "C": "Incorrect – contraction of the triceps straightens the arm rather than bending it.",
+      "D": "Incorrect – the upper arm is not raised by triceps contraction; that involves shoulder muscles."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 1.5,
+          "matched_terms": [
+            "pull",
+            "upper",
+            "upwards"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 1.0,
+          "matched_terms": [
+            "pull",
+            "upwards"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 1.0,
+          "matched_terms": [
+            "not",
+            "when"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 1.0,
+          "matched_terms": [
+            "becomes",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 0.5,
+          "matched_terms": [
+            "above"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.1",
+      "confidence": 0.7,
+      "second_choice_subtopic_id": "O-BIO-14.4",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": "no explicit subtopic for muscle contraction"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.99,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

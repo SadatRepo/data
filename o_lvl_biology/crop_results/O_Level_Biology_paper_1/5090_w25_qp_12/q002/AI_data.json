@@ -1,0 +1,210 @@
+{
+  "question_id": "o_level.biology.5090.2025.w.12.q002",
+  "status": "ok",
+  "question_explanation": "Calculate the maximum number of herpes simplex virus particles that can be produced in 36 hours given a replication factor of 4000 copies per 12‑hour cycle.",
+  "classified_topics": {
+    "topic_id": "O-BIO-12",
+    "topic_name": "Disease and immunity",
+    "subtopic_id": "O-BIO-12.1",
+    "subtopic_name": "Disease",
+    "confidence": 0.98,
+    "alternate_topics": [],
+    "evidence": [
+      "Viruses are discussed as disease agents in the Disease subtopic.",
+      "The question requires understanding that viruses replicate only inside cells, a key feature of viral diseases."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must apply exponential multiplication over three identical time intervals, a straightforward but multi‑step calculation.",
+    "drivers": [
+      "calculation",
+      "multi_step"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard quantitative question; no urgent issues identified.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "calculation",
+      "exponential growth",
+      "virus replication"
+    ],
+    "cognitive_level": "analysis",
+    "knowledge_type": "calculation",
+    "common_misconceptions": [
+      "Assuming linear rather than exponential increase in virus numbers.",
+      "Ignoring that each 12‑hour period multiplies the total by the same factor."
+    ],
+    "keywords": [
+      "virus",
+      "replication",
+      "exponential",
+      "herpes simplex",
+      "12‑hour cycle"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Three 12‑hour cycles give a total multiplication factor of 4000³ = 6.4 × 10¹⁰ viruses.",
+    "solution_steps": [
+      "1. One virus produces 4000 copies in 12 h.",
+      "2. 36 h contains three 12‑hour intervals.",
+      "3. After each interval the number of viruses is multiplied by 4000.",
+      "4. Total viruses = 4000 × 4000 × 4000 = 4000³.",
+      "5. 4000 = 4 × 10³, so (4 × 10³)³ = 4³ × 10⁹ = 64 × 10⁹ = 6.4 × 10¹⁰.",
+      "6. This matches option C."
+    ],
+    "option_explanations": {
+      "A": "1.2 × 10³ would correspond to a far smaller replication factor; it does not reflect three 4000‑fold cycles.",
+      "B": "16 × 10⁶ is far too low for three successive 4000‑fold multiplications.",
+      "C": "Correct: 4000³ = 6.4 × 10¹⁰ viruses after 36 h.",
+      "D": "2.6 × 10¹⁴ vastly overestimates the number of viruses."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.3,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 3.8,
+          "matched_terms": [
+            "can",
+            "cell",
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.1",
+          "subtopic_name": "Nuclear division",
+          "score": 3.5,
+          "matched_terms": [
+            "10",
+            "can",
+            "cell",
+            "cells",
+            "not",
+            "number",
+            "single"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 3.5,
+          "matched_terms": [
+            "10",
+            "12",
+            "can",
+            "cell",
+            "cells",
+            "not",
+            "viruses"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-02",
+          "topic_name": "Classification",
+          "subtopic_id": "O-BIO-02.2",
+          "subtopic_name": "Features of organisms",
+          "score": 3.0,
+          "matched_terms": [
+            "can",
+            "cells",
+            "living",
+            "only",
+            "replicate",
+            "viruses"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.5,
+          "matched_terms": [
+            "10",
+            "12",
+            "can",
+            "cells",
+            "virus"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-02",
+      "subtopic_id": "O-BIO-02.2",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 0.99,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

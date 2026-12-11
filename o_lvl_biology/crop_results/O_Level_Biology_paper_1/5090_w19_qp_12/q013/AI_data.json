@@ -1,0 +1,201 @@
+{
+  "question_id": "o_level.biology.5090.2019.w.12.q013",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of the circulatory pathway of urea after protein digestion, requiring identification of the vessel that will contain the greatest urea concentration.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.3",
+    "subtopic_name": "Blood vessels",
+    "confidence": 1,
+    "alternate_topics": [],
+    "evidence": [
+      "Question asks which blood vessel has the highest urea concentration after a protein‑rich meal",
+      "Options are hepatic portal vein, hepatic vein, renal artery, renal vein",
+      "Requires knowledge of liver urea production and the direction of blood flow through the hepatic and renal vessels"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must recall where urea is produced and understand how blood flows from the gut to the liver and then to the systemic circulation and kidneys.",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard factual question from the syllabus; no special review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing the hepatic portal vein with the hepatic vein for urea content"
+    ],
+    "keywords": [
+      "urea",
+      "hepatic portal vein",
+      "hepatic vein",
+      "renal artery",
+      "renal vein",
+      "protein metabolism",
+      "liver",
+      "kidney",
+      "blood vessels"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Urea is synthesised in the liver; the hepatic vein carries blood leaving the liver and therefore has the highest urea concentration among the vessels listed.",
+    "solution_steps": [
+      "A protein‑rich meal provides amino acids that are absorbed into the portal blood.",
+      "Amino acids are de‑aminated in the liver, producing urea which enters the blood within the liver.",
+      "Blood leaving the liver via the hepatic vein now contains the newly formed urea.",
+      "The hepatic portal vein carries blood to the liver before urea is formed, so its urea level is lower.",
+      "Renal artery supplies blood to the kidneys before filtration and therefore reflects systemic arterial urea, which is lower than the freshly enriched hepatic‑vein blood.",
+      "Renal vein carries blood after the kidneys have filtered it; urea concentration is reduced compared with the hepatic vein."
+    ],
+    "option_explanations": {
+      "A": "The hepatic portal vein brings nutrient‑rich blood to the liver before urea is produced, so its urea concentration is relatively low.",
+      "B": "The hepatic vein carries blood out of the liver after urea synthesis, giving it the highest urea concentration of the options.",
+      "C": "The renal artery delivers blood to the kidneys; its urea concentration reflects systemic arterial blood, which is lower than the hepatic‑vein blood immediately after a meal.",
+      "D": "The renal vein contains blood after the kidneys have filtered out much of the urea, so its concentration is lower than that in the hepatic vein."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 4.65,
+          "matched_terms": [
+            "artery",
+            "blood",
+            "hepatic",
+            "portal",
+            "renal",
+            "vein"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 3.15,
+          "matched_terms": [
+            "12",
+            "blood",
+            "urea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "concentration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 1.5,
+          "matched_terms": [
+            "blood",
+            "not",
+            "urea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 1.5,
+          "matched_terms": [
+            "12",
+            "blood",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.4",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-11.3",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.3",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

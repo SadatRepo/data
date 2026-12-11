@@ -1,0 +1,258 @@
+{
+  "question_id": "o_level.biology.5090.2015.w.12.q019",
+  "status": "ok",
+  "question_explanation": "Identify the contents (deoxygenated blood, oxygenated blood, urine) of the three labelled structures in a kidney diagram.",
+  "classified_topics": {
+    "topic_id": "O-BIO-13",
+    "topic_name": "Excretion",
+    "subtopic_id": "O-BIO-13.2",
+    "subtopic_name": "Urinary system",
+    "confidence": 0.97,
+    "alternate_topics": [
+      "O-BIO-02"
+    ],
+    "evidence": [
+      "Diagram shows renal artery, renal vein and ureter attached to kidneys.",
+      "Question asks for the contents (blood or urine) of the labelled structures.",
+      "Syllabus O-BIO-13.2 requires identification of kidneys, ureters and associated blood vessels and their functions."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must recall which vessels carry deoxygenated versus oxygenated blood and that the ureter carries urine, then match these to a table.",
+    "drivers": [
+      "recall",
+      "diagram_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Straight‑forward factual recall; low risk of mis‑interpretation once the diagram is read correctly.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall",
+      "Understanding"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing deoxygenated and oxygenated blood in the renal artery and vein.",
+      "Mistaking the ureter for a blood vessel."
+    ],
+    "keywords": [
+      "kidney",
+      "renal artery",
+      "renal vein",
+      "ureter",
+      "deoxygenated blood",
+      "oxygenated blood",
+      "urine"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The renal artery carries deoxygenated blood to the kidney, the renal vein carries oxygenated blood away, and the ureter transports urine.",
+    "solution_steps": [
+      "Identify label 1 as the renal artery – it receives deoxygenated blood from the aorta.",
+      "Identify label 2 as the renal vein – it returns oxygenated blood to the vena cava.",
+      "Identify label 3 as the ureter – it carries urine from the kidney to the bladder.",
+      "Match these contents to the table of options; only option A lists deoxygenated blood, oxygenated blood, urine in that order."
+    ],
+    "option_explanations": {
+      "A": "Correct: 1 – deoxygenated blood, 2 – oxygenated blood, 3 – urine.",
+      "B": "Incorrect: 1 should be deoxygenated blood, not oxygenated.",
+      "C": "Incorrect: 2 should be oxygenated blood, not urine.",
+      "D": "Incorrect: 1 should be deoxygenated blood, not urine."
+    },
+    "answer_confidence": 0.96,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete diagram and table visible",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Diagram is complete and matches question image",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "kidneys"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "urine"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 2.0,
+          "matched_terms": [
+            "associated",
+            "blood",
+            "kidneys",
+            "urine"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.0,
+          "matched_terms": [
+            "blood",
+            "structures"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of kidneys with labels 1,2,3; table with options A-D for contents of 1,2,3",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete diagram and table visible",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Diagram is complete and matches question image",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-13.1",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-02",
+      "subtopic_id": "O-BIO-02.2",
+      "confidence": 0.6,
+      "correct_option": "A",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "LOW_EXPERT_CLASSIFICATION_CONFIDENCE"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

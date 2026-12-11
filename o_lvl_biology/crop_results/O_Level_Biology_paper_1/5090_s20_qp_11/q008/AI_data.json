@@ -1,0 +1,185 @@
+{
+  "question_id": "o_level.biology.5090.2020.s.11.q008",
+  "status": "ok",
+  "question_explanation": "Tests knowledge of which digestive organ secretes an acidic fluid that destroys bacteria in ingested food.",
+  "classified_topics": {
+    "topic_id": "O-BIO-08",
+    "topic_name": "Human nutrition",
+    "subtopic_id": "O-BIO-08.3",
+    "subtopic_name": "Digestion and absorption",
+    "confidence": 0.99,
+    "evidence": [
+      "Stomach secretes hydrochloric acid that kills bacteria in food"
+    ],
+    "alternate_topics": []
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Recall of basic anatomy and physiology of the digestive system",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Clear question, correct answer provided in mark scheme; no ambiguity.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [],
+    "keywords": [
+      "stomach",
+      "hydrochloric acid",
+      "digestion",
+      "bacteria",
+      "ingested food"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The stomach secretes hydrochloric acid (HCl) which is highly acidic and kills bacteria present in food.",
+    "solution_steps": [
+      "Identify which organ produces acid—stomach. \nRecognise that stomach acid is HCl. \nUnderstand HCl lowers pH and destroys bacteria."
+    ],
+    "option_explanations": {
+      "A": "The liver produces bile, not acid; it aids digestion but does not kill bacteria via acid.",
+      "B": "The pancreas releases digestive enzymes and bicarbonate, making the chyme alkaline, not acidic.",
+      "C": "Salivary glands produce saliva with pH ~6, not acidic enough to kill bacteria.",
+      "D": "The stomach secretes hydrochloric acid (pH ~1-2), which destroys ingested bacteria."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 2.65,
+          "matched_terms": [
+            "food",
+            "present"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 2.5,
+          "matched_terms": [
+            "food",
+            "liver",
+            "pancreas",
+            "salivary",
+            "stomach"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 2.0,
+          "matched_terms": [
+            "food",
+            "liver",
+            "not",
+            "produces"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 1.5,
+          "matched_terms": [
+            "acid",
+            "food",
+            "stomach"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.3",
+          "subtopic_name": "Mammalian hormones",
+          "score": 1.5,
+          "matched_terms": [
+            "gland",
+            "pancreas",
+            "produces"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.3",
+      "confidence": 0.92,
+      "second_choice_subtopic_id": "O-BIO-08.2",
+      "second_choice_confidence": 0.68,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.3",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

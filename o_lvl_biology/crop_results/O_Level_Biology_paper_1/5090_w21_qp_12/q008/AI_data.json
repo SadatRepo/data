@@ -1,0 +1,235 @@
+{
+  "question_id": "o_level.biology.5090.2021.w.12.q008",
+  "status": "ok",
+  "question_explanation": "Students interpret results of the four common food tests to determine which macronutrient is present in each of three foods.",
+  "classified_topics": {
+    "topic_id": "O-BIO-04",
+    "topic_name": "Biological molecules",
+    "subtopic_id": "O-BIO-04.2",
+    "subtopic_name": "Food tests",
+    "confidence": 0.99,
+    "evidence": [
+      "Scans that the question refers to carbohydrate, protein and fat tests (Benedict's, iodine, biuret, ethanol emulsion) and asks to identify which nutrient is present"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires matching observed test colours to the expected colour changes for each macronutrient and mapping each food to the correct nutrient.",
+    "drivers": [
+      "table_interpretation",
+      "data_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 3,
+    "reasoning": "Question uses standard datasets; no extraction or formatting issues detected.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Data interpretation",
+      "Knowledge of biochemical tests"
+    ],
+    "cognitive_level": "analysis",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Mixing the colour changes for different tests",
+      "Assuming all tests are positive for all foods"
+    ],
+    "keywords": [
+      "Benedict's test",
+      "iodine test",
+      "biuret test",
+      "ethanol emulsion test",
+      "carbohydrates",
+      "proteins",
+      "fats"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Option A correctly matches the expected colour changes for each test with the corresponding nutrient in foods X, Y and Z.",
+    "solution_steps": [
+      "Review colour outcomes for Benedict's test (red indicates carbohydrates).",
+      "Check iodine test (black/blue indicates starch, negative is clear).",
+      "Examine biuret test (violet indicates proteins, blue is negative).",
+      "Check ethanol emulsion (milky/white indicates fats, clear is negative).",
+      "Match test results with foods X, Y, Z to determine which nutrient each shows positive for. Option A aligns these outcomes correctly."
+    ],
+    "option_explanations": {
+      "A": "Food X shows colour changes indicative of carbohydrates (red in Benedict’s, butterfly shape). Food Y shows characteristic colours for fats (milky white) and carbohydrates (blue/clear in other tests). Food Z shows colours typical of proteins (violet in biuret) and fats (blue).",
+      "B": "Assigns fats to food X, but food X’s Benedict’s test is red, not blue, so incorrect.",
+      "C": "Presents carbohydrates in food Y but Y’s biuret test is violet, indicating proteins rather than carbohydrates.",
+      "D": "Assigns proteins to food X, conflicting with its blue biuret result, which indicates a negative test."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question and both tables are visible and complete."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.45,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.1",
+          "subtopic_name": "Carbohydrates, proteins and lipids",
+          "score": 3.6,
+          "matched_terms": [
+            "carbohydrates",
+            "proteins"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 3.15,
+          "matched_terms": [
+            "food",
+            "present",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 2.0,
+          "matched_terms": [
+            "carbohydrates",
+            "food",
+            "foods",
+            "proteins"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.0,
+          "matched_terms": [
+            "food",
+            "proteins",
+            "red",
+            "white"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.1",
+          "subtopic_name": "Biotechnology",
+          "score": 1.5,
+          "matched_terms": [
+            "alcohol",
+            "alcohols",
+            "ethanol"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Two tables: top table lists test results (colors) for foods X, Y, Z; bottom table lists multiple choice options (A-D) assigning nutrients to foods X, Y, Z.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question and both tables are visible and complete."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-04.1",
+      "second_choice_confidence": 0.35,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.2",
+      "confidence": 1,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

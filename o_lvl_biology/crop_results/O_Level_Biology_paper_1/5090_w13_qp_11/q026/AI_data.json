@@ -1,0 +1,238 @@
+{
+  "question_id": "o_level.biology.5090.2013.w.11.q026",
+  "status": "warning",
+  "question_explanation": "The candidate must use a table of true/false characteristics (DNA, cells, nuclei, spores) to decide which organism could be a virus.",
+  "classified_topics": {
+    "topic_id": "O-BIO-02",
+    "topic_name": "Classification",
+    "subtopic_id": "O-BIO-02.2",
+    "subtopic_name": "Features of organisms",
+    "confidence": 0.95,
+    "evidence": [
+      "The question asks the candidate to identify which microorganism could be a virus based on presence/absence of DNA, cells, nuclei and spores.",
+      "These are distinguishing features used to classify organisms, specifically to differentiate viruses from bacteria, fungi and other microbes.",
+      "The syllabus subtopic O-BIO-02.2 explicitly covers features of organisms used for classification."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires interpreting a table and applying basic knowledge that viruses are acellular, lack nuclei and do not produce spores, while some contain DNA.",
+    "drivers": [
+      "table_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard curriculum question with clear visual information and no detected errors.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "conceptual"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Thinking viruses are cellular organisms"
+    ],
+    "keywords": [
+      "virus",
+      "DNA",
+      "cells",
+      "nuclei",
+      "spores",
+      "classification"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Option A shows the organism contains DNA but has no cells, no nuclei and does not produce spores – the defining traits of a virus.",
+    "solution_steps": [
+      "Identify the features that are true for viruses: no cells, no nuclei, no spore production; DNA may be present.",
+      "Examine each row of the table and find the one that matches these conditions.",
+      "Select the row that satisfies all conditions – option A."
+    ],
+    "option_explanations": {
+      "A": "✓ contains DNA, x no cells, x no nuclei, x no spores – matches virus.",
+      "B": "Contains DNA, cells, nuclei, spores – not a virus.",
+      "C": "Contains DNA, cells, nuclei, spores – not a virus.",
+      "D": "Contains DNA, cells, nuclei, spores – not a virus."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": true,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "rejected",
+    "question_complete": "boolean",
+    "all_required_visuals_present": "boolean",
+    "issues": [
+      "REQUIRED_CROP_CONTENT_MISSING"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": "boolean",
+        "contains_required_content": "boolean",
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete table and text visible."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 3.8,
+          "matched_terms": [
+            "cell",
+            "cells",
+            "dna"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.2",
+          "subtopic_name": "DNA",
+          "score": 3.15,
+          "matched_terms": [
+            "cell",
+            "contains",
+            "dna"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.2",
+          "subtopic_name": "Organisation of cells",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.3",
+          "subtopic_name": "Specialised cells and microscopy",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 2.0,
+          "matched_terms": [
+            "cell",
+            "cells",
+            "characteristics",
+            "nuclei"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "A table showing characteristics of four microorganisms (A, B, C, D) with columns for DNA presence, cell count, nucleus count, and spore production, plus a key defining checkmarks as true and crosses as false.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "rejected",
+        "question_complete": "boolean",
+        "all_required_visuals_present": "boolean",
+        "issues": [
+          "REQUIRED_CROP_CONTENT_MISSING"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": "boolean",
+            "contains_required_content": "boolean",
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete table and text visible."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.3",
+      "confidence": 0.75,
+      "second_choice_subtopic_id": "O-BIO-01.1",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": "virus classification overlaps with cell structure and DNA topics"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-02",
+      "subtopic_id": "O-BIO-02.2",
+      "confidence": 0.9,
+      "correct_option": "A",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "AI_CROP_REVIEW_REJECTED"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REJECTED"
+    ]
+  }
+}

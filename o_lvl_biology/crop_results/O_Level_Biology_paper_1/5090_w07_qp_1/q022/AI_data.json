@@ -1,0 +1,253 @@
+{
+  "question_id": "o_level.biology.5090.2007.w.1.q022",
+  "status": "ok",
+  "question_explanation": "The question tests the candidate’s ability to deduce where an anaesthetic block is located in the central nervous system based on motor and sensory responses to a pinprick.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.1",
+    "subtopic_name": "Mammalian nervous system",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "diagram shows block at sensory nerve (X) and motor nerve (Y) and spinal cord (Z); a man can flex leg after pinprick but does not feel pain, indicating intact motor but loss of sensory pathway"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "requires correct interpretation of an anatomical diagram and application of knowledge of sensory and motor pathways",
+    "drivers": [
+      "diagram_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "standard multiple-choice, expected to be correct as per mark scheme",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "diagram interpretation",
+      "application of nerve function knowledge"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing motor with sensory nerve functions when interpreting blocks"
+    ],
+    "keywords": [
+      "central nervous system",
+      "sensory nerve",
+      "motor nerve",
+      "anaesthetic block",
+      "pinprick",
+      "pain perception"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The man can move his leg (motor function intact) but does not feel the pinprick (sensory function lost), indicating the block must be in the sensory pathway at point Z.",
+    "solution_steps": [
+      "Identify motor and sensory responses – leg movement requires motor pathways; lack of pain requires sensory pathways blocked.",
+      "Locate sensory nerve block in diagram – point Z blocks the spinal cord/sensory pathway.\nConclusion: block at Z."
+    ],
+    "option_explanations": {
+      "A": "Block at X would cut the sensory neuron; the man would not feel the pinprick but also would lose motor response – contradicts movement.",
+      "B": "Block at Y would cut the motor fibre; the man would feel pain but would not move his leg – not the case.",
+      "C": "Block at Z disconnects the sensory input but leaves motor fibres intact, matching the observed response.",
+      "D": "No block would allow both sensation and movement – not the scenario presented."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question text and diagram visible"
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Diagram clearly shows locations X, Y, Z on nerves and spinal cord"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.3,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.1",
+          "subtopic_name": "Mammalian nervous system",
+          "score": 5.8,
+          "matched_terms": [
+            "central",
+            "nervous",
+            "only",
+            "response",
+            "system"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 2.5,
+          "matched_terms": [
+            "but",
+            "can",
+            "drug",
+            "not",
+            "only"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 2.3,
+          "matched_terms": [
+            "not",
+            "system"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.1",
+          "subtopic_name": "Circulatory system",
+          "score": 2.15,
+          "matched_terms": [
+            "system"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-02",
+          "topic_name": "Classification",
+          "subtopic_id": "O-BIO-02.2",
+          "subtopic_name": "Features of organisms",
+          "score": 1.5,
+          "matched_terms": [
+            "can",
+            "only",
+            "used"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of CNS with blocks at X (sensory nerve), Y (nerve junction), Z (spinal cord); text describes a scenario where one man moves leg but feels no pain.",
+      "missing_or_ambiguous": [
+        "none"
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question text and diagram visible"
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Diagram clearly shows locations X, Y, Z on nerves and spinal cord"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.1",
+      "confidence": 0.97,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

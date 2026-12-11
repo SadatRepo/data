@@ -1,0 +1,256 @@
+{
+  "question_id": "o_level.biology.5090.2005.w.1.q018",
+  "status": "ok",
+  "question_explanation": "Identify the function of a ciliated epithelial cell (cell X) in the lining of the human trachea.",
+  "classified_topics": {
+    "topic_id": "O-BIO-01",
+    "topic_name": "Cells",
+    "subtopic_id": "O-BIO-01.1",
+    "subtopic_name": "Cell structure and function",
+    "confidence": 0.97,
+    "alternate_topics": [
+      "O-BIO-09.2"
+    ],
+    "evidence": [
+      "The diagram shows a ciliated epithelial cell in the trachea.",
+      "The question asks for the function of that specific cell type.",
+      "Ciliated epithelial cells move mucus towards the pharynx for clearance, i.e., mucus removal."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The candidate must recognise the cell type from the diagram and recall its well‑known function of moving mucus.",
+    "drivers": [
+      "recall",
+      "diagram_interpretation",
+      "understanding"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward, answer is unambiguous and matches the mark scheme.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recognise cell types",
+      "identify function of ciliated epithelium"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing mucus secretion (by goblet cells) with mucus removal (by ciliated cells).",
+      "Assuming ciliated tracheal cells are involved in gas exchange."
+    ],
+    "keywords": [
+      "ciliated cells",
+      "trachea",
+      "mucus removal",
+      "mucociliary escalator"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Ciliated epithelial cells in the trachea beat their cilia to transport mucus towards the pharynx, clearing the airway.",
+    "solution_steps": [
+      "Identify cell X as a ciliated epithelial cell from the diagram.",
+      "Recall that the primary role of ciliated cells in the airway is to move mucus (and trapped particles) out of the respiratory tract.",
+      "Select the option that describes this function: mucus removal."
+    ],
+    "option_explanations": {
+      "A": "Gas exchange occurs in the alveoli, not in the tracheal epithelium.",
+      "B": "Correct – ciliated cells move mucus towards the throat for clearance.",
+      "C": "Phagocytosis is performed by macrophages, not by ciliated epithelial cells.",
+      "D": "Mucus secretion is the role of goblet cells, not ciliated cells."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question and diagram visible"
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Diagram clearly shows cell X and cilia"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 4.6,
+          "matched_terms": [
+            "exchange",
+            "human",
+            "mucus",
+            "trachea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 3.95,
+          "matched_terms": [
+            "cell",
+            "function"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 2.0,
+          "matched_terms": [
+            "cell",
+            "exchange",
+            "function",
+            "lining"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 1.65,
+          "matched_terms": [
+            "human",
+            "secretion"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.2",
+          "subtopic_name": "Breathing and ventilation",
+          "score": 1.6,
+          "matched_terms": [
+            "exchange",
+            "human"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of tracheal lining showing cell X with cilia; options list functions A-D",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question and diagram visible"
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Diagram clearly shows cell X and cilia"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-09.1",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

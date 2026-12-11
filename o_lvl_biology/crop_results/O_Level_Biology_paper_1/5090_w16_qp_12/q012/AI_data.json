@@ -1,0 +1,264 @@
+{
+  "question_id": "o_level.biology.5090.2016.w.12.q012",
+  "status": "ok",
+  "question_explanation": "Identify the expected pattern of positive/negative results for Benedict’s (reducing sugars) and iodine (starch) tests on two labelled root cells (X and Y).",
+  "classified_topics": {
+    "topic_id": "O-BIO-04",
+    "topic_name": "Biological molecules",
+    "subtopic_id": "O-BIO-04.2",
+    "subtopic_name": "Food tests",
+    "confidence": 0.97,
+    "alternate_topics": [
+      "O-BIO-04.1"
+    ],
+    "evidence": [
+      "Benedict’s solution tests for reducing sugars.",
+      "Iodine solution tests for starch.",
+      "The root diagram shows cell X as a xylem vessel (no stored substances) and cell Y as a phloem cell containing soluble sugars."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must interpret a microscopic diagram to recognise tissue types and apply knowledge of carbohydrate tests.",
+    "drivers": [
+      "data_interpretation",
+      "conceptual",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question aligns with standard syllabus content and has clear visual information; no ambiguity detected.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "data_interpretation",
+      "knowledge_of_carbohydrate_tests",
+      "cell_tissue_identification"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "assuming all root cells store starch",
+      "confusing presence of sucrose with a positive Benedict’s result"
+    ],
+    "keywords": [
+      "Benedict’s solution",
+      "iodine test",
+      "reducing sugars",
+      "starch",
+      "root tissue",
+      "xylem",
+      "phloem"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Cell X (xylem) contains no starch or reducing sugars, giving negative results for both tests; cell Y (phloem) contains soluble reducing sugars but no starch, giving a positive Benedict’s result only.",
+    "solution_steps": [
+      "Recall that Benedict’s solution gives a positive result for reducing sugars (e.g., glucose) and iodine gives a positive result for starch.",
+      "From the photomicrograph, identify cell X as a xylem vessel – a dead, hollow tube with no stored carbohydrates.",
+      "Identify cell Y as a phloem cell – a living tissue that transports soluble sugars (some of which are reducing).",
+      "Apply the tests: cell X – Benedict’s (–), iodine (–); cell Y – Benedict’s (+), iodine (–).",
+      "Match this pattern to the answer options; it corresponds to option D."
+    ],
+    "option_explanations": {
+      "A": "Implies cell X contains both reducing sugars and starch, which is inconsistent with a xylem vessel.",
+      "B": "Suggests cell X has reducing sugars but no starch, while cell Y has both; this does not match the observed tissues.",
+      "C": "Shows both cells contain starch, which is not true for phloem tissue.",
+      "D": "Correct: cell X negative for both tests, cell Y positive only for Benedict’s."
+    },
+    "answer_confidence": 0.98,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question text, table, and figure present",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full photomicrograph with cell X and cell Y labels visible",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 3.15,
+          "matched_terms": [
+            "cell",
+            "iodine",
+            "solution"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.3",
+          "subtopic_name": "Inheritance",
+          "score": 2.0,
+          "matched_terms": [
+            "12",
+            "cell",
+            "expected",
+            "results"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 1.5,
+          "matched_terms": [
+            "cell",
+            "result",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.5,
+          "matched_terms": [
+            "expected",
+            "results",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 1.5,
+          "matched_terms": [
+            "cell",
+            "solution",
+            "through"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Photomicrograph with cell X and cell Y labels, and a table of answer options (A-D) with Benedict's and iodine solution results for cell X and cell Y",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question text, table, and figure present",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full photomicrograph with cell X and cell Y labels visible",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.2",
+      "confidence": 0.92,
+      "second_choice_subtopic_id": "O-BIO-04.1",
+      "second_choice_confidence": 0.65,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.2",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "question_id": "o_level.biology.5090.2015.w.11.q004",
+  "status": "ok",
+  "question_explanation": "Identify the enzyme that catalyzes a reaction in which both the enzyme and its protein substrate denature at high temperatures.",
+  "classified_topics": {
+    "topic_id": "O-BIO-05",
+    "topic_name": "Enzymes",
+    "subtopic_id": "O-BIO-05.2",
+    "subtopic_name": "Effects of temperature and pH",
+    "confidence": 0.9,
+    "alternate_topics": [],
+    "evidence": [
+      "Question asks which enzyme controls a reaction where both enzyme and substrate denature at high temperatures",
+      "Proteases act on protein substrates that denature with heat, linking the question to temperature effects on enzyme activity"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The question requires simple recall of which enzyme acts on protein substrates and is heat‑labile.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Clear multiple‑choice question with an unambiguous answer; no further review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing insulin (a hormone) with an enzyme",
+      "Assuming amylase or lipase act on protein substrates"
+    ],
+    "keywords": [
+      "protease",
+      "enzyme",
+      "denaturation",
+      "temperature",
+      "substrate"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Proteases are protein‑based enzymes that hydrolyse protein substrates, which, like the enzyme itself, denature at high temperatures.",
+    "solution_steps": [
+      "Recognise the question refers to a reaction where both enzyme and substrate are heat‑labile.",
+      "Identify which option is an enzyme that acts on protein substrates.",
+      "Protease fits this description; amylase acts on starch, lipase on fats, insulin is a hormone.",
+      "Select option D."
+    ],
+    "option_explanations": {
+      "A": "Amylase digests starch (a carbohydrate); starch does not denature, so it does not match the description.",
+      "B": "Insulin is a hormone, not an enzyme.",
+      "C": "Lipase digests lipids; lipids are not proteins and do not denature in the same way.",
+      "D": "Protease hydrolyses protein substrates, which can denature at high temperatures, making it the correct choice."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "D protease"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.1",
+          "subtopic_name": "Enzyme action",
+          "score": 3.65,
+          "matched_terms": [
+            "enzyme",
+            "not",
+            "reaction",
+            "substrate"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 1.5,
+          "matched_terms": [
+            "amylase",
+            "can",
+            "protease"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 1.0,
+          "matched_terms": [
+            "enzyme",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.2",
+          "subtopic_name": "Effects of temperature and pH",
+          "score": 1.0,
+          "matched_terms": [
+            "can",
+            "enzyme"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 1.0,
+          "matched_terms": [
+            "not",
+            "reaction"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-05",
+      "subtopic_id": "O-BIO-05.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-05.1",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-05",
+      "subtopic_id": "O-BIO-05.1",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

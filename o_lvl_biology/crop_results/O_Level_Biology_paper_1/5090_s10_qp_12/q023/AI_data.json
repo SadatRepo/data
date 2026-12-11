@@ -1,0 +1,234 @@
+{
+  "question_id": "o_level.biology.5090.2010.s.12.q023",
+  "status": "ok",
+  "question_explanation": "The question asks which parts of a germinating seed (cotyledons, plumule, radicle) will lose colour when soaked in a dye that becomes colourless in actively respiring tissues.",
+  "classified_topics": {
+    "topic_id": "O-BIO-10",
+    "topic_name": "Respiration",
+    "subtopic_id": "O-BIO-10.1",
+    "subtopic_name": "Respiration",
+    "confidence": 0.95,
+    "alternate_topics": [
+      "O-BIO-16.3"
+    ],
+    "evidence": [
+      "The dye becomes colourless in tissues that are actively respiring, so the question tests knowledge of which seed parts are respiring during germination.",
+      "Respiration of cotyledons, plumule and radicle is covered under O-BIO-10.1 (Respiration).",
+      "Although germination is mentioned in O-BIO-16.3, the specific concept being assessed is cellular respiration, not sexual reproduction."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The candidate only needs to recall that all three structures are metabolically active during germination and therefore will turn colourless.",
+    "drivers": [
+      "recall",
+      "conceptual",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward, the correct answer is unambiguous and matches the mark scheme.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "interpretation of respiration dye test",
+      "knowledge of active tissues during seed germination"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Cotyledons are not active during germination",
+      "Only the radicle is actively respiring"
+    ],
+    "keywords": [
+      "germination",
+      "respiration",
+      "cotyledon",
+      "plumule",
+      "radicle",
+      "blue dye"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "All three seed parts are actively respiring during germination, so the blue dye becomes colourless in each.",
+    "solution_steps": [
+      "During germination the cotyledons, plumule and radicle all become metabolically active and carry out cellular respiration.",
+      "The blue dye is reduced (or otherwise altered) in tissues that are actively respiring, turning colourless.",
+      "Therefore each of the three structures will appear colourless."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – the dye would not remain blue in any of the actively respiring tissues.",
+      "B": "Incorrect – the radicle also respires actively, so it would not stay blue.",
+      "C": "Incorrect – the cotyledons are also respiring, so they would not stay blue.",
+      "D": "Correct – all three structures are respiring, so the dye becomes colourless in each."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "All three structures (cotyledons, plumule and radicle) will appear colourless."
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question text and table are visible and readable.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.2",
+          "subtopic_name": "Asexual and sexual reproduction",
+          "score": 2.0,
+          "matched_terms": [
+            "cotyledons",
+            "plumule",
+            "radicle",
+            "seed"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 1.0,
+          "matched_terms": [
+            "blue",
+            "tissues"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 0.5,
+          "matched_terms": [
+            "tissues"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 0.5,
+          "matched_terms": [
+            "tissues"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 0.5,
+          "matched_terms": [
+            "table"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "A table displaying four options (A-D) with columns for cotyledons, plumule, and radicle, showing color appearances (blue or colourless).",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question text and table are visible and readable.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-16",
+      "subtopic_id": "O-BIO-16.3",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-16.2",
+      "second_choice_confidence": 0.2,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.1",
+      "confidence": 0.9,
+      "correct_option": "D",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

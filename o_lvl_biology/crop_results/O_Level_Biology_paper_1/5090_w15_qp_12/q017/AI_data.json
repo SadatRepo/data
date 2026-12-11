@@ -1,0 +1,272 @@
+{
+  "question_id": "o_level.biology.5090.2015.w.12.q017",
+  "status": "warning",
+  "question_explanation": "Interpret pie‑chart data showing the proportion of gases in dried inspired and expired air and match each segment to nitrogen, oxygen, other gases or carbon dioxide.",
+  "classified_topics": {
+    "topic_id": "O-BIO-09",
+    "topic_name": "Human gas exchange",
+    "subtopic_id": "O-BIO-09.1",
+    "subtopic_name": "Gas exchange surfaces",
+    "confidence": 0.95,
+    "alternate_topics": [],
+    "evidence": [
+      "pie charts comparing gas proportions in inspired and expired air",
+      "need to identify which gas corresponds to each segment based on typical atmospheric composition"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Candidates must analyse visual data (pie charts) and a table of options to determine the correct mapping of gases, without performing calculations.",
+    "drivers": [
+      "data_interpretation",
+      "graph_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard curriculum content; answer is supplied in the mark scheme.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "data interpretation",
+      "graph interpretation",
+      "table interpretation"
+    ],
+    "cognitive_level": "analysis",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing carbon dioxide with other trace gases in expired air",
+      "assuming nitrogen disappears from expired air"
+    ],
+    "keywords": [
+      "inspired air",
+      "expired air",
+      "nitrogen",
+      "oxygen",
+      "carbon dioxide",
+      "other gases"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Nitrogen is the most abundant gas in both inspired and expired air; oxygen is the second most; the small third segment in expired air represents carbon dioxide.",
+    "solution_steps": [
+      "Recognise that the largest segment (segment 1) in both charts must be nitrogen (≈78%).",
+      "Identify the second‑largest segment (segment 2) as oxygen (≈21%).",
+      "In expired air the remaining small segment (segment 3) corresponds to the extra carbon dioxide produced by respiration.",
+      "Match these assignments to the option that lists nitrogen, oxygen, other gases for inspired air and nitrogen, oxygen, carbon dioxide for expired air – option B."
+    ],
+    "option_explanations": {
+      "A": "Places oxygen in segment 1 and other gases in segment 2 – does not match the observed proportions.",
+      "B": "Correct – aligns with the known composition of inspired and expired air.",
+      "C": "Puts oxygen in segment 1 and nitrogen in segment 3 – reverses the dominant gases.",
+      "D": "Assigns carbon dioxide to segment 3 for both air samples, but carbon dioxide is only a noticeable component in expired air."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": true,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "rejected",
+    "question_complete": "true",
+    "all_required_visuals_present": "true",
+    "issues": [
+      "REQUIRED_CROP_CONTENT_MISSING"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "missing_edges": [],
+        "notes": "Full question text and diagrams visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "missing_edges": [],
+        "notes": "Full pie charts visible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.4",
+          "subtopic_name": "Effects of humans on ecosystems",
+          "score": 3.5,
+          "matched_terms": [
+            "air",
+            "carbon",
+            "dioxide",
+            "gases",
+            "nitrogen",
+            "other",
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.5,
+          "matched_terms": [
+            "air",
+            "carbon",
+            "dioxide",
+            "other",
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 2.0,
+          "matched_terms": [
+            "air",
+            "expired",
+            "gases",
+            "inspired"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 1.5,
+          "matched_terms": [
+            "carbon",
+            "dioxide",
+            "other"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.0,
+          "matched_terms": [
+            "other",
+            "table"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Two pie charts comparing gas proportions in inspired and expired air. Inspired air shows segment 1 as largest, segment 2 medium, segment 3 tiny. Expired air shows segment 1 as largest, segment 2 medium, segment 3 small but larger than inspired. Table lists options assigning gases (nitrogen, oxygen, other gases, carbon dioxide) to segments 1, 2, 3.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "rejected",
+        "question_complete": "true",
+        "all_required_visuals_present": "true",
+        "issues": [
+          "REQUIRED_CROP_CONTENT_MISSING"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "missing_edges": [],
+            "notes": "Full question text and diagrams visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "missing_edges": [],
+            "notes": "Full pie charts visible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.1",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-09.2",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.2",
+      "confidence": 0.97,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "AI_CROP_REVIEW_REJECTED",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REJECTED"
+    ]
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "question_id": "o_level.biology.5090.2021.w.12.q011",
+  "status": "ok",
+  "question_explanation": "Identify the transport process occurring in the vascular bundle (region Z) of a plant stem cross‑section.",
+  "classified_topics": {
+    "topic_id": "O-BIO-07",
+    "topic_name": "Transport in flowering plants",
+    "subtopic_id": "O-BIO-07.3",
+    "subtopic_name": "Translocation",
+    "confidence": 1.0,
+    "evidence": [
+      "Region Z points to a vascular bundle (xylem/phloem) in the stem cross‑section.",
+      "The vascular bundle is the pathway for translocation, the movement of sugars and other solutes through the plant."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "Requires understanding of plant vascular transport and distinguishing it from diffusion, osmosis and transpiration.",
+    "drivers": [
+      "diagram_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard question with a clear diagram; low risk of misclassification.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "knowledge of plant vascular transport"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing osmosis with translocation",
+      "assuming diffusion can transport substances over long distances in stems"
+    ],
+    "keywords": [
+      "translocation",
+      "vascular bundle",
+      "xylem",
+      "phloem",
+      "plant stem",
+      "region Z"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Region Z is a vascular bundle; translocation moves substances through xylem and phloem.",
+    "solution_steps": [
+      "Identify region Z as a vascular bundle (xylem/phloem) in the stem diagram.",
+      "Recall that translocation is the process that transports sugars and other solutes through the vascular system of plants.",
+      "Eliminate other options: diffusion and osmosis are local membrane processes; transpiration refers to water loss from leaves."
+    ],
+    "option_explanations": {
+      "A": "Diffusion is a short‑range movement of molecules across membranes, not the long‑distance transport seen in vascular bundles.",
+      "B": "Osmosis involves the movement of water across a semipermeable membrane, not the movement of solutes through xylem/phloem.",
+      "C": "Translocation is the movement of sugars and other substances through the phloem (and water/mineral ions through xylem) within vascular bundles.",
+      "D": "Transpiration is the loss of water vapour from leaf surfaces and does not describe internal transport in the stem."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question and diagram visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Diagram crop matches full diagram.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 4.65,
+          "matched_terms": [
+            "diffusion",
+            "osmosis",
+            "plant",
+            "region",
+            "through",
+            "transport"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 3.3,
+          "matched_terms": [
+            "plant",
+            "stem",
+            "through",
+            "translocation",
+            "transpiration",
+            "transport"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 3.15,
+          "matched_terms": [
+            "stem",
+            "through",
+            "translocation",
+            "transpiration",
+            "transport"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.3",
+          "subtopic_name": "Translocation",
+          "score": 2.95,
+          "matched_terms": [
+            "translocation",
+            "transport"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 2.8,
+          "matched_terms": [
+            "osmosis",
+            "plant",
+            "transpiration"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of a plant stem cross-section showing vascular bundles arranged in a ring, with region Z pointing to one bundle.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question and diagram visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Diagram crop matches full diagram.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-07",
+      "subtopic_id": "O-BIO-07.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-07.1",
+      "second_choice_confidence": 0.05,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-07",
+      "subtopic_id": "O-BIO-07.3",
+      "confidence": 1,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "question_id": "o_level.biology.5090.2006.s.1.q009",
+  "status": "ok",
+  "question_explanation": "Tests knowledge of the sequential order of the processes involved in human nutrition.",
+  "classified_topics": {
+    "topic_id": "O-BIO-08",
+    "topic_name": "Human nutrition",
+    "subtopic_id": "O-BIO-08.3",
+    "subtopic_name": "Digestion and absorption",
+    "confidence": 0.99,
+    "evidence": [
+      "order of events in human nutrition",
+      "ingestion, digestion, absorption, assimilation"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Simple recall of the sequence of ingestion → digestion → absorption → assimilation as taught in human nutrition.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Answer is clear and unambiguous.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall the sequence of nutrition processes"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Mixing up the order of ingestion and digestion",
+      "Forgetting the assimilation step"
+    ],
+    "keywords": [
+      "ingestion",
+      "digestion",
+      "absorption",
+      "assimilation",
+      "human nutrition"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The normal sequence in human nutrition is ingestion first, followed by digestion, then absorption, and finally assimilation.",
+    "solution_steps": [
+      "Recall the standard nutrition process order.",
+      "Match the sequence to the options."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – ingestion should precede digestion.",
+      "B": "Incorrect – assimilation occurs after absorption.",
+      "C": "Correct – follows the standard sequence.",
+      "D": "Incorrect – assimilation occurs after absorption."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.25,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.3",
+          "subtopic_name": "Digestion and absorption",
+          "score": 7.35,
+          "matched_terms": [
+            "Human nutrition",
+            "absorption",
+            "digestion",
+            "human",
+            "nutrition"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 5.1,
+          "matched_terms": [
+            "Human nutrition",
+            "digestion",
+            "human",
+            "ingestion",
+            "nutrition"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.2",
+          "subtopic_name": "Alimentary canal",
+          "score": 3.75,
+          "matched_terms": [
+            "Human nutrition",
+            "human",
+            "nutrition"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 2.45,
+          "matched_terms": [
+            "nutrition"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.3",
+          "subtopic_name": "Translocation",
+          "score": 1.5,
+          "matched_terms": [
+            "human",
+            "not",
+            "nutrition"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.3",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": "O-BIO-08.2",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.3",
+      "confidence": 1,
+      "correct_option": "C",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

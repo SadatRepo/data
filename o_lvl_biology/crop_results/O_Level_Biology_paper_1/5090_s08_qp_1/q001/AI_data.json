@@ -1,0 +1,259 @@
+{
+  "question_id": "o_level.biology.5090.2008.s.1.q001",
+  "status": "ok",
+  "question_explanation": "Identify which labelled parts of a plant cell are partially permeable after plasmolysis.",
+  "classified_topics": {
+    "topic_id": "O-BIO-01",
+    "topic_name": "Cells",
+    "subtopic_id": "O-BIO-01.1",
+    "subtopic_name": "Cell structure and function",
+    "confidence": 0.92,
+    "alternate_topics": [],
+    "evidence": [
+      "Diagram labels 1 = cell wall, 2 = cell membrane, 3 = cytoplasm.",
+      "Cell wall is rigid and essentially impermeable to solutes.",
+      "Cell membrane is selectively (partially) permeable.",
+      "Cytoplasm is the internal fluid, not a barrier."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Requires basic recall of the permeability properties of cell wall and cell membrane and simple diagram interpretation.",
+    "drivers": [
+      "recall",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question is straightforward factual recall with no ambiguity.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recognition of cell structures",
+      "understanding membrane permeability"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "thinking the cell wall is permeable",
+      "believing cytoplasm is a membrane"
+    ],
+    "keywords": [
+      "plant cell",
+      "cell wall",
+      "cell membrane",
+      "cytoplasm",
+      "partial permeability",
+      "plasmolysis"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Only the cell membrane (structure 2) is partially permeable; the cell wall is impermeable and cytoplasm is not a barrier.",
+    "solution_steps": [
+      "Identify the labelled structures: 1 = cell wall, 2 = cell membrane, 3 = cytoplasm.",
+      "Recall that the cell wall is rigid and does not allow solutes to pass through.",
+      "Recall that the cell membrane is selectively (partially) permeable.",
+      "Recognise that cytoplasm is the internal fluid, not a membrane.",
+      "Therefore only structure 2 meets the description of being partially permeable.",
+      "Select option D (2 only)."
+    ],
+    "option_explanations": {
+      "A": "Includes structure 1 (cell wall), which is not partially permeable.",
+      "B": "Includes structure 1 (cell wall) and structure 3 (cytoplasm), neither of which are partially permeable.",
+      "C": "Only structure 1 (cell wall) is listed; it is not partially permeable.",
+      "D": "Correct – only structure 2 (cell membrane) is partially permeable."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and diagram",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete diagram with all labels visible",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 3.65,
+          "matched_terms": [
+            "cell",
+            "plant",
+            "solution",
+            "structures"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 2.15,
+          "matched_terms": [
+            "cell",
+            "plant",
+            "solution"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 2.0,
+          "matched_terms": [
+            "cell",
+            "partially",
+            "permeable",
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-15",
+          "topic_name": "Coordination and response in plants",
+          "subtopic_id": "O-BIO-15.1",
+          "subtopic_name": "Plant hormones and tropisms",
+          "score": 1.8,
+          "matched_terms": [
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.2",
+          "subtopic_name": "Leaf structure",
+          "score": 1.3,
+          "matched_terms": [
+            "plant",
+            "structures"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of plant cell with labels 1 (cell wall), 2 (cell membrane), 3 (cytoplasm); options A-D asking which structures are partially permeable",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and diagram",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete diagram with all labels visible",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.2",
+      "confidence": 0.75,
+      "second_choice_subtopic_id": "O-BIO-03.1",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": "diffusion vs osmosis"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.92,
+      "correct_option": "D",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

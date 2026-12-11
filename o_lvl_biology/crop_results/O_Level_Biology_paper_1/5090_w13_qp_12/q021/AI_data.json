@@ -1,0 +1,195 @@
+{
+  "question_id": "o_level.biology.5090.2013.w.12.q021",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of selective diffusion across a semipermeable membrane in a dialysis machine, identifying which substance (protein) is too large to diffuse.",
+  "classified_topics": {
+    "topic_id": "O-BIO-03",
+    "topic_name": "Movement into and out of cells",
+    "subtopic_id": "O-BIO-03.1",
+    "subtopic_name": "Diffusion",
+    "confidence": 0.96,
+    "alternate_topics": [
+      "O-BIO-13.2"
+    ],
+    "evidence": [
+      "The question asks which substance will not diffuse across the dialysis membrane, testing the principle of selective permeability based on molecular size.",
+      "Dialysis membranes allow small molecules (urea, salts, water) to pass but exclude large protein molecules.",
+      "This concept is covered under the syllabus subtopic O-BIO-03.1 Diffusion."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The answer requires simple recall of the diffusion principle and the relative sizes of the listed substances; no calculation or multi‑step reasoning is needed.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "A clear mark‑scheme answer is available and the classification is straightforward; no immediate review required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall of diffusion concepts"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Proteins can diffuse across dialysis membranes"
+    ],
+    "keywords": [
+      "dialysis",
+      "diffusion",
+      "semipermeable membrane",
+      "protein",
+      "urea",
+      "salts",
+      "water"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Dialysis membranes are permeable to small molecules and water but impermeable to large protein molecules.",
+    "solution_steps": [
+      "Identify the relative molecular size of each substance listed.",
+      "Recall that a dialysis membrane allows diffusion of small molecules (urea, salts, water) but blocks large molecules such as proteins.",
+      "Select the substance that will not diffuse – protein."
+    ],
+    "option_explanations": {
+      "A": "Proteins are large macromolecules and cannot pass through the semipermeable dialysis membrane.",
+      "B": "Salts are small ions that readily diffuse into the dialysis fluid.",
+      "C": "Urea is a small molecule that diffuses out of the blood into the dialysis fluid.",
+      "D": "Water can diffuse across the membrane by osmosis."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 3.5,
+          "matched_terms": [
+            "blood",
+            "into",
+            "kidney",
+            "not",
+            "salts",
+            "urea",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 3.15,
+          "matched_terms": [
+            "blood",
+            "fluid",
+            "urea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 2.15,
+          "matched_terms": [
+            "dialysis",
+            "into",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-03.1",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.1",
+      "confidence": 0.95,
+      "correct_option": "A",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

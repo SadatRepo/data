@@ -1,0 +1,244 @@
+{
+  "question_id": "o_level.biology.5090.2019.s.11.q024",
+  "status": "ok",
+  "question_explanation": "The candidate must select the label that corresponds to the radius bone in a diagram of a dog's skeleton.",
+  "classified_topics": {
+    "topic_id": "O-BIO-02",
+    "topic_name": "Classification",
+    "subtopic_id": "O-BIO-02.2",
+    "subtopic_name": "Features of organisms",
+    "confidence": 0.85,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks the candidate to identify a specific bone (the radius) in a diagram of a dog skeleton.",
+      "Identifying anatomical structures is a test of knowledge of organismal features, which falls under the syllabus subtopic \"Features of organisms\"."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The task requires simple recall of the name and position of a bone and straightforward interpretation of a labelled diagram.",
+    "drivers": [
+      "recall",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The correct answer is unambiguous and matches the mark scheme; no further review is required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "diagram_interpretation"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing the radius with the ulna"
+    ],
+    "keywords": [
+      "radius",
+      "bone",
+      "dog",
+      "skeleton",
+      "anatomy"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Label B points to the lower forelimb bone that is the radius, the lateral bone of the forearm in mammals.",
+    "solution_steps": [
+      "Locate label B on the diagram; it is on the lower part of the front (fore) leg.",
+      "Recall that the radius is the bone on the lateral side of the forearm, running from the elbow to the wrist, alongside the ulna.",
+      "Confirm that the labelled bone matches this description.",
+      "Select option B."
+    ],
+    "option_explanations": {
+      "A": "Humerus – the upper forelimb bone (upper arm).",
+      "B": "Radius – the lower forelimb bone in the front leg.",
+      "C": "Ulna – the other lower forelimb bone, medial to the radius.",
+      "D": "Hind‑limb bones (e.g., tibia/fibula)."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question text and diagram visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full diagram visible with all labels."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.2",
+          "subtopic_name": "Mammalian sense organs",
+          "score": 0.5,
+          "matched_terms": [
+            "diagram"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.3",
+          "subtopic_name": "Mammalian hormones",
+          "score": 0.5,
+          "matched_terms": [
+            "diagram"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.5",
+          "subtopic_name": "Temperature control",
+          "score": 0.5,
+          "matched_terms": [
+            "diagram"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 0.0,
+          "matched_terms": []
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.2",
+          "subtopic_name": "Organisation of cells",
+          "score": 0.0,
+          "matched_terms": []
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of a dog skeleton with labels A, B, C, D pointing to leg bones. Question asks which bone is the radius.",
+      "missing_or_ambiguous": [
+        "missing/cropped/unclear visual information"
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question text and diagram visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full diagram visible with all labels."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-02",
+      "subtopic_id": "O-BIO-02.2",
+      "confidence": 0.3,
+      "second_choice_subtopic_id": "O-BIO-01.1",
+      "second_choice_confidence": 0.2,
+      "uncertainty_reason": "No explicit subtopic covering bone anatomy in the provided syllabus"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01.1",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.99,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "EXPERT_CLASSIFIER_TAXONOMY_INVALID",
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "LOW_FAST_CLASSIFIER_CONFIDENCE"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

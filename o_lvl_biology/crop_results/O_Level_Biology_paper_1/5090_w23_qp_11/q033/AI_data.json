@@ -1,0 +1,246 @@
+{
+  "question_id": "o_level.biology.5090.2023.w.11.q033",
+  "status": "ok",
+  "question_explanation": "Candidates must recognise and label the cervix and uterus in a fetal diagram.",
+  "classified_topics": {
+    "topic_id": "O-BIO-16",
+    "topic_name": "Development of organisms and continuity of life",
+    "subtopic_id": "O-BIO-16.4",
+    "subtopic_name": "Sexual reproduction in humans",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks candidates to identify the cervix and uterus on a diagram of a fetus in the womb.",
+      "Syllabus O-BIO-16.4 explicitly requires identification of the cervix and uterus on diagrams of the female reproductive system."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The task only requires visual identification of two labelled structures; no reasoning beyond matching labels to the correct anatomical parts.",
+    "drivers": [
+      "recall",
+      "diagram_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is a straightforward recall task with clear visual information; no urgent review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing the cervix with the uterus",
+      "Mis‑labeling the positions of the two structures"
+    ],
+    "keywords": [
+      "cervix",
+      "uterus",
+      "female reproductive system",
+      "anatomy",
+      "reproductive organs"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "In the diagram the lower narrow part (label 4) is the cervix and the larger upper part (label 3) is the uterus; option D matches this mapping.",
+    "solution_steps": [
+      "Locate the narrow lower region of the uterus – it is labelled 4 and corresponds to the cervix.",
+      "Identify the larger upper region – it is labelled 3 and corresponds to the uterus.",
+      "Select the option that assigns cervix = 4 and uterus = 3, which is option D."
+    ],
+    "option_explanations": {
+      "A": "Assigns cervix = 1 and uterus = 2 – both labels are in the wrong locations.",
+      "B": "Assigns cervix = 2 and uterus = 1 – both labels are in the wrong locations.",
+      "C": "Assigns cervix = 3 and uterus = 4 – the two structures are reversed.",
+      "D": "Correctly assigns cervix = 4 and uterus = 3."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question text, diagram, and table are visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Diagram is complete and clearly shows labels 1-4.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.2",
+          "subtopic_name": "Mammalian sense organs",
+          "score": 1.0,
+          "matched_terms": [
+            "diagram",
+            "structures"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 1.0,
+          "matched_terms": [
+            "cervix",
+            "uterus"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 0.5,
+          "matched_terms": [
+            "structures"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 0.5,
+          "matched_terms": [
+            "structures"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 0.5,
+          "matched_terms": [
+            "table"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of a fetus in the womb with labels 1-4 and a table of multiple choice options A-D linking numbers to 'cervix' and 'uterus'.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question text, diagram, and table are visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Diagram is complete and clearly shows labels 1-4.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-16",
+      "subtopic_id": "O-BIO-16.4",
+      "confidence": 0.98,
+      "second_choice_subtopic_id": "O-BIO-16.2",
+      "second_choice_confidence": 0.65,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-02",
+      "subtopic_id": "O-BIO-02.2",
+      "confidence": 1.0,
+      "correct_option": "D",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

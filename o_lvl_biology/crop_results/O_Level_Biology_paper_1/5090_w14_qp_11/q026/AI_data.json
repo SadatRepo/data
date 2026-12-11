@@ -1,0 +1,196 @@
+{
+  "question_id": "o_level.biology.5090.2014.w.11.q026",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of the origin of penicillin and its antibacterial action.",
+  "classified_topics": {
+    "topic_id": "O-BIO-12",
+    "topic_name": "Disease and immunity",
+    "subtopic_id": "O-BIO-12.2",
+    "subtopic_name": "Antibiotics",
+    "confidence": 0.98,
+    "evidence": [
+      "Penicillin is an antibiotic produced by the fungus Penicillium that inhibits the growth of certain bacteria.",
+      "The question asks which statement about penicillin is correct; the correct statement refers to its fungal origin and antibacterial activity, which is covered under the Antibiotics subtopic."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires simple factual recall of the source and target of penicillin.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard factual MCQ with no ambiguity or special issues.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Penicillin is produced by bacteria",
+      "Penicillin can cure viral infections"
+    ],
+    "keywords": [
+      "penicillin",
+      "Penicillium",
+      "antibiotic",
+      "fungus",
+      "bacteria"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Penicillin is produced by the fungus Penicillium and its action is antibacterial.",
+    "solution_steps": [
+      "Identify that penicillin is an antibiotic.",
+      "Recall that it is produced by the fungus Penicillium, not by bacteria.",
+      "Remember that penicillin inhibits the growth of certain bacteria, not fungi or viruses.",
+      "Select the statement that correctly reflects these facts (option D)."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – Penicillium is a fungus, not a bacterium, and it does not inhibit fungi.",
+      "B": "Incorrect – Penicillin is antibacterial; it does not treat viral infections.",
+      "C": "Incorrect – Penicillin is produced by a fungus, not a waste product of bacteria.",
+      "D": "Correct – The fungus Penicillium produces a substance (penicillin) that can inhibit some bacteria."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.1",
+          "subtopic_name": "Biotechnology",
+          "score": 3.0,
+          "matched_terms": [
+            "bacteria",
+            "can",
+            "fungi",
+            "growth",
+            "used",
+            "waste"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 2.5,
+          "matched_terms": [
+            "antibiotic",
+            "bacteria",
+            "can",
+            "not",
+            "substance"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-02",
+          "topic_name": "Classification",
+          "subtopic_id": "O-BIO-02.2",
+          "subtopic_name": "Features of organisms",
+          "score": 1.5,
+          "matched_terms": [
+            "can",
+            "fungus",
+            "used"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.5,
+          "matched_terms": [
+            "present",
+            "substances",
+            "used"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.1",
+          "subtopic_name": "Enzyme action",
+          "score": 1.5,
+          "matched_terms": [
+            "not",
+            "product",
+            "substance"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-18.1",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 1.0,
+      "correct_option": "D",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

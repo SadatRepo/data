@@ -1,0 +1,205 @@
+{
+  "question_id": "o_level.biology.5090.2021.w.11.q019",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of which blood components are removed into the dialysis fluid during kidney dialysis.",
+  "classified_topics": {
+    "topic_id": "O-BIO-13",
+    "topic_name": "Excretion",
+    "subtopic_id": "O-BIO-13.2",
+    "subtopic_name": "Urinary system",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Kidney dialysis mimics the filtration function of the kidney (urinary system)",
+      "Dialysis removes small waste molecules such as urea and electrolytes (salts) but retains large molecules like proteins and platelets"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Requires simple factual recall of what dialysis filters out of the blood.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward and the answer is unambiguous.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Proteins and platelets are removed during dialysis",
+      "All salts are retained during dialysis"
+    ],
+    "keywords": [
+      "dialysis",
+      "kidney",
+      "urea",
+      "salts",
+      "proteins",
+      "platelets"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Dialysis removes small waste products (urea and electrolytes/salts) but retains large molecules such as proteins and platelets.",
+    "solution_steps": [
+      "Identify that dialysis is designed to remove waste molecules from the blood.",
+      "Recall that small molecules like urea and salts can pass through the dialysis membrane.",
+      "Recognise that large molecules like proteins and platelets are too big to pass.",
+      "Select the option that lists salts and urea."
+    ],
+    "option_explanations": {
+      "A": "Platelets and proteins are too large to pass the dialysis membrane.",
+      "B": "Proteins are too large to pass; salts do pass but proteins do not.",
+      "C": "Salts and urea are small molecules that pass into the dialysis fluid.",
+      "D": "Platelets are too large; urea does pass, but platelets do not."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 4.65,
+          "matched_terms": [
+            "blood",
+            "components",
+            "fluid",
+            "platelets",
+            "proteins",
+            "urea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 3.5,
+          "matched_terms": [
+            "blood",
+            "into",
+            "kidney",
+            "not",
+            "proteins",
+            "salts",
+            "urea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 2.5,
+          "matched_terms": [
+            "blood",
+            "components",
+            "during",
+            "into",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 2.5,
+          "matched_terms": [
+            "blood",
+            "during",
+            "fluid",
+            "not",
+            "pass"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 2.15,
+          "matched_terms": [
+            "dialysis",
+            "during",
+            "into"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.2",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": "O-BIO-13.1",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.1",
+      "confidence": 0.99,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

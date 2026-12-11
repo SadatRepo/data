@@ -1,0 +1,233 @@
+{
+  "question_id": "o_level.biology.5090.2019.w.11.q017",
+  "status": "ok",
+  "question_explanation": "The question asks candidates to identify the correct combination of diaphragm state, thoracic cavity pressure change and volume change that occur during expiration.",
+  "classified_topics": {
+    "topic_id": "O-BIO-09",
+    "topic_name": "Human gas exchange",
+    "subtopic_id": "O-BIO-09.2",
+    "subtopic_name": "Breathing and ventilation",
+    "confidence": 0.98,
+    "alternate_topics": [],
+    "evidence": [
+      "The table describes diaphragm muscle action, thoracic cavity pressure and volume changes during expiration, which are core concepts of breathing and ventilation.",
+      "Syllabus O-BIO-09.2 explicitly covers the role of the diaphragm, ribs and intercostal muscles in producing volume and pressure changes in the thorax during breathing."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Requires simple recall of the mechanics of breathing; the answer is directly given in the table.",
+    "drivers": [
+      "recall",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is clear, the answer is unambiguous and matches the mark scheme; no further review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "understanding"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "diaphragm contracts during expiration"
+    ],
+    "keywords": [
+      "expiration",
+      "diaphragm",
+      "thoracic cavity",
+      "pressure",
+      "volume",
+      "breathing",
+      "ventilation"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "During expiration the diaphragm relaxes, the thoracic cavity volume decreases, causing pressure in the cavity to rise and air to be expelled.",
+    "solution_steps": [
+      "Identify that expiration involves relaxation of the diaphragm.",
+      "Relaxation of the diaphragm reduces the volume of the thoracic cavity.",
+      "A decrease in volume raises the pressure inside the thoracic cavity above atmospheric pressure.",
+      "The pressure difference forces air out of the lungs, completing expiration."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – diaphragm contracts during inhalation, not expiration; pressure would fall and volume would increase.",
+      "B": "Correct – diaphragm relaxes, thoracic volume decreases, pressure rises, air is expelled.",
+      "C": "Incorrect – diaphragm contracts and volume increases, which describes inhalation.",
+      "D": "Incorrect – diaphragm relaxes but volume is shown as increasing, which does not occur during expiration."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full table and question text visible with no cropping issues"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 2.0,
+          "matched_terms": [
+            "diaphragm",
+            "muscles",
+            "pressure",
+            "volume"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.5,
+          "matched_terms": [
+            "during",
+            "muscles",
+            "pressure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 1.0,
+          "matched_terms": [
+            "during",
+            "pressure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 1.0,
+          "matched_terms": [
+            "during",
+            "muscles"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 0.5,
+          "matched_terms": [
+            "table"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "A table with columns 'diaphragm muscles', 'pressure in thoracic cavity', 'volume of thoracic cavity' and rows A-D describing muscle action, pressure changes, and volume changes during expiration.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full table and question text visible with no cropping issues"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-09.1",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.1",
+      "confidence": 0.99,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

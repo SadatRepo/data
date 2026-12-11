@@ -1,0 +1,280 @@
+{
+  "question_id": "o_level.biology.5090.2025.s.12.q008",
+  "status": "ok",
+  "question_explanation": "Interpret a graph of enzyme X activity at different pH values and choose the statement that correctly describes the relationship shown.",
+  "classified_topics": {
+    "topic_id": "O-BIO-05",
+    "topic_name": "Enzymes",
+    "subtopic_id": "O-BIO-05.2",
+    "subtopic_name": "Effects of temperature and pH",
+    "confidence": 0.96,
+    "alternate_topics": [
+      "O-BIO-05.1"
+    ],
+    "evidence": [
+      "The question presents a graph of enzyme activity versus pH.",
+      "The correct answer refers to the frequency of effective collisions, which is the mechanistic explanation for the effect of pH on enzyme activity.",
+      "Syllabus O-BIO-05.2 explicitly requires explanation of pH effects in terms of kinetic energy, shape, denaturation and frequency of effective collisions."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires reading the graph, recognising the peak activity at pH 8, and linking it to the concept of effective collisions, while dismissing distractors about kinetic energy and denaturation.",
+    "drivers": [
+      "graph_interpretation",
+      "data_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is clear, answer is unambiguous, and the required knowledge is standard for the syllabus.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "data_interpretation",
+      "graph_interpretation",
+      "conceptual"
+    ],
+    "cognitive_level": "analysis",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing kinetic energy of substrate with enzyme activity changes.",
+      "Assuming zero activity at extreme pH means the enzyme is fully denatured."
+    ],
+    "keywords": [
+      "enzyme activity",
+      "pH",
+      "effective collisions",
+      "denaturation",
+      "graph"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The peak activity at pH 8 indicates the greatest number of effective enzyme‑substrate collisions, matching statement D.",
+    "solution_steps": [
+      "Read the y‑axis to locate the activity values across the pH range.",
+      "Identify the maximum activity point on the curve – it occurs at pH 8.",
+      "Recall that enzyme activity is proportional to the frequency of effective collisions between enzyme and substrate.",
+      "Match this observation to the option that states the frequency of effective collisions is greatest at pH 8 (option D).",
+      "Eliminate other options: A refers to denaturation (graph does not prove complete denaturation), B mentions substrate kinetic energy (not shown), C mentions enzyme kinetic energy (irrelevant to the graph)."
+    ],
+    "option_explanations": {
+      "A": "Low activity at extreme pH suggests reduced activity, but the graph does not demonstrate complete denaturation; the statement is too strong.",
+      "B": "The graph shows enzyme activity, not the kinetic energy of the substrate; pH does not directly affect substrate kinetic energy.",
+      "C": "The y‑axis represents enzyme activity, not kinetic energy of the enzyme; the lowest activity is at the extremes, not specifically at pH 4.",
+      "D": "Correct – the highest activity at pH 8 reflects the greatest frequency of effective collisions between enzyme and substrate."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question text and graph visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Graph is fully visible and matches the question description."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.2",
+          "subtopic_name": "Effects of temperature and pH",
+          "score": 5.65,
+          "matched_terms": [
+            "activity",
+            "collisions",
+            "effective",
+            "energy",
+            "enzyme",
+            "frequency",
+            "kinetic",
+            "ph"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.1",
+          "subtopic_name": "Enzyme action",
+          "score": 4.15,
+          "matched_terms": [
+            "all",
+            "enzyme",
+            "increases",
+            "rate",
+            "substrate"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 3.0,
+          "matched_terms": [
+            "data",
+            "graph",
+            "other",
+            "ph",
+            "using",
+            "values"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 3.0,
+          "matched_terms": [
+            "conditions",
+            "different",
+            "energy",
+            "other",
+            "rate",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.5,
+          "matched_terms": [
+            "acid",
+            "constant",
+            "energy",
+            "rate",
+            "using"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing rate of activity of enzyme X vs pH. X-axis 0-10, Y-axis 'rate of activity of enzyme'. Curve starts at pH 4, peaks at pH 8, ends at pH 9. Options A-D listed below.",
+      "missing_or_ambiguous": [
+        "Y-axis numerical values are missing",
+        "Specific grid values for rate are not labeled with numbers"
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question text and graph visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Graph is fully visible and matches the question description."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-05",
+      "subtopic_id": "O-BIO-05.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-05.1",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-05",
+      "subtopic_id": "O-BIO-05.1",
+      "confidence": 0.9,
+      "correct_option": "D",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

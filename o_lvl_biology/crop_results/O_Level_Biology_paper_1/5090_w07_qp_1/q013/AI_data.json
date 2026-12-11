@@ -1,0 +1,256 @@
+{
+  "question_id": "o_level.biology.5090.2007.w.1.q013",
+  "status": "ok",
+  "question_explanation": "Identify the point in the cardiac cycle, using a pressure‑time diagram of the left heart, when all four heart valves are closed.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.2",
+    "subtopic_name": "Heart",
+    "confidence": 0.96,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks for the instant when all four heart valves are closed, which requires knowledge of the cardiac cycle and valve operation.",
+      "Syllabus O-BIO-11.2 explicitly covers the functioning of the heart in terms of contraction of atria and ventricles and the action of the valves in a heartbeat."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must interpret a pressure‑time graph and apply knowledge of the cardiac cycle to locate the isovolumetric contraction phase.",
+    "drivers": [
+      "graph_interpretation",
+      "conceptual",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The correct answer is supplied by the mark scheme; no ambiguity or conflict remains after adjudication.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "diagram_interpretation",
+      "conceptual_understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Believing that the atrioventricular (AV) valves remain open throughout systole.",
+      "Confusing the isovolumetric contraction phase with the ejection phase, leading to the idea that all valves are open when ventricular pressure rises."
+    ],
+    "keywords": [
+      "heart valves",
+      "isovolumetric contraction",
+      "cardiac cycle",
+      "pressure diagram",
+      "ventricular systole",
+      "atrial diastole"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "During isovolumetric contraction (the early part of systole) both atrioventricular and semilunar valves are shut, so all four heart valves are closed.",
+    "solution_steps": [
+      "At the start of systole the ventricles contract, raising ventricular pressure.",
+      "The rise in pressure forces the atrioventricular (mitral and tricuspid) valves to close immediately.",
+      "Because ventricular pressure has not yet exceeded aortic pressure, the aortic (semilunar) valve remains closed.",
+      "The pulmonary semilunar valve is also closed on the right side, so at this instant all four valves are shut.",
+      "On the diagram this moment corresponds to point B."
+    ],
+    "option_explanations": {
+      "A": "A corresponds to ventricular diastole when the atrioventricular valves are open and the semilunar valves are closed; not all valves are shut.",
+      "B": "Correct – the isovolumetric contraction phase when both AV and semilunar valves are closed.",
+      "C": "C is the peak of ventricular systole when the aortic valve is open, so the semilunar valve is not closed.",
+      "D": "D occurs early in ventricular diastole when the AV valves open again; valves are not all closed."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full diagram and question text visible",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete diagram with all labels and axes visible",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 3.15,
+          "matched_terms": [
+            "heart",
+            "left",
+            "valves"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.5,
+          "matched_terms": [
+            "during",
+            "heart",
+            "valves"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 1.0,
+          "matched_terms": [
+            "during",
+            "heart"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.1",
+          "subtopic_name": "Circulatory system",
+          "score": 1.0,
+          "matched_terms": [
+            "heart",
+            "valves"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 1.0,
+          "matched_terms": [
+            "heart",
+            "valves"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of left heart pressures during one beat with time intervals A-D and labels for aorta, left ventricle, left atrium",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full diagram and question text visible",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete diagram with all labels and axes visible",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

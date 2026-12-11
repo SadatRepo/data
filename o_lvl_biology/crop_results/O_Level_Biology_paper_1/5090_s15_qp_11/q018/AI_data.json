@@ -1,0 +1,250 @@
+{
+  "question_id": "o_level.biology.5090.2015.s.11.q018",
+  "status": "ok",
+  "question_explanation": "Interpret a diagram of an alveolus and adjacent capillary to determine the relative CO₂ concentrations at three labelled points (X, Y, Z).",
+  "classified_topics": {
+    "topic_id": "O-BIO-09",
+    "topic_name": "Human gas exchange",
+    "subtopic_id": "O-BIO-09.1",
+    "subtopic_name": "Gas exchange surfaces",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks for relative concentrations of carbon dioxide at points in an alveolus and capillary, which directly tests knowledge of gas exchange surfaces in the human respiratory system."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Requires a single conceptual step: recognising that CO₂ diffuses from high concentration in alveolar air to lower concentration in blood.",
+    "drivers": [
+      "conceptual",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "High confidence in both the correct answer and the topic classification; no ambiguities or extraction issues detected.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "interpretation of gas exchange diagrams",
+      "understanding of diffusion direction for CO₂"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing CO₂ levels in incoming vs. outgoing blood",
+      "assuming CO₂ concentration remains high in blood after exchange"
+    ],
+    "keywords": [
+      "CO2",
+      "alveolus",
+      "capillary",
+      "diffusion",
+      "gas exchange"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "CO₂ concentration is high in the alveolar air (Y) and low in the blood both before (X) and after (Z) gas exchange.",
+    "solution_steps": [
+      "Identify X as the point where blood enters the capillary (low CO₂).",
+      "Identify Y as the alveolar air space (high CO₂).",
+      "Identify Z as the point where blood leaves the capillary after CO₂ has diffused out (still low CO₂).",
+      "Select the option that matches low‑high‑low for X‑Y‑Z."
+    ],
+    "option_explanations": {
+      "A": "All high – incorrect because blood leaving the capillary (Z) has low CO₂ after diffusion.",
+      "B": "High at Y (alveolar air), low at X and Z (blood) – correct.",
+      "C": "Low at X, high at Y and Z – incorrect; Z should be low, not high.",
+      "D": "Low at X, high at Y, low at Z – partially correct but does not match the required pattern; the correct answer is B."
+    },
+    "answer_confidence": 0.999,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and diagram visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete diagram visible with all labels X, Y, Z, air flow, blood flow."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.0,
+          "matched_terms": [
+            "high",
+            "low"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 1.0,
+          "matched_terms": [
+            "carbon",
+            "dioxide"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.1",
+          "subtopic_name": "Circulatory system",
+          "score": 1.0,
+          "matched_terms": [
+            "high",
+            "low"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 1.0,
+          "matched_terms": [
+            "carbon",
+            "dioxide"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 1.0,
+          "matched_terms": [
+            "carbon",
+            "lung"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of alveolus and capillary with labels X, Y, Z and air/blood flow arrows; table with options A-D showing relative concentrations of carbon dioxide.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and diagram visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete diagram visible with all labels X, Y, Z, air flow, blood flow."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-09.2",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09.1",
+      "subtopic_id": "O-BIO-09.1",
+      "confidence": 0.99,
+      "correct_option": "B",
+      "answer_confidence": 0.999
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "EXPERT_CLASSIFIER_TAXONOMY_INVALID",
+        "FAST_EXPERT_TOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

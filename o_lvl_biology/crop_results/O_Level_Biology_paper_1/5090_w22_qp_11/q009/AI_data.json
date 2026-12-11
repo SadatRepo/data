@@ -1,0 +1,240 @@
+{
+  "question_id": "o_level.biology.5090.2022.w.11.q009",
+  "status": "warning",
+  "question_explanation": "The candidate must match each listed person to the correct average daily energy requirement using the data table provided.",
+  "classified_topics": {
+    "topic_id": "O-BIO-08",
+    "topic_name": "Human nutrition",
+    "subtopic_id": "O-BIO-08.1",
+    "subtopic_name": "Diet",
+    "confidence": 0.95,
+    "alternate_topics": [],
+    "evidence": [
+      "Table headings list average daily energy requirements (7500 kJ, 9000 kJ, 10 500 kJ, 15 000 kJ).",
+      "Question asks to match each person (child, teenage girl, pregnant woman, male manual labourer) to the appropriate energy requirement.",
+      "Energy requirement knowledge is part of the diet subtopic in Human nutrition."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "Requires interpretation of a simple data table and recall of typical energy needs for different population groups.",
+    "drivers": [
+      "table_interpretation",
+      "data_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The answer is straightforward and the visual information is clear; no urgent review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "data interpretation",
+      "table reading",
+      "knowledge of typical energy requirements"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "fact",
+    "common_misconceptions": [],
+    "keywords": [
+      "average daily energy requirement",
+      "kJ",
+      "6-year-old child",
+      "teenage girl",
+      "pregnant woman",
+      "male manual labourer"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Option B correctly aligns each individual with the typical energy requirement values: 6‑year‑old child = 7500 kJ, teenage girl = 9000 kJ, pregnant woman = 10 500 kJ, male manual labourer = 15 000 kJ.",
+    "solution_steps": [
+      "Identify the four energy values given in the column headings: 7500 kJ, 9000 kJ, 10 500 kJ, 15 000 kJ.",
+      "Recall the usual daily energy needs for each group:",
+      "‑ 6‑year‑old child ≈ 7500 kJ",
+      "‑ Teenage girl ≈ 9000 kJ",
+      "‑ Pregnant woman ≈ 10 500 kJ",
+      "‑ Male manual labourer (adult male, heavy work) ≈ 15 000 kJ.",
+      "Find the row where each person is placed under the matching energy column – this is row B.",
+      "Select option B."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – places the male manual labourer under the lowest energy value (7500 kJ) and the teenage girl under the highest (15 000 kJ).",
+      "B": "Correct – each person is matched to the appropriate energy requirement.",
+      "C": "Incorrect – teenage girl is given the lowest value and the pregnant woman the highest, which does not match typical needs.",
+      "D": "Incorrect – the order of energy values does not correspond to the usual requirements for the listed individuals."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "Option B"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": true,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "rejected",
+    "question_complete": "true",
+    "all_required_visuals_present": "true",
+    "issues": [
+      "REQUIRED_CROP_CONTENT_MISSING"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "missing_edges": [],
+        "notes": "Complete question and table visible",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.1",
+          "subtopic_name": "Energy flow",
+          "score": 2.65,
+          "matched_terms": [
+            "10",
+            "energy"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 1.5,
+          "matched_terms": [
+            "10",
+            "energy",
+            "male"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.0,
+          "matched_terms": [
+            "10",
+            "energy"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 0.5,
+          "matched_terms": [
+            "energy"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 0.5,
+          "matched_terms": [
+            "table"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "A table showing average daily energy requirements (7500 kJ to 15 000 kJ) for different people (6-year-old child, pregnant woman, male manual labourer, teenage girl) across rows A, B, C, and D.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "rejected",
+        "question_complete": "true",
+        "all_required_visuals_present": "true",
+        "issues": [
+          "REQUIRED_CROP_CONTENT_MISSING"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "missing_edges": [],
+            "notes": "Complete question and table visible",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.1",
+      "confidence": 0.78,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": "question focuses on energy needs, not explicitly on diet terminology"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.1",
+      "confidence": 0.9,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "AI_CROP_REVIEW_REJECTED",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REJECTED"
+    ]
+  }
+}

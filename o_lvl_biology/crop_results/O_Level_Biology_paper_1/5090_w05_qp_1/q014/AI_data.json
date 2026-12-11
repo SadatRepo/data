@@ -1,0 +1,197 @@
+{
+  "question_id": "o_level.biology.5090.2005.w.1.q014",
+  "status": "review",
+  "question_explanation": "The item tests knowledge of which blood vessel contains the lowest concentration of urea.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.3",
+    "subtopic_name": "Blood vessels",
+    "confidence": 0.9,
+    "evidence": [
+      "The question asks about urea concentration in different blood vessels.",
+      "Understanding of the circulatory system and kidney function is required, which is covered under O-BIO-11.3 Blood vessels."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "The candidate must recall the relative urea concentrations in various vessels and apply basic physiological reasoning.",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 3,
+    "reasoning": "There is a conflict between the mark‑scheme answer and the reasoning expert's suggestion; the answer should be verified.",
+    "recommended_action": "review_answer"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "conceptual understanding"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing the renal vein with the pulmonary vein as the vessel with the lowest urea concentration"
+    ],
+    "keywords": [
+      "urea",
+      "blood vessel",
+      "renal vein",
+      "pulmonary vein",
+      "vena cava",
+      "hepatic portal vein"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The renal vein carries blood that has just been filtered by the kidneys, removing most of the urea, so its urea concentration is the lowest of the listed vessels.",
+    "solution_steps": [
+      "Urea is produced by the liver and enters the systemic circulation.",
+      "Blood entering the kidneys (renal artery) contains this urea; the kidneys filter it into urine.",
+      "The blood leaving the kidneys via the renal vein has had the majority of urea removed, giving it the lowest urea concentration.",
+      "Pulmonary vein blood has not been filtered for urea and therefore retains the systemic arterial urea level.",
+      "Hepatic portal vein and vena cava contain systemic venous blood with higher urea concentrations."
+    ],
+    "option_explanations": {
+      "A": "Hepatic portal vein brings nutrient‑rich blood from the gut to the liver; it contains urea produced by the liver and is not filtered, so its urea level is relatively high.",
+      "B": "Pulmonary vein carries oxygenated blood from the lungs; urea concentration is similar to arterial blood because the lungs do not remove urea.",
+      "C": "Renal vein carries blood that has just been filtered by the kidneys, removing most urea, giving it the lowest concentration among the options.",
+      "D": "Vena cava returns mixed systemic venous blood to the heart; it contains urea from body tissues and is higher than that in the renal vein."
+    },
+    "answer_confidence": 0.85,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 5.65,
+          "matched_terms": [
+            "blood",
+            "cava",
+            "hepatic",
+            "portal",
+            "pulmonary",
+            "renal",
+            "vein",
+            "vena"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "urea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "concentration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 1.5,
+          "matched_terms": [
+            "blood",
+            "not",
+            "urea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 1.0,
+          "matched_terms": [
+            "blood",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-11.4",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.3",
+      "confidence": 0.4,
+      "correct_option": "C",
+      "answer_confidence": 0.4
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "LOW_EXPERT_CLASSIFICATION_CONFIDENCE",
+        "LOW_EXPERT_ANSWER_CONFIDENCE"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

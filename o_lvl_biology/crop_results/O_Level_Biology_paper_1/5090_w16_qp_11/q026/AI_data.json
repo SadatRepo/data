@@ -1,0 +1,238 @@
+{
+  "question_id": "o_level.biology.5090.2016.w.11.q026",
+  "status": "ok",
+  "question_explanation": "Students must use knowledge of organismal features (presence of DNA in a cellular structure) to decide which kingdom the new organism could belong to and which it could not.",
+  "classified_topics": {
+    "topic_id": "O-BIO-02",
+    "topic_name": "Classification",
+    "subtopic_id": "O-BIO-02.2",
+    "subtopic_name": "Features of organisms",
+    "confidence": 0.99,
+    "evidence": [
+      "The question asks which groups an organism with DNA in a cellular structure could or could not belong to.",
+      "Bacteria and fungi are cellular organisms that contain DNA; viruses lack a cellular structure and therefore lack DNA within a cell.",
+      "Choosing the correct pair requires knowledge of distinguishing features used in classification."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires recalling that bacteria (and fungi) are cellular with DNA, while viruses are non‑cellular, and interpreting a table of options.",
+    "drivers": [
+      "conceptual",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The answer is clearly indicated in the mark scheme and the question is straightforward.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "classification",
+      "knowledge_of_structure"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "definition",
+    "common_misconceptions": [
+      "Viruses contain DNA in a cellular structure"
+    ],
+    "keywords": [
+      "DNA",
+      "cellular structure",
+      "bacteria",
+      "viruses",
+      "fungi"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Bacteria have DNA inside a cellular structure, whereas viruses do not have a cellular structure and therefore cannot have DNA inside a cell.",
+    "solution_steps": [
+      "Recall that bacteria are prokaryotic cells that contain DNA within the cell.",
+      "Recall that fungi are eukaryotic cells that also contain DNA within the cell.",
+      "Recall that viruses lack a cellular structure; they consist of a protein coat and nucleic acid but no cell.",
+      "Match the option where the first group could contain such an organism (bacteria) and the second group could not (viruses)."
+    ],
+    "option_explanations": {
+      "A": "Both bacteria and fungi have DNA in cells, so fungi should not be listed as a group the organism could not belong to.",
+      "B": "Correct – bacteria have cellular DNA; viruses lack a cellular structure, so they cannot be the 'could not belong' group.",
+      "C": "Fungi also have cellular DNA, and bacteria could belong, so this pairing is incorrect.",
+      "D": "Viruses do not have a cellular structure, so they cannot be the 'could belong' group."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "Answer: B – The organism could belong to bacteria and could not belong to viruses."
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full table and question text are visible and readable.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 4.15,
+          "matched_terms": [
+            "dna",
+            "group",
+            "organism",
+            "organisms",
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.2",
+          "subtopic_name": "DNA",
+          "score": 3.65,
+          "matched_terms": [
+            "contains",
+            "dna",
+            "not",
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-02",
+          "topic_name": "Classification",
+          "subtopic_id": "O-BIO-02.2",
+          "subtopic_name": "Features of organisms",
+          "score": 2.65,
+          "matched_terms": [
+            "organisms",
+            "viruses"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 2.3,
+          "matched_terms": [
+            "not",
+            "organisms",
+            "structure",
+            "viruses"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.2",
+          "subtopic_name": "Nutrient cycles",
+          "score": 2.3,
+          "matched_terms": [
+            "bacteria",
+            "fungi",
+            "not",
+            "organisms"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "A table with columns 'could belong to' and 'could not belong to' listing options A-D with corresponding organism groups.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full table and question text are visible and readable.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-02",
+      "subtopic_id": "O-BIO-02.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-04.3",
+      "second_choice_confidence": 0.4,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-02",
+      "subtopic_id": "O-BIO-02.1",
+      "confidence": 0.99,
+      "correct_option": "B",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

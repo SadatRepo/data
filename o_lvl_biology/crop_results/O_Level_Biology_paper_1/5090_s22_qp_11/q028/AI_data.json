@@ -1,0 +1,245 @@
+{
+  "question_id": "o_level.biology.5090.2022.s.11.q028",
+  "status": "ok",
+  "question_explanation": "Interpret a table of presence/absence of cellular structures in bacteria, fungi and viruses and select the rows that together represent structures found in those three groups.",
+  "classified_topics": {
+    "topic_id": "O-BIO-02",
+    "topic_name": "Classification",
+    "subtopic_id": "O-BIO-02.2",
+    "subtopic_name": "Features of organisms",
+    "confidence": 1.0,
+    "evidence": [
+      "Table lists structural features (cell membrane, cell wall, nucleus, protein coat) and indicates their presence/absence in bacteria, fungi and viruses.",
+      "Question asks which rows show some of the structures found in bacteria, fungi and viruses, requiring knowledge of which structures belong to which groups."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The task involves straightforward interpretation of a simple table and recall of which structures are characteristic of bacteria, fungi and viruses.",
+    "drivers": [
+      "table_interpretation",
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question is clear, well‑structured and the answer is unambiguous from the mark‑scheme.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "comparison"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Viruses have cell membranes",
+      "All organisms have nuclei"
+    ],
+    "keywords": [
+      "bacteria",
+      "fungi",
+      "viruses",
+      "cell membrane",
+      "cell wall",
+      "nucleus",
+      "protein coat"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Row 1 (cell membrane) is present in bacteria and fungi, and row 4 (protein coat) is present in viruses; together they cover structures found in the three groups.",
+    "solution_steps": [
+      "Examine the table to see which structures are marked as present (✓) for each organism.",
+      "Row 1: cell membrane – present in bacteria and fungi (absent in viruses).",
+      "Row 2: cell wall – absent in bacteria, present in fungi and viruses.",
+      "Row 3: nucleus – present in bacteria and viruses, absent in fungi.",
+      "Row 4: protein coat – present only in viruses.",
+      "Identify the combination of rows that together include structures found in bacteria, fungi and viruses.",
+      "Rows 1 and 4 together satisfy this: row 1 covers bacteria and fungi, row 4 covers viruses.",
+      "Select option D (1 and 4)."
+    ],
+    "option_explanations": {
+      "A": "Includes row 3 (nucleus) which is not found in fungi, so the three groups are not all represented.",
+      "B": "Row 2 (cell wall) is absent in bacteria, and row 3 (nucleus) is absent in fungi; the three groups are not all represented.",
+      "C": "Row 3 (nucleus) is absent in fungi, so the three groups are not all represented.",
+      "D": "Rows 1 and 4 together provide structures present in bacteria/fungi (cell membrane) and viruses (protein coat), covering all three groups."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete table and options visible."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.8,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 6.3,
+          "matched_terms": [
+            "cell",
+            "membrane",
+            "nucleus",
+            "structure",
+            "structures",
+            "wall"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 2.5,
+          "matched_terms": [
+            "cell",
+            "coat",
+            "some",
+            "structure",
+            "viruses"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.2",
+          "subtopic_name": "Leaf structure",
+          "score": 2.3,
+          "matched_terms": [
+            "structure",
+            "structures"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-02",
+          "topic_name": "Classification",
+          "subtopic_id": "O-BIO-02.2",
+          "subtopic_name": "Features of organisms",
+          "score": 2.0,
+          "matched_terms": [
+            "coat",
+            "only",
+            "protein",
+            "viruses"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 1.5,
+          "matched_terms": [
+            "cell",
+            "membrane",
+            "wall"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table showing structures (cell membrane, cell wall, nucleus, protein coat) and their presence (✓ or x) in bacteria, fungi, and viruses. Options A, B, C, D listed below.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete table and options visible."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-02",
+      "subtopic_id": "O-BIO-02.2",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-02.1",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-02",
+      "subtopic_id": "O-BIO-02.2",
+      "confidence": 1.0,
+      "correct_option": "D",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

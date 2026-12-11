@@ -1,0 +1,244 @@
+{
+  "question_id": "o_level.biology.5090.2022.w.12.q018",
+  "status": "ok",
+  "question_explanation": "Identify the order of athlete fitness from a table of post‑exercise lactic acid concentrations.",
+  "classified_topics": {
+    "topic_id": "O-BIO-10",
+    "topic_name": "Respiration",
+    "subtopic_id": "O-BIO-10.3",
+    "subtopic_name": "Anaerobic respiration",
+    "confidence": 0.99,
+    "evidence": [
+      "Subject deals with aerobic/anaerobic energy use and removal of lactic acid"
+    ],
+    "alternate_topics": []
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires interpreting a table of quantitative data and applying knowledge that fitter athletes eliminate lactic acid more rapidly.",
+    "drivers": [
+      "data_interpretation",
+      "table_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Clear data, no ambiguity, suitable for automated assessment",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "data handling",
+      "conceptual understanding of lactic acid removal"
+    ],
+    "cognitive_level": "analysis",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing peak lactic acid with post‑exercise levels",
+      "assuming all athletes reach same peak"
+    ],
+    "keywords": [
+      "lactic acid",
+      "anaerobic respiration",
+      "fitness",
+      "post‑exercise removal"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Athlete 3 has the lowest post‑exercise lactic acid, followed by Athlete 2, then 1 and 4, matching option A.",
+    "solution_steps": [
+      "Read final lactic acid values at 90 min: 28 (A1), 20 (A2), 20 (A3), 39 (A4).",
+      "Rank from lowest to highest: A3 < A2 < A1 < A4.",
+      "Match this order with answer choices to find option A."
+    ],
+    "option_explanations": {
+      "A": "Correct: 3→2→1→4 matches the ranking.",
+      "B": "Incorrect: places 3 as least fit.",
+      "C": "Incorrect: places 4 as fitter than 1.",
+      "D": "Incorrect: misorders 1 and 2."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full table and options visible",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 5.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 13.6986,
+          "matched_terms": [
+            "Anaerobic respiration",
+            "acid",
+            "after",
+            "anaerobic",
+            "blood",
+            "exercise",
+            "lactic",
+            "rate",
+            "removed",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.2",
+          "subtopic_name": "Aerobic respiration",
+          "score": 8.0486,
+          "matched_terms": [
+            "Aerobic respiration",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 5.0,
+          "matched_terms": [
+            "10",
+            "acid",
+            "after",
+            "anaerobic",
+            "blood",
+            "exercise",
+            "lactic",
+            "rate",
+            "removed",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 3.15,
+          "matched_terms": [
+            "10",
+            "acid",
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 3.15,
+          "matched_terms": [
+            "blood",
+            "concentration",
+            "need"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table showing lactic acid concentration for 4 athletes over time (0-90 mins). Fittest athlete has lowest lactic acid levels during rest (30-90 min).",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full table and options visible",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.3",
+      "confidence": 1,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

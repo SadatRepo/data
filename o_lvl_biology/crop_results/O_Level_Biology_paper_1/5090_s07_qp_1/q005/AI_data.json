@@ -1,0 +1,190 @@
+{
+  "question_id": "o_level.biology.5090.2007.s.1.q005",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge that a lack of magnesium in plant leaves results in yellowing between veins (interveinal chlorosis).",
+  "classified_topics": {
+    "topic_id": "O-BIO-06",
+    "topic_name": "Plant nutrition",
+    "subtopic_id": "O-BIO-06.3",
+    "subtopic_name": "Mineral nutrition",
+    "confidence": 0.99,
+    "evidence": [
+      "magnesium has structurally integral role in chlorophyll, deficiency produces chlorosis"
+    ],
+    "alternate_topics": []
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Recall of nutrient deficiency symptoms (magnesium deficiency).",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard MCQ with clear answer and no extraction issues.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing magnesium deficiency with other nutrient deficiencies such as iron (which causes chlorosis across entire leaf) or with general nutrient overall weakness.",
+      "Thinking magnesium deficiency leads to overall dark green leaves rather than interveinal yellowing"
+    ],
+    "keywords": [
+      "magnesium",
+      "chlorophyll",
+      "interveinal chlorosis",
+      "leaf yellowing",
+      "plant nutrition",
+      "mineral nutrients"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Magnesium is a central atom in chlorophyll; its deficiency causes interveinal chlorosis (yellowing between veins).",
+    "solution_steps": [
+      "Recall that magnesium is needed for chlorophyll synthesis.",
+      "Understand that a deficiency results in yellowing between veins rather than uniform yellow or other symptoms."
+    ],
+    "option_explanations": {
+      "A": "All leaves very dark green would suggest high chlorophyll, not deficiency.",
+      "B": "Leaves yellow between the veins is the classic symptom of magnesium deficiency.",
+      "C": "Wilting is not a primary symptom of magnesium deficiency; it may occur in severe stress but not characteristic.",
+      "D": "Young leaves becoming long and thin is not associated with magnesium deficiency."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.8,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 3.3,
+          "matched_terms": [
+            "between",
+            "ions",
+            "leaves",
+            "magnesium",
+            "plant",
+            "wilting"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 2.5,
+          "matched_terms": [
+            "between",
+            "ions",
+            "leaves",
+            "magnesium",
+            "wilting"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.2",
+          "subtopic_name": "Leaf structure",
+          "score": 1.8,
+          "matched_terms": [
+            "leaves",
+            "plant",
+            "thin"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-15",
+          "topic_name": "Coordination and response in plants",
+          "subtopic_id": "O-BIO-15.1",
+          "subtopic_name": "Plant hormones and tropisms",
+          "score": 1.8,
+          "matched_terms": [
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 1.65,
+          "matched_terms": [
+            "green",
+            "plant"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-06.1",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.3",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

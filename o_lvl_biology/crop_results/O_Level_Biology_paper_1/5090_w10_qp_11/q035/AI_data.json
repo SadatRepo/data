@@ -1,0 +1,260 @@
+{
+  "question_id": "o_level.biology.5090.2010.w.11.q035",
+  "status": "ok",
+  "question_explanation": "Identify which part of the female reproductive system (X, Y or Z) is the site where embryonic cells undergo mitosis during pregnancy.",
+  "classified_topics": {
+    "topic_id": "O-BIO-16",
+    "topic_name": "Development of organisms and continuity of life",
+    "subtopic_id": "O-BIO-16.1",
+    "subtopic_name": "Nuclear division",
+    "confidence": 0.9,
+    "alternate_topics": [
+      "O-BIO-16.4"
+    ],
+    "evidence": [
+      "The question asks where mitosis (a form of nuclear division) occurs in embryonic cells during pregnancy.",
+      "Mitosis is covered under the subtopic 'Nuclear division' (O-BIO-16.1).",
+      "The location (uterus) is identified from the diagram, but the core concept being tested is the occurrence of mitosis."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must interpret the diagram to label the structures, understand that the embryo implants in the uterus, and apply the concept that embryonic cells divide by mitosis there.",
+    "drivers": [
+      "diagram_interpretation",
+      "table_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard curriculum question with clear visual and textual information; no urgent issues detected.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "diagram interpretation",
+      "table interpretation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Embryo remains in the fallopian tube during pregnancy",
+      "Mitosis occurs in the mother's tissues rather than the embryo"
+    ],
+    "keywords": [
+      "embryo",
+      "mitosis",
+      "pregnancy",
+      "uterus",
+      "female reproductive system"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Embryonic cells divide by mitosis in the uterus (location Z) during pregnancy.",
+    "solution_steps": [
+      "Identify the structures labelled X, Y and Z in the diagram: X = fallopian tube, Y = ovary, Z = uterine wall.",
+      "Recall that after fertilisation the zygote implants in the uterine wall and the embryo develops there.",
+      "Mitosis (nuclear division) occurs in the cells of the developing embryo, which are located in the uterus.",
+      "Select the table entry that marks 'takes place' for Z and 'does not take place' for X and Y – this corresponds to option C."
+    ],
+    "option_explanations": {
+      "A": "Does not correctly indicate the site of embryonic mitosis.",
+      "B": "Incorrect pattern of mitotic activity for the labelled structures.",
+      "C": "Correctly shows that mitosis occurs in the uterus (Z) and not in the fallopian tube (X) or ovary (Y).",
+      "D": "Incorrect representation of mitotic sites."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and diagram visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Diagram is complete and clearly labeled."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 3.0,
+          "matched_terms": [
+            "cells",
+            "during",
+            "embryo",
+            "female",
+            "reproductive",
+            "system"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.1",
+          "subtopic_name": "Circulatory system",
+          "score": 2.65,
+          "matched_terms": [
+            "system",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.2",
+          "subtopic_name": "Organisation of cells",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.3",
+          "subtopic_name": "Specialised cells and microscopy",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.3,
+          "matched_terms": [
+            "cells",
+            "during",
+            "system",
+            "through"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of female reproductive system with labels X (fallopian tube), Y (ovary), Z (uterus wall). Table below asks where mitosis occurs in embryo cells during pregnancy, with columns X, Y, Z and rows A-D.",
+      "missing_or_ambiguous": [
+        "All required visual information (diagram labels, table structure, question text) is present in the first image."
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and diagram visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Diagram is complete and clearly labeled."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-16",
+      "subtopic_id": "O-BIO-16.4",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-16.2",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-16",
+      "subtopic_id": "O-BIO-16.1",
+      "confidence": 0.9,
+      "correct_option": "C",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

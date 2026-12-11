@@ -1,0 +1,260 @@
+{
+  "question_id": "o_level.biology.5090.2011.w.12.q007",
+  "status": "ok",
+  "question_explanation": "Identify, from a leaf transverse section diagram, which labelled cells transport water into the leaf and which transport sugars out of the leaf.",
+  "classified_topics": {
+    "topic_id": "O-BIO-07",
+    "topic_name": "Transport in flowering plants",
+    "subtopic_id": "O-BIO-07.1",
+    "subtopic_name": "Xylem and phloem",
+    "confidence": 0.97,
+    "evidence": [
+      "Xylem conducts water into the leaf and phloem conducts sugars out of the leaf",
+      "Diagram label Q corresponds to xylem cells, label R to phloem cells"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Candidate must interpret a labelled leaf diagram, recall the functions of xylem and phloem, and match these to the table of options.",
+    "drivers": [
+      "diagram_interpretation",
+      "table_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question is standard content with clear visual information; low risk of extraction error.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "visual_interpretation",
+      "conceptual_understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing xylem with phloem and assuming all vascular cells transport sugars"
+    ],
+    "keywords": [
+      "xylem",
+      "phloem",
+      "water",
+      "sugars",
+      "leaf",
+      "vascular"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Label Q denotes xylem cells that conduct water into the leaf, and label R denotes phloem cells that conduct sugars out of the leaf.",
+    "solution_steps": [
+      "Examine the leaf cross‑section diagram and note the labels.",
+      "Recognise that the vascular bundle contains xylem (water transport) and phloem (sugar transport).",
+      "From the diagram, label Q is the xylem tissue and label R is the phloem tissue.",
+      "Match these functions to the table of options: water → Q, sugars → R.",
+      "Select the option that lists Q for water and R for sugars, which is option C."
+    ],
+    "option_explanations": {
+      "A": "P is an epidermal cell, not involved in bulk transport of water or sugars.",
+      "B": "P is not a vascular cell; it cannot conduct sugars.",
+      "C": "Correct – Q (xylem) conducts water into the leaf and R (phloem) conducts sugars out.",
+      "D": "Reverses the functions; R (phloem) does not conduct water."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full question and table visible",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full diagram visible with labels P, Q, R, S",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.3,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 3.95,
+          "matched_terms": [
+            "cells",
+            "into",
+            "out",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.2",
+          "subtopic_name": "Leaf structure",
+          "score": 2.65,
+          "matched_terms": [
+            "cells",
+            "leaf"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 2.5,
+          "matched_terms": [
+            "cells",
+            "into",
+            "leaf",
+            "out",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 2.5,
+          "matched_terms": [
+            "cells",
+            "into",
+            "leaf",
+            "out",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.2",
+          "subtopic_name": "Organisation of cells",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram labels P, Q, R, S identifying leaf structures; table options A-D linking these labels to functions 'conduct water' and 'conduct sugars'.",
+      "missing_or_ambiguous": [
+        "none"
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full question and table visible",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full diagram visible with labels P, Q, R, S",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-07",
+      "subtopic_id": "O-BIO-07.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-06.2",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-07",
+      "subtopic_id": "O-BIO-07.1",
+      "confidence": 0.95,
+      "correct_option": "C",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

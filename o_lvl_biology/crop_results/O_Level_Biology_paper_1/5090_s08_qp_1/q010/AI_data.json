@@ -1,0 +1,263 @@
+{
+  "question_id": "o_level.biology.5090.2008.s.1.q010",
+  "status": "ok",
+  "question_explanation": "The candidate must identify the organ in the digestive system that secretes the proteolytic enzyme capable of breaking down coagulated egg albumen.",
+  "classified_topics": {
+    "topic_id": "O-BIO-08",
+    "topic_name": "Human nutrition",
+    "subtopic_id": "O-BIO-08.2",
+    "subtopic_name": "Alimentary canal",
+    "confidence": 0.96,
+    "alternate_topics": [
+      "O-BIO-05.1"
+    ],
+    "evidence": [
+      "The question asks which organ of the digestive system produces the enzyme that digests coagulated egg albumen.",
+      "Syllabus O-BIO-08.2 requires identification of the main regions of the digestive system, including the pancreas."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "The question requires recall of which digestive organ produces proteolytic enzymes (pancreas). No calculation or data interpretation is needed.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The answer is clearly indicated in the mark scheme and the question is straightforward; no further review is required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Salivary glands produce proteases that digest proteins",
+      "The stomach is the only source of protein‑digesting enzymes"
+    ],
+    "keywords": [
+      "enzyme",
+      "pancreas",
+      "trypsin",
+      "digestion",
+      "egg albumen"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Trypsin, a protease that breaks down egg albumen, is secreted by the pancreas.",
+    "solution_steps": [
+      "Recognise that the enzyme acting on coagulated egg albumen must be a protease.",
+      "Recall that the main proteases (trypsin, chymotrypsin) are produced by the pancreas and released into the small intestine.",
+      "Eliminate other options: the liver produces bile, not proteases; salivary glands produce amylase for starch; the stomach wall secretes pepsin which works only in a strongly acidic environment, not the conditions shown in the experiment.",
+      "Select the pancreas as the correct source."
+    ],
+    "option_explanations": {
+      "A": "The liver secretes bile for fat emulsification, not a proteolytic enzyme for egg albumen.",
+      "B": "The pancreas secretes trypsin and other proteases that digest proteins such as egg albumen.",
+      "C": "Salivary glands produce amylase, which digests starch, not proteins.",
+      "D": "The stomach wall secretes pepsin, which requires a highly acidic environment; the experiment shows activity in dilute acid and alkali, typical of pancreatic enzymes."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full question text and diagram visible.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Diagram is clear and complete.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 3.5,
+          "matched_terms": [
+            "acid",
+            "after",
+            "effect",
+            "investigate",
+            "liver",
+            "system",
+            "up"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 3.5,
+          "matched_terms": [
+            "digestive",
+            "glands",
+            "liver",
+            "pancreas",
+            "salivary",
+            "stomach",
+            "system"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.1",
+          "subtopic_name": "Mammalian nervous system",
+          "score": 2.65,
+          "matched_terms": [
+            "glands",
+            "system"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.3",
+          "subtopic_name": "Mammalian hormones",
+          "score": 2.5,
+          "matched_terms": [
+            "diagram",
+            "effect",
+            "glands",
+            "pancreas",
+            "produced"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 2.3,
+          "matched_terms": [
+            "liver",
+            "system"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram showing five test tubes in a water bath containing coagulated egg albumen. Labels indicate contents: 'enzyme and dilute acid', 'enzyme and dilute alkali', 'enzyme and water', 'dilute acid', 'dilute alkali'. Visual evidence shows enzyme activity (change in coagulated egg albumen volume) in tubes with 'enzyme and dilute acid' and 'enzyme and dilute alkali' compared to controls.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full question text and diagram visible.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Diagram is clear and complete.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.2",
+      "confidence": 0.7,
+      "second_choice_subtopic_id": "O-BIO-05.1",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": "question focuses on enzyme production location, which is covered in the digestive system subtopic but also relates to enzyme action"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-05",
+      "subtopic_id": "O-BIO-05.1",
+      "confidence": 0.98,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

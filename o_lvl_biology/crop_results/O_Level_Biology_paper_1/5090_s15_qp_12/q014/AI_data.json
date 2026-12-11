@@ -1,0 +1,258 @@
+{
+  "question_id": "o_level.biology.5090.2015.s.12.q014",
+  "status": "ok",
+  "question_explanation": "Interpret the pressure‑time graph of the aorta and left ventricle to identify which cardiac event causes the rise in aortic pressure between points X and Y.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.2",
+    "subtopic_name": "Heart",
+    "confidence": 0.97,
+    "alternate_topics": [],
+    "evidence": [
+      "The pressure rise in the aorta occurs when the left ventricle contracts and ejects blood into the aorta (systole).",
+      "The graph shows a steep increase in left‑ventricular pressure coincident with the increase in aortic pressure between points X and Y."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must read a graph and link the observed pressure change to the correct phase of the cardiac cycle.",
+    "drivers": [
+      "graph_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is clear, well‑specified and the answer is unambiguous; no further review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "graph_interpretation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing atrial contraction with the rise in aortic pressure.",
+      "Thinking ventricular relaxation raises aortic pressure."
+    ],
+    "keywords": [
+      "aorta",
+      "left ventricle",
+      "pressure",
+      "ventricular contraction",
+      "systole"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "During ventricular systole the left ventricle contracts, forcing blood into the aorta and raising its pressure.",
+    "solution_steps": [
+      "Identify the aortic pressure curve and locate points X and Y.",
+      "Observe that the left‑ventricular pressure rises sharply just after point X, indicating ventricular contraction.",
+      "Recognise that blood ejected from the contracting left ventricle enters the aorta, causing the aortic pressure to increase between X and Y."
+    ],
+    "option_explanations": {
+      "A": "Left‑atrial contraction occurs earlier in the cardiac cycle and does not produce the marked rise in aortic pressure shown.",
+      "B": "Correct – contraction of the left ventricle (systole) pushes blood into the aorta, raising its pressure.",
+      "C": "Relaxation of the left atrium reduces atrial pressure but does not raise aortic pressure.",
+      "D": "Relaxation of the left ventricle (diastole) lowers ventricular pressure and would not cause an increase in aortic pressure."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full diagram and question text visible",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Diagram crop shows X and Y points on aorta curve, labels clear",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 3.15,
+          "matched_terms": [
+            "contraction",
+            "heart",
+            "left"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.5,
+          "matched_terms": [
+            "10",
+            "complete",
+            "during",
+            "heart",
+            "pressure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 2.0,
+          "matched_terms": [
+            "10",
+            "between",
+            "changes",
+            "pressure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 2.0,
+          "matched_terms": [
+            "between",
+            "causes",
+            "during",
+            "heart"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 2.0,
+          "matched_terms": [
+            "10",
+            "between",
+            "changes",
+            "during"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram shows pressure in aorta (upper curve) and left ventricle (lower curve) over time (0-0.8s), with points X and Y on aorta curve; options A-D are text choices",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full diagram and question text visible",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Diagram crop shows X and Y points on aorta curve, labels clear",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.2",
+      "confidence": 0.97,
+      "second_choice_subtopic_id": "O-BIO-11.1",
+      "second_choice_confidence": 0.65,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 0.9,
+      "correct_option": "B",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

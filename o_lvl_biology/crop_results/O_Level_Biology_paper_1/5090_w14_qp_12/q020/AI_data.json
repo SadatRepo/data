@@ -1,0 +1,189 @@
+{
+  "question_id": "o_level.biology.5090.2014.w.12.q020",
+  "status": "ok",
+  "question_explanation": "The question asks which process keeps a person’s body temperature stable when they are cold.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.4",
+    "subtopic_name": "Homeostasis",
+    "confidence": 0.96,
+    "alternate_topics": [
+      "O-BIO-14.5"
+    ],
+    "evidence": [
+      "process maintaining body temperature",
+      "homeostasis regulates temperature"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Requires recall of the definition of homeostasis and its role in temperature regulation.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard recall question with no ambiguities.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "definition",
+    "common_misconceptions": [
+      "Sweating is used to keep warm when cold",
+      "Vasodilation helps maintain body temperature in the cold"
+    ],
+    "keywords": [
+      "body temperature",
+      "homeostasis",
+      "temperature control",
+      "cold"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Homeostasis is the regulatory process that maintains body temperature within a narrow range, especially when the body is cold.",
+    "solution_steps": [
+      "Identify that the question asks for the overall process that keeps temperature stable.",
+      "Recall that homeostasis is the body's mechanism for maintaining internal conditions, including temperature.",
+      "Select the option that names this process."
+    ],
+    "option_explanations": {
+      "A": "Excretion is the removal of waste products and does not regulate temperature.",
+      "B": "Homeostasis is the overall regulatory system that maintains a constant internal body temperature.",
+      "C": "Sweating causes heat loss and is used when the body is too hot, not when it is cold.",
+      "D": "Vasodilation increases heat loss; when cold the body uses vasoconstriction instead."
+    },
+    "answer_confidence": 0.97,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.5",
+          "subtopic_name": "Temperature control",
+          "score": 4.15,
+          "matched_terms": [
+            "body",
+            "maintaining",
+            "sweating",
+            "temperature",
+            "vasodilation"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.1",
+          "subtopic_name": "Excretion",
+          "score": 2.8,
+          "matched_terms": [
+            "excretion"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.2",
+          "subtopic_name": "Effects of temperature and pH",
+          "score": 2.15,
+          "matched_terms": [
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.4",
+          "subtopic_name": "Homeostasis",
+          "score": 2.15,
+          "matched_terms": [
+            "homeostasis"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.3",
+          "subtopic_name": "Immunity",
+          "score": 2.0,
+          "matched_terms": [
+            "body",
+            "excretion",
+            "not",
+            "process"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.4",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": "O-BIO-14.5",
+      "second_choice_confidence": 0.01,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.5",
+      "confidence": 0.95,
+      "correct_option": "B",
+      "answer_confidence": 0.97
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

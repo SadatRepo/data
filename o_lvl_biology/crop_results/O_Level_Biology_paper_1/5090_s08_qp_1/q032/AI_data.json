@@ -1,0 +1,186 @@
+{
+  "question_id": "o_level.biology.5090.2008.s.1.q032",
+  "status": "ok",
+  "question_explanation": "Identifies the cause of reduced rainfall after deforestation by linking it to decreased transpiration.",
+  "classified_topics": {
+    "topic_id": "O-BIO-07",
+    "topic_name": "Transport in flowering plants",
+    "subtopic_id": "O-BIO-07.2",
+    "subtopic_name": "Water uptake and transpiration",
+    "confidence": 0.95,
+    "alternate_topics": [],
+    "evidence": [
+      "deforestation reduces transpiration, lowering rainfall"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "requires recall of the role of transpiration in the water cycle",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "straightforward MCQ with a clear mark‑scheme answer",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "thinking reduction in photosynthesis causes less rainfall",
+      "assuming increased respiration affects rainfall"
+    ],
+    "keywords": [
+      "deforestation",
+      "transpiration",
+      "rainfall",
+      "water cycle",
+      "tropical forest"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Reduced transpiration from fewer trees supplies less water vapour to the atmosphere, decreasing rainfall.",
+    "solution_steps": [
+      "Recognise that trees lose water by transpiration.",
+      "Understand that transpired water contributes to atmospheric moisture and cloud formation.",
+      "Realise that removing trees lowers transpiration, so less moisture reaches the atmosphere.",
+      "Conclude that rainfall decreases."
+    ],
+    "option_explanations": {
+      "A": "Photosynthesis does not directly affect atmospheric moisture.",
+      "B": "Correct – transpiration provides water vapour needed for rain.",
+      "C": "Flooding is a result of excess water, not a cause of reduced rainfall.",
+      "D": "Respiration does not significantly influence rainfall."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.2",
+          "subtopic_name": "Aerobic respiration",
+          "score": 3.3,
+          "matched_terms": [
+            "large",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.1",
+          "subtopic_name": "Respiration",
+          "score": 2.8,
+          "matched_terms": [
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 2.8,
+          "matched_terms": [
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 2.65,
+          "matched_terms": [
+            "photosynthesis",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 2.0,
+          "matched_terms": [
+            "not",
+            "photosynthesis",
+            "respiration",
+            "transpiration"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.4",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-07",
+      "subtopic_id": "O-BIO-07.2",
+      "confidence": 0.95,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

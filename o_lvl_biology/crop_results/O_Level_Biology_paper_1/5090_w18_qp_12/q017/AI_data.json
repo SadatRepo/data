@@ -1,0 +1,202 @@
+{
+  "question_id": "o_level.biology.5090.2018.w.12.q017",
+  "status": "ok",
+  "question_explanation": "Tests whether students understand that anaerobic muscle activity leads to production of lactic acid, which diffuses into blood and reduces its pH.",
+  "classified_topics": {
+    "topic_id": "O-BIO-10",
+    "topic_name": "Respiration",
+    "subtopic_id": "O-BIO-10.3",
+    "subtopic_name": "Anaerobic respiration",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Anaerobic respiration in muscle cells produces lactic acid"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires recall of anaerobic metabolism products and understanding of acid-base effect on blood pH.",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard question with no errors",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "believing CO2 from anaerobic respiration lowers pH",
+      "confusing ethanol with lactic acid"
+    ],
+    "keywords": [
+      "anaerobic respiration",
+      "lactic acid",
+      "acidosis"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Lactic acid produced in muscles diffuses into blood and lowers pH",
+    "solution_steps": [
+      "Anaerobic respiration produces lactate",
+      "Lactate ions dissociate to lactic acid",
+      "Acidic lactic acid lowers blood pH"
+    ],
+    "option_explanations": {
+      "A": "CO2 can lower pH but it is characteristic of aerobic respiration and not the primary cause here",
+      "B": "Ethanol is not produced from muscle cell anaerobic respiration",
+      "C": "Correct: lactate diffuses into blood causing acidification",
+      "D": "Oxygen removal is unrelated to pH change in this context"
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 4.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 12.6986,
+          "matched_terms": [
+            "Anaerobic respiration",
+            "acid",
+            "anaerobic",
+            "blood",
+            "lactic",
+            "oxygen",
+            "removed",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.2",
+          "subtopic_name": "Aerobic respiration",
+          "score": 8.5486,
+          "matched_terms": [
+            "Aerobic respiration",
+            "oxygen",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 5.1,
+          "matched_terms": [
+            "acid",
+            "anaerobic",
+            "blood",
+            "cells",
+            "into",
+            "lactic",
+            "oxygen",
+            "removed",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 4.65,
+          "matched_terms": [
+            "acid",
+            "blood",
+            "carbon",
+            "cells",
+            "dioxide",
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 4.3,
+          "matched_terms": [
+            "acid",
+            "cell",
+            "cells",
+            "into"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.3",
+      "confidence": 0.98,
+      "correct_option": "C",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

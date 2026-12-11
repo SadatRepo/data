@@ -1,0 +1,191 @@
+{
+  "question_id": "o_level.biology.5090.2010.w.12.q004",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of how vitamin C influences cholesterol metabolism and asks for dietary advice that would reduce coronary heart disease risk.",
+  "classified_topics": {
+    "topic_id": "O-BIO-08",
+    "topic_name": "Human nutrition",
+    "subtopic_id": "O-BIO-08.1",
+    "subtopic_name": "Diet",
+    "confidence": 0.99,
+    "evidence": [
+      "Vitamin C changes cholesterol into a form which is less likely to be deposited in artery walls.",
+      "Dietary advice about oranges and butter relates to heart disease prevention"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires understanding of the effect of vitamin C on cholesterol and a basic nutritional strategy to lower heart disease risk.",
+    "drivers": [
+      "conceptual",
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Answer is directly supplied in the mark scheme; no additional verification needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [],
+    "keywords": [
+      "vitamin C",
+      "cholesterol",
+      "heart disease",
+      "oranges",
+      "butter",
+      "diet"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Oranges provide vitamin C which alters LDL to a less atherogenic form; butter is high in cholesterol and raises risk.",
+    "solution_steps": [
+      "Recall vitamin C modifies cholesterol.",
+      "Recall butter is high in cholesterol.",
+      "Combine these to select the correct dietary advice."
+    ],
+    "option_explanations": {
+      "A": "Bread is neutral, this option does not address cholesterol modification.",
+      "B": "Butter is high in cholesterol; this option increases risk of artery deposition.",
+      "C": "More meat increases cholesterol; adding oranges does not compensate.",
+      "D": "Oranges provide vitamin C that beneficially modifies cholesterol, butter is reduced – correct answer."
+    },
+    "answer_confidence": 0.96,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 4.3,
+          "matched_terms": [
+            "disease",
+            "heart",
+            "into",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 3.65,
+          "matched_terms": [
+            "coronary",
+            "disease",
+            "heart",
+            "walls"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.2",
+          "subtopic_name": "Asexual and sexual reproduction",
+          "score": 2.0,
+          "matched_terms": [
+            "changes",
+            "form",
+            "into",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 1.8,
+          "matched_terms": [
+            "heart",
+            "into",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 1.8,
+          "matched_terms": [
+            "disease",
+            "into",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.1",
+      "confidence": 0.98,
+      "correct_option": "D",
+      "answer_confidence": 0.96
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "question_id": "o_level.biology.5090.2022.s.11.q022",
+  "status": "ok",
+  "question_explanation": "Interpret a body‑temperature graph and match period changes to causes of heat gain and heat loss, testing knowledge of human thermoregulation.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.5",
+    "subtopic_name": "Temperature control",
+    "confidence": 0.9625,
+    "evidence": [
+      "Graph showing a rise in body temperature during period 1 (corresponding to vigourous exercise) and a fall during period 2 (associated with prolonged sweating).",
+      "Options list causes that directly relate to regulation of body temperature (exercise, shivering, sweating)."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "requires reading a time‑temperature graph, interpreting physiological responses, and linking them to the provided options.",
+    "drivers": [
+      "graph_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Answer is supplied in the mark scheme; no ambiguity detected.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "interpret graph data",
+      "link physiological processes to outcomes",
+      "understand heat regulation mechanisms"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing shivering with heat generation",
+      "assuming increased air temperature causes a fall in body temperature",
+      "overestimating the effect of exercise on cooling"
+    ],
+    "keywords": [
+      "body temperature",
+      "thermoregulation",
+      "exercise",
+      "shivering",
+      "sweating",
+      "heat loss",
+      "heat production"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Body temperature rises with vigorous exercise due to increased metabolic heat, and falls during prolonged sweating as heat is removed.",
+    "solution_steps": [
+      "Read the graph to note the temperature rise in period 1 and the fall in period 2.",
+      "Identify that a rise in body temperature is expected during vigorous exercise.",
+      "Recognise that a temperature drop during the later period corresponds to heat loss through sweating.",
+      "Match these observations to option C in the table."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – reduced air temperature would cool the body, not raise it; increased air temperature would typically increase body temperature, contrary to the observed cooling in period 2.",
+      "B": "Incorrect – shivering raises body temperature, not lowers it; this option mis‑matches period 2.",
+      "C": "Correct – vigorous exercise causes a rise in body temperature, and prolonged sweating produces cooling, matching the graph’s pattern.",
+      "D": "Incorrect – shivering would raise temperature, not lower it, so this option is inconsistent with the graph."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full graph and table visible"
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Graph is complete and matches question image"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.5",
+          "subtopic_name": "Temperature control",
+          "score": 3.65,
+          "matched_terms": [
+            "body",
+            "shivering",
+            "sweating",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.2",
+          "subtopic_name": "Effects of temperature and pH",
+          "score": 2.65,
+          "matched_terms": [
+            "changes",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.0,
+          "matched_terms": [
+            "body",
+            "exercise",
+            "temperature",
+            "vigorous"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.3",
+          "subtopic_name": "Immunity",
+          "score": 1.5,
+          "matched_terms": [
+            "against",
+            "body",
+            "reduced"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 1.0,
+          "matched_terms": [
+            "against",
+            "temperature"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph of body temperature (y-axis: 36-39°C, x-axis: time 0-100 min) with periods 1 and 2 marked; table with options A-D for causes in periods 1 and 2",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full graph and table visible"
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Graph is complete and matches question image"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.5",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-14.4",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.5",
+      "confidence": 0.95,
+      "correct_option": "C",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "question_id": "o_level.biology.5090.2015.w.12.q038",
+  "status": "ok",
+  "question_explanation": "The question asks which row correctly matches the chromosomes contributed by the mother’s ovum and father’s sperm with the resulting sex of the baby.",
+  "classified_topics": {
+    "topic_id": "O-BIO-17",
+    "topic_name": "Inheritance",
+    "subtopic_id": "O-BIO-17.3",
+    "subtopic_name": "Inheritance",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Sex of a baby is determined by the combination of sex chromosomes contributed by the mother (always X) and the father (X or Y).",
+      "The table asks to match chromosome contributions to the correct sex of the baby."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The answer requires simple recall of the X‑Y sex‑determination system and reading a table.",
+    "drivers": [
+      "recall",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The concept is straightforward and the correct answer is unambiguous; no further review is needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "table_interpretation"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Thinking the mother can contribute a Y chromosome.",
+      "Assuming a Y chromosome from the father always produces a female baby."
+    ],
+    "keywords": [
+      "X chromosome",
+      "Y chromosome",
+      "sex determination",
+      "male",
+      "female"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "A male baby results from an X chromosome from the mother and a Y chromosome from the father.",
+    "solution_steps": [
+      "1. Recognise that an egg (ovum) always carries an X chromosome.",
+      "2. The sperm can carry either an X or a Y chromosome.",
+      "3. If the sperm contributes a Y chromosome, the combination is X (mother) + Y (father) → male.",
+      "4. Locate the row with X in the mother’s column, Y in the father’s column, and ‘male’ in the sex column – this is row B."
+    ],
+    "option_explanations": {
+      "A": "Both parents contribute X chromosomes; this would produce a female, not a male.",
+      "B": "Mother X + Father Y → male (correct).",
+      "C": "Mother cannot contribute a Y chromosome; also X from father would give male, not female.",
+      "D": "Mother X + Father Y produces a male, but the row states female, so it is incorrect."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete table visible with all required data",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 2.0,
+          "matched_terms": [
+            "female",
+            "male",
+            "mother",
+            "sperm"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.3",
+          "subtopic_name": "Inheritance",
+          "score": 1.0,
+          "matched_terms": [
+            "chromosome",
+            "sex"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 0.5,
+          "matched_terms": [
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 0.5,
+          "matched_terms": [
+            "baby"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.1",
+          "subtopic_name": "Nuclear division",
+          "score": 0.5,
+          "matched_terms": [
+            "chromosome"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table with columns 'chromosome in mother’s ovum', 'chromosome in father’s sperm', 'sex of baby' and rows A-D showing chromosome combinations and resulting baby sex",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete table visible with all required data",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-17",
+      "subtopic_id": "O-BIO-17.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-16.4",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-17",
+      "subtopic_id": "O-BIO-17.3",
+      "confidence": 0.95,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

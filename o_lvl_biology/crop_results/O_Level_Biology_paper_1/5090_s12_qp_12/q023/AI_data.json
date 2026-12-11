@@ -1,0 +1,195 @@
+{
+  "question_id": "o_level.biology.5090.2012.s.12.q023",
+  "status": "ok",
+  "question_explanation": "Identify which option represents a clinical sign of diabetes mellitus.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.6",
+    "subtopic_name": "Blood glucose control",
+    "confidence": 0.95,
+    "alternate_topics": [
+      "O-BIO-12"
+    ],
+    "evidence": [
+      "raised blood glucose levels",
+      "signs of diabetes mellitus are listed under blood glucose control subtopic",
+      "question asks for a sign of diabetes mellitus"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The question requires recalling a basic fact about diabetes mellitus; no calculation or interpretation is needed.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The answer is unambiguous and directly stated in the syllabus; minimal review required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Diabetes is caused by too much insulin",
+      "Diabetes always causes anaemia"
+    ],
+    "keywords": [
+      "diabetes",
+      "blood glucose",
+      "sign",
+      "hyperglycaemia"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Raised blood glucose levels is a hallmark sign of diabetes mellitus.",
+    "solution_steps": [
+      "Recall that diabetes mellitus is characterised by hyperglycaemia (elevated blood glucose).",
+      "Compare each option with this definition.",
+      "Select the option that states raised blood glucose levels."
+    ],
+    "option_explanations": {
+      "A": "Lack of haemoglobin causes anaemia, not a sign of diabetes mellitus.",
+      "B": "Correct: hyperglycaemia (raised blood glucose) is a primary sign of diabetes mellitus.",
+      "C": "Reduced urine production is not typical of diabetes; diabetes usually causes increased urine output.",
+      "D": "Diabetes mellitus involves insufficient insulin (type 1) or insulin resistance (type 2), not excess insulin."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 5.8,
+          "matched_terms": [
+            "blood",
+            "diabetes",
+            "glucose",
+            "insulin",
+            "urine"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 3.15,
+          "matched_terms": [
+            "blood",
+            "glucose",
+            "production"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 2.0,
+          "matched_terms": [
+            "blood",
+            "glucose",
+            "not",
+            "urine"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 1.5,
+          "matched_terms": [
+            "blood",
+            "not",
+            "reduced"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.6",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

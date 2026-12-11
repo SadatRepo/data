@@ -1,0 +1,210 @@
+{
+  "question_id": "o_level.biology.5090.2021.w.11.q037",
+  "status": "ok",
+  "question_explanation": "Determine which of the four statements about chromosomes (DNA content, gene location, effect of meiosis on chromosome number, and human chromosome count) are correct.",
+  "classified_topics": {
+    "topic_id": "O-BIO-17",
+    "topic_name": "Inheritance",
+    "subtopic_id": "O-BIO-17.3",
+    "subtopic_name": "Inheritance",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "Statement 1: Chromosomes are long DNA molecules.",
+      "Statement 2: Genes are located on chromosomes.",
+      "Statement 3: Meiosis reduces chromosome number, it does not keep it the same.",
+      "Statement 4: Normal human diploid chromosome number is 46."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The question requires recall of basic facts about chromosome structure, gene location, meiosis, and human chromosome number.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question is straightforward factual recall with a clear mark‑scheme answer; no ambiguity or special review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Meiosis keeps chromosome number the same (instead of halving it).",
+      "Human chromosome number is 23 (instead of 46).",
+      "Genes are not found on chromosomes."
+    ],
+    "keywords": [
+      "chromosome",
+      "DNA",
+      "gene",
+      "meiosis",
+      "human chromosome number"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Statements 1, 2 and 4 are correct; statement 3 is incorrect because meiosis halves the chromosome number.",
+    "solution_steps": [
+      "Verify statement 1: A chromosome is a long molecule of DNA – true.",
+      "Verify statement 2: Genes are found on chromosomes – true.",
+      "Verify statement 3: Meiosis reduces chromosome number to half, it does not keep it the same – false.",
+      "Verify statement 4: The normal human diploid chromosome number is 46 – true."
+    ],
+    "option_explanations": {
+      "A": "Includes statement 3, which is incorrect.",
+      "B": "Correctly lists the true statements 1, 2 and 4.",
+      "C": "Includes statement 3 and omits the true statements 1 and 4.",
+      "D": "Omits the true statements 1 and 2."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.1",
+          "subtopic_name": "Nuclear division",
+          "score": 6.65,
+          "matched_terms": [
+            "cell",
+            "chromosome",
+            "chromosomes",
+            "division",
+            "dna",
+            "genes",
+            "human",
+            "meiosis",
+            "not",
+            "number"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.2",
+          "subtopic_name": "DNA",
+          "score": 4.15,
+          "matched_terms": [
+            "cell",
+            "dna",
+            "molecule",
+            "not",
+            "same"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.3",
+          "subtopic_name": "Inheritance",
+          "score": 4.0,
+          "matched_terms": [
+            "46",
+            "cell",
+            "chromosome",
+            "chromosomes",
+            "dna",
+            "meiosis",
+            "number",
+            "some"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 2.65,
+          "matched_terms": [
+            "cell",
+            "dna"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.3",
+          "subtopic_name": "Translocation",
+          "score": 2.0,
+          "matched_terms": [
+            "cell",
+            "human",
+            "long",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-16",
+      "subtopic_id": "O-BIO-16.1",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-17.2",
+      "second_choice_confidence": 0.1,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-17",
+      "subtopic_id": "O-BIO-17.3",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

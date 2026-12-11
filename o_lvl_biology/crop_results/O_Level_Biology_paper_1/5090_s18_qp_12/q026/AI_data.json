@@ -1,0 +1,198 @@
+{
+  "question_id": "o_level.biology.5090.2018.s.12.q026",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of the conditions required for industrial fermentation production of penicillin, asking which listed substance is not needed.",
+  "classified_topics": {
+    "topic_id": "O-BIO-12",
+    "topic_name": "Disease and immunity",
+    "subtopic_id": "O-BIO-12.2",
+    "subtopic_name": "Antibiotics",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "The question concerns the large‑scale production of the antibiotic penicillin in fermenters, which belongs to the Antibiotics subtopic of the Disease and immunity unit."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires recall of the nutrients and conditions needed for penicillin fermentation and identification of the one that is not required.",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard recall question with a clear answer; low risk of extraction or interpretation errors.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Carbon dioxide is required as an input for penicillin fermentation"
+    ],
+    "keywords": [
+      "penicillin",
+      "fermentation",
+      "antibiotics",
+      "carbon dioxide",
+      "mineral ions",
+      "oxygen",
+      "sugar"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Carbon dioxide is a metabolic by‑product of the fermentation process and is not supplied as a nutrient for penicillin production.",
+    "solution_steps": [
+      "Penicillin is produced by the fungus Penicillium in an aerobic fermentation.",
+      "The fungus requires a carbon source (sugar), mineral ions for growth, and oxygen for aerobic metabolism.",
+      "Carbon dioxide is generated during metabolism but is not added to the fermenter as a required substance.",
+      "Therefore, carbon dioxide is the substance not needed for penicillin production."
+    ],
+    "option_explanations": {
+      "A": "Carbon dioxide is not added to the fermenter as a nutrient; it is produced by the microorganisms.",
+      "B": "Mineral ions are essential for enzyme activity and fungal growth.",
+      "C": "Oxygen is required for the aerobic synthesis of penicillin.",
+      "D": "Sugar provides the carbon source needed for fungal growth and penicillin synthesis."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 3.15,
+          "matched_terms": [
+            "antibiotics",
+            "not",
+            "substance"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 2.8,
+          "matched_terms": [
+            "ions",
+            "mineral",
+            "production"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.5,
+          "matched_terms": [
+            "carbon",
+            "dioxide",
+            "ions",
+            "oxygen",
+            "production"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.1",
+          "subtopic_name": "Biotechnology",
+          "score": 2.5,
+          "matched_terms": [
+            "fermenters",
+            "large",
+            "oxygen",
+            "production",
+            "scale"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.2",
+          "subtopic_name": "DNA",
+          "score": 2.0,
+          "matched_terms": [
+            "needed",
+            "not",
+            "production",
+            "way"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-12.2",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.2",
+      "confidence": 0.99,
+      "correct_option": "A",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

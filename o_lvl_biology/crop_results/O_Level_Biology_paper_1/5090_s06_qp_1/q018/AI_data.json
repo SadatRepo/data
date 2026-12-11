@@ -1,0 +1,265 @@
+{
+  "question_id": "o_level.biology.5090.2006.s.1.q018",
+  "status": "ok",
+  "question_explanation": "Candidates must interpret a respiration apparatus diagram and determine how the movement of a coloured oil drop indicates the gas exchange occurring in germinating peas.",
+  "classified_topics": {
+    "topic_id": "O-BIO-10",
+    "topic_name": "Respiration",
+    "subtopic_id": "O-BIO-10.1",
+    "subtopic_name": "Respiration",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "Diagram shows apparatus used to investigate respiration with peas, sodium hydroxide and a coloured oil drop.",
+      "Options link movement of oil drop to oxygen consumption or carbon dioxide release.",
+      "Mark scheme indicates correct answer is A, confirming focus on oxygen consumption."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires understanding of how respiration changes gas volume in a closed system and interpreting the visual/table information.",
+    "drivers": [
+      "conceptual",
+      "diagram_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question and visual are clear; no ambiguity or extraction issues detected.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "diagram_interpretation",
+      "table_interpretation",
+      "conceptual_understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing oxygen consumption with carbon dioxide release as the cause of oil‑drop movement.",
+      "Assuming the oil drop moves right because CO₂ is produced, ignoring CO₂ absorption by NaOH."
+    ],
+    "keywords": [
+      "respiration",
+      "oil drop",
+      "oxygen consumption",
+      "carbon dioxide absorption",
+      "germinating peas"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The peas consume oxygen; with CO₂ being absorbed by NaOH the total gas volume falls, causing the coloured oil drop to move left (down) on the scale.",
+    "solution_steps": [
+      "Peas respire, using O₂ from the gas phase.",
+      "The NaOH solution absorbs any CO₂ produced, removing it from the gas phase.",
+      "Net effect: decrease in total gas volume/pressure in the tube.",
+      "The decrease pulls the coloured oil drop down the graduated tube, observed as a movement to the left."
+    ],
+    "option_explanations": {
+      "A": "Correct – oil drop moves left because oxygen is used up by the peas, reducing gas volume.",
+      "B": "Incorrect – oxygen consumption does not exactly balance CO₂ release because CO₂ is absorbed by NaOH, so the drop does move.",
+      "C": "Incorrect – although CO₂ is absorbed, the drop still moves due to O₂ consumption; the statement that the drop does not move is false.",
+      "D": "Incorrect – peas do release CO₂ but it is absorbed by NaOH; the net gas volume falls, so the drop moves left, not right."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Complete question text and diagram visible.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Complete diagram visible with all labels.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 4.8,
+          "matched_terms": [
+            "fast",
+            "oxygen",
+            "release",
+            "respiration",
+            "up"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.1",
+          "subtopic_name": "Respiration",
+          "score": 3.8,
+          "matched_terms": [
+            "investigate",
+            "release",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.2",
+          "subtopic_name": "Aerobic respiration",
+          "score": 3.8,
+          "matched_terms": [
+            "oxygen",
+            "release",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 3.0,
+          "matched_terms": [
+            "fast",
+            "investigate",
+            "oxygen",
+            "release",
+            "respiration",
+            "up"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 2.5,
+          "matched_terms": [
+            "carbon",
+            "dioxide",
+            "investigate",
+            "respiration",
+            "used"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of respiration apparatus with thermometer, water bath, test tube containing germinating peas, wire mesh, sodium hydroxide, and a tube with a coloured oil drop connected to a graduated scale. Table below lists options A-D describing changes in the oil drop and explanations.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Complete question text and diagram visible.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Complete diagram visible with all labels.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.1",
+      "confidence": 0.92,
+      "second_choice_subtopic_id": "O-BIO-10.3",
+      "second_choice_confidence": 0.35,
+      "uncertainty_reason": "possible interpretation as anaerobic respiration"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.1",
+      "confidence": 1.0,
+      "correct_option": "A",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

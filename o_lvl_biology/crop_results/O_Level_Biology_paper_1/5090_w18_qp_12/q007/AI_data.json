@@ -1,0 +1,262 @@
+{
+  "question_id": "o_level.biology.5090.2018.w.12.q007",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of how photosynthesis and respiration affect O₂ levels in the air spaces of a leaf, using a leaf cross‑section diagram.",
+  "classified_topics": {
+    "topic_id": "O-BIO-06",
+    "topic_name": "Plant nutrition",
+    "subtopic_id": "O-BIO-06.1",
+    "subtopic_name": "Photosynthesis",
+    "confidence": 0.97,
+    "alternate_topics": [
+      "O-BIO-06.2"
+    ],
+    "evidence": [
+      "The question asks how the oxygen content of the air at point X in a leaf compares to normal atmospheric air in light and dark conditions.",
+      "Understanding that photosynthesis in the light produces O₂, raising its concentration, while respiration in the dark consumes O₂, lowering its concentration, is required.",
+      "The diagram shows leaf structures (stomata, mesophyll) that are sites of gas exchange, linking the question to photosynthetic gas exchange rather than merely leaf anatomy."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must recall that photosynthesis produces oxygen in light and that respiration consumes oxygen in darkness, then apply this to the diagram to choose the correct comparison.",
+    "drivers": [
+      "conceptual",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The correct answer is unambiguous and matches the mark‑scheme; no further review is required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "conceptual understanding of gas exchange in leaves",
+      "application of photosynthesis and respiration concepts"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming oxygen concentration is always higher in illuminated leaves",
+      "Thinking respiration does not affect O₂ levels in the dark"
+    ],
+    "keywords": [
+      "leaf",
+      "photosynthesis",
+      "respiration",
+      "oxygen",
+      "stomata",
+      "mesophyll"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "In light photosynthesis adds O₂ to the leaf air spaces, making the concentration higher than atmospheric; in darkness only respiration occurs, consuming O₂ and lowering the concentration.",
+    "solution_steps": [
+      "Identify point X as being within the air space of the leaf (near stomata/mesophyll).",
+      "Recall that photosynthesis occurs in the light and produces O₂, raising its concentration above that of the surrounding atmosphere.",
+      "Recall that in the dark photosynthesis stops and only cellular respiration continues, which consumes O₂, lowering its concentration below atmospheric levels.",
+      "Compare the two conditions: higher O₂ in light, lower O₂ in dark.",
+      "Select the option that matches this pattern (Option A)."
+    ],
+    "option_explanations": {
+      "A": "Correct – higher O₂ in light due to photosynthesis, lower O₂ in dark due to respiration.",
+      "B": "Incorrect – O₂ would not remain the same in the dark because respiration reduces it.",
+      "C": "Incorrect – O₂ is not lower in light; photosynthesis increases it.",
+      "D": "Incorrect – O₂ is not lower in both conditions; light increases O₂."
+    },
+    "answer_confidence": 0.98,
+    "final_answer_text": "Higher in the light, lower in the dark"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question text, diagram, and table are visible and complete.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Diagram is fully visible and matches the one in the question image.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.2",
+          "subtopic_name": "Leaf structure",
+          "score": 3.15,
+          "matched_terms": [
+            "air",
+            "leaf",
+            "lower"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 2.0,
+          "matched_terms": [
+            "air",
+            "leaf",
+            "light",
+            "lower"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 1.5,
+          "matched_terms": [
+            "air",
+            "leaf",
+            "light"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 1.5,
+          "matched_terms": [
+            "air",
+            "light",
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.2",
+          "subtopic_name": "Mammalian sense organs",
+          "score": 1.5,
+          "matched_terms": [
+            "diagram",
+            "light",
+            "part"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of leaf cross-section with label X pointing to a cell, and a table with options A-D comparing oxygen content in light vs dark.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question text, diagram, and table are visible and complete.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Diagram is fully visible and matches the one in the question image.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.2",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-06.1",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.1",
+      "confidence": 0.98,
+      "correct_option": "A",
+      "answer_confidence": 0.97
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

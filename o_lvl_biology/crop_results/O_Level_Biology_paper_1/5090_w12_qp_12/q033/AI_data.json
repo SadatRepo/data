@@ -1,0 +1,253 @@
+{
+  "question_id": "o_level.biology.5090.2012.w.12.q033",
+  "status": "ok",
+  "question_explanation": "The item tests understanding of haploid versus diploid chromosome numbers in gametes and the zygote, and the outcome of meiosis.",
+  "classified_topics": {
+    "topic_id": "O-BIO-16",
+    "topic_name": "Development of organisms and continuity of life",
+    "subtopic_id": "O-BIO-16.1",
+    "subtopic_name": "Nuclear division",
+    "confidence": 0.95,
+    "evidence": [
+      "The question asks about chromosome numbers in gametes and the cell formed after fertilisation, requiring knowledge of haploid and diploid chromosome sets.",
+      "It involves the process of meiosis (producing four gametes) and the concept that gametes all have the same haploid chromosome number."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires conceptual knowledge of haploid/diploid chromosome sets and interpretation of a simple diagram showing fertilisation and meiosis.",
+    "drivers": [
+      "conceptual",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 3,
+    "reasoning": "The question is straightforward with a clear correct answer; low risk of extraction or interpretation errors.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "interpret_stem",
+      "apply_genetic_concepts"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "believing gametes and the resulting gametes have different chromosome numbers",
+      "thinking that fusion of gametes doubles the chromosome number in the resulting gametes"
+    ],
+    "keywords": [
+      "gametes",
+      "chromosome number",
+      "meiosis",
+      "haploid",
+      "diploid",
+      "zygote"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Both P and S are haploid gametes, so they contain the same number of chromosomes.",
+    "solution_steps": [
+      "Gamete P is a haploid cell containing one set of chromosomes.",
+      "Gamete Q, also haploid, fuses with P to form the diploid cell R (2n).",
+      "Cell R undergoes meiosis, producing four haploid gametes S, T, U and V.",
+      "All haploid gametes (including the original P) have the same chromosome number."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – P and Q are both haploid gametes, so they have the same number of chromosomes.",
+      "B": "Correct – P and any gamete produced from R (e.g., S) are both haploid and therefore contain the same chromosome number.",
+      "C": "Incorrect – S has half the chromosome number of R, not one quarter.",
+      "D": "Incorrect – T has the same chromosome number as Q, not half of it."
+    },
+    "answer_confidence": 0.96,
+    "final_answer_text": "The numbers of chromosomes in P and S are the same."
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and diagram reference"
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Diagram contains all required labels (P, Q, R, S, T, U, V) with clear arrows showing fusion and gamete production"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.3,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 3.3,
+          "matched_terms": [
+            "cell",
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.1",
+          "subtopic_name": "Nuclear division",
+          "score": 3.0,
+          "matched_terms": [
+            "cell",
+            "cells",
+            "chromosomes",
+            "different",
+            "gametes",
+            "number"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.2",
+          "subtopic_name": "Organisation of cells",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.3",
+          "subtopic_name": "Specialised cells and microscopy",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 2.15,
+          "matched_terms": [
+            "cell",
+            "cells",
+            "different"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram shows gametes P and Q fusing to cell R, which produces gametes S, T, U, V. Question asks about chromosome numbers in cells and gametes with four multiple-choice options.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and diagram reference"
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Diagram contains all required labels (P, Q, R, S, T, U, V) with clear arrows showing fusion and gamete production"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-16",
+      "subtopic_id": "O-BIO-16.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-16",
+      "subtopic_id": "O-BIO-16.4",
+      "confidence": 0.95,
+      "correct_option": "B",
+      "answer_confidence": 0.96
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

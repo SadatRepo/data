@@ -1,0 +1,257 @@
+{
+  "question_id": "o_level.biology.5090.2017.s.12.q019",
+  "status": "ok",
+  "question_explanation": "Identify which shape in the dialysis diagram represents the protein molecule based on its size and inability to cross the membrane.",
+  "classified_topics": {
+    "topic_id": "O-BIO-03",
+    "topic_name": "Movement into and out of cells",
+    "subtopic_id": "O-BIO-03.1",
+    "subtopic_name": "Diffusion",
+    "confidence": 0.98,
+    "alternate_topics": [
+      "O-BIO-13.2"
+    ],
+    "evidence": [
+      "The diagram shows a semipermeable dialysis membrane separating blood from dialysis fluid.",
+      "Protein is a large molecule that cannot pass through the membrane; it remains on the blood side.",
+      "Shape A is the largest shape shown in the blood side, indicating the large protein molecule.",
+      "The question tests knowledge of size‑based diffusion across a membrane, which is covered under Diffusion (O-BIO-03.1)."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The candidate only needs to recognise that protein is the largest molecule and select the corresponding shape.",
+    "drivers": [
+      "recall",
+      "diagram_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question is straightforward, with clear visual information and no ambiguity.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "visual interpretation",
+      "conceptual knowledge of molecule size",
+      "understanding diffusion"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing small molecules with protein",
+      "thinking protein can pass through a dialysis membrane"
+    ],
+    "keywords": [
+      "dialysis",
+      "protein",
+      "diffusion",
+      "semipermeable membrane",
+      "molecule size"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Protein is a large molecule and is therefore represented by the largest shape (A) which stays on the blood side of the dialysis membrane.",
+    "solution_steps": [
+      "Observe the four shapes (A‑D) shown in the blood‑in compartment of the diagram.",
+      "Recall that protein molecules are large and cannot cross a semipermeable membrane during dialysis.",
+      "Identify the largest shape – a large white circle – which is shape A.",
+      "Select option A as the shape representing protein."
+    ],
+    "option_explanations": {
+      "A": "Large white circle – represents a large molecule such as protein, which is retained in the blood side.",
+      "B": "Small black circle – represents a small molecule that can pass through the membrane.",
+      "C": "Small white triangle – represents another small molecule that can pass through.",
+      "D": "Small white square – represents another small molecule that can pass through."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "The shape representing protein is A."
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": false,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete diagram with labels A-D and flow arrows.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete diagram showing the separation process.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "fluid"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.8,
+          "matched_terms": [
+            "blood",
+            "each",
+            "out"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 1.65,
+          "matched_terms": [
+            "dialysis",
+            "out"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of dialysis machine with blood in/out and dialysis fluid in/out separated by a membrane. Shapes A (large white circle), B (small black circle), C (small white triangle), D (small white square) are labeled in the blood in section.",
+      "missing_or_ambiguous": [
+        "none"
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete diagram with labels A-D and flow arrows.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete diagram showing the separation process.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-13.1",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.1",
+      "confidence": 0.95,
+      "correct_option": "A",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

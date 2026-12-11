@@ -1,0 +1,192 @@
+{
+  "question_id": "o_level.biology.5090.2005.s.1.q040",
+  "status": "ok",
+  "question_explanation": "Calculate the probability that a child inherits the dominant Huntington’s disease allele when one parent is heterozygous (D d) and the other is homozygous recessive (d d).",
+  "classified_topics": {
+    "topic_id": "O-BIO-17",
+    "topic_name": "Inheritance",
+    "subtopic_id": "O-BIO-17.3",
+    "subtopic_name": "Inheritance",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks for the probability that a child will inherit a dominant allele for Huntington’s disease from a heterozygous parent.",
+      "This directly tests knowledge of Mendelian inheritance of a dominant allele."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "A simple Punnett square is required; the calculation is straightforward for a prepared candidate.",
+    "drivers": [
+      "recall",
+      "conceptual",
+      "calculation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The answer matches the mark scheme and there are no ambiguities or extraction issues.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Basic Punnett square probability calculation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "calculation",
+    "common_misconceptions": [
+      "Assuming a dominant allele is always passed to offspring",
+      "Confusing genotype with phenotype probability"
+    ],
+    "keywords": [
+      "heterozygous",
+      "dominant allele",
+      "Huntington’s disease",
+      "Punnett square",
+      "probability"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "There is a 50 % chance that the child inherits the dominant allele.",
+    "solution_steps": [
+      "Represent the heterozygous parent as Dd and the non‑diseased parent as dd.",
+      "Draw a Punnett square: gametes from Dd are D and d; gametes from dd are all d.",
+      "Combine the gametes to obtain the possible genotypes: Dd, Dd, dd, dd (or equivalently Dd and dd each occurring twice).",
+      "Two of the four equally likely outcomes (the Dd genotypes) contain the dominant allele, giving a probability of 2/4 = 0.5."
+    ],
+    "option_explanations": {
+      "A": "Zero is incorrect because the heterozygous parent can pass the dominant allele.",
+      "B": "0.25 would be correct only if one of four possible genotypes carried the dominant allele; here two do.",
+      "C": "Correct – half of the possible offspring inherit the dominant allele.",
+      "D": "0.75 would require three of four offspring to carry the dominant allele, which is not the case."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C. 0.5"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.3,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 3.3,
+          "matched_terms": [
+            "disease",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.3",
+          "subtopic_name": "Inheritance",
+          "score": 2.0,
+          "matched_terms": [
+            "allele",
+            "dominant",
+            "heterozygous",
+            "will"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.3",
+          "subtopic_name": "Immunity",
+          "score": 1.8,
+          "matched_terms": [
+            "disease",
+            "not",
+            "their"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 1.3,
+          "matched_terms": [
+            "disease",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.3",
+          "subtopic_name": "Translocation",
+          "score": 1.0,
+          "matched_terms": [
+            "not",
+            "their"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-17",
+      "subtopic_id": "O-BIO-17.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-17",
+      "subtopic_id": "O-BIO-17.3",
+      "confidence": 1.0,
+      "correct_option": "C",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

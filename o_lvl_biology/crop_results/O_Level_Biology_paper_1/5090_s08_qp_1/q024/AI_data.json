@@ -1,0 +1,262 @@
+{
+  "question_id": "o_level.biology.5090.2008.s.1.q024",
+  "status": "ok",
+  "question_explanation": "Students must interpret a blood‑glucose vs time graph and choose the hormonal changes (insulin and adrenaline) that account for the drop at X and the rise at Y.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.3",
+    "subtopic_name": "Mammalian hormones",
+    "confidence": 0.97,
+    "alternate_topics": [
+      "O-BIO-14.6"
+    ],
+    "evidence": [
+      "The question asks which hormonal changes (insulin and adrenaline) explain the observed blood glucose changes at points X and Y.",
+      "Syllabus O-BIO-14.3 includes the role of adrenaline in increasing blood glucose concentration.",
+      "Syllabus O-BIO-14.6 focuses on insulin and glucagon, not adrenaline."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "Requires interpreting a graph, linking it to hormonal actions and selecting the correct option from a table.",
+    "drivers": [
+      "graph_interpretation",
+      "table_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard O‑Level assessment item; no issues detected.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "graph_interpretation",
+      "table_interpretation",
+      "understanding_of_hormonal_control"
+    ],
+    "cognitive_level": "analysis",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing the effects of insulin (lowers blood glucose) with adrenaline (raises blood glucose).",
+      "Assuming glucagon is involved when the question mentions adrenaline."
+    ],
+    "keywords": [
+      "blood glucose",
+      "insulin",
+      "adrenaline",
+      "hormone",
+      "regulation"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Increased insulin at X causes glucose uptake and a fall in blood glucose; increased adrenaline at Y stimulates glucose release, causing the rise.",
+    "solution_steps": [
+      "Observe that the graph shows a fall in glucose at point X and a rise at point Y.",
+      "Recall that insulin lowers blood glucose by promoting cellular uptake, while adrenaline raises it by stimulating glycogenolysis.",
+      "Match the fall with increased insulin and the rise with increased adrenaline.",
+      "Select the option that lists increased insulin for X and increased adrenaline for Y."
+    ],
+    "option_explanations": {
+      "A": "Both insulin and adrenaline decreased would not explain a fall followed by a rise.",
+      "B": "Decreased insulin would raise glucose, not cause the fall at X; the combination does not match the graph.",
+      "C": "Increased adrenaline would raise glucose at X, opposite to the observed fall.",
+      "D": "Increased insulin explains the drop at X; increased adrenaline explains the rise at Y."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question with graph and table"
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete graph with axes and labels"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 5.8,
+          "matched_terms": [
+            "blood",
+            "concentration",
+            "glucose",
+            "increased",
+            "insulin"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.3",
+          "subtopic_name": "Mammalian hormones",
+          "score": 2.5,
+          "matched_terms": [
+            "adrenaline",
+            "blood",
+            "concentration",
+            "glucose",
+            "insulin"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.4",
+          "subtopic_name": "Effects of humans on ecosystems",
+          "score": 1.5,
+          "matched_terms": [
+            "concentration",
+            "increased",
+            "over"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph with blood glucose vs time, points X and Y; table with options A-D for X and Y causes",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question with graph and table"
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete graph with axes and labels"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.6",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-14.3",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.3",
+      "confidence": 0.99,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

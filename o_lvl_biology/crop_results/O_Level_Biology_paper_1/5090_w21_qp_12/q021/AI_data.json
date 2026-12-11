@@ -1,0 +1,262 @@
+{
+  "question_id": "o_level.biology.5090.2021.w.12.q021",
+  "status": "ok",
+  "question_explanation": "Interpret a diagram of the eye and a table to determine the light condition and corresponding iris muscle states for diagram X.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.2",
+    "subtopic_name": "Mammalian sense organs",
+    "confidence": 0.96,
+    "alternate_topics": [],
+    "evidence": [
+      "Diagram X shows pupil size indicating light intensity",
+      "Table links light intensity to state of circular and radial iris muscles",
+      "The question asks which row correctly describes diagram X"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The candidate only needs to match the observed pupil size with the appropriate light condition and recall which iris muscles contract or relax under bright or dim light.",
+    "drivers": [
+      "table_interpretation",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question is clear, well‑structured and the answer is unambiguous; no further review is required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "table_interpretation",
+      "diagram_interpretation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing which iris muscle relaxes in dim light"
+    ],
+    "keywords": [
+      "pupil",
+      "iris",
+      "light intensity",
+      "circular muscles",
+      "radial muscles",
+      "eye",
+      "sense organ"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "In dim light the pupil dilates; circular muscles relax while radial muscles contract.",
+    "solution_steps": [
+      "Observe diagram X – the pupil is large, indicating dim light.",
+      "Recall that circular iris muscles contract to constrict the pupil (bright light) and relax in dim light.",
+      "Recall that radial iris muscles contract to dilate the pupil (dim light) and relax in bright light.",
+      "Match dim light with ‘relaxed’ circular muscles and ‘contracted’ radial muscles from the table.",
+      "Select the row that states dim light – relaxed – contracted, which is option C."
+    ],
+    "option_explanations": {
+      "A": "Bright light – circular muscles relaxed – radial muscles contracted – incorrect because bright light causes circular muscles to contract.",
+      "B": "Bright light – circular muscles contracted – radial muscles relaxed – describes bright light correctly but does not match diagram X (dim light).",
+      "C": "Dim light – circular muscles relaxed – radial muscles contracted – matches the physiology and the observed large pupil.",
+      "D": "Dim light – circular muscles contracted – radial muscles relaxed – opposite of the correct muscle states for dim light."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Complete question text and diagrams visible.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Complete diagrams W and X visible.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 4.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.2",
+          "subtopic_name": "Mammalian sense organs",
+          "score": 5.0,
+          "matched_terms": [
+            "circular",
+            "diagram",
+            "different",
+            "eye",
+            "iris",
+            "light",
+            "muscles",
+            "pupil",
+            "radial",
+            "view"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 1.0,
+          "matched_terms": [
+            "circular",
+            "diagrams"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.0,
+          "matched_terms": [
+            "diagrams",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 1.0,
+          "matched_terms": [
+            "different",
+            "light"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 1.0,
+          "matched_terms": [
+            "diagrams",
+            "muscles"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram X shows a large pupil indicating dim light conditions. The table provides options linking light intensity to muscle states.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Complete question text and diagrams visible.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Complete diagrams W and X visible.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.9,
+      "correct_option": "C",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

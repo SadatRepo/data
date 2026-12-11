@@ -1,0 +1,243 @@
+{
+  "question_id": "o_level.biology.5090.2005.s.1.q010",
+  "status": "ok",
+  "question_explanation": "Select the two foods from a table that provide the most calcium and vitamin D, nutrients essential for bone and teeth development in children.",
+  "classified_topics": {
+    "topic_id": "O-BIO-08",
+    "topic_name": "Human nutrition",
+    "subtopic_id": "O-BIO-08.1",
+    "subtopic_name": "Diet",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks which foods are best for healthy growth of bones and teeth, requiring knowledge of dietary sources of calcium and vitamin D.",
+      "Syllabus O-BIO-08.1 explicitly covers the dietary importance of vitamins (including vitamin D) and mineral salts (including calcium)."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must recognise the key nutrients for bone health, read the numeric values from a table and compare them to choose the best two foods.",
+    "drivers": [
+      "conceptual",
+      "data_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is routine, answer matches the official mark scheme, and there is no ambiguity or extraction issue.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "data_interpretation",
+      "concept_application"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing calcium with vitamin C and assuming vitamin C is important for bone growth.",
+      "Thinking that foods low in calcium but high in other nutrients are suitable for bone health."
+    ],
+    "keywords": [
+      "calcium",
+      "vitamin D",
+      "bone growth",
+      "teeth development",
+      "diet",
+      "nutrients",
+      "table interpretation"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Fish (2) and milk (4) together provide the highest amounts of calcium and vitamin D, the nutrients needed for bone and teeth growth.",
+    "solution_steps": [
+      "Identify that calcium and vitamin D are the nutrients required for healthy bone and teeth development.",
+      "Read the table values for each food:",
+      "  • Fish: 35 mg Ca, 6.38 µg D",
+      "  • Milk: 120 mg Ca, 0.002 µg D",
+      "  • Bananas: 7 mg Ca, 0 µg D",
+      "  • Lentils: 30 mg Ca, 0 µg D",
+      "Compare the combined calcium and vitamin D content; the pair with the greatest totals is fish and milk.",
+      "Select the option that lists foods 2 and 4, which is option D."
+    ],
+    "option_explanations": {
+      "A": "Bananas (1) have low calcium and no vitamin D; fish (2) is good but the pair lacks sufficient calcium overall.",
+      "B": "Bananas (1) and lentils (3) both have low calcium and no vitamin D.",
+      "C": "Fish (2) provides calcium and vitamin D, but lentils (3) add little vitamin D and less calcium than milk.",
+      "D": "Fish (2) supplies significant vitamin D and calcium, while milk (4) supplies the highest calcium; together they best support bone and teeth growth."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and table visible",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 3.15,
+          "matched_terms": [
+            "food",
+            "present",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 3.0,
+          "matched_terms": [
+            "calcium",
+            "food",
+            "foods",
+            "iron",
+            "teeth",
+            "vitamin"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 1.5,
+          "matched_terms": [
+            "10",
+            "nutrients",
+            "some"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 1.0,
+          "matched_terms": [
+            "food",
+            "growth"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.0,
+          "matched_terms": [
+            "10",
+            "growth"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table showing nutrients (iron, calcium, vitamin C, vitamin D) for foods 1 (bananas), 2 (fish), 3 (lentils), and 4 (milk). Question asks for two foods best for bone and teeth growth. Options A-D listed below.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and table visible",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.1",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

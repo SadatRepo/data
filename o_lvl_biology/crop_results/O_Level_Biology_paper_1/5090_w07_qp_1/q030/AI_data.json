@@ -1,0 +1,249 @@
+{
+  "question_id": "o_level.biology.5090.2007.w.1.q030",
+  "status": "ok",
+  "question_explanation": "Identify which stages of a nitrogen cycle diagram involve bacteria, based on their role in transformation processes such as nitrification and denitrification.",
+  "classified_topics": {
+    "topic_id": "O-BIO-19",
+    "topic_name": "Relationships of organisms with one another and with the environment",
+    "subtopic_id": "O-BIO-19.2",
+    "subtopic_name": "Nutrient cycles",
+    "confidence": 0.99,
+    "evidence": [
+      "Diagram shows nitrogen cycle stages labelled P, Q, R, S, T",
+      "Bacteria are responsible for ammonium to nitrate conversion and nitrate to nitrogen gas conversion, which occur in stages P, Q and T"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires understanding of bacterial roles in nitrogen transformations and matching to diagram stages.",
+    "drivers": [
+      "conceptual",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard question with clear answer; no urgent action needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing which bacterial processes occur in nitrogen cycle stages",
+      "Assuming all cycle stages involve bacteria"
+    ],
+    "keywords": [
+      "nitrogen cycle",
+      "bacteria",
+      "nitrification",
+      "denitrification"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Bacteria carry out the ammonium→nitrate/denitrification processes represented by stages P, Q and T in the diagram.",
+    "solution_steps": [
+      "Identify stages where bacteria are involved: ammonium to nitrate and nitrate to nitrogen gas.",
+      "Match these processes to diagram labels: P (air→nitrates), Q (nitrates to organic), T (organic to nitrates)."
+    ],
+    "option_explanations": {
+      "A": "P, Q and T involve bacterial conversion of ammonium to nitrate and nitrate to nitrogen gas.",
+      "B": "P, R and S incorrectly include stages that are plant or animal uptake, not bacterial.",
+      "C": "Q, S and T incorrectly include plant to animal stage S.",
+      "D": "R, S and T incorrectly include plant and animal transfer stages."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "Option A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete diagram and question text visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full nitrogen cycle diagram visible with all stage labels and arrows.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.3,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.3",
+          "subtopic_name": "Sexual reproduction in plants",
+          "score": 2.3,
+          "matched_terms": [
+            "animals",
+            "plants"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.0,
+          "matched_terms": [
+            "air",
+            "animals",
+            "cycle",
+            "substances"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.2",
+          "subtopic_name": "Nutrient cycles",
+          "score": 2.0,
+          "matched_terms": [
+            "bacteria",
+            "cycle",
+            "nitrogen",
+            "plants"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 1.65,
+          "matched_terms": [
+            "air",
+            "plants"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.4",
+          "subtopic_name": "Selection",
+          "score": 1.5,
+          "matched_terms": [
+            "animals",
+            "bacteria",
+            "plants"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of nitrogen cycle with stages P (air to nitrates), Q (air to nitrates), R (nitrates to plant organic), S (plant to animal organic), T (animal to nitrates).",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete diagram and question text visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full nitrogen cycle diagram visible with all stage labels and arrows.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.2",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.2",
+      "confidence": 1,
+      "correct_option": "A",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

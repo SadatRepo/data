@@ -1,0 +1,265 @@
+{
+  "question_id": "o_level.biology.5090.2012.s.11.q022",
+  "status": "ok",
+  "question_explanation": "Interpret a blood‑glucose versus time graph to determine which injected substance caused the observed decrease in glucose level.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.6",
+    "subtopic_name": "Blood glucose control",
+    "confidence": 0.95,
+    "alternate_topics": [
+      "O-BIO-14.3"
+    ],
+    "evidence": [
+      "The graph shows a rapid fall in blood glucose concentration after the injection, followed by a gradual rise.",
+      "Insulin is the hormone that lowers blood glucose concentration, matching the observed pattern.",
+      "Syllabus O-BIO-14.6 explicitly requires description of the role of insulin in controlling blood glucose concentration."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must interpret a graph and recall the specific effect of hormones on blood glucose.",
+    "drivers": [
+      "graph_interpretation",
+      "data_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question tests standard curriculum knowledge with no ambiguities or unusual contexts.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "graph_interpretation",
+      "data_interpretation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing adrenaline with insulin as a glucose‑lowering agent"
+    ],
+    "keywords": [
+      "insulin",
+      "blood glucose",
+      "hormone",
+      "graph"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Insulin lowers blood glucose concentration, producing the observed decline in the graph.",
+    "solution_steps": [
+      "Observe that the graph shows a rapid decrease in blood glucose after the injection.",
+      "Recall that insulin, a hormone secreted by the pancreas, causes blood glucose to fall by promoting cellular uptake.",
+      "Eliminate adrenaline (raises glucose), oestrogen (no acute effect on glucose), and penicillin (unrelated).",
+      "Select insulin as the substance that matches the graph."
+    ],
+    "option_explanations": {
+      "A": "Adrenaline raises blood glucose concentration, opposite to the observed fall.",
+      "B": "Insulin lowers blood glucose concentration, matching the graph.",
+      "C": "Oestrogen does not have an immediate effect on blood glucose levels.",
+      "D": "Penicillin is an antibiotic and does not affect blood glucose concentration."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and options visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete graph with axes, labels, and curve visible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.8,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 5.3,
+          "matched_terms": [
+            "blood",
+            "concentration",
+            "glucose",
+            "insulin"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.3",
+          "subtopic_name": "Mammalian hormones",
+          "score": 3.5,
+          "matched_terms": [
+            "adrenaline",
+            "blood",
+            "concentration",
+            "glucose",
+            "insulin",
+            "oestrogen",
+            "substance"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.8,
+          "matched_terms": [
+            "amount",
+            "blood",
+            "glucose",
+            "into",
+            "small"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing blood glucose concentration vs time. Y-axis labels are 0.10 (top) and 0.15 (bottom). Curve starts high, drops to a minimum, then rises back to high. Time X is marked at the start of the drop. Options A-D are text only.",
+      "missing_or_ambiguous": [
+        "Y-axis value direction (0.10 vs 0.15)",
+        "Exact minimum value"
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and options visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete graph with axes, labels, and curve visible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.6",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-14.3",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.3",
+      "confidence": 0.99,
+      "correct_option": "B",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

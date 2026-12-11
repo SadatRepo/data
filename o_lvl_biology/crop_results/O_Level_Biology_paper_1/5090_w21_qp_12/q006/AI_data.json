@@ -1,0 +1,255 @@
+{
+  "question_id": "o_level.biology.5090.2021.w.12.q006",
+  "status": "ok",
+  "question_explanation": "Identify, from a labelled leaf diagram, the cell types that contain chloroplasts.",
+  "classified_topics": {
+    "topic_id": "O-BIO-06",
+    "topic_name": "Plant nutrition",
+    "subtopic_id": "O-BIO-06.2",
+    "subtopic_name": "Leaf structure",
+    "confidence": 0.96,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks which leaf cell types contain chloroplasts, which is directly covered by the leaf structure subtopic that requires identification of cell types and their adaptations for photosynthesis.",
+      "The diagram shows labelled leaf cell layers (V, W, X, Y, Z) and the candidate must know which of these correspond to mesophyll and guard cells that house chloroplasts."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Recall of which leaf cells are photosynthetic and interpretation of a simple diagram.",
+    "drivers": [
+      "recall",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard curriculum question with clear answer; no ambiguity.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "diagram_interpretation"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "All leaf cells contain chloroplasts",
+      "Guard cells have no chloroplasts"
+    ],
+    "keywords": [
+      "chloroplast",
+      "palisade mesophyll",
+      "spongy mesophyll",
+      "guard cells",
+      "leaf anatomy"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Chloroplasts are present in the palisade mesophyll (W), spongy mesophyll (X) and guard cells (Z), the photosynthetic cells of a leaf.",
+    "solution_steps": [
+      "Identify the leaf cell types that perform photosynthesis.",
+      "Palisade mesophyll cells (label W) contain many chloroplasts.",
+      "Spongy mesophyll cells (label X) also contain chloroplasts.",
+      "Guard cells (label Z) have chloroplasts to help regulate stomatal opening.",
+      "Select the option that lists W, X and Z."
+    ],
+    "option_explanations": {
+      "A": "Includes V (vascular tissue) which lacks chloroplasts and omits guard cells.",
+      "B": "Includes Y (epidermal tissue) which lacks chloroplasts and omits spongy mesophyll.",
+      "C": "Omits guard cells (Z) which do contain chloroplasts.",
+      "D": "Correctly lists all three photosynthetic cell types: W, X and Z."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and diagram visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full diagram visible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 3.8,
+          "matched_terms": [
+            "cell",
+            "cells",
+            "chloroplasts"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.2",
+          "subtopic_name": "Leaf structure",
+          "score": 3.15,
+          "matched_terms": [
+            "cells",
+            "chloroplasts",
+            "leaf"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 2.65,
+          "matched_terms": [
+            "cell",
+            "cells",
+            "different",
+            "inside"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.2",
+          "subtopic_name": "Organisation of cells",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.3",
+          "subtopic_name": "Specialised cells and microscopy",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of leaf cell arrangement with labels V, W, X, Y, Z indicating different cell types. Question asks which types contain chloroplasts. Options A-D list combinations of these labels.",
+      "missing_or_ambiguous": [
+        "None",
+        "All labels and options are fully visible in the main question image."
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and diagram visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full diagram visible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-01.1",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.1",
+      "confidence": 0.9,
+      "correct_option": "D",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

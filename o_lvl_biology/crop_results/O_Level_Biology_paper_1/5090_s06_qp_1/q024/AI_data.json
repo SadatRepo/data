@@ -1,0 +1,238 @@
+{
+  "question_id": "o_level.biology.5090.2006.s.1.q024",
+  "status": "ok",
+  "question_explanation": "The question tests recall of which listed substances are not naturally produced in the human body.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.3",
+    "subtopic_name": "Mammalian hormones",
+    "confidence": 0.85,
+    "alternate_topics": [
+      "O-BIO-12.2",
+      "O-BIO-04.1"
+    ],
+    "evidence": [
+      "Adrenaline is an endogenous hormone produced by the adrenal glands.",
+      "Heroin is a semi‑synthetic opioid drug not produced by the human body.",
+      "Nicotine is an alkaloid derived from tobacco plants, not synthesized by humans.",
+      "Penicillin is an antibiotic produced by fungi, not naturally occurring in humans.",
+      "The question asks which substances do NOT occur naturally in the human body, requiring knowledge of endogenous hormones versus exogenous drugs."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Simple factual recall; the table merely maps numbers to substances.",
+    "drivers": [
+      "recall",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The answer is straightforward and unambiguous; no further review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall of endogenous vs exogenous substances"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Students may think nicotine is produced by the human body."
+    ],
+    "keywords": [
+      "adrenaline",
+      "heroin",
+      "nicotine",
+      "penicillin"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Only heroin, nicotine and penicillin are not naturally produced in the human body.",
+    "solution_steps": [
+      "Identify which substances are endogenous to humans.",
+      "Adrenaline – a hormone produced by the adrenal glands → natural.",
+      "Heroin – synthetic opioid drug → not natural.",
+      "Nicotine – plant alkaloid from tobacco → not natural.",
+      "Penicillin – fungal antibiotic → not natural.",
+      "Select the option that lists the non‑natural substances (2, 3 and 4)."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – excludes nicotine and penicillin.",
+      "B": "Incorrect – excludes penicillin.",
+      "C": "Incorrect – includes adrenaline, which is natural.",
+      "D": "Correct – matches the non‑natural substances."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question and table visible",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 2.0,
+          "matched_terms": [
+            "body",
+            "do",
+            "not",
+            "only"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 1.65,
+          "matched_terms": [
+            "human",
+            "only"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 1.5,
+          "matched_terms": [
+            "body",
+            "human",
+            "substances"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 1.0,
+          "matched_terms": [
+            "do",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.0,
+          "matched_terms": [
+            "substances",
+            "table"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table listing substances adrenaline, heroin, nicotine, penicillin with corresponding numbers 1, 2, 3, 4. Options A-D below.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question and table visible",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.2",
+      "confidence": 0.7,
+      "second_choice_subtopic_id": "O-BIO-14.3",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": "The question focuses on natural occurrence rather than antibiotic use, so the exact subtopic is ambiguous"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.1",
+      "confidence": 0.9,
+      "correct_option": "D",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

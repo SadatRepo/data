@@ -1,0 +1,275 @@
+{
+  "question_id": "o_level.biology.5090.2018.s.11.q027",
+  "status": "warning",
+  "question_explanation": "The question tests the ability to match basic cellular features (cell membrane, nucleus, cell wall) with bacteria, fungi and viruses using a table.",
+  "classified_topics": {
+    "topic_id": "O-BIO-02",
+    "topic_name": "Classification",
+    "subtopic_id": "O-BIO-02.2",
+    "subtopic_name": "Features of organisms",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Stem asks which table shows the features of bacteria, fungi and viruses.",
+      "Options are tables indicating presence/absence of cell membrane, nucleus and cell wall for each organism.",
+      "Correct knowledge: bacteria have a cell membrane and cell wall but no nucleus; fungi have all three; viruses have none."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The candidate only needs to recall simple factual information about the presence or absence of cellular structures in bacteria, fungi and viruses and compare it with the tables.",
+    "drivers": [
+      "recall",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is clear, the answer is unambiguous and the mark‑scheme is available; no further review is required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "believing viruses contain a nucleus or a cell wall",
+      "thinking bacteria have a nucleus"
+    ],
+    "keywords": [
+      "bacteria",
+      "fungi",
+      "viruses",
+      "cell membrane",
+      "cell nucleus",
+      "cell wall"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Option D correctly shows that bacteria and fungi have a cell membrane and cell wall, fungi also have a nucleus, while viruses lack all three features.",
+    "solution_steps": [
+      "Recall the cellular features of each group:",
+      "• Bacteria: membrane yes, wall yes, nucleus no.",
+      "• Fungi: membrane yes, wall yes, nucleus yes.",
+      "• Viruses: membrane no, wall no, nucleus no.",
+      "Compare each table with this pattern.",
+      "Only table D matches the pattern exactly."
+    ],
+    "option_explanations": {
+      "A": "Shows a nucleus for viruses (incorrect) and/or other mismatches.",
+      "B": "Shows a missing cell wall for fungi (incorrect).",
+      "C": "Does not correctly represent the presence/absence pattern for the three organisms.",
+      "D": "Accurately marks the presence/absence of cell membrane, nucleus and cell wall for bacteria, fungi and viruses."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "review",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [
+      "ASSET_REVIEW_REQUIRED"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question with all tables visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "review",
+        "complete": false,
+        "contains_required_content": false,
+        "missing_edges": [
+          "top",
+          "right",
+          "bottom",
+          "left"
+        ],
+        "notes": "Figure is a cell diagram but not needed for the question about tables; likely cropped or irrelevant.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 4.15,
+          "matched_terms": [
+            "cell",
+            "features",
+            "membrane",
+            "nucleus",
+            "wall"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-02",
+          "topic_name": "Classification",
+          "subtopic_id": "O-BIO-02.2",
+          "subtopic_name": "Features of organisms",
+          "score": 2.65,
+          "matched_terms": [
+            "features",
+            "viruses"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 1.5,
+          "matched_terms": [
+            "cell",
+            "membrane",
+            "wall"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.1",
+          "subtopic_name": "Biotechnology",
+          "score": 1.5,
+          "matched_terms": [
+            "bacteria",
+            "fungi",
+            "no"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.3",
+          "subtopic_name": "Translocation",
+          "score": 1.0,
+          "matched_terms": [
+            "cell",
+            "no"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Four tables (A, B, C, D) listing features (cell membrane, cell nucleus, cell wall) for bacteria, fungi, viruses with checkmarks and crosses.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "review",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [
+          "ASSET_REVIEW_REQUIRED"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question with all tables visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "review",
+            "complete": false,
+            "contains_required_content": false,
+            "missing_edges": [
+              "top",
+              "right",
+              "bottom",
+              "left"
+            ],
+            "notes": "Figure is a cell diagram but not needed for the question about tables; likely cropped or irrelevant.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-02",
+      "subtopic_id": "O-BIO-02.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-02",
+      "subtopic_id": "O-BIO-02.2",
+      "confidence": 0.99,
+      "correct_option": "D",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "AI_CROP_REVIEW_REVIEW",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REVIEW"
+    ]
+  }
+}

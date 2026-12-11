@@ -1,0 +1,192 @@
+{
+  "question_id": "o_level.biology.5090.2017.w.11.q005",
+  "status": "ok",
+  "question_explanation": "Tests recognition of a plant nutritional deficiency symptom, specifically magnesium deficiency in leaves.",
+  "classified_topics": {
+    "topic_id": "O-BIO-06",
+    "topic_name": "Plant nutrition",
+    "subtopic_id": "O-BIO-06.3",
+    "subtopic_name": "Mineral nutrition",
+    "confidence": 0.99,
+    "evidence": [
+      "Magnesium deficiency causes interveinal chlorosis",
+      "Leaf yellowing between veins is a recognised symptom of Mg deficiency"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Recall of the symptom of magnesium deficiency",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Standard recall question with clear answer",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing magnesium deficiency with iron deficiency (purple spots)"
+    ],
+    "keywords": [
+      "magnesium deficiency",
+      "chlorosis",
+      "leaf veins",
+      "plant nutrition"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Magnesium is part of chlorophyll; its deficiency leads to interveinal yellowing of leaves.",
+    "solution_steps": [
+      "Identify magnesium as a co‑factor for chlorophyll.",
+      "Understand that lack of chlorophyll causes yellowing.",
+      "Recognise that the yellowing occurs between veins (interveinal) in Mg deficiency."
+    ],
+    "option_explanations": {
+      "A": "Large green leaves are normal; magnesium deficiency does not produce oversized green leaves.",
+      "B": "Purple spots are typical of iron deficiency, not magnesium.",
+      "C": "Reduced root growth is not a primary symptom of magnesium deficiency.",
+      "D": "Yellow interveinal chlorosis is the classic symptom of magnesium deficiency."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 3.65,
+          "matched_terms": [
+            "between",
+            "leaf",
+            "leaves",
+            "magnesium",
+            "plants",
+            "root"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.2",
+          "subtopic_name": "Leaf structure",
+          "score": 3.15,
+          "matched_terms": [
+            "large",
+            "leaf",
+            "leaves"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 3.0,
+          "matched_terms": [
+            "between",
+            "leaf",
+            "leaves",
+            "magnesium",
+            "plants",
+            "root"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.3",
+          "subtopic_name": "Sexual reproduction in plants",
+          "score": 2.3,
+          "matched_terms": [
+            "areas",
+            "plants"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.2",
+          "subtopic_name": "Asexual and sexual reproduction",
+          "score": 2.0,
+          "matched_terms": [
+            "between",
+            "growth",
+            "not",
+            "plants"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.3",
+      "confidence": 0.98,
+      "second_choice_subtopic_id": "O-BIO-06.2",
+      "second_choice_confidence": 0.15,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.3",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

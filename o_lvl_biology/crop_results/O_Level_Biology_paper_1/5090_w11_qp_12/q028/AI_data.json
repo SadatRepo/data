@@ -1,0 +1,198 @@
+{
+  "question_id": "o_level.biology.5090.2011.w.12.q028",
+  "status": "ok",
+  "question_explanation": "Tests knowledge of the primary physiological effect of nicotine in tobacco smoke, namely its role in increasing the desire to smoke.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.1",
+    "subtopic_name": "Mammalian nervous system",
+    "confidence": 0.98,
+    "alternate_topics": [],
+    "evidence": [
+      "Nicotine acts on nicotinic acetylcholine receptors in the brain, stimulating the reward pathway and increasing the desire to smoke.",
+      "The syllabus subtopic O-BIO-14.1 covers the mammalian nervous system, including the effects of substances on brain function and behaviour."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires simple factual recall of a well‑known effect of nicotine.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Straightforward recall question; classification disagreement resolved with clear syllabus mapping.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Nicotine directly causes lung cancer",
+      "Nicotine destroys cilia in the trachea",
+      "Nicotine increases mucus production in the trachea"
+    ],
+    "keywords": [
+      "nicotine",
+      "tobacco smoke",
+      "addiction",
+      "desire to smoke",
+      "nicotinic receptors",
+      "brain reward pathway"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Nicotine stimulates the brain's reward system, increasing the desire to smoke.",
+    "solution_steps": [
+      "Identify that nicotine is the active addictive component of tobacco smoke.",
+      "Recall that nicotine binds to nicotinic acetylcholine receptors in the brain, releasing dopamine.",
+      "Understand that dopamine release creates a feeling of pleasure and reinforces the smoking habit.",
+      "Conclude that the major effect of nicotine is an increased desire to smoke."
+    ],
+    "option_explanations": {
+      "A": "Nicotine itself does not cause lung cancer; carcinogens in tobacco smoke are responsible.",
+      "B": "Destruction of cilia is caused by tar and other irritants, not nicotine.",
+      "C": "Increased mucus production is a response to irritants in smoke, not a direct effect of nicotine.",
+      "D": "Nicotine activates the brain's reward pathways, leading to increased craving and desire to smoke."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 4.5,
+          "matched_terms": [
+            "cancer",
+            "causes",
+            "effect",
+            "lung",
+            "major",
+            "nicotine",
+            "not",
+            "smoke",
+            "tobacco"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 1.5,
+          "matched_terms": [
+            "effect",
+            "mucus",
+            "trachea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 1.0,
+          "matched_terms": [
+            "effect",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.1",
+          "subtopic_name": "Enzyme action",
+          "score": 1.0,
+          "matched_terms": [
+            "increases",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 1.0,
+          "matched_terms": [
+            "mucus",
+            "production"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-09.2",
+      "second_choice_confidence": 0.2,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.1",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

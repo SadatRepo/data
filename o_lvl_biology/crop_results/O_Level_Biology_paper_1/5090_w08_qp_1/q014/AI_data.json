@@ -1,0 +1,256 @@
+{
+  "question_id": "o_level.biology.5090.2008.w.1.q014",
+  "status": "ok",
+  "question_explanation": "Identify the body region where capillaries show the given pattern of substance exchange (oxygen out, carbon dioxide, amino acids and urea into the blood).",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.3",
+    "subtopic_name": "Blood vessels",
+    "confidence": 0.96,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks which body part contains capillaries that show a specific pattern of substance exchange (O2 out, CO2, amino acids, urea in).",
+      "This pattern relates to the function of capillaries (blood vessels) in the hepatic sinusoids of the liver.",
+      "Syllabus O-BIO-11.3 covers the structure and function of blood vessels, including capillary exchange."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Candidates must interpret a table of substance movements and recall which organ’s capillaries exhibit that exchange pattern.",
+    "drivers": [
+      "table_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard curriculum question with clear visual information; no extraction issues detected.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identifying organ based on physiological function"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing alveolar gas exchange (lungs) with systemic capillary exchange.",
+      "Assuming urea exchange occurs primarily in the kidneys rather than the liver."
+    ],
+    "keywords": [
+      "capillaries",
+      "oxygen",
+      "carbon dioxide",
+      "amino acids",
+      "urea",
+      "liver",
+      "hepatic sinusoids",
+      "systemic circulation"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The exchange pattern (O₂ leaves capillaries, CO₂, amino acids and urea enter) is characteristic of hepatic sinusoids in the liver.",
+    "solution_steps": [
+      "Read the table: oxygen moves from capillaries to tissues; carbon dioxide, amino acids and urea move from tissues to capillaries.",
+      "Recall that in systemic capillaries oxygen is delivered to tissues, while metabolic waste (CO₂, urea) and absorbed nutrients (amino acids) are taken up.",
+      "Recognise that hepatic sinusoids are specialised capillaries where the liver extracts nutrients (amino acids) and removes waste (urea, CO₂) from the blood.",
+      "Match this pattern to the option describing capillaries in the liver."
+    ],
+    "option_explanations": {
+      "A": "Between the alveoli – gas exchange here is between air and blood, not between blood and body tissues; the direction of O₂ and CO₂ is opposite.",
+      "B": "In the kidney – kidney capillaries filter blood, but the primary exchange involves removal of waste into urine, not the pattern shown.",
+      "C": "In the liver – hepatic sinusoids allow O₂ to leave the blood, while CO₂, amino acids and urea enter the blood from liver cells.",
+      "D": "In the villi – intestinal villi exchange nutrients and some gases, but urea is not a major product of intestinal metabolism."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question, table, and options visible."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.4,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 5.0,
+          "matched_terms": [
+            "acids",
+            "amino",
+            "between",
+            "body",
+            "capillaries",
+            "carbon",
+            "dioxide",
+            "oxygen",
+            "substances",
+            "urea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 3.6,
+          "matched_terms": [
+            "body",
+            "into",
+            "liver",
+            "out",
+            "oxygen",
+            "tissues"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 3.5,
+          "matched_terms": [
+            "acids",
+            "amino",
+            "into",
+            "kidney",
+            "liver",
+            "part",
+            "urea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.1",
+          "subtopic_name": "Excretion",
+          "score": 3.0,
+          "matched_terms": [
+            "acids",
+            "amino",
+            "carbon",
+            "dioxide",
+            "liver",
+            "urea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 2.8,
+          "matched_terms": [
+            "into",
+            "out",
+            "tissues"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table shows substance exchange between capillaries and tissues (oxygen out, CO2 in, amino acids out, urea in), indicating systemic capillaries. Options ask for location of these capillaries.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question, table, and options visible."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.4",
+      "confidence": 0.8,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": "subtopic O-BIO-11.3 Blood vessels not listed in candidate subtopics"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.3",
+      "confidence": 1,
+      "correct_option": "C",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

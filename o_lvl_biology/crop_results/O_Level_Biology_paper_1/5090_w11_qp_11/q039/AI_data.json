@@ -1,0 +1,198 @@
+{
+  "question_id": "o_level.biology.5090.2011.w.11.q039",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of current commercial production of insulin by recombinant DNA technology.",
+  "classified_topics": {
+    "topic_id": "O-BIO-18",
+    "topic_name": "Biotechnology and genetic modification",
+    "subtopic_id": "O-BIO-18.2",
+    "subtopic_name": "Genetic modification",
+    "confidence": 0.99,
+    "evidence": [
+      "Recombinant DNA methods",
+      "Insulin is produced in E. coli"
+    ],
+    "alternate_topics": []
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Retrieval and recall of a single fact about insulin production",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Clear question with straightforward answer from the mark scheme",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Assuming insulin is extracted directly from human pancreas mRNA"
+    ],
+    "keywords": [
+      "insulin",
+      "recombinant DNA",
+      "bacteria"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Human insulin gene is inserted into bacteria, which produce the protein.",
+    "solution_steps": [
+      "Insert human insulin gene into plasmid",
+      "Transform plasmid into E. coli bacteria",
+      "Let bacteria culture produce insulin",
+      "Purify the insulin"
+    ],
+    "option_explanations": {
+      "A": "Glycogen extraction does not stimulate insulin production.",
+      "B": "Direct extraction from human pancreas is not commercially viable.",
+      "C": "Inserting a bacterial gene into human pancreas cells is not how insulin is produced.",
+      "D": "Correct – recombinant technology inserts human insulin gene into bacteria."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.2",
+          "subtopic_name": "Genetic modification",
+          "score": 3.5,
+          "matched_terms": [
+            "bacterial",
+            "gene",
+            "human",
+            "inserting",
+            "insulin",
+            "into",
+            "production"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.3",
+          "subtopic_name": "Immunity",
+          "score": 3.0,
+          "matched_terms": [
+            "cells",
+            "not",
+            "process",
+            "produce",
+            "production",
+            "stimulate"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 2.65,
+          "matched_terms": [
+            "bacterial",
+            "cells",
+            "into",
+            "produce"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 2.65,
+          "matched_terms": [
+            "human",
+            "into",
+            "liver",
+            "pancreas"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.1",
+          "subtopic_name": "Nuclear division",
+          "score": 2.5,
+          "matched_terms": [
+            "cells",
+            "human",
+            "not",
+            "produce",
+            "production"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-18.1",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.2",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

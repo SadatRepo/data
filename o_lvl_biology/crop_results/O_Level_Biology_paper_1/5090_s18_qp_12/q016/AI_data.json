@@ -1,0 +1,191 @@
+{
+  "question_id": "o_level.biology.5090.2018.s.12.q016",
+  "status": "ok",
+  "question_explanation": "Tests recall of the products formed when yeast carries out anaerobic respiration (fermentation).",
+  "classified_topics": {
+    "topic_id": "O-BIO-10",
+    "topic_name": "Respiration",
+    "subtopic_id": "O-BIO-10.3",
+    "subtopic_name": "Anaerobic respiration",
+    "confidence": 0.99,
+    "evidence": [
+      "anaerobic fermentation of glucose by yeast produces ethanol and CO₂"
+    ],
+    "alternate_topics": []
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "simple recall of known carbohydrate metabolism products",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "no evidence of errors; correct answer provided",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Assuming yeast produces lactic acid rather than alcohol",
+      "Confusing yeast fermentation with muscle lactic acid production"
+    ],
+    "keywords": [
+      "anaerobic respiration",
+      "yeast",
+      "ethanol",
+      "carbon dioxide",
+      "fermentation"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Yeast fermentation of glucose yields ethanol (alcohol) and CO₂.",
+    "solution_steps": [
+      "Yeast performs fermentation of glucose",
+      "Glucose → two pyruvate molecules",
+      "Each pyruvate → one ethanol + one CO₂"
+    ],
+    "option_explanations": {
+      "A": "Correct: yeast produces alcohol (ethanol) and carbon dioxide.",
+      "B": "Wrong: lactic acid is produced by muscle cells, not yeast.",
+      "C": "Wrong: CO₂ is correct but no alcohol is produced.",
+      "D": "Wrong: lactic acid is not produced in yeast fermentation."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 11.6986,
+          "matched_terms": [
+            "Anaerobic respiration",
+            "acid",
+            "anaerobic",
+            "lactic",
+            "respiration",
+            "yeast"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.2",
+          "subtopic_name": "Aerobic respiration",
+          "score": 8.0486,
+          "matched_terms": [
+            "Aerobic respiration",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.1",
+          "subtopic_name": "Respiration",
+          "score": 3.8,
+          "matched_terms": [
+            "cells",
+            "respiration",
+            "yeast"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 3.3,
+          "matched_terms": [
+            "acid",
+            "anaerobic",
+            "cells",
+            "lactic",
+            "respiration",
+            "yeast"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.2",
+          "subtopic_name": "Organisation of cells",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-10.2",
+      "second_choice_confidence": 0.1,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.3",
+      "confidence": 0.99,
+      "correct_option": "A",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

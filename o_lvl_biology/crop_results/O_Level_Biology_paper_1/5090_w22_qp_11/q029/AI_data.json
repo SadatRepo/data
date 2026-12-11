@@ -1,0 +1,269 @@
+{
+  "question_id": "o_level.biology.5090.2022.w.11.q029",
+  "status": "ok",
+  "question_explanation": "Identifies the gas produced by yeast fermentation that makes dough rise in a bread‑making context.",
+  "classified_topics": {
+    "topic_id": "O-BIO-18",
+    "topic_name": "Biotechnology and genetic modification",
+    "subtopic_id": "O-BIO-18.1",
+    "subtopic_name": "Biotechnology",
+    "confidence": 0.98,
+    "alternate_topics": [
+      "O-BIO-10.3",
+      "O-BIO-05.1"
+    ],
+    "evidence": [
+      "The question asks which substance produced by yeast causes dough to rise.",
+      "Syllabus O-BIO-18.1 explicitly requires students to explain the role of yeast in bread production, including the gas that inflates the dough.",
+      "Yeast fermentation produces carbon dioxide, which is the correct answer (option B)."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The answer requires simple recall of a well‑known fact about yeast fermentation and interpretation of a basic diagram.",
+    "drivers": [
+      "recall",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward, with clear wording and an unambiguous answer.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Belief that alcohol causes the dough to rise",
+      "Confusing lactic acid production with yeast fermentation in bread"
+    ],
+    "keywords": [
+      "yeast",
+      "fermentation",
+      "carbon dioxide",
+      "bread",
+      "dough rise"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Yeast fermentation releases carbon dioxide, which inflates the dough.",
+    "solution_steps": [
+      "Yeast metabolises sugars in the dough via anaerobic fermentation.",
+      "The fermentation pathway produces carbon dioxide (CO₂) and ethanol (alcohol).",
+      "CO₂ gas becomes trapped in the dough matrix, causing it to expand and rise."
+    ],
+    "option_explanations": {
+      "A": "Yeast does produce alcohol, but alcohol does not cause the dough to rise.",
+      "B": "Carbon dioxide is released by yeast during fermentation and inflates the dough.",
+      "C": "Lactic acid is not a major product of baker's yeast in bread making.",
+      "D": "Yeast does not produce oxygen under the conditions described."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and diagram visible"
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete diagram visible showing volume difference"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.5,
+          "matched_terms": [
+            "acid",
+            "after",
+            "lactic",
+            "oxygen",
+            "yeast"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 2.5,
+          "matched_terms": [
+            "acid",
+            "after",
+            "lactic",
+            "oxygen",
+            "yeast"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.5,
+          "matched_terms": [
+            "acid",
+            "between",
+            "carbon",
+            "dioxide",
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.1",
+          "subtopic_name": "Biotechnology",
+          "score": 2.5,
+          "matched_terms": [
+            "alcohol",
+            "bread",
+            "oxygen",
+            "their",
+            "yeast"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.4",
+          "subtopic_name": "Effects of humans on ecosystems",
+          "score": 2.5,
+          "matched_terms": [
+            "after",
+            "carbon",
+            "causes",
+            "dioxide",
+            "oxygen"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram showing two containers, X and Y. Container X has 'dough mixture without yeast' which is low in volume. Container Y has 'dough mixture with yeast' which is high in volume with a domed top. Text asks which substance produced by yeast causes the difference.",
+      "missing_or_ambiguous": [
+        "None"
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and diagram visible"
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete diagram visible showing volume difference"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-10.3",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-05",
+      "subtopic_id": "O-BIO-05.1",
+      "confidence": 1.0,
+      "correct_option": "B",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

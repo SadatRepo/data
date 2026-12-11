@@ -1,0 +1,191 @@
+{
+  "question_id": "o_level.biology.5090.2025.w.11.q036",
+  "status": "ok",
+  "question_explanation": "Recall which specific enzyme is added to fruit to facilitate juice extraction.",
+  "classified_topics": {
+    "topic_id": "O-BIO-18",
+    "topic_name": "Biotechnology and genetic modification",
+    "subtopic_id": "O-BIO-18.1",
+    "subtopic_name": "Biotechnology",
+    "confidence": 0.95,
+    "alternate_topics": [
+      "O-BIO-05.1"
+    ],
+    "evidence": [
+      "The question asks which enzyme is added to fruit to aid juice production, a typical industrial/biotechnological application of enzymes.",
+      "Syllabus O-BIO-18.1 includes describing the use of enzymes in industrial processes (e.g., biological washing powder), which extends to other biotechnological uses such as fruit juice production."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires simple factual recall of a commonly used enzyme in fruit processing.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The answer is provided in the mark scheme and the classification is clear; no further review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing pectinase with other enzymes such as lactase, lipase or protease"
+    ],
+    "keywords": [
+      "pectinase",
+      "fruit",
+      "juice production",
+      "enzyme",
+      "biotechnology"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Pectinase hydrolyses pectin in the cell walls of fruit, breaking down the middle lamella and making juice easier to extract.",
+    "solution_steps": [
+      "Identify the type of substrate in fruit that needs to be broken down for juice extraction (pectin in cell walls).",
+      "Recall which enzyme specifically hydrolyses pectin – pectinase.",
+      "Select the option that matches this enzyme."
+    ],
+    "option_explanations": {
+      "A": "Lactase breaks down lactose, a sugar found in milk, not relevant to fruit juice production.",
+      "B": "Lipase hydrolyses fats and oils; fruit juice contains little fat.",
+      "C": "Pectinase breaks down pectin, a polysaccharide in fruit cell walls, facilitating juice extraction.",
+      "D": "Protease hydrolyses proteins; it does not aid juice production."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.1",
+          "subtopic_name": "Enzyme action",
+          "score": 2.65,
+          "matched_terms": [
+            "enzyme",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.1",
+          "subtopic_name": "Biotechnology",
+          "score": 2.5,
+          "matched_terms": [
+            "fruit",
+            "juice",
+            "lactase",
+            "pectinase",
+            "production"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.2",
+          "subtopic_name": "Asexual and sexual reproduction",
+          "score": 1.5,
+          "matched_terms": [
+            "fruit",
+            "not",
+            "production"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 1.0,
+          "matched_terms": [
+            "enzyme",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.3",
+          "subtopic_name": "Immunity",
+          "score": 1.0,
+          "matched_terms": [
+            "not",
+            "production"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-05.1",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-05",
+      "subtopic_id": "O-BIO-05.1",
+      "confidence": 0.95,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

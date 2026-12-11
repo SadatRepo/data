@@ -1,0 +1,254 @@
+{
+  "question_id": "o_level.biology.5090.2010.w.12.q018",
+  "status": "ok",
+  "question_explanation": "Identify the seed‑dispersal mechanisms for two different fruits shown in the diagrams.",
+  "classified_topics": {
+    "topic_id": "O-BIO-16",
+    "topic_name": "Development of organisms and continuity of life",
+    "subtopic_id": "O-BIO-16.3",
+    "subtopic_name": "Sexual reproduction in plants",
+    "confidence": 0.95,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks for the method of seed dispersal for two fruits shown in diagrams.",
+      "The O-Level Biology syllabus explicitly includes seed and fruit dispersal under O-BIO-16.3.",
+      "The visual notes identify diagram 1 as a dandelion (wind‑dispersed) and diagram 2 as a fleshy fruit (animal/mammal‑dispersed)."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must interpret two diagrams and match each fruit to its correct dispersal agent using the provided table.",
+    "drivers": [
+      "diagram_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question is clear, requires only basic interpretation and no ambiguous content.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing animal (bird/mammal) dispersal with wind dispersal for a given fruit."
+    ],
+    "keywords": [
+      "seed dispersal",
+      "wind",
+      "mammals",
+      "dandelion",
+      "fleshy fruit"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Option D correctly pairs wind dispersal for the dandelion (fruit 1) and mammal dispersal for the fleshy fruit (fruit 2).",
+    "solution_steps": [
+      "Examine diagram 1: the structure is a dandelion seed head with a feathery pappus – characteristic of wind‑dispersed seeds.",
+      "Examine diagram 2: the fruit is fleshy and colourful, typical of fruits eaten by mammals which later disperse the seeds.",
+      "Match the dispersal methods to the fruits: fruit 1 → wind, fruit 2 → mammals.",
+      "Select the option that lists wind for column 1 and mammals for column 2, which is option D."
+    ],
+    "option_explanations": {
+      "A": "Birds for fruit 1 is incorrect; fruit 1 is wind‑dispersed.",
+      "B": "Birds for fruit 1 is incorrect; also wind for fruit 2 is wrong.",
+      "C": "Mammals for fruit 1 is incorrect; birds for fruit 2 is wrong.",
+      "D": "Correct – wind for the dandelion (fruit 1) and mammals for the fleshy fruit (fruit 2)."
+    },
+    "answer_confidence": 0.98,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text, diagrams, and table visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full diagram visible with labels and magnification factors."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.3",
+          "subtopic_name": "Sexual reproduction in plants",
+          "score": 2.5,
+          "matched_terms": [
+            "dispersed",
+            "fruit",
+            "fruits",
+            "seeds",
+            "wind"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.2",
+          "subtopic_name": "Asexual and sexual reproduction",
+          "score": 1.5,
+          "matched_terms": [
+            "fruit",
+            "seeds",
+            "wind"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-02",
+          "topic_name": "Classification",
+          "subtopic_id": "O-BIO-02.2",
+          "subtopic_name": "Features of organisms",
+          "score": 1.0,
+          "matched_terms": [
+            "birds",
+            "mammals"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 1.0,
+          "matched_terms": [
+            "diagrams",
+            "seeds"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.0,
+          "matched_terms": [
+            "diagrams",
+            "table"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram 1 shows a dandelion seed head (×1); Diagram 2 shows fleshy, colourful fruits (×5); Table lists dispersal methods for seeds of fruit 1 and fruit 2.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text, diagrams, and table visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full diagram visible with labels and magnification factors."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-16",
+      "subtopic_id": "O-BIO-16.3",
+      "confidence": 0.92,
+      "second_choice_subtopic_id": "O-BIO-16.2",
+      "second_choice_confidence": 0.28,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.3",
+      "confidence": 0.9,
+      "correct_option": "D",
+      "answer_confidence": 0.97
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

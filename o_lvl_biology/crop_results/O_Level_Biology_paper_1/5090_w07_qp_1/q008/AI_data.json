@@ -1,0 +1,190 @@
+{
+  "question_id": "o_level.biology.5090.2007.w.1.q008",
+  "status": "ok",
+  "question_explanation": "Tests knowledge of nutrient deficiencies arising from a restrictive diet composed only of lettuce and water.",
+  "classified_topics": {
+    "topic_id": "O-BIO-08",
+    "topic_name": "Human nutrition",
+    "subtopic_id": "O-BIO-08.1",
+    "subtopic_name": "Diet",
+    "confidence": 0.99,
+    "evidence": [
+      "food deficiency leading to scurvy requires vitamin C, lettuce contains very little vitamin C"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Requires recall of vitamin C deficiency symptoms and knowledge of food composition. No calculation or complex concepts.",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard assessment item, no urgent review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall vitamin C deficiency symptoms"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Lettuce provides all necessary vitamins",
+      "Dietary fiber alone can prevent all deficiencies"
+    ],
+    "keywords": [
+      "vitamin C",
+      "scurvy",
+      "deficiency",
+      "lettuce"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Lettuce is almost free of vitamin C; a diet of lettuce and water leads to vitamin C deficiency, causing scurvy.",
+    "solution_steps": [
+      "Identify vitamin content of lettuce – very low in vitamin C.",
+      "Recognise that the diet lacks vitamin C.",
+      "Recall that vitamin C deficiency produces scurvy symptoms.",
+      "Select the correct option.",
+      ""
+    ],
+    "option_explanations": {
+      "A": "Low fibre in lettuce; constipation not primary effect and is unlikely in this context.",
+      "B": "Heart disease is not caused by a lack of nutrients in this diet.",
+      "C": "Scurvy results from insufficient vitamin C, which reacts with the diet described.",
+      "D": "Scurvy is the correct answer; rickets is due to vitamin D deficiency."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 4.3,
+          "matched_terms": [
+            "disease",
+            "heart",
+            "not",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 4.15,
+          "matched_terms": [
+            "diet",
+            "only",
+            "rickets",
+            "scurvy",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 3.15,
+          "matched_terms": [
+            "diet",
+            "disease",
+            "heart"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 1.8,
+          "matched_terms": [
+            "disease",
+            "not",
+            "only"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.2",
+          "subtopic_name": "Water uptake and transpiration",
+          "score": 1.8,
+          "matched_terms": [
+            "water"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.1",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": "O-BIO-12.1",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.1",
+      "confidence": 1.0,
+      "correct_option": "C",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

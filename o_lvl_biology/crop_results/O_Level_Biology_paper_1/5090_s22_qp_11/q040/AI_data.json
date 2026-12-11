@@ -1,0 +1,202 @@
+{
+  "question_id": "o_level.biology.5090.2022.s.11.q040",
+  "status": "ok",
+  "question_explanation": "Tests knowledge of an advantage of recombinant bacterial production of insulin compared with animal insulin.",
+  "classified_topics": {
+    "topic_id": "O-BIO-18",
+    "topic_name": "Biotechnology and genetic modification",
+    "subtopic_id": "O-BIO-18.2",
+    "subtopic_name": "Genetic modification",
+    "confidence": 0.99,
+    "evidence": [
+      "Recombinant human insulin produced by genetically modified bacteria is cheaper than animal-derived insulin"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The question requires recalling a factual advantage of recombinant insulin production.",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Answer is already supplied; no further review required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Animal insulin is always preferable",
+      "Recombinant insulin causes pancreas regeneration"
+    ],
+    "keywords": [
+      "insulin",
+      "recombinant",
+      "bacteria",
+      "animal insulin",
+      "cheaper",
+      "biotechnology"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Recombinant insulin is cheaper to produce than animal insulin.",
+    "solution_steps": [
+      "Insert human insulin genes into bacteria via recombinant DNA.",
+      "Bacteria produce large quantities of human insulin.",
+      "Production costs are lower than extracting insulin from animal pancreas."
+    ],
+    "option_explanations": {
+      "A": "Recombinant insulin is not used to prevent diabetes.",
+      "B": "It does not regenerate the pancreas.",
+      "C": "Animal insulin may have side effects; recombinant insulin is more compatible.",
+      "D": "Correct: it is cheaper to produce."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.3,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.1",
+          "subtopic_name": "Nuclear division",
+          "score": 3.3,
+          "matched_terms": [
+            "can",
+            "development",
+            "genes",
+            "human",
+            "not",
+            "produce"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 3.0,
+          "matched_terms": [
+            "bacteria",
+            "can",
+            "development",
+            "into",
+            "not",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.4",
+          "subtopic_name": "Selection",
+          "score": 3.0,
+          "matched_terms": [
+            "animals",
+            "bacteria",
+            "can",
+            "development",
+            "produce",
+            "than"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.2",
+          "subtopic_name": "Genetic modification",
+          "score": 3.0,
+          "matched_terms": [
+            "bacteria",
+            "genes",
+            "human",
+            "inserted",
+            "insulin",
+            "into"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 2.65,
+          "matched_terms": [
+            "can",
+            "human",
+            "into",
+            "pancreas"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.2",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.2",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

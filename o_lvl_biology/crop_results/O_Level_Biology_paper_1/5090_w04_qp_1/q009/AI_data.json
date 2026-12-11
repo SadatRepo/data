@@ -1,0 +1,202 @@
+{
+  "question_id": "o_level.biology.5090.2004.w.1.q009",
+  "status": "ok",
+  "question_explanation": "Identify the element in urea that shows it is produced from amino‑acid metabolism rather than from glucose.",
+  "classified_topics": {
+    "topic_id": "O-BIO-13",
+    "topic_name": "Excretion",
+    "subtopic_id": "O-BIO-13.1",
+    "subtopic_name": "Excretion",
+    "confidence": 0.96,
+    "alternate_topics": [
+      "O-BIO-04.1"
+    ],
+    "evidence": [
+      "Urea is described in the syllabus under Excretion (O-BIO-13.1) as a toxic waste product produced from the breakdown of excess amino acids.",
+      "The question asks which element in urea indicates its origin from amino acids, linking directly to the knowledge that urea contains nitrogen derived from protein metabolism."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The candidate must recall the elemental composition of urea and recognise that nitrogen is unique to amino‑acid breakdown.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The classification disagreement has been resolved; the question is straightforward and does not require further review.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recognise chemical composition of metabolic waste products"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "believing urea is derived from carbohydrates",
+      "thinking nitrogen is present in glucose"
+    ],
+    "keywords": [
+      "urea",
+      "amino acids",
+      "nitrogen",
+      "glucose",
+      "excretion"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Urea contains nitrogen, a signature element of amino‑acid deamination and absent from glucose.",
+    "solution_steps": [
+      "Recall the molecular formula of urea (CO(NH2)2) and list its constituent elements: carbon, oxygen, hydrogen, nitrogen.",
+      "Identify which of these elements is not found in glucose (C6H12O6).",
+      "Recognise that nitrogen is present only in urea and originates from amino‑acid breakdown.",
+      "Select the option that names nitrogen."
+    ],
+    "option_explanations": {
+      "A": "Carbon is present in both glucose and urea, so it does not distinguish the source.",
+      "B": "Hydrogen is a common element in all organic molecules, including glucose.",
+      "C": "Nitrogen is present in urea because it is formed from the deamination of amino acids; glucose contains no nitrogen.",
+      "D": "Oxygen is found in both glucose and urea."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 3.0,
+          "matched_terms": [
+            "acids",
+            "amino",
+            "carbon",
+            "glucose",
+            "oxygen",
+            "urea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 3.0,
+          "matched_terms": [
+            "acids",
+            "amino",
+            "glucose",
+            "nitrogen",
+            "not",
+            "urea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.2",
+          "subtopic_name": "Nutrient cycles",
+          "score": 2.5,
+          "matched_terms": [
+            "acids",
+            "amino",
+            "carbon",
+            "nitrogen",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.15,
+          "matched_terms": [
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.1",
+          "subtopic_name": "Excretion",
+          "score": 2.0,
+          "matched_terms": [
+            "acids",
+            "amino",
+            "carbon",
+            "urea"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-13.2",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.1",
+      "confidence": 0.6,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "LOW_EXPERT_CLASSIFICATION_CONFIDENCE"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

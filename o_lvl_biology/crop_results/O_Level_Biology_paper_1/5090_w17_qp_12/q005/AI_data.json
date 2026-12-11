@@ -1,0 +1,249 @@
+{
+  "question_id": "o_level.biology.5090.2017.w.12.q005",
+  "status": "ok",
+  "question_explanation": "A question asking which concept explains the difference in oxygen bubble production when a plant is illuminated with red, blue, or green light.",
+  "classified_topics": {
+    "topic_id": "O-BIO-06",
+    "topic_name": "Plant nutrition",
+    "subtopic_id": "O-BIO-06.1",
+    "subtopic_name": "Photosynthesis",
+    "confidence": 0.98,
+    "evidence": [
+      "Light absorption by chlorophyll",
+      "Colour dependence of photosynthesis rate, bubble production"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Data interpretation from a simple table plus recall of how chlorophyll absorbs light",
+    "drivers": [
+      "table_interpretation",
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "No ambiguity, direct answer available in mark scheme",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "data_interpretation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Green light is equally as effective as red/blue"
+    ],
+    "keywords": [
+      "photosynthesis",
+      "light spectrum",
+      "chlorophyll",
+      "oxygen bubbles",
+      "green light"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Chlorophyll absorbs red and blue light more than green, so more energy is available for photosynthesis, producing more oxygen bubbles.",
+    "solution_steps": [
+      "Identify that bubble count correlates with photosynthetic activity",
+      "Compare bubble counts for each colour",
+      "Recall chlorophyll light absorption spectrum"
+    ],
+    "option_explanations": {
+      "A": "Chlorophyll absorbs red and blue light more than green light.",
+      "B": "Green light is not significantly absorbed by water in this context.",
+      "C": "Green light is not absorbed by chlorophyll (contrary to A).",
+      "D": "Red light is not used least; it is very effective."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and table visible."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.8,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 7.3,
+          "matched_terms": [
+            "aquatic",
+            "chlorophyll",
+            "different",
+            "effect",
+            "green",
+            "light",
+            "photosynthesis",
+            "plant",
+            "rate",
+            "used"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 3.5,
+          "matched_terms": [
+            "experiment",
+            "experiments",
+            "most",
+            "number",
+            "results",
+            "table",
+            "used"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 3.3,
+          "matched_terms": [
+            "effect",
+            "most",
+            "out",
+            "photosynthesis",
+            "plant",
+            "rate"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 3.3,
+          "matched_terms": [
+            "chlorophyll",
+            "light",
+            "out",
+            "plant",
+            "rate",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.8,
+          "matched_terms": [
+            "each",
+            "effect",
+            "out",
+            "oxygen",
+            "rate"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Text description of an experiment investigating light colour effects on photosynthesis rate, accompanied by a table showing average bubble counts for red, blue, and green light.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and table visible."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.1",
+      "confidence": 0.95,
+      "correct_option": "A",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

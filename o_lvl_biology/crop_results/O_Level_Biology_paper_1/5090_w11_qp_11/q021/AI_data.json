@@ -1,0 +1,200 @@
+{
+  "question_id": "o_level.biology.5090.2011.w.11.q021",
+  "status": "ok",
+  "question_explanation": "The question asks which anatomical feature helps the human body retain heat.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.5",
+    "subtopic_name": "Temperature control",
+    "confidence": 0.96,
+    "alternate_topics": [],
+    "evidence": [
+      "The syllabus O-BIO-14.5 lists fatty tissue as a component of the skin involved in temperature control.",
+      "Fat under and beneath the skin provides insulation, reducing heat loss and therefore helping heat retention."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The answer requires simple recall of the insulating role of subcutaneous fat.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard multiple‑choice question with a clear factual answer; no special review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "understanding"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing mechanisms that cause heat loss (sweating, vasodilation, relaxed hair erector muscles) with those that cause heat retention."
+    ],
+    "keywords": [
+      "heat retention",
+      "insulation",
+      "fat",
+      "temperature control",
+      "subcutaneous fat"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Subcutaneous fat acts as an insulating layer, reducing heat loss and helping the body retain heat.",
+    "solution_steps": [
+      "Identify the effect of each option on body temperature.",
+      "Recognise that active sweat glands, dilated skin vessels and relaxed hair erector muscles promote heat loss.",
+      "Determine that fat under the skin provides insulation, which reduces heat loss.",
+      "Select the option that matches this effect."
+    ],
+    "option_explanations": {
+      "A": "Active sweating causes evaporative cooling, which loses heat rather than retains it.",
+      "B": "Dilated skin blood vessels increase blood flow to the surface, enhancing heat loss.",
+      "C": "Fat beneath the skin insulates the body, slowing heat loss and aiding heat retention.",
+      "D": "Relaxed hair erector muscles do not trap heat; erection of hair can trap air, but humans have minimal body hair."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 5.0486,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 9.5486,
+          "matched_terms": [
+            "Blood vessels",
+            "blood",
+            "vessels"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.5",
+          "subtopic_name": "Temperature control",
+          "score": 4.5,
+          "matched_terms": [
+            "blood",
+            "body",
+            "erector",
+            "glands",
+            "hair",
+            "muscles",
+            "skin",
+            "sweat",
+            "vessels"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 4.15,
+          "matched_terms": [
+            "blood",
+            "body",
+            "human",
+            "skin",
+            "under"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.0,
+          "matched_terms": [
+            "blood",
+            "body",
+            "muscles",
+            "vessels"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.5",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-14.4",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.1",
+      "confidence": 0.9,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

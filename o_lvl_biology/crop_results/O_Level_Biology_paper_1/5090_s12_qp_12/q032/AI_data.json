@@ -1,0 +1,238 @@
+{
+  "question_id": "o_level.biology.5090.2012.s.12.q032",
+  "status": "ok",
+  "question_explanation": "The question tests understanding of eutrophication caused by inorganic fertiliser leaching into a river and the resulting cascade of ecological changes that lead to fish death.",
+  "classified_topics": {
+    "topic_id": "O-BIO-19",
+    "topic_name": "Relationships of organisms with one another and with the environment",
+    "subtopic_id": "O-BIO-19.2",
+    "subtopic_name": "Nutrient cycles",
+    "confidence": 1,
+    "alternate_topics": [],
+    "evidence": [
+      "Fertiliser leached into river causing increased plant growth, dead plant matter, bacterial activity and decreased oxygen leading to fish death",
+      "The table asks to select the sequence of changes (+ = increase, - = decrease) that matches this process"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires conceptual knowledge of nutrient enrichment and its ecological impacts, plus interpretation of a table of changes.",
+    "drivers": [
+      "conceptual",
+      "table_interpretation",
+      "data_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Correct answer is provided in the mark scheme and there is no ambiguity in the question.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "conceptual understanding of eutrophication",
+      "interpretation of tabular data"
+    ],
+    "cognitive_level": "analysis",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing increased plant growth with a decrease in dead plant matter",
+      "Overlooking the role of bacteria in oxygen depletion"
+    ],
+    "keywords": [
+      "fertiliser",
+      "eutrophication",
+      "nutrient cycle",
+      "oxygen depletion",
+      "fish mortality"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Fertiliser increases plant growth, leading to more dead plant matter and bacterial activity, which consumes dissolved oxygen, causing fish to die.",
+    "solution_steps": [
+      "Inorganic fertiliser adds nutrients (e.g., nitrates) to the river, promoting rapid plant/algal growth (+).",
+      "When the excess plants die, the amount of dead plant material in the river increases (+).",
+      "Decomposition of the dead material is carried out by bacteria, so the bacterial population rises (+).",
+      "Bacterial respiration uses dissolved oxygen, so the amount of oxygen in the water decreases (–)."
+    ],
+    "option_explanations": {
+      "A": "All four changes match the eutrophication sequence: ↑ plant growth, ↑ dead plants, ↑ bacteria, ↓ oxygen.",
+      "B": "Predicts a decrease in bacteria, which contradicts the expected increase during decomposition.",
+      "C": "Shows decreases in plant growth and dead plants, inconsistent with nutrient enrichment.",
+      "D": "Shows no change in plant growth or bacterial numbers, which does not reflect the described scenario."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and table visible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.8,
+          "matched_terms": [
+            "amount",
+            "during",
+            "growth",
+            "into",
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 2.65,
+          "matched_terms": [
+            "during",
+            "into",
+            "plant",
+            "plants"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-15",
+          "topic_name": "Coordination and response in plants",
+          "subtopic_id": "O-BIO-15.1",
+          "subtopic_name": "Plant hormones and tropisms",
+          "score": 2.6,
+          "matched_terms": [
+            "plant",
+            "plants"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 2.3,
+          "matched_terms": [
+            "growth",
+            "into",
+            "plant",
+            "sequence"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.3",
+          "subtopic_name": "Sexual reproduction in plants",
+          "score": 2.3,
+          "matched_terms": [
+            "oxygen",
+            "plants"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table with columns 'plant growth in the river', 'number of dead plants', 'number of bacteria', 'amount of oxygen' and rows A, B, C, D showing + or - signs. Key indicates + means increases and - means decreases.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and table visible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.4",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-19.3",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.2",
+      "confidence": 1,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

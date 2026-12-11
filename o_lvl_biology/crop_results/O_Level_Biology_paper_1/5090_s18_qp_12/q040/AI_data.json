@@ -1,0 +1,199 @@
+{
+  "question_id": "o_level.biology.5090.2018.s.12.q040",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of where recombinant insulin, produced by genetic engineering, is manufactured in the host organism.",
+  "classified_topics": {
+    "topic_id": "O-BIO-18",
+    "topic_name": "Biotechnology and genetic modification",
+    "subtopic_id": "O-BIO-18.2",
+    "subtopic_name": "Genetic modification",
+    "confidence": 0.98,
+    "alternate_topics": [],
+    "evidence": [
+      "Recombinant human insulin is produced by inserting the insulin gene into bacterial plasmids",
+      "The expressed insulin protein is synthesised in the bacterial cytoplasm because bacteria lack a nucleus",
+      "Syllabus O-BIO-18.2 explicitly mentions commercial production of insulin in bacteria"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The candidate only needs to recall that insulin made by genetic engineering is expressed in the cytoplasm of bacteria.",
+    "drivers": [
+      "recall",
+      "trick_distractor"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward, answer is unambiguous and matches the mark scheme.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Insulin is only produced in the human pancreas",
+      "Bacteria have a nucleus where proteins are made"
+    ],
+    "keywords": [
+      "insulin",
+      "genetic engineering",
+      "recombinant DNA",
+      "bacterial cytoplasm",
+      "insulin production"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Recombinant insulin is expressed in the cytoplasm of engineered bacteria.",
+    "solution_steps": [
+      "Insert the human insulin gene into a bacterial plasmid vector.",
+      "Transform the plasmid into a bacterial host (e.g., E. coli).",
+      "The bacteria transcribe and translate the insulin gene, producing insulin protein in their cytoplasm.",
+      "Harvest the bacterial cells, lyse them and purify the insulin for medical use."
+    ],
+    "option_explanations": {
+      "A": "Correct – recombinant insulin is produced inside the bacterial cytoplasm.",
+      "B": "Incorrect – bacteria do not have a nucleus.",
+      "C": "Incorrect – human liver is not used for recombinant insulin production.",
+      "D": "Incorrect – natural insulin is made in the pancreas, not via genetic engineering."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.2",
+          "subtopic_name": "Genetic modification",
+          "score": 4.3,
+          "matched_terms": [
+            "bacterial",
+            "genetic",
+            "human",
+            "insulin"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 2.15,
+          "matched_terms": [
+            "human",
+            "liver",
+            "pancreas"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 2.0,
+          "matched_terms": [
+            "bacterial",
+            "cytoplasm",
+            "nucleus",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 2.0,
+          "matched_terms": [
+            "may",
+            "not",
+            "using",
+            "where"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.3",
+          "subtopic_name": "Mammalian hormones",
+          "score": 2.0,
+          "matched_terms": [
+            "insulin",
+            "may",
+            "pancreas",
+            "produced"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-14.6",
+      "second_choice_confidence": 0.35,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.1",
+      "confidence": 0.99,
+      "correct_option": "A",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

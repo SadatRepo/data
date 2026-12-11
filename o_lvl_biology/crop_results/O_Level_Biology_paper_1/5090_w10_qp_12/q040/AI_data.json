@@ -1,0 +1,228 @@
+{
+  "question_id": "o_level.biology.5090.2010.w.12.q040",
+  "status": "review",
+  "question_explanation": "The item asks which bones form the elbow joint and what type of movement the joint permits.",
+  "classified_topics": {
+    "topic_id": "O-BIO-01",
+    "topic_name": "Cells",
+    "subtopic_id": "O-BIO-01.1",
+    "subtopic_name": "Cell structure and function",
+    "confidence": 0.4,
+    "alternate_topics": [],
+    "evidence": [
+      "The syllabus does not contain a dedicated subtopic for skeletal anatomy or joint movement.",
+      "The closest generic category is the Cells topic, which includes structural concepts, albeit not specific to bones.",
+      "Both upstream models assigned the Cells topic; the most general subtopic (cell structure) is selected as the best available match."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires simple factual recall of the bones that articulate at the elbow and the fact that the elbow allows movement in a single plane (flexion/extension).",
+    "drivers": [
+      "recall",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward, but the classification does not map cleanly onto the syllabus, so a review of the topic assignment is advisable.",
+    "recommended_action": "review_topic"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall knowledge of bone anatomy",
+      "understanding joint movement"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing the scapula with the ulna as a partner bone at the elbow"
+    ],
+    "keywords": [
+      "elbow joint",
+      "humerus",
+      "ulna",
+      "movement plane"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The elbow joint is formed by the humerus and ulna and permits flexion/extension in a single plane only.",
+    "solution_steps": [
+      "Identify the bones that articulate at the elbow: humerus (upper arm) and ulna (forearm).",
+      "Recall that the elbow joint allows only one‑plane movement (flexion and extension).",
+      "Match this information to the option that lists \"ulna and humerus\" and \"in one plane only\"."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – the scapula does not form part of the elbow joint.",
+      "B": "Incorrect – the scapula is not involved, and the elbow does not move in three planes.",
+      "C": "Correct – the elbow joint is between the humerus and ulna and allows movement in one plane only.",
+      "D": "Incorrect – although the correct bones are listed, the elbow does not allow three‑plane movement."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full table visible with all options and content",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 1.3,
+          "matched_terms": [
+            "do",
+            "movement"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 1.15,
+          "matched_terms": [
+            "movement"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-02",
+          "topic_name": "Classification",
+          "subtopic_id": "O-BIO-02.2",
+          "subtopic_name": "Features of organisms",
+          "score": 1.0,
+          "matched_terms": [
+            "movement",
+            "only"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 1.0,
+          "matched_terms": [
+            "only",
+            "they"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 1.0,
+          "matched_terms": [
+            "do",
+            "only"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table with options A-D listing bones and movement for elbow joint",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full table visible with all options and content",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.2,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": "Question not explicitly covered in provided syllabus"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.3",
+      "confidence": 1,
+      "correct_option": "C",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "LOW_FAST_CLASSIFIER_CONFIDENCE"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

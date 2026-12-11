@@ -1,0 +1,197 @@
+{
+  "question_id": "o_level.biology.5090.2022.w.12.q015",
+  "status": "ok",
+  "question_explanation": "The item requires the candidate to recall the correct order in which blood travels through the systemic and pulmonary circuits of the human circulatory system.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.1",
+    "subtopic_name": "Circulatory system",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks for the sequence of blood flow through the heart, lungs and systemic circulation.",
+      "This directly tests knowledge of the circulatory system as defined in O-BIO-11.1."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The task is a straightforward recall of the standard blood‑flow pathway taught in O‑Level biology.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is clear, unambiguous and the answer is directly provided in the mark scheme.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall of circulatory pathway"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing the direction of blood in the pulmonary and systemic loops",
+      "Thinking the aorta leads to the lungs"
+    ],
+    "keywords": [
+      "vena cava",
+      "heart",
+      "pulmonary artery",
+      "lungs",
+      "pulmonary vein",
+      "aorta"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Option C follows the normal sequence: de‑oxygenated blood returns via the vena cava to the right heart, is pumped into the pulmonary artery to the lungs, returns oxygenated via the pulmonary vein to the left heart, and is then pumped into the aorta for systemic distribution.",
+    "solution_steps": [
+      "1. De‑oxygenated blood from the body enters the right atrium via the vena cava.",
+      "2. It passes to the right ventricle and is pumped into the pulmonary artery.",
+      "3. Blood travels to the lungs where it becomes oxygenated.",
+      "4. Oxygenated blood returns to the left atrium via the pulmonary vein.",
+      "5. It moves to the left ventricle and is pumped into the aorta to supply the body."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – places the aorta before the lungs; the aorta carries blood away from the heart to the body, not to the lungs.",
+      "B": "Incorrect – starts with the pulmonary vein (which returns blood from the lungs) before the lungs, and puts the aorta before the pulmonary artery.",
+      "C": "Correct – correctly represents the complete circuit of blood flow around the body.",
+      "D": "Incorrect – swaps the order of the pulmonary artery and vein and misplaces the aorta after the pulmonary artery."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 6.15,
+          "matched_terms": [
+            "aorta",
+            "artery",
+            "blood",
+            "cava",
+            "heart",
+            "lungs",
+            "pulmonary",
+            "vein",
+            "vena"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "heart"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "body"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.0,
+          "matched_terms": [
+            "blood",
+            "body",
+            "heart",
+            "lungs"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-11.2",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 1,
+      "correct_option": "C",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

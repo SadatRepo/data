@@ -1,0 +1,186 @@
+{
+  "question_id": "o_level.biology.5090.2013.s.12.q027",
+  "status": "ok",
+  "question_explanation": "Testing recall of the primary carcinogenic component of cigarette smoke that causes lung cancer.",
+  "classified_topics": {
+    "topic_id": "O-BIO-12",
+    "topic_name": "Disease and immunity",
+    "subtopic_id": "O-BIO-12.1",
+    "subtopic_name": "Disease",
+    "confidence": 0.98,
+    "evidence": [
+      "Tar in cigarette smoke contains carcinogenic substances known to cause lung cancer",
+      "Scientific literature classifies tar as the main carcinogenic component of cigarette smoke"
+    ],
+    "alternate_topics": []
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Straight recall of a fact from biology knowledge. No concept application or calculations are required.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Answer is unambiguous and straightforward, requiring no external verification.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "fact recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Nicotine is the main cause of lung cancer"
+    ],
+    "keywords": [
+      "cigarette smoke",
+      "tar",
+      "lung cancer",
+      "carcinogen"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Tar contains carcinogenic polycyclic aromatic hydrocarbons that cause lung cancer.",
+    "solution_steps": [
+      "Identify known carcinogens in cigarette smoke. Tar contains PAHs, which are recognized lung carcinogens. Other listed options are not primary carcinogens."
+    ],
+    "option_explanations": {
+      "A": "Carbon dioxide is a harmless by‑product of combustion and does not cause cancer.",
+      "B": "Carbon monoxide binds haemoglobin but has no known carcinogenic effect.",
+      "C": "Nicotine is an addictive alkaloid but is not the main lung‑cancer oncogenic component.",
+      "D": "Tar contains carcinogenic PAHs and is the principal component linked to lung cancer."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 4.0,
+          "matched_terms": [
+            "cancer",
+            "carbon",
+            "lung",
+            "monoxide",
+            "nicotine",
+            "not",
+            "smoke",
+            "tar"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 1.0,
+          "matched_terms": [
+            "carbon",
+            "dioxide"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 1.0,
+          "matched_terms": [
+            "carbon",
+            "dioxide"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.1",
+          "subtopic_name": "Excretion",
+          "score": 1.0,
+          "matched_terms": [
+            "carbon",
+            "dioxide"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.2",
+          "subtopic_name": "Nutrient cycles",
+          "score": 1.0,
+          "matched_terms": [
+            "carbon",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

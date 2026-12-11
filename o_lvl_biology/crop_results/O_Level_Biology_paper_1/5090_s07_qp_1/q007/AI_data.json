@@ -1,0 +1,265 @@
+{
+  "question_id": "o_level.biology.5090.2007.s.1.q007",
+  "status": "ok",
+  "question_explanation": "Tests the candidate’s ability to interpret a photosynthesis rate graph to identify which factor limits photosynthesis at normal atmospheric CO2 concentrations.",
+  "classified_topics": {
+    "topic_id": "O-BIO-06",
+    "topic_name": "Plant nutrition",
+    "subtopic_id": "O-BIO-06.1",
+    "subtopic_name": "Photosynthesis",
+    "confidence": 0.98,
+    "evidence": [
+      "rate of photosynthesis shown in graph",
+      "CO2 concentration axis",
+      "terms photosynthesis, light, temperature"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires interpretation of graph data and basic knowledge of photosynthesis limitations.",
+    "drivers": [
+      "graph_interpretation",
+      "data_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard question, unlikely to trigger issues.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "graph_interpretation",
+      "concept_identification"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "thinking light limits photosynthesis under all conditions",
+      "assuming temperature always limits"
+    ],
+    "keywords": [
+      "photosynthesis",
+      "CO2 limitation",
+      "light limitation",
+      "temperature limitation",
+      "graph"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "At ~0.04% CO2 the rate is still increasing, indicating CO2 is limiting.",
+    "solution_steps": [
+      "Identify normal atmospheric CO2 ≈0.04%.\nLocate the portion of graph covering 0–0.05%.\nObserve that the rate rises with CO2 concentration.\nThus CO2, not light or temperature, limits photosynthesis here."
+    ],
+    "option_explanations": {
+      "A": "At normal atmospheric CO2 the growth in rate with CO2 concentration shows a rising ramp, so the plant is CO2‑limited.",
+      "B": "A light‑limited plant would show a plateau at low CO2; the graph rises, so not light‑limited.",
+      "C": "Temperature limitation would produce a maximum at a particular temperature; here the higher 30 °C curve is always above 20 °C, not limiting.",
+      "D": "If not limited, the rate would be independent of CO2, which is not the case."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question text and graph are visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full graph is visible showing the trends."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 6.8,
+          "matched_terms": [
+            "carbon",
+            "different",
+            "dioxide",
+            "light",
+            "limited",
+            "photosynthesis",
+            "plant",
+            "rate",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.2",
+          "subtopic_name": "Effects of temperature and pH",
+          "score": 3.15,
+          "matched_terms": [
+            "concentrations",
+            "plant",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 2.8,
+          "matched_terms": [
+            "light",
+            "limited",
+            "plant",
+            "rate",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 2.5,
+          "matched_terms": [
+            "concentrations",
+            "different",
+            "limited",
+            "plant",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.2",
+          "subtopic_name": "Nutrient cycles",
+          "score": 2.5,
+          "matched_terms": [
+            "carbon",
+            "limited",
+            "not",
+            "photosynthesis",
+            "plant"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing rate of photosynthesis vs CO2 concentration at 20°C and 30°C. Text states normal atmospheric CO2 concentrations are relevant.",
+      "missing_or_ambiguous": [
+        "The specific value for 'normal atmospheric carbon dioxide' is not explicitly labeled on the graph, though it is implied to be low (near 0.00-0.05%)."
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question text and graph are visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full graph is visible showing the trends."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.1",
+      "confidence": 0.95,
+      "correct_option": "A",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

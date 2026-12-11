@@ -1,0 +1,193 @@
+{
+  "question_id": "o_level.biology.5090.2009.s.1.q002",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of relative water potentials of different liquids, requiring identification of the one with the highest water potential.",
+  "classified_topics": {
+    "topic_id": "O-BIO-03",
+    "topic_name": "Movement into and out of cells",
+    "subtopic_id": "O-BIO-03.2",
+    "subtopic_name": "Osmosis",
+    "confidence": 0.97,
+    "evidence": [
+      "The question asks for the liquid with the highest water potential, a concept taught under osmosis (movement of water from higher to lower water potential).",
+      "Syllabus O-BIO-03.2 (Osmosis) covers water potential and its role in water movement."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The answer relies on a single factual recall that pure water has the highest (zero) water potential compared with solutions containing solutes.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward factual recall with little risk of misinterpretation; no further review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall of water potential concepts"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "definition",
+    "common_misconceptions": [
+      "Assuming solutions have higher water potential because they contain water; solutes lower water potential."
+    ],
+    "keywords": [
+      "water potential",
+      "distilled water",
+      "leaf cytoplasm",
+      "root hair cell sap",
+      "soil water",
+      "osmosis"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Pure distilled water has a water potential of zero, the highest possible; all other liquids contain solutes that make their water potential negative.",
+    "solution_steps": [
+      "Recall that water potential (Ψ) is highest for pure water (Ψ = 0).",
+      "Solutions containing solutes have a negative solute (osmotic) potential, lowering their overall water potential.",
+      "Compare each option: distilled water (Ψ = 0) > leaf cytoplasm (contains solutes) > root hair cell sap (more solutes) > soil water (contains salts).",
+      "Select the option with the highest water potential: distilled water."
+    ],
+    "option_explanations": {
+      "A": "Correct – pure distilled water has the highest water potential (zero).",
+      "B": "Incorrect – leaf cytoplasm contains dissolved substances, giving it a lower (negative) water potential.",
+      "C": "Incorrect – root hair cell sap contains many solutes, resulting in an even lower water potential.",
+      "D": "Incorrect – soil water contains dissolved salts and organic matter, giving it the lowest water potential of the four."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 3.15,
+          "matched_terms": [
+            "cell",
+            "cytoplasm",
+            "sap"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.2",
+          "subtopic_name": "Leaf structure",
+          "score": 2.15,
+          "matched_terms": [
+            "leaf"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 2.0,
+          "matched_terms": [
+            "cell",
+            "potential",
+            "pressure",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 2.0,
+          "matched_terms": [
+            "hair",
+            "leaf",
+            "root",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 2.0,
+          "matched_terms": [
+            "hair",
+            "leaf",
+            "root",
+            "water"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-03.2",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.2",
+      "confidence": 1.0,
+      "correct_option": "A",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

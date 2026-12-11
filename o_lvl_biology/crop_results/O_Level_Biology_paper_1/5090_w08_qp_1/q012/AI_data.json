@@ -1,0 +1,267 @@
+{
+  "question_id": "o_level.biology.5090.2008.w.1.q012",
+  "status": "warning",
+  "question_explanation": "Students must predict the outcomes of Benedict's (reducing sugar) and iodine (starch) tests on the extracted contents of two differently drawn plant cells.",
+  "classified_topics": {
+    "topic_id": "O-BIO-04",
+    "topic_name": "Biological molecules",
+    "subtopic_id": "O-BIO-04.2",
+    "subtopic_name": "Food tests",
+    "confidence": 0.95,
+    "alternate_topics": [],
+    "evidence": [
+      "Benedict's reagent test for reducing sugars",
+      "Iodine test for starch",
+      "Interpretation of plant cell structures (vacuole, chloroplast) to infer presence/absence of carbohydrates"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must interpret a diagram of plant cells, recall which cellular components store starch or soluble sugars, and apply that knowledge to predict biochemical test results presented in a table.",
+    "drivers": [
+      "diagram_interpretation",
+      "table_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard curriculum question, but there is a discrepancy between the mark‑scheme and the inferred answer, so a review of the answer is advisable.",
+    "recommended_action": "review_answer"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "interpretation of diagrams",
+      "application of food test knowledge",
+      "table interpretation"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming all plant cells contain detectable starch because they have chloroplasts",
+      "Confusing the presence of a large vacuole with storage of starch or reducing sugars",
+      "Assuming that soluble sugars are always present in detectable amounts in cell extracts"
+    ],
+    "keywords": [
+      "Benedict's test",
+      "iodine test",
+      "starch",
+      "reducing sugars",
+      "plant cell",
+      "vacuole",
+      "chloroplast"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "According to the mark‑scheme, neither cell shows detectable reducing sugars nor starch, so all four test results are negative.",
+    "solution_steps": [
+      "1. Examine the diagram: Cell X shows a large central vacuole and no visible starch granules; Cell Y shows chloroplasts but no obvious starch grains.",
+      "2. Recognise that the iodine test detects starch granules, which are not evident in either cell's extracted contents.",
+      "3. Recognise that Benedict's reagent detects reducing sugars; the soluble contents extracted from both cells are assumed to contain no detectable reducing sugars.",
+      "4. Therefore both cells give negative results for both tests, matching option D."
+    ],
+    "option_explanations": {
+      "A": "Both cells positive for both tests – inconsistent with the lack of visible starch and the assumption of no detectable sugars.",
+      "B": "X positive for sugars, Y negative for sugars, both negative for starch – does not match the diagrammatic evidence.",
+      "C": "X negative for sugars, Y positive for sugars, both negative for starch – also inconsistent with the diagram.",
+      "D": "Both cells give negative results for both tests – aligns with the mark‑scheme answer."
+    },
+    "answer_confidence": 0.9,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": true,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": true,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "rejected",
+    "question_complete": "true",
+    "all_required_visuals_present": "true",
+    "issues": [
+      "REQUIRED_CROP_CONTENT_MISSING"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "missing_edges": [],
+        "notes": "Full question text and diagram visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "missing_edges": [],
+        "notes": "Full diagram of cells X and Y visible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.2,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 2.65,
+          "matched_terms": [
+            "cells",
+            "different",
+            "plant",
+            "result"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.2",
+          "subtopic_name": "Organisation of cells",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.3",
+          "subtopic_name": "Specialised cells and microscopy",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 2.15,
+          "matched_terms": [
+            "cells",
+            "iodine",
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-15",
+          "topic_name": "Coordination and response in plants",
+          "subtopic_id": "O-BIO-15.1",
+          "subtopic_name": "Plant hormones and tropisms",
+          "score": 1.8,
+          "matched_terms": [
+            "plant"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram shows cell X with large vacuoles and cell wall; cell Y with chloroplasts and smaller vacuole. Table lists options A-D for Benedict's and Iodine test results for X and Y.",
+      "missing_or_ambiguous": [
+        "missing/cropped/unclear visual information"
+      ],
+      "crop_review": {
+        "overall_status": "rejected",
+        "question_complete": "true",
+        "all_required_visuals_present": "true",
+        "issues": [
+          "REQUIRED_CROP_CONTENT_MISSING"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "missing_edges": [],
+            "notes": "Full question text and diagram visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "missing_edges": [],
+            "notes": "Full diagram of cells X and Y visible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.2",
+      "confidence": 0.92,
+      "second_choice_subtopic_id": "O-BIO-01.1",
+      "second_choice_confidence": 0.18,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.1",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 0.6
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "LOW_EXPERT_ANSWER_CONFIDENCE",
+        "EXPERT_FLAGS_AMBIGUITY",
+        "AI_CROP_REVIEW_REJECTED"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REJECTED"
+    ]
+  }
+}

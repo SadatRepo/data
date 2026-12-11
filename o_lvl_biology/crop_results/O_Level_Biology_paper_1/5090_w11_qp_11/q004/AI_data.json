@@ -1,0 +1,255 @@
+{
+  "question_id": "o_level.biology.5090.2011.w.11.q004",
+  "status": "ok",
+  "question_explanation": "This examines how temperature influences amylase activity, with iodine tests used to detect starch breakdown over time.",
+  "classified_topics": {
+    "topic_id": "O-BIO-05",
+    "topic_name": "Enzymes",
+    "subtopic_id": "O-BIO-05.2",
+    "subtopic_name": "Effects of temperature and pH",
+    "confidence": 0.99,
+    "evidence": [
+      "Plant described experiment measures amylase activity at 4 temperatures; option table predicts colour changes which correspond to degree of starch digestion, directly related to temperature effects on enzyme activity"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires understanding of optimum temperature, denaturation and interpreting time‑based colour changes",
+    "drivers": [
+      "recall",
+      "conceptual",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard question, no urgent review required",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "interpretation of experimental data"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "All enzymes work best at higher temperature; ignoring denaturation",
+      "Assuming linear increase in activity with temperature"
+    ],
+    "keywords": [
+      "amylase",
+      "temperature effect",
+      "enzyme activity",
+      "iodine test",
+      "starch breakdown",
+      "blue‑black",
+      "yellow‑brown"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "At 90 °C and 10 °C the enzyme is inactive; starch remains unchanged (blue‑black).  At 35 °C activity is high, starch is degraded quickly (yellow‑brown immediately). At 20 °C activity is moderate, detectable after 5 min.",
+    "solution_steps": [
+      "Review enzyme temperature profile: optimal ~37 °C, denaturation > 50 °C, inactivity at 10 °C.",
+      "Link colour change to starch presence: blue‑black = L‑starch = no enzyme action, yellow‑brown = starch broken down.",
+      "Apply to each temperature: 90 °C inactive → blue‑black; 35 °C optimal → yellow‑brown immediately; 20 °C partial activity → yellow‑brown after 5 min; 10 °C inactive → blue‑black after 30 min as no reaction.",
+      "Select option A which matches these predictions."
+    ],
+    "option_explanations": {
+      "A": "Matches the predicted pattern for each temperature.",
+      "B": "Reverses the 20 °C and 35 °C outcomes incorrectly.",
+      "C": "Gives the wrong outcome for 90 °C (should be blue‑black).",
+      "D": "Incorrectly predicts activity at 10 °C."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full question text and diagram visible.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full diagram visible with labels and key.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.5",
+          "subtopic_name": "Temperature control",
+          "score": 3.15,
+          "matched_terms": [
+            "diagram",
+            "each",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.8,
+          "matched_terms": [
+            "10",
+            "after",
+            "each",
+            "into",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 2.15,
+          "matched_terms": [
+            "into",
+            "temperature",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.2",
+          "subtopic_name": "Effects of temperature and pH",
+          "score": 2.15,
+          "matched_terms": [
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 2.0,
+          "matched_terms": [
+            "blue",
+            "into",
+            "iodine",
+            "solution"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram showing four beakers at 90°C, 35°C, 20°C, and 10°C. Starch solution (grey) and amylase solution (light grey) are in separate test tubes within each beaker. Key indicates grey is starch solution and light grey is amylase solution. Table lists options A-D with expected results for each temperature.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full question text and diagram visible.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full diagram visible with labels and key.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-05",
+      "subtopic_id": "O-BIO-05.2",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-05.1",
+      "second_choice_confidence": 0.4,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-05",
+      "subtopic_id": "O-BIO-05.2",
+      "confidence": 1.0,
+      "correct_option": "A",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

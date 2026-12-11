@@ -1,0 +1,282 @@
+{
+  "question_id": "o_level.biology.5090.2018.s.11.q014",
+  "status": "warning",
+  "question_explanation": "Read a blood‑pressure graph of the circulatory system and choose the line that represents the pressure in the veins as blood returns to the heart.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.3",
+    "subtopic_name": "Blood vessels",
+    "confidence": 0.98,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks for the pressure of blood in veins, which is covered by the subtopic 'Blood vessels' that includes explanation of pressure in arteries, veins and capillaries.",
+      "Syllabus scope for O-BIO-11.3 explicitly states: 'Explain how the structure of arteries, veins and capillaries is related to the pressure of the blood that they transport'."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "Requires interpretation of a physiological graph and understanding that venous pressure is lower than arterial and capillary pressures.",
+    "drivers": [
+      "graph_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The correct answer is confirmed by the mark scheme and there are no ambiguities or extraction issues that affect scoring.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "graph interpretation",
+      "understanding of circulatory pressure relationships"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "believing venous pressure equals arterial pressure",
+      "assuming pressure rises in veins after capillaries"
+    ],
+    "keywords": [
+      "blood pressure",
+      "veins",
+      "arteries",
+      "capillaries",
+      "circulatory system"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "After blood passes through the capillaries the pressure falls sharply; the line that remains at the lowest pressure (option D) represents the venous pressure before the blood returns to the heart.",
+    "solution_steps": [
+      "Identify the sections of the graph that correspond to arteries, capillaries and veins.",
+      "Observe that the pressure drops markedly after the capillary region.",
+      "Select the line that stays at the lowest pressure level in the vein section – this is option D."
+    ],
+    "option_explanations": {
+      "A": "Shows the high pressure characteristic of arterial flow; not venous.",
+      "B": "Represents an intermediate pressure, higher than typical venous pressure.",
+      "C": "Shows a pressure higher than the lowest level; still above venous pressure.",
+      "D": "Maintains the lowest pressure after the capillaries, matching the expected venous pressure."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": false,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "review",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [
+      "ASSET_REVIEW_REQUIRED"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete diagram and labels visible",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "review",
+        "complete": false,
+        "contains_required_content": false,
+        "missing_edges": [
+          "top",
+          "left",
+          "bottom",
+          "right"
+        ],
+        "notes": "Blank image with only vertical lines, no diagram content visible",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 4.65,
+          "matched_terms": [
+            "arteries",
+            "blood",
+            "capillaries",
+            "heart",
+            "pressure",
+            "veins"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 3.65,
+          "matched_terms": [
+            "arteries",
+            "blood",
+            "heart",
+            "veins"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 3.15,
+          "matched_terms": [
+            "blood",
+            "capillaries",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 3.0,
+          "matched_terms": [
+            "blood",
+            "flow",
+            "heart",
+            "passes",
+            "pressure",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.1",
+          "subtopic_name": "Circulatory system",
+          "score": 3.0,
+          "matched_terms": [
+            "blood",
+            "flow",
+            "heart",
+            "passes",
+            "pressure",
+            "through"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram shows blood pressure vs blood flow through heart, arteries, capillaries, veins; y-axis pressure (kPa), x-axis flow path; lines A-D as options",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "review",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [
+          "ASSET_REVIEW_REQUIRED"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete diagram and labels visible",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "review",
+            "complete": false,
+            "contains_required_content": false,
+            "missing_edges": [
+              "top",
+              "left",
+              "bottom",
+              "right"
+            ],
+            "notes": "Blank image with only vertical lines, no diagram content visible",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-11.1",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.4",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "AI_CROP_REVIEW_REVIEW",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REVIEW"
+    ]
+  }
+}

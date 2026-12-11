@@ -1,0 +1,181 @@
+{
+  "question_id": "o_level.biology.5090.2019.w.11.q024",
+  "status": "review",
+  "question_explanation": "Identify which bone has a ball‑and‑socket joint at one end and a hinge joint at the other.",
+  "classified_topics": {
+    "topic_id": "O-BIO-01",
+    "topic_name": "Cells",
+    "subtopic_id": "O-BIO-01.1",
+    "subtopic_name": "Cell structure and function",
+    "confidence": 0.15,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks about skeletal anatomy (bone joints) which is not covered by any of the listed O-Level Biology sub‑topics.",
+      "No syllabus sub‑topic directly matches bone‑joint anatomy; the closest (by process of elimination) is a generic biology category."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires recall of basic human skeletal anatomy.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "high",
+    "score": 4,
+    "reasoning": "The question falls outside the defined syllabus topics, so the classification is uncertain and needs human review.",
+    "recommended_action": "review_topic"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [],
+    "keywords": [
+      "bone",
+      "ball and socket joint",
+      "hinge joint",
+      "humerus"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The humerus forms a ball‑and‑socket joint (glenohumeral) at the shoulder and a hinge joint at the elbow.",
+    "solution_steps": [
+      "Recall the types of joints associated with each major bone of the upper limb.",
+      "Recognise that the humerus articulates with the scapula at the shoulder (ball‑and‑socket) and with the radius/ulna at the elbow (hinge).",
+      "Eliminate the other options because they do not have both joint types."
+    ],
+    "option_explanations": {
+      "A": "Correct – humerus has a ball‑and‑socket joint at the shoulder and a hinge joint at the elbow.",
+      "B": "Radius forms a hinge joint at the elbow but does not form a ball‑and‑socket joint.",
+      "C": "Scapula provides the socket for the humerus but is not a long bone with a hinge joint.",
+      "D": "Ulna participates in the hinge elbow joint but does not form a ball‑and‑socket joint."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.0,
+          "matched_terms": [
+            "other",
+            "present"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.3",
+          "subtopic_name": "Translocation",
+          "score": 1.0,
+          "matched_terms": [
+            "end",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 1.0,
+          "matched_terms": [
+            "ball",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 0.5,
+          "matched_terms": [
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.1",
+          "subtopic_name": "Enzyme action",
+          "score": 0.5,
+          "matched_terms": [
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.2,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": "No matching subtopic for bone joint anatomy"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.4,
+      "correct_option": "A",
+      "answer_confidence": 0.9
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "LOW_FAST_CLASSIFIER_CONFIDENCE",
+        "LOW_EXPERT_CLASSIFICATION_CONFIDENCE"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "question_id": "o_level.biology.5090.2021.w.12.q014",
+  "status": "ok",
+  "question_explanation": "The question asks what health problem results from the abnormal red blood cells in sickle cell anaemia.",
+  "classified_topics": {
+    "topic_id": "O-BIO-12",
+    "topic_name": "Disease and immunity",
+    "subtopic_id": "O-BIO-12.1",
+    "subtopic_name": "Disease",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "Stem mentions an inherited disease affecting red blood cells",
+      "Question asks which health problem results from the abnormal red blood cells",
+      "Correct answer relates to impaired oxygen transport, a symptom of the disease"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires recall of the main symptom of sickle cell disease (reduced oxygen transport).",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The answer is clearly indicated in the mark scheme and the concept is straightforward.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing red blood cell function with clotting (platelets) or antibody production (white blood cells)",
+      "Assuming red blood cells are responsible for glucose transport in plasma"
+    ],
+    "keywords": [
+      "sickle cell anaemia",
+      "red blood cells",
+      "oxygen transport",
+      "disease"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Abnormal sickle‑shaped red cells cannot bind and transport oxygen efficiently.",
+    "solution_steps": [
+      "Recognise that sickle cell disease affects the shape and function of haemoglobin in red blood cells.",
+      "Recall that the primary problem caused by this is reduced oxygen‑carrying capacity of the blood.",
+      "Select the option that describes impaired oxygen transport (option D)."
+    ],
+    "option_explanations": {
+      "A": "Clotting is performed by platelets, not red blood cells.",
+      "B": "Antibody formation is a function of white blood cells (lymphocytes).",
+      "C": "Glucose levels in plasma are regulated by hormones, not by red blood cell shape.",
+      "D": "Sickle cells have defective haemoglobin, reducing the blood’s ability to carry normal amounts of oxygen."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "Blood will not be able to carry the normal amount of oxygen."
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 4.8,
+          "matched_terms": [
+            "blood",
+            "cell",
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 4.65,
+          "matched_terms": [
+            "blood",
+            "cells",
+            "glucose",
+            "oxygen",
+            "plasma",
+            "red"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.3",
+          "subtopic_name": "Inheritance",
+          "score": 4.0,
+          "matched_terms": [
+            "anaemia",
+            "blood",
+            "cell",
+            "change",
+            "form",
+            "sickle",
+            "when",
+            "will"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 3.8,
+          "matched_terms": [
+            "become",
+            "cell",
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 3.3,
+          "matched_terms": [
+            "amount",
+            "blood",
+            "cells",
+            "glucose",
+            "low",
+            "oxygen"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-17",
+      "subtopic_id": "O-BIO-17.3",
+      "confidence": 0.8,
+      "second_choice_subtopic_id": "O-BIO-11.4",
+      "second_choice_confidence": 0.2,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "question_id": "o_level.biology.5090.2004.w.1.q015",
+  "status": "ok",
+  "question_explanation": "Tests the candidate’s knowledge of the circulatory pathway for blood returning from a lower limb to an upper limb, requiring identification of the shortest route through the heart and lungs.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.1",
+    "subtopic_name": "Circulatory system",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Blood route via heart and lungs is shortest route from leg to arm; alternative routes via liver or stomach are longer"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Recall of basic circulatory routes; simple conceptual understanding",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Correct answer provided in mark scheme, no conflict with dataset.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "understanding"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Believing liver is part of direct circulatory route",
+      "Thinking there is a single heart circulation pathway"
+    ],
+    "keywords": [
+      "blood",
+      "circulation",
+      "heart",
+      "lungs",
+      "arterial",
+      "vein"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The quickest path from a leg to an arm involves venous blood returning to the heart, going to the lungs for oxygenation, and then re‑entering the aorta to reach the arm, with no extra organ passage.",
+    "solution_steps": [
+      "Venous blood from leg filled into the inferior vena cava.\nHeart pumps this blood into the pulmonary artery.\nBlood travels to the lungs for oxygenation and returns via the pulmonary vein to the left atrium.\nLeft heart pumps oxygenated blood into the aorta.\nAortic branches deliver the blood to the arm."
+    ],
+    "option_explanations": {
+      "A": "True – shortest route involves heart → lungs → heart → arm.",
+      "B": "False – includes liver, adding unnecessary detour.",
+      "C": "False – liver occurs before heart, lengthening the path.",
+      "D": "False – involving stomach increases distance."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 4.15,
+          "matched_terms": [
+            "blood",
+            "body",
+            "can",
+            "human",
+            "stomach"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 3.65,
+          "matched_terms": [
+            "blood",
+            "heart",
+            "liver",
+            "lungs"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 2.65,
+          "matched_terms": [
+            "can",
+            "human",
+            "liver",
+            "stomach"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "heart"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "liver"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-11.3",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 1,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

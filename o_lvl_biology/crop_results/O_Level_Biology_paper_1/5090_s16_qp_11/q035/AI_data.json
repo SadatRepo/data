@@ -1,0 +1,190 @@
+{
+  "question_id": "o_level.biology.5090.2016.s.11.q035",
+  "status": "ok",
+  "question_explanation": "Tests recall of the anatomical site where the placenta exchanges materials between mother and fetus.",
+  "classified_topics": {
+    "topic_id": "O-BIO-16",
+    "topic_name": "Development of organisms and continuity of life",
+    "subtopic_id": "O-BIO-16.4",
+    "subtopic_name": "Sexual reproduction in humans",
+    "confidence": 0.99,
+    "evidence": [
+      "Placenta attaches to uterine wall and exchanges materials"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Direct recall of anatomical fact",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 3,
+    "reasoning": "Standard recall question, no special actions needed",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Placenta attaches to oviduct wall",
+      "Placenta is part of umbilical cord"
+    ],
+    "keywords": [
+      "placenta",
+      "uterine wall",
+      "maternal-fetal exchange",
+      "human reproduction"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The placenta attaches to the wall of the uterus, where maternal and fetal blood vessels face each other to allow exchange of gases, nutrients and waste.",
+    "solution_steps": [
+      "Identify organ involved in maternal-fetal exchange"
+    ],
+    "option_explanations": {
+      "A": "The oviduct is part of the reproductive tract but does not attach the placenta.",
+      "B": "The umbilical cord connects fetus to placenta but exchange of materials mainly occurs at the placenta itself.",
+      "C": "The placenta anchors to the uterine wall, providing the site of materno‑fetal exchange.",
+      "D": "The vagina is a part of the birth canal and not the attachment site for the placenta."
+    },
+    "answer_confidence": 0.98,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.7,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 5.0,
+          "matched_terms": [
+            "between",
+            "cord",
+            "exchange",
+            "fetus",
+            "mother",
+            "not",
+            "placenta",
+            "umbilical",
+            "uterus",
+            "vagina"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 3.3,
+          "matched_terms": [
+            "between",
+            "exchange"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 1.5,
+          "matched_terms": [
+            "materials",
+            "not",
+            "where"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.5,
+          "matched_terms": [
+            "present",
+            "take",
+            "where"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.5",
+          "subtopic_name": "Conservation",
+          "score": 1.5,
+          "matched_terms": [
+            "does",
+            "not",
+            "take"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-16",
+      "subtopic_id": "O-BIO-16.4",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": "O-BIO-16.2",
+      "second_choice_confidence": 0.2,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-16",
+      "subtopic_id": "O-BIO-16.4",
+      "confidence": 0.98,
+      "correct_option": "C",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

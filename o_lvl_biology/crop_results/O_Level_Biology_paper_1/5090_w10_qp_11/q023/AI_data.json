@@ -1,0 +1,262 @@
+{
+  "question_id": "o_level.biology.5090.2010.w.11.q023",
+  "status": "review",
+  "question_explanation": "Interpret a graph of pupil diameter over time to decide how light intensity changes at point X and which iris muscle (circular or radial) begins to contract.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.2",
+    "subtopic_name": "Mammalian sense organs",
+    "confidence": 0.95,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks about changes in pupil diameter, light intensity and which iris muscles contract.",
+      "These concepts are covered under the syllabus sub‑topic 'Mammalian sense organs' (eye structure and function)."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires reading a graph, understanding the role of iris muscles, and linking pupil size to ambient light intensity.",
+    "drivers": [
+      "graph_interpretation",
+      "table_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "There is a conflict between the reasoning expert's explanation and the official mark‑scheme; human review is needed to confirm the answer.",
+    "recommended_action": "review_answer"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "graph interpretation",
+      "muscle function identification"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing radial (dilator) and circular (sphincter) muscle actions",
+      "assuming pupil dilation occurs when light intensity increases"
+    ],
+    "keywords": [
+      "pupil",
+      "iris",
+      "light intensity",
+      "radial muscle",
+      "circular muscle"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "At point X the ambient light intensity falls, causing the radial (dilator) muscles of the iris to contract and the pupil to dilate.",
+    "solution_steps": [
+      "1. Examine the graph: at point X the pupil diameter begins to increase, indicating dilation.",
+      "2. Recall iris anatomy: the radial muscles contract to dilate the pupil, while the circular muscles contract to constrict it.",
+      "3. Dilation occurs when less light reaches the eye, i.e., when light intensity decreases.",
+      "4. Therefore, at X the light intensity is decreasing and the radial muscles are the ones that start to contract.",
+      "5. Choose the option that matches these statements."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – circular muscles contract to constrict the pupil; the graph shows dilation.",
+      "B": "Correct – a decrease in light intensity triggers contraction of the radial (dilator) muscles, causing the pupil to enlarge.",
+      "C": "Incorrect – circular muscles contract to constrict, and light intensity would not increase when the pupil is dilating.",
+      "D": "Incorrect – although radial muscles contract during dilation, the light intensity would be decreasing, not increasing."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question, graph, and table visible"
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Graph visible"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.2",
+          "subtopic_name": "Mammalian sense organs",
+          "score": 4.0,
+          "matched_terms": [
+            "circular",
+            "eye",
+            "intensity",
+            "iris",
+            "light",
+            "muscles",
+            "pupil",
+            "radial"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.0,
+          "matched_terms": [
+            "during",
+            "muscles"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.0,
+          "matched_terms": [
+            "graph",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.1",
+          "subtopic_name": "Enzyme action",
+          "score": 1.0,
+          "matched_terms": [
+            "changed",
+            "increases"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 1.0,
+          "matched_terms": [
+            "intensity",
+            "light"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing pupil diameter vs time, with point X indicating the start of pupil dilation. Table with options A-D relating light intensity and iris muscles.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question, graph, and table visible"
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Graph visible"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14.1",
+      "subtopic_id": "O-BIO-14.1",
+      "confidence": 0.4,
+      "correct_option": "B",
+      "answer_confidence": 0.7
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "EXPERT_CLASSIFIER_TAXONOMY_INVALID",
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "LOW_EXPERT_CLASSIFICATION_CONFIDENCE",
+        "LOW_EXPERT_ANSWER_CONFIDENCE",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

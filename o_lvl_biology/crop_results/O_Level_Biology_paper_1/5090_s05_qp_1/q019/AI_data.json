@@ -1,0 +1,262 @@
+{
+  "question_id": "o_level.biology.5090.2005.s.1.q019",
+  "status": "review",
+  "question_explanation": "Candidates must use the liver‑kidney diagram and knowledge of renal filtration to identify which labelled vessel carries blood with the lowest urea concentration.",
+  "classified_topics": {
+    "topic_id": "O-BIO-13",
+    "topic_name": "Excretion",
+    "subtopic_id": "O-BIO-13.2",
+    "subtopic_name": "Urinary system",
+    "confidence": 0.92,
+    "alternate_topics": [
+      "O-BIO-11.3"
+    ],
+    "evidence": [
+      "The question asks about urea concentration in blood vessels associated with the kidney.",
+      "Understanding of kidney filtration (glomerulus removes urea from blood) is required.",
+      "Diagram shows vessels labelled A‑D with arrows indicating direction of blood flow into and out of the kidney."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The task requires interpreting the diagram to determine flow direction and applying the concept that the renal vein contains blood that has been cleared of most urea.",
+    "drivers": [
+      "diagram_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "There is a conflict between the mark‑scheme (option C) and the visual description of the diagram (where vessel B is the renal vein). This discrepancy warrants human review of the answer key.",
+    "recommended_action": "review_answer"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "diagram interpretation",
+      "understanding of organ function"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming the liver is the main source of urea and that blood leaving the liver has the lowest urea concentration.",
+      "Thinking that the kidney adds urea to the blood rather than removing it."
+    ],
+    "keywords": [
+      "urea",
+      "renal vein",
+      "renal artery",
+      "kidney filtration",
+      "blood vessels"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "According to the diagram, vessel B carries blood away from the kidney (renal vein); after filtration the renal vein contains the lowest urea concentration.",
+    "solution_steps": [
+      "Identify the direction of blood flow in each labelled vessel from the diagram.",
+      "Recognise that the vessel entering the kidney (renal artery) brings blood high in urea.",
+      "Recall that the glomerulus filters urea from the blood, so the blood exiting the kidney (renal vein) has the lowest urea concentration.",
+      "Match the vessel that carries blood away from the kidney with the appropriate label (B)."
+    ],
+    "option_explanations": {
+      "A": "Vessel leaving the liver (hepatic artery/vein) – urea concentration reflects liver metabolism, not the lowest.",
+      "B": "Vessel carrying blood away from the kidney (renal vein) – after filtration, urea has been largely removed, giving the lowest concentration.",
+      "C": "Vessel carrying blood into the kidney (renal artery) – blood arrives with the normal systemic urea level, higher than in the renal vein.",
+      "D": "Vessel carrying blood into the liver (portal vein) – contains urea absorbed from the gut, not the lowest."
+    },
+    "answer_confidence": 0.85,
+    "final_answer_text": "B (renal vein) – blood leaving the kidney has the lowest urea concentration."
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and diagram visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete diagram visible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 6.5486,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 10.0486,
+          "matched_terms": [
+            "Blood vessels",
+            "blood",
+            "liver",
+            "vessels"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 3.5,
+          "matched_terms": [
+            "associated",
+            "blood",
+            "kidney",
+            "liver",
+            "some",
+            "urea",
+            "vessels"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 3.15,
+          "matched_terms": [
+            "blood",
+            "concentration",
+            "liver"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "urea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.5,
+          "matched_terms": [
+            "blood",
+            "liver",
+            "vessels"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram showing liver and kidney with blood vessels A, B, C, D. Arrows indicate flow: Left side up, Right side down. Liver is top organ, Kidney is bottom organ.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and diagram visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete diagram visible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.2",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-11.3",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.2",
+      "confidence": 0.9,
+      "correct_option": "C",
+      "answer_confidence": 0.97
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

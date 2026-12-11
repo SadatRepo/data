@@ -1,0 +1,192 @@
+{
+  "question_id": "o_level.biology.5090.2012.w.12.q015",
+  "status": "ok",
+  "question_explanation": "The question tests recall of which major blood vessel contains the blood with the greatest urea concentration.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.3",
+    "subtopic_name": "Blood vessels",
+    "confidence": 0.92,
+    "alternate_topics": [],
+    "evidence": [
+      "Question asks which vessel carries blood with highest urea concentration",
+      "Urea is produced by the liver and returned to the heart via the hepatic vein",
+      "Renal vessels are involved in urea removal, not highest concentration"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Direct factual recall of the role of the hepatic vein in returning urea‑rich blood from the liver.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Straightforward recall; no ambiguity in the question or answer.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall of circulating waste‑rich blood"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing renal vein (which carries filtered blood) with the vessel that has the highest urea concentration"
+    ],
+    "keywords": [
+      "urea",
+      "hepatic vein",
+      "renal vein",
+      "blood vessels"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The hepatic vein returns blood from the liver, which contains the highest urea concentration because the liver produces urea from amino‑acid deamination.",
+    "solution_steps": [
+      "Recall that the liver synthesises urea as a waste product of protein metabolism.",
+      "The hepatic vein carries blood away from the liver back to the heart.",
+      "Therefore the hepatic vein contains the blood with the greatest urea concentration among the options."
+    ],
+    "option_explanations": {
+      "A": "Hepatic artery carries oxygen‑rich arterial blood to the liver; it has low urea.",
+      "B": "Correct – hepatic vein carries urea‑rich blood from the liver.",
+      "C": "Renal artery supplies the kidneys with blood that has not yet been filtered; urea concentration is lower than in hepatic vein.",
+      "D": "Renal vein carries blood that has had much of its urea removed by the kidneys; concentration is lower than in hepatic vein."
+    },
+    "answer_confidence": 0.96,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 4.15,
+          "matched_terms": [
+            "artery",
+            "blood",
+            "hepatic",
+            "renal",
+            "vein"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "urea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "concentration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 1.5,
+          "matched_terms": [
+            "blood",
+            "not",
+            "urea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 1.0,
+          "matched_terms": [
+            "blood",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-11.4",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 0.65,
+      "correct_option": "B",
+      "answer_confidence": 0.2
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "LOW_EXPERT_CLASSIFICATION_CONFIDENCE",
+        "LOW_EXPERT_ANSWER_CONFIDENCE",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

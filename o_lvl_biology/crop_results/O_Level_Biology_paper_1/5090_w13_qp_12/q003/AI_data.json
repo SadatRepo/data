@@ -1,0 +1,202 @@
+{
+  "question_id": "o_level.biology.5090.2013.w.12.q003",
+  "status": "ok",
+  "question_explanation": "Tests knowledge of cell transport mechanisms, specifically which process allows glucose absorption from the small intestine when its concentration is lower than in the blood.",
+  "classified_topics": {
+    "topic_id": "O-BIO-03",
+    "topic_name": "Movement into and out of cells",
+    "subtopic_id": "O-BIO-03.3",
+    "subtopic_name": "Active transport",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Glucose concentration is lower in the intestinal lumen than in the blood, requiring active transport against gradient.",
+      "Sodium-glucose cotransporters mediate glucose absorption in villi."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Single factual concept; no calculation or complex reasoning.",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard question; no human intervention needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Movement into cells",
+      "Active transport"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Glucose is absorbed by simple diffusion.",
+      "Glucose absorption is passive because it moves toward higher concentration."
+    ],
+    "keywords": [
+      "glucose",
+      "small intestine",
+      "villi",
+      "concentration gradient",
+      "active transport",
+      "sodium–glucose cotransport"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Glucose is absorbed against its concentration gradient via active transport, a process that uses energy (e.g., from Na⁺ gradients).",
+    "solution_steps": [
+      "Identify that glucose middle concentration in intestine is lower than in blood.",
+      "Determine that absorption against gradient cannot occur by passive diffusion or osmosis.",
+      "Recall that active transport enables movement against gradient.",
+      "Select option A, which describes active transport against the gradient."
+    ],
+    "option_explanations": {
+      "A": "Correct – glucose is actively transported into villi cells against its concentration gradient.",
+      "B": "Incorrect – transport would be with the gradient, not against it.",
+      "C": "Incorrect – simple diffusion can only move along the gradient, not against it.",
+      "D": "Incorrect – diffusion with the gradient would move glucose from lumen to blood, not absorb into cells."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 5.1986,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 11.4986,
+          "matched_terms": [
+            "Active transport",
+            "active",
+            "blood",
+            "cells",
+            "glucose",
+            "small",
+            "transport"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 6.3,
+          "matched_terms": [
+            "active",
+            "against",
+            "cells",
+            "concentration",
+            "diffusion",
+            "gradient",
+            "lower",
+            "transport"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 4.8,
+          "matched_terms": [
+            "blood",
+            "concentration",
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 4.3,
+          "matched_terms": [
+            "blood",
+            "cells",
+            "glucose",
+            "transport"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 3.3,
+          "matched_terms": [
+            "blood",
+            "transport"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-03.1",
+      "second_choice_confidence": 0.1,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.3",
+      "confidence": 0.99,
+      "correct_option": "A",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

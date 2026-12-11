@@ -1,0 +1,276 @@
+{
+  "question_id": "o_level.biology.5090.2015.s.12.q015",
+  "status": "warning",
+  "question_explanation": "Identify vessel X in the liver’s blood supply and the substance whose concentration increases between vessel W and X.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.3",
+    "subtopic_name": "Blood vessels",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks for the name of a blood vessel supplying the liver (vessel X) and the substance whose concentration rises between two points in the circulation (W to X).",
+      "Knowledge of liver blood supply from the syllabus: hepatic artery (oxygen‑rich) and hepatic portal vein (nutrient‑rich, CO₂‑rich) is required.",
+      "The correct answer matches the physiological fact that blood coming from the alimentary canal into the hepatic portal vein has a higher carbon‑dioxide concentration than the blood in the preceding intestinal capillaries."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires recall of liver vasculature and understanding of gas exchange in the portal system.",
+    "drivers": [
+      "recall",
+      "conceptual",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question has been resolved using the mark scheme and physiological reasoning; no further review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Identify major blood vessels of the liver",
+      "Explain changes in gas concentrations in blood flowing from the intestines to the liver"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing the hepatic artery with the hepatic portal vein",
+      "Assuming oxygen concentration rises in the portal vein"
+    ],
+    "keywords": [
+      "hepatic portal vein",
+      "carbon dioxide",
+      "liver blood supply",
+      "vessel X",
+      "vessel W"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Vessel X is the hepatic portal vein, and carbon dioxide concentration increases as blood moves from the intestinal capillaries (W) into the portal vein.",
+    "solution_steps": [
+      "Identify the vessels shown: the vessel that carries blood from the alimentary canal to the liver is the hepatic portal vein.",
+      "Blood leaving the intestinal capillaries contains high levels of carbon dioxide produced by intestinal cells.",
+      "Therefore, between vessel W (intestinal capillaries) and vessel X (hepatic portal vein) the concentration of carbon dioxide rises.",
+      "Select the option that matches: hepatic portal vein – carbon dioxide."
+    ],
+    "option_explanations": {
+      "A": "The hepatic artery carries oxygen‑rich blood; carbon dioxide does not increase in this vessel.",
+      "B": "Correct – the hepatic portal vein receives blood from the intestines where CO₂ concentration is higher.",
+      "C": "The hepatic artery supplies oxygen, not a rise in oxygen between W and X.",
+      "D": "The hepatic portal vein does not show an increase in oxygen concentration; it carries CO₂‑rich blood."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Contains full diagram and table required to solve the question.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Contains the diagram labels needed for context.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 5.15,
+          "matched_terms": [
+            "artery",
+            "blood",
+            "hepatic",
+            "liver",
+            "name",
+            "portal",
+            "vein"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 4.65,
+          "matched_terms": [
+            "between",
+            "blood",
+            "carbon",
+            "dioxide",
+            "its",
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 3.65,
+          "matched_terms": [
+            "blood",
+            "concentration",
+            "its",
+            "liver"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 3.0,
+          "matched_terms": [
+            "between",
+            "blood",
+            "carbon",
+            "its",
+            "liver",
+            "supply"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.4",
+          "subtopic_name": "Effects of humans on ecosystems",
+          "score": 2.5,
+          "matched_terms": [
+            "carbon",
+            "concentration",
+            "dioxide",
+            "its",
+            "oxygen"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of liver blood supply with labels 'liver', 'W', 'X', 'alimentary canal' and a multiple choice table below.",
+      "missing_or_ambiguous": [
+        "The table and question text are missing from Image 2, but present in Image 1."
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Contains full diagram and table required to solve the question.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Contains the diagram labels needed for context.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-11.4",
+      "second_choice_confidence": 0.2,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": true,
+      "error": "reasoning_expert failed after 4 attempts: invalid final result shape: MISSING_FLAGS, MISSING_ANSWER_ANSWER_CONFIDENCE, MISSING_FLAG_NEEDS_HUMAN_REVIEW, MISSING_FLAG_ANSWER_MISSING_IN_DATASET, MISSING_FLAG_INSUFFICIENT_CONTEXT, MISSING_FLAG_USES_FIGURE, MISSING_FLAG_USES_TABLE, MISSING_FLAG_USES_FORMAL_TABLE, MISSING_FLAG_USES_TABULAR_LAYOUT, MISSING_FLAG_USES_CALCULATION, MISSING_FLAG_AMBIGUOUS_QUESTION, MISSING_FLAG_POSSIBLE_EXTRACTION_ERROR",
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.3",
+      "confidence": 0.0,
+      "correct_option": "B",
+      "answer_confidence": 0.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "REASONING_EXPERT_FAILED",
+        "LOW_EXPERT_CLASSIFICATION_CONFIDENCE",
+        "LOW_EXPERT_ANSWER_CONFIDENCE"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "REASONING_EXPERT_FAILED"
+    ]
+  }
+}

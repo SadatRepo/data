@@ -1,0 +1,260 @@
+{
+  "question_id": "o_level.biology.5090.2013.s.12.q018",
+  "status": "warning",
+  "question_explanation": "Interpret a 24‑hour oxygen‑production graph to decide whether photosynthesis or respiration is occurring at two indicated times.",
+  "classified_topics": {
+    "topic_id": "O-BIO-06",
+    "topic_name": "Plant nutrition",
+    "subtopic_id": "O-BIO-06.1",
+    "subtopic_name": "Photosynthesis",
+    "confidence": 0.95,
+    "alternate_topics": [],
+    "evidence": [
+      "Graph shows oxygen production over a 24‑hour period.",
+      "High oxygen output at time X indicates photosynthesis is occurring.",
+      "Low or negative oxygen output at time Y indicates respiration is dominant.",
+      "Option A matches photosynthesis at X and respiration at Y."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires reading a graph, understanding that photosynthesis produces O₂ during daylight and respiration consumes O₂, and matching these to the table.",
+    "drivers": [
+      "graph_interpretation",
+      "data_interpretation",
+      "table_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is clear, all required visuals are present and the answer is unambiguous.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "interpret data",
+      "compare physiological processes",
+      "apply knowledge to graph"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [],
+    "keywords": [
+      "oxygen production",
+      "photosynthesis",
+      "respiration",
+      "daylight",
+      "night"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Time X shows high net O₂ production (photosynthesis), while time Y shows low/negative O₂ production (respiration).",
+    "solution_steps": [
+      "Read the graph: identify the oxygen‑production values at X (high) and Y (low).",
+      "Recall that photosynthesis generates O₂ and occurs in daylight.",
+      "Recall that respiration consumes O₂ and dominates when photosynthesis stops (night).",
+      "Match these observations with the table: option A lists photosynthesis at X and respiration at Y."
+    ],
+    "option_explanations": {
+      "A": "Photosynthesis at X (high O₂) and respiration at Y (low O₂) fits the graph.",
+      "B": "Implies photosynthesis at Y, which contradicts the low O₂ output at that time.",
+      "C": "Implies respiration at X, contradicting the high O₂ output at that time.",
+      "D": "Does not match the observed pattern of O₂ production."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question with graph and table",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete graph with axes and labels",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 4.3,
+          "matched_terms": [
+            "green",
+            "photosynthesis",
+            "plant",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 4.3,
+          "matched_terms": [
+            "amount",
+            "during",
+            "oxygen",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.2",
+          "subtopic_name": "Aerobic respiration",
+          "score": 3.8,
+          "matched_terms": [
+            "amount",
+            "oxygen",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.1",
+          "subtopic_name": "Respiration",
+          "score": 2.8,
+          "matched_terms": [
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.0,
+          "matched_terms": [
+            "amount",
+            "during",
+            "oxygen",
+            "respiration"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing oxygen production over 24 hours with time X (high oxygen) and Y (low oxygen); table with options A-D for photosynthesis/respiration at X and Y",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question with graph and table",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete graph with axes and labels",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "retrieval_fallback",
+      "failed": true,
+      "error": "fast_classifier failed after 2 attempts: Model output did not contain a JSON object",
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.1",
+      "confidence": 0.0,
+      "second_choice_subtopic_id": "O-BIO-10.3",
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": "hosted fast classifier failed"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.1",
+      "confidence": 0.95,
+      "correct_option": "A",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "LOW_FAST_CLASSIFIER_CONFIDENCE"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "FAST_CLASSIFIER_FAILED"
+    ]
+  }
+}

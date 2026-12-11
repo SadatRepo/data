@@ -1,0 +1,260 @@
+{
+  "question_id": "o_level.biology.5090.2009.w.1.q007",
+  "status": "ok",
+  "question_explanation": "The question tests the ability to interpret a graph of photosynthesis rate over time, identify the points where each limiting factor was increased, and match those points to the options given in a table.",
+  "classified_topics": {
+    "topic_id": "O-BIO-06",
+    "topic_name": "Plant nutrition",
+    "subtopic_id": "O-BIO-06.1",
+    "subtopic_name": "Photosynthesis",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Graph shows stepwise increases in photosynthesis rate at points 1, 2, 3 corresponding to the order in which the limiting factors were raised, and the table matches the correct mapping of points to factors"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires reading a simple data chart and matching it to a tabulated set of options, involving basic graph interpretation and conceptual understanding of limiting factors in photosynthesis, but no calculations are required.",
+    "drivers": [
+      "graph_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "No apparent extraction or data quality issues; the answer is known from the mark scheme.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "graph_interpretation",
+      "table_interpretation",
+      "concept_of_limiting_factors_in_photosynthesis"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming higher CO₂ always means higher photosynthesis rate irrespective of other limits",
+      "Confusing the order of factor increases with the size of the increase"
+    ],
+    "keywords": [
+      "photosynthesis",
+      "limiting factors",
+      "carbon dioxide",
+      "light intensity",
+      "temperature",
+      "graph"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The successive increases at points 1, 2, 3 correspond exactly to the sequence CO₂, light, temperature, as shown in option A.",
+    "solution_steps": [
+      "Identify the y‑axis as rate of photosynthesis and the x‑axis as time.",
+      "Note the stepwise rises at points 1, 2 and 3 on the graph.",
+      "Match the order of rises to the table: CO₂ concentration increased at point 1, light intensity at point 2, temperature at point 3.",
+      "Select option A which lists 1 for CO₂, 2 for light, 3 for temperature.",
+      "Verify that no other option matches this sequence."
+    ],
+    "option_explanations": {
+      "A": "Matches the sequence of factor increases (CO₂→light→temperature).",
+      "B": "Incorrect order (CO₂→light→temperature reversed).",
+      "C": "Incorrect order (temperature→CO₂→light).",
+      "D": "Incorrect order (temperature→light→CO₂)."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and graph visible",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete graph visible with axes and labels",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 6.15,
+          "matched_terms": [
+            "carbon",
+            "concentration",
+            "dioxide",
+            "factors",
+            "intensity",
+            "light",
+            "limiting",
+            "photosynthesis",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.5",
+          "subtopic_name": "Temperature control",
+          "score": 2.65,
+          "matched_terms": [
+            "each",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.2",
+          "subtopic_name": "Effects of temperature and pH",
+          "score": 2.15,
+          "matched_terms": [
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 2.0,
+          "matched_terms": [
+            "experiment",
+            "graph",
+            "results",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.2",
+          "subtopic_name": "Mammalian sense organs",
+          "score": 2.0,
+          "matched_terms": [
+            "each",
+            "intensity",
+            "light",
+            "temperature"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing rate of photosynthesis vs time with points 1, 2, 3 indicating steps where a factor is increased. Table lists options mapping points 1, 2, 3 to carbon dioxide concentration, light intensity, and temperature.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and graph visible",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete graph visible with axes and labels",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.1",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.1",
+      "confidence": 0.95,
+      "correct_option": "A",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

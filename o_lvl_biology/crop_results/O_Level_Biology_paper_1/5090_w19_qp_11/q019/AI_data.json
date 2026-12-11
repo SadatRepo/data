@@ -1,0 +1,258 @@
+{
+  "question_id": "o_level.biology.5090.2019.w.11.q019",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of which molecules can pass through a semi‑permeable dialysis membrane, requiring recall of relative molecular sizes and diffusion principles.",
+  "classified_topics": {
+    "topic_id": "O-BIO-03",
+    "topic_name": "Movement into and out of cells",
+    "subtopic_id": "O-BIO-03.1",
+    "subtopic_name": "Diffusion",
+    "confidence": 1.0,
+    "alternate_topics": [
+      "O-BIO-11.4"
+    ],
+    "evidence": [
+      "The question asks which substance cannot diffuse through a dialysis membrane, a classic example of diffusion across a semi‑permeable membrane."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The answer is obtained by recalling that small waste molecules (glucose, sodium, urea) diffuse freely, whereas the large peptide insulin does not.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward, the correct answer is clearly indicated in the mark scheme, and there is no ambiguity.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming glucose cannot diffuse; it is small enough to pass through the membrane."
+    ],
+    "keywords": [
+      "dialysis",
+      "diffusion",
+      "insulin",
+      "glucose",
+      "sodium",
+      "urea",
+      "semi-permeable membrane"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Insulin is a large peptide (~6000 Da) and cannot pass through the semi‑permeable dialysis membrane.",
+    "solution_steps": [
+      "Recall that dialysis removes small waste molecules such as urea, glucose and electrolytes.",
+      "Recognise that insulin is a protein hormone with a molecular weight far larger than the pore size of a dialysis membrane.",
+      "Compare the approximate sizes: glucose (~180 Da), sodium ion (~23 Da), urea (~60 Da) – all small enough to diffuse; insulin (~6000 Da) – too large.",
+      "Select the substance that cannot diffuse: insulin."
+    ],
+    "option_explanations": {
+      "A": "Glucose is a small molecule (≈180 Da) and diffuses freely across dialysis membranes.",
+      "B": "Insulin is a peptide hormone (~6000 Da) and is too large to pass through the semi‑permeable membrane.",
+      "C": "Sodium ions are very small (≈23 Da) and readily diffuse through the membrane.",
+      "D": "Urea is a small waste molecule (≈60 Da) and is routinely removed by dialysis."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete diagram and options visible",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full diagram visible with all labels",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 5.8,
+          "matched_terms": [
+            "blood",
+            "cell",
+            "glucose",
+            "insulin",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 4.15,
+          "matched_terms": [
+            "blood",
+            "fluid",
+            "glucose",
+            "through",
+            "urea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 2.65,
+          "matched_terms": [
+            "cell",
+            "membrane"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.3",
+          "subtopic_name": "Mammalian hormones",
+          "score": 2.5,
+          "matched_terms": [
+            "blood",
+            "diagram",
+            "glucose",
+            "insulin",
+            "substance"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram shows blood from patient entering dialysis membrane, dialysis fluid surrounding the coiled tube, blood to patient exiting; options list substances A-D",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete diagram and options visible",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full diagram visible with all labels",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.1",
+      "confidence": 0.8,
+      "second_choice_subtopic_id": "O-BIO-11.4",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": "dialysis not explicitly listed in syllabus, but diffusion concept applies"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.1",
+      "confidence": 1.0,
+      "correct_option": "B",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

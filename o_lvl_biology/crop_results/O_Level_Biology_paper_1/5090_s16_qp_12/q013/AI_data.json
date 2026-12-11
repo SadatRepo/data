@@ -1,0 +1,202 @@
+{
+  "question_id": "o_level.biology.5090.2016.s.12.q013",
+  "status": "ok",
+  "question_explanation": "Select the statements that describe factors which lower the risk of coronary heart disease.",
+  "classified_topics": {
+    "topic_id": "O-BIO-12",
+    "topic_name": "Disease and immunity",
+    "subtopic_id": "O-BIO-12.1",
+    "subtopic_name": "Disease",
+    "confidence": 0.98,
+    "alternate_topics": [],
+    "evidence": [
+      "coronary heart disease is a disease condition",
+      "question asks which factors decrease risk of coronary heart disease",
+      "requires knowledge of disease risk factors and prevention"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The question requires recall of factual information about risk factors for coronary heart disease.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 2,
+    "reasoning": "Straightforward factual recall with no ambiguity; answer is provided in the mark scheme.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing high intake of fruits and vegetables with increased risk",
+      "believing saturated fats reduce heart risk"
+    ],
+    "keywords": [
+      "coronary heart disease",
+      "risk factors",
+      "high blood pressure",
+      "fruit and vegetables",
+      "saturated fats",
+      "blood cholesterol",
+      "processed foods"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Low intake of fruit and vegetables, low blood cholesterol, and low intake of processed foods are protective; the other listed factors increase risk.",
+    "solution_steps": [
+      "Identify which listed items are protective (decrease risk).",
+      "High blood pressure (1) and high saturated fat intake (3) increase risk, so they are excluded.",
+      "High intake of fruit and vegetables (2) reduces risk.",
+      "Low blood cholesterol (4) reduces risk.",
+      "Low intake of processed foods (5) reduces risk.",
+      "Select the option that contains 2, 4 and 5, which is option D."
+    ],
+    "option_explanations": {
+      "A": "Includes 1 (high blood pressure) and 3 (high saturated fats), both increase risk.",
+      "B": "Includes 1 (high blood pressure) and 3 (high saturated fats), both increase risk.",
+      "C": "Includes 3 (high saturated fats), which increases risk.",
+      "D": "Lists 2 (high fruit/veg intake), 4 (low cholesterol), and 5 (low processed foods) – all decrease risk."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 4.65,
+          "matched_terms": [
+            "blood",
+            "coronary",
+            "disease",
+            "factors",
+            "heart",
+            "risk"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 4.3,
+          "matched_terms": [
+            "blood",
+            "disease",
+            "heart",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 3.15,
+          "matched_terms": [
+            "blood",
+            "heart",
+            "pressure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "disease"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.5,
+          "matched_terms": [
+            "blood",
+            "heart",
+            "high",
+            "low",
+            "pressure"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-12.1",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "question_id": "o_level.biology.5090.2010.w.11.q020",
+  "status": "ok",
+  "question_explanation": "Students must choose how sweat gland activity and blood flow in a skin vessel change when body temperature drops below normal.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.5",
+    "subtopic_name": "Temperature control",
+    "confidence": 0.96,
+    "alternate_topics": [
+      "O-BIO-11.3"
+    ],
+    "evidence": [
+      "Question asks what happens when body temperature falls below normal",
+      "Options refer to sweat gland secretion and blood flow in a skin vessel",
+      "Syllabus O-BIO-14.5 covers sweating, vasoconstriction/vasodilation as responses to temperature changes"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires simple recall of the physiological responses to cold and interpretation of a table.",
+    "drivers": [
+      "table_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question text and visual information are clear; no ambiguity or extraction issues.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "table interpretation",
+      "conceptual understanding of thermoregulation",
+      "knowledge of vascular responses"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming sweating increases when temperature falls",
+      "Believing blood flow to the skin increases to conserve heat"
+    ],
+    "keywords": [
+      "sweat glands",
+      "blood flow",
+      "thermoregulation",
+      "vasoconstriction",
+      "temperature control"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "When body temperature falls, the body conserves heat by stopping sweat secretion and decreasing blood flow to the skin.",
+    "solution_steps": [
+      "Recognise that a drop in temperature triggers the hypothalamus to initiate heat‑conserving responses.",
+      "Heat‑conserving responses include vasoconstriction of cutaneous vessels, reducing blood flow to the skin.",
+      "Sweat glands are inhibited, so sweat secretion stops, preventing evaporative heat loss.",
+      "Therefore the correct combination is ‘stop secreting sweat’ and ‘decreases’ blood flow."
+    ],
+    "option_explanations": {
+      "A": "Sweat would still be secreted, which would increase heat loss; not appropriate when temperature is falling.",
+      "B": "Both sweating and increased blood flow would promote heat loss, opposite of the required response.",
+      "C": "Stopping sweat secretion and decreasing blood flow reduces heat loss, matching the physiological response to cold.",
+      "D": "Stopping sweat but increasing blood flow would still allow heat loss via conduction; not the correct response."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question text, diagram, and table are visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Diagram is complete and readable."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.5",
+          "subtopic_name": "Temperature control",
+          "score": 5.15,
+          "matched_terms": [
+            "blood",
+            "body",
+            "diagram",
+            "glands",
+            "skin",
+            "sweat",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 3.65,
+          "matched_terms": [
+            "blood",
+            "body",
+            "skin",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.1",
+          "subtopic_name": "Energy flow",
+          "score": 2.65,
+          "matched_terms": [
+            "flow",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.5,
+          "matched_terms": [
+            "blood",
+            "body",
+            "flow",
+            "temperature",
+            "through"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of skin section with sweat gland and vessel X; table with options A-D describing sweat gland activity and blood flow changes.",
+      "missing_or_ambiguous": [
+        "None",
+        "All required visual elements (diagram labels, table headers, option text) are present in the main question image."
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question text, diagram, and table are visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Diagram is complete and readable."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.5",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-14.4",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.3",
+      "confidence": 0.9,
+      "correct_option": "C",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

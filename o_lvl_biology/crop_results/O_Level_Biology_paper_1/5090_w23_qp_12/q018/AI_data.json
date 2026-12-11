@@ -1,0 +1,242 @@
+{
+  "question_id": "o_level.biology.5090.2023.w.12.q018",
+  "status": "ok",
+  "question_explanation": "Identify the correct set of blood vessels that carry blood to and from the liver and the kidney.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.3",
+    "subtopic_name": "Blood vessels",
+    "confidence": 0.99,
+    "evidence": [
+      "The question asks for the names of blood vessels that transport blood to and from the liver and kidney.",
+      "Syllabus scope for O-BIO-11.3 explicitly requires naming the hepatic portal vein, hepatic vein, renal artery and renal vein.",
+      "Option C correctly matches these vessels."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The task requires simple recall of the names and direction of major blood vessels; no calculation or multi‑step reasoning is needed.",
+    "drivers": [
+      "recall",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard factual question; low risk of mis‑grading but still requires verification of the correct option.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing hepatic artery with hepatic portal vein",
+      "Mixing up renal artery and renal vein"
+    ],
+    "keywords": [
+      "hepatic portal vein",
+      "hepatic vein",
+      "renal artery",
+      "renal vein",
+      "blood vessels"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Option C correctly lists the hepatic portal vein (to liver), hepatic vein (from liver), renal artery (to kidney) and renal vein (from kidney).",
+    "solution_steps": [
+      "Identify the vessel that brings nutrient‑rich blood to the liver: hepatic portal vein.",
+      "Identify the vessel that carries blood away from the liver: hepatic vein.",
+      "Identify the artery that supplies the kidney with oxygenated blood: renal artery.",
+      "Identify the vein that returns deoxygenated blood from the kidney: renal vein."
+    ],
+    "option_explanations": {
+      "A": "Renal artery and renal vein are reversed; the kidney column is incorrect.",
+      "B": "Hepatic vein does not bring blood to the liver; the liver column is wrong and kidney column is also reversed.",
+      "C": "All four vessels are correctly matched to their direction of flow.",
+      "D": "Hepatic artery supplies the liver with oxygenated blood, not the portal vein; the liver column is incorrect."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full table and question text are clearly visible."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 10.0486,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 13.6986,
+          "matched_terms": [
+            "Blood vessels",
+            "artery",
+            "blood",
+            "hepatic",
+            "liver",
+            "portal",
+            "renal",
+            "transport",
+            "vein",
+            "vessels"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 3.65,
+          "matched_terms": [
+            "blood",
+            "liver",
+            "transport",
+            "vessels"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 3.3,
+          "matched_terms": [
+            "blood",
+            "transport"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "liver"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 2.0,
+          "matched_terms": [
+            "blood",
+            "kidney",
+            "liver",
+            "vessels"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "A table showing four options (A-D) with columns for blood vessel directions to/from the liver and kidney.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full table and question text are clearly visible."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.3",
+      "confidence": 0.97,
+      "second_choice_subtopic_id": "O-BIO-11.1",
+      "second_choice_confidence": 0.45,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 1,
+      "correct_option": "C",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

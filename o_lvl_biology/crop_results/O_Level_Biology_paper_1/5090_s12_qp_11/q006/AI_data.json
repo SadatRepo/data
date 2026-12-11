@@ -1,0 +1,256 @@
+{
+  "question_id": "o_level.biology.5090.2012.s.11.q006",
+  "status": "ok",
+  "question_explanation": "Identify, from a leaf cross‑section diagram, which labelled cells contain chloroplasts.",
+  "classified_topics": {
+    "topic_id": "O-BIO-06",
+    "topic_name": "Plant nutrition",
+    "subtopic_id": "O-BIO-06.2",
+    "subtopic_name": "Leaf structure",
+    "confidence": 0.98,
+    "alternate_topics": [
+      "O-BIO-01.1"
+    ],
+    "evidence": [
+      "Leaf cross‑section diagram with labeled cells 1‑4",
+      "Question asks which cells contain chloroplasts – a detail of leaf anatomy",
+      "Syllabus O-BIO-06.2 explicitly includes distribution of chloroplasts in leaf cells"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The candidate only needs to recognise the cell types shown and recall where chloroplasts are normally present in a leaf.",
+    "drivers": [
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The figure is clear, the answer is unambiguous and the mark‑scheme is available.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "diagram_interpretation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "All leaf cells contain chloroplasts; guard cells do not have chloroplasts"
+    ],
+    "keywords": [
+      "chloroplast",
+      "palisade mesophyll",
+      "guard cell",
+      "leaf cross‑section"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Chloroplasts are present in the photosynthetic mesophyll cells (cell 2) and in guard cells (cell 4).",
+    "solution_steps": [
+      "Identify the cell types shown in the diagram: 1 = upper epidermis, 2 = palisade mesophyll, 3 = spongy mesophyll, 4 = guard cells of the lower epidermis.",
+      "Recall that chloroplasts are abundant in palisade mesophyll cells and are also present in guard cells.",
+      "Select the option that lists cells 2 and 4."
+    ],
+    "option_explanations": {
+      "A": "Cell 1 is epidermal tissue which lacks chloroplasts; cell 2 does contain chloroplasts – incomplete.",
+      "B": "Cell 1 has no chloroplasts; cell 4 does – incomplete.",
+      "C": "Cell 3 (spongy mesophyll) is not indicated as containing chloroplasts in this question; only cell 2 is correct – incomplete.",
+      "D": "Correct – cells 2 (palisade mesophyll) and 4 (guard cells) both contain chloroplasts."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question with diagram and options"
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Diagram shows all labeled cells 1-4 clearly"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 4.3,
+          "matched_terms": [
+            "cell",
+            "cells",
+            "chloroplasts",
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.2",
+          "subtopic_name": "Leaf structure",
+          "score": 3.95,
+          "matched_terms": [
+            "cells",
+            "chloroplasts",
+            "leaf",
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 3.15,
+          "matched_terms": [
+            "cell",
+            "chloroplasts",
+            "green",
+            "plant",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 2.65,
+          "matched_terms": [
+            "cell",
+            "cells",
+            "plant",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.2",
+          "subtopic_name": "Organisation of cells",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of leaf cross-section with labeled cells 1-4; question asks which cells contain chloroplasts; options A-D provided",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question with diagram and options"
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Diagram shows all labeled cells 1-4 clearly"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.2",
+      "confidence": 0.92,
+      "second_choice_subtopic_id": "O-BIO-01.1",
+      "second_choice_confidence": 0.35,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

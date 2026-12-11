@@ -1,0 +1,189 @@
+{
+  "question_id": "o_level.biology.5090.2014.w.12.q032",
+  "status": "ok",
+  "question_explanation": "The question asks which product of fossil‑fuel combustion is responsible for the formation of acid rain.",
+  "classified_topics": {
+    "topic_id": "O-BIO-19",
+    "topic_name": "Relationships of organisms with one another and with the environment",
+    "subtopic_id": "O-BIO-19.4",
+    "subtopic_name": "Effects of humans on ecosystems",
+    "confidence": 0.95,
+    "alternate_topics": [],
+    "evidence": [
+      "Acid rain is formed when sulfur dioxide released from burning fossil fuels reacts with water vapour in the atmosphere.",
+      "The syllabus subtopic O-BIO-19.4 covers human impacts such as acid rain."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The candidate only needs to recall the gas that leads to acid rain.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The item is straightforward with no ambiguity; the mark‑scheme answer matches the inference.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Believing carbon dioxide or carbon monoxide cause acid rain"
+    ],
+    "keywords": [
+      "acid rain",
+      "sulfur dioxide",
+      "fossil fuel",
+      "combustion"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Burning sulfur compounds releases sulfur dioxide, which reacts with water to form acid rain.",
+    "solution_steps": [
+      "Identify which combustion product is a precursor to acid rain.",
+      "Recall that sulfur dioxide (SO₂) reacts with atmospheric water to produce acidic solutions.",
+      "Eliminate options referring to carbon compounds (CO₂, CO) and water vapour, which are not primary causes of acid rain."
+    ],
+    "option_explanations": {
+      "A": "Carbon compounds produce CO₂, which contributes to greenhouse effect but not acid rain.",
+      "B": "Carbon monoxide is a toxic gas, not involved in acid rain formation.",
+      "C": "Sulfur compounds produce SO₂, the key gas that leads to acid rain.",
+      "D": "Water vapour alone does not cause acid rain."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C Burning sulfur compounds produces sulfur dioxide."
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.7,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 2.5,
+          "matched_terms": [
+            "carbon",
+            "monoxide",
+            "not",
+            "produces",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.2",
+          "subtopic_name": "Water uptake and transpiration",
+          "score": 1.8,
+          "matched_terms": [
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 1.5,
+          "matched_terms": [
+            "acid",
+            "carbon",
+            "dioxide"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.2",
+          "subtopic_name": "Nutrient cycles",
+          "score": 1.5,
+          "matched_terms": [
+            "carbon",
+            "fossil",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.4",
+          "subtopic_name": "Effects of humans on ecosystems",
+          "score": 1.5,
+          "matched_terms": [
+            "carbon",
+            "dioxide",
+            "water"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.4",
+      "confidence": 0.6,
+      "second_choice_subtopic_id": "O-BIO-19.2",
+      "second_choice_confidence": 0.4,
+      "uncertainty_reason": "acid rain not explicitly listed in syllabus"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.4",
+      "confidence": 0.92,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "LOW_FAST_CLASSIFIER_CONFIDENCE"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

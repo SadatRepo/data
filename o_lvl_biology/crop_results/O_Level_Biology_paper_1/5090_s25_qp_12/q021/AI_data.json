@@ -1,0 +1,271 @@
+{
+  "question_id": "o_level.biology.5090.2025.s.12.q021",
+  "status": "ok",
+  "question_explanation": "Match the functions (oxygen transport, hormone transport, engulfing pathogens) to the labelled blood components shown in a photomicrograph.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.4",
+    "subtopic_name": "Blood",
+    "confidence": 0.96,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks for the functions of labelled parts of blood (red and white cells) as seen under a light microscope.",
+      "Syllabus O-BIO-11.4 explicitly requires identification of red and white blood cells and stating their functions (oxygen transport, antibody production, pathogen engulfing, hormone transport via plasma).",
+      "The photomicrograph and table are directly testing knowledge of blood components, not general cell structure."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires recall of standard blood cell functions and interpretation of a table linking those functions to the labelled parts.",
+    "drivers": [
+      "recall",
+      "table_interpretation",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Answer is provided in the mark scheme and there is no ambiguity or extraction issue.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "understanding",
+      "table_interpretation",
+      "diagram_interpretation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing the functions of different white blood cells",
+      "Assuming all blood cells are involved in hormone transport"
+    ],
+    "keywords": [
+      "red blood cell",
+      "white blood cell",
+      "oxygen transport",
+      "hormone transport",
+      "phagocytosis",
+      "blood components"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Label 1 is a red blood cell that transports oxygen; label 2 is a granulocyte that engulfs pathogens; label 3 (plasma) carries hormones. This matches row A (1 – oxygen, 3 – hormone, 2 – engulfing).",
+    "solution_steps": [
+      "Identify the cell types from the photomicrograph: 1 = red blood cell, 2 = granulocyte (white blood cell), 3 = plasma/white cell involved in hormone transport.",
+      "Recall the standard functions: RBC → oxygen transport, plasma → hormone transport, granulocytes → engulf pathogens.",
+      "Match each function to the corresponding label number and locate the row that lists the numbers in the correct order.",
+      "Row A lists 1 for oxygen transport, 3 for hormone transport, and 2 for engulfing pathogens – the correct mapping."
+    ],
+    "option_explanations": {
+      "A": "Correct: 1 (RBC) oxygen transport, 3 (plasma) hormone transport, 2 (granulocyte) engulfing pathogens.",
+      "B": "Incorrect: assigns oxygen transport to label 2 (a white cell) and hormone transport to label 3, which does not match the standard functions.",
+      "C": "Incorrect: places hormone transport with label 2 (granulocyte) and engulfing with label 3, both wrong.",
+      "D": "Incorrect: swaps the order of functions, giving oxygen transport to label 3 and hormone transport to label 2."
+    },
+    "answer_confidence": 0.98,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and table visible",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete photomicrograph with labels 1, 2, 3 visible",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 6.8,
+          "matched_terms": [
+            "blood",
+            "engulfing",
+            "functions",
+            "light",
+            "microscope",
+            "oxygen",
+            "pathogens",
+            "through",
+            "transport"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 3.65,
+          "matched_terms": [
+            "blood",
+            "oxygen",
+            "through",
+            "transport"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 3.65,
+          "matched_terms": [
+            "blood",
+            "light",
+            "parts",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 3.3,
+          "matched_terms": [
+            "blood",
+            "transport"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 2.15,
+          "matched_terms": [
+            "light",
+            "through",
+            "transport"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Photomicrograph of blood with labels 1 (red blood cell), 2 (granulocyte), 3 (monocyte/lymphocyte) and a table listing functions for oxygen transport, hormone transport, and engulfing pathogens.",
+      "missing_or_ambiguous": [
+        "none"
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and table visible",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete photomicrograph with labels 1, 2, 3 visible",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.4",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-11.3",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01.1",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.92,
+      "correct_option": "A",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "EXPERT_CLASSIFIER_TAXONOMY_INVALID",
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

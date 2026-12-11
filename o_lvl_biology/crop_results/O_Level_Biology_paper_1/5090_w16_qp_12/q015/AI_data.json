@@ -1,0 +1,269 @@
+{
+  "question_id": "o_level.biology.5090.2016.w.12.q015",
+  "status": "ok",
+  "question_explanation": "The question tests understanding of how blockage of a coronary artery affects the myocardium supplied by that artery.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.3",
+    "subtopic_name": "Blood vessels",
+    "confidence": 0.92,
+    "alternate_topics": [
+      "O-BIO-11.2",
+      "O-BIO-11.1"
+    ],
+    "evidence": [
+      "The question asks about the effect of a blockage in the left coronary artery, which is an artery supplying the heart muscle.",
+      "Syllabus subtopic O-BIO-11.3 covers the structure and function of arteries, including how their blockage affects tissue supplied.",
+      "The correct answer (cells in the wall of the left ventricle die) reflects loss of oxygenated blood due to arterial blockage, directly relating to blood vessel function."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires conceptual knowledge of coronary circulation and the consequences of arterial blockage on heart muscle cells.",
+    "drivers": [
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard curriculum question with a clear correct answer; no special review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Understanding of coronary artery blood supply",
+      "Effects of arterial blockage on myocardial tissue"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming a blocked coronary artery prevents blood from entering the heart chambers",
+      "Thinking the heart rate will increase immediately after blockage"
+    ],
+    "keywords": [
+      "coronary artery",
+      "left coronary",
+      "blockage",
+      "myocardial cell death",
+      "ischemia",
+      "arteries"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Blocking the left coronary artery cuts off oxygenated blood to the left ventricle wall, causing the myocardial cells there to die.",
+    "solution_steps": [
+      "Identify that the left coronary artery supplies oxygenated blood to the left ventricle wall.",
+      "Recognise that a blockage stops this supply, leading to ischemia and cell death in that region.",
+      "Select the option that describes this outcome."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – the blockage affects blood supply to the heart muscle, not the entry of blood into the heart chambers.",
+      "B": "Correct – loss of arterial blood supply causes myocardial cells in the left ventricle wall to die.",
+      "C": "Incorrect – the rate of contraction does not increase; it may eventually decrease due to loss of functional muscle.",
+      "D": "Incorrect – valve function is not directly affected by an arterial blockage."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question text and diagram visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full heart diagram visible with label X."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 6.15,
+          "matched_terms": [
+            "blockage",
+            "blood",
+            "contraction",
+            "coronary",
+            "heart",
+            "left",
+            "rate",
+            "valves",
+            "wall"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 4.15,
+          "matched_terms": [
+            "artery",
+            "blood",
+            "heart",
+            "valves",
+            "wall"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 3.8,
+          "matched_terms": [
+            "cell",
+            "cells",
+            "wall"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 3.3,
+          "matched_terms": [
+            "blood",
+            "cells",
+            "flow",
+            "heart",
+            "rate",
+            "valves"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "cells"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "External view of heart diagram showing left coronary artery blocked at point X on the anterior surface.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question text and diagram visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full heart diagram visible with label X."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-11.1",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

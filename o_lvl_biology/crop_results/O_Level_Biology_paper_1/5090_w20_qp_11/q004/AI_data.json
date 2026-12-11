@@ -1,0 +1,202 @@
+{
+  "question_id": "o_level.biology.5090.2020.w.11.q004",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of why starch digestion by amylase ceases in the stomach, focusing on the effect of gastric pH on enzyme structure and activity.",
+  "classified_topics": {
+    "topic_id": "O-BIO-05",
+    "topic_name": "Enzymes",
+    "subtopic_id": "O-BIO-05.2",
+    "subtopic_name": "Effects of temperature and pH",
+    "confidence": 0.97,
+    "alternate_topics": [
+      "O-BIO-08.3"
+    ],
+    "evidence": [
+      "The question asks why amylase stops working in the stomach, which is due to the acidic pH denaturing the enzyme.",
+      "Syllabus O-BIO-05.2 specifically covers the effect of pH on enzyme activity."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires recalling that amylase is inactive at low pH and applying that knowledge to the digestive system.",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question and answer are clear, no ambiguity or extraction issues; standard review priority.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "All starch is completely digested before reaching the stomach.",
+      "Stomach cells do not produce amylase.",
+      "Temperature in the stomach is too high for amylase to work."
+    ],
+    "keywords": [
+      "amylase",
+      "starch digestion",
+      "pH",
+      "enzyme denaturation",
+      "stomach"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The acidic pH in the stomach denatures amylase, altering its shape and stopping starch digestion.",
+    "solution_steps": [
+      "Amylase functions optimally at neutral pH in the mouth and duodenum.",
+      "The stomach secretes gastric acid, lowering the pH to around 2.",
+      "Low pH disrupts the three‑dimensional shape of amylase, rendering it inactive."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – some starch remains undigested; the stoppage is due to enzyme inactivation, not complete digestion.",
+      "B": "Incorrect – amylase is not produced by stomach cells; it comes from saliva and pancreas, but the issue is enzyme inactivation.",
+      "C": "Correct – the acidic environment denatures amylase, preventing it from functioning.",
+      "D": "Incorrect – temperature in the stomach is similar to that in the mouth and duodenum and is not the factor that stops amylase activity."
+    },
+    "answer_confidence": 0.98,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.8,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.2",
+          "subtopic_name": "Effects of temperature and pH",
+          "score": 5.3,
+          "matched_terms": [
+            "changes",
+            "ph",
+            "shape",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 4.5,
+          "matched_terms": [
+            "amylase",
+            "before",
+            "digested",
+            "digestion",
+            "duodenum",
+            "mouth",
+            "starch",
+            "stomach",
+            "why"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.8,
+          "matched_terms": [
+            "11",
+            "cells",
+            "high",
+            "temperature",
+            "why"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.2",
+          "subtopic_name": "Organisation of cells",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.3",
+          "subtopic_name": "Specialised cells and microscopy",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-08.2",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-05",
+      "subtopic_id": "O-BIO-05.1",
+      "confidence": 0.98,
+      "correct_option": "C",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

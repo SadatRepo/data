@@ -1,0 +1,212 @@
+{
+  "question_id": "o_level.biology.5090.2025.w.11.q033",
+  "status": "ok",
+  "question_explanation": "Calculate the time required for a bacterial population to increase from 4 to 16 384 cells given a doubling time of 20 minutes.",
+  "classified_topics": {
+    "topic_id": "O-BIO-01",
+    "topic_name": "Cells",
+    "subtopic_id": "O-BIO-01.2",
+    "subtopic_name": "Organisation of cells",
+    "confidence": 0.95,
+    "alternate_topics": [
+      "O-BIO-12.1"
+    ],
+    "evidence": [
+      "The question describes bacteria reproducing by splitting into two (binary fission), a form of cell division.",
+      "It requires understanding that the population doubles every 20 minutes and calculating the number of doublings needed to reach a given count.",
+      "This tests knowledge of how cells organise and reproduce, which is covered under the subtopic 'Organisation of cells'."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "The candidate must apply the concept of exponential growth (doubling) and perform a straightforward calculation of the number of doubling intervals.",
+    "drivers": [
+      "calculation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The answer is unambiguous, matches the mark‑scheme and requires only basic arithmetic; no further review is needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "calculation",
+      "conceptual understanding"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "calculation",
+    "common_misconceptions": [
+      "Counting the wrong number of doubling intervals.",
+      "Confusing total time with half the required time.",
+      "Assuming linear rather than exponential growth."
+    ],
+    "keywords": [
+      "bacterial reproduction",
+      "binary fission",
+      "doubling time",
+      "exponential growth"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The population doubles every 20 min; 4 → 16 384 requires 12 doublings (2^12), which takes 12 × 20 min = 240 min = 4 hours.",
+    "solution_steps": [
+      "Determine the factor increase needed: 16 384 ÷ 4 = 4 096.",
+      "Recognise 4 096 = 2^12, so 12 doubling intervals are required.",
+      "Each doubling interval is 20 minutes, so total time = 12 × 20 min = 240 min.",
+      "Convert 240 minutes to hours: 240 ÷ 60 = 4 hours."
+    ],
+    "option_explanations": {
+      "A": "2 hours would only give 6 doublings (4 → 256), far fewer than required.",
+      "B": "3 hours would give 9 doublings (4 → 2,048), still short of 16 384.",
+      "C": "Correct: 12 doublings × 20 min = 240 min = 4 hours.",
+      "D": "5 hours would give 15 doublings, producing 131 072 bacteria, which exceeds the target."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "4 hours"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 4.15,
+          "matched_terms": [
+            "food",
+            "make",
+            "present",
+            "sufficient",
+            "take"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 3.5,
+          "matched_terms": [
+            "bacteria",
+            "can",
+            "do",
+            "into",
+            "not",
+            "taken",
+            "when"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.5",
+          "subtopic_name": "Conservation",
+          "score": 3.5,
+          "matched_terms": [
+            "can",
+            "do",
+            "minutes",
+            "not",
+            "out",
+            "take",
+            "will"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 3.3,
+          "matched_terms": [
+            "into",
+            "out",
+            "temperature",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 3.1,
+          "matched_terms": [
+            "do",
+            "food",
+            "into",
+            "not",
+            "out"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 0.65,
+      "second_choice_subtopic_id": "O-BIO-12.2",
+      "second_choice_confidence": 0.35,
+      "uncertainty_reason": "question focuses on bacterial reproduction rather than antibiotic use or specific disease mechanisms"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01.2",
+      "subtopic_id": "O-BIO-01.2",
+      "confidence": 0.9,
+      "correct_option": "C",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "EXPERT_CLASSIFIER_TAXONOMY_INVALID",
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "LOW_FAST_CLASSIFIER_CONFIDENCE"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

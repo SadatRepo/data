@@ -1,0 +1,205 @@
+{
+  "question_id": "o_level.biology.5090.2005.s.1.q035",
+  "status": "ok",
+  "question_explanation": "The question requires calculating the length of the fertile window of the menstrual cycle using the given sperm survival time (3 days) and egg lifespan (2 days) together with the possible ovulation days (13‑15).",
+  "classified_topics": {
+    "topic_id": "O-BIO-16",
+    "topic_name": "Development of organisms and continuity of life",
+    "subtopic_id": "O-BIO-16.4",
+    "subtopic_name": "Sexual reproduction in humans",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "question asks about sperm survival, ovulation timing and egg lifespan",
+      "fertile phase of the menstrual cycle is part of human reproductive biology",
+      "syllabus O-BIO-16.4 covers structure and function of gametes and fertilisation"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "The candidate must add the pre‑ovulation sperm survival period to the post‑ovulation egg viability period and account for the range of possible ovulation days.",
+    "drivers": [
+      "calculation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is standard MCQ with a clear mark‑scheme answer; no ambiguity remains after adjudication.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "calculation",
+      "conceptual understanding of fertile window"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "calculation",
+    "common_misconceptions": [
+      "ignoring the egg's 2‑day viability after ovulation",
+      "counting days inclusively versus exclusively leading to 6 or 8 days instead of 7"
+    ],
+    "keywords": [
+      "sperm survival",
+      "egg lifespan",
+      "fertile phase",
+      "menstrual cycle",
+      "ovulation"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The fertile window extends from the earliest possible intercourse (3 days before the earliest ovulation day) to the latest possible intercourse (2 days after the latest ovulation day), giving a span of 7 days.",
+    "solution_steps": [
+      "Earliest ovulation can be on day 13; sperm can survive 3 days, so intercourse as early as day 10 can lead to fertilisation.",
+      "Latest ovulation can be on day 15; the egg can be fertilised up to 2 days later, so intercourse as late as day 17 can still result in fertilisation.",
+      "Length of fertile phase = latest possible day (17) – earliest possible day (10) = 7 days."
+    ],
+    "option_explanations": {
+      "A": "5 days – only accounts for sperm survival before ovulation, ignoring egg viability.",
+      "B": "6 days – misses one day of the ovulation day itself or mis‑counts the range.",
+      "C": "7 days – correctly includes the full range from 3 days before to 2 days after ovulation.",
+      "D": "8 days – over‑counts by treating the interval as inclusive of both end days."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 7.15,
+          "matched_terms": [
+            "13",
+            "can",
+            "cell",
+            "cycle",
+            "egg",
+            "menstrual",
+            "not",
+            "oviducts",
+            "sexual",
+            "sperm"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 4.15,
+          "matched_terms": [
+            "any",
+            "can",
+            "cell",
+            "fertile",
+            "up"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.2",
+          "subtopic_name": "Asexual and sexual reproduction",
+          "score": 3.15,
+          "matched_terms": [
+            "after",
+            "not",
+            "sexual"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.3",
+          "subtopic_name": "Sexual reproduction in plants",
+          "score": 2.3,
+          "matched_terms": [
+            "13",
+            "sexual"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.3",
+          "subtopic_name": "Immunity",
+          "score": 2.0,
+          "matched_terms": [
+            "13",
+            "after",
+            "long",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-16",
+      "subtopic_id": "O-BIO-16.4",
+      "confidence": 0.98,
+      "second_choice_subtopic_id": "O-BIO-16.2",
+      "second_choice_confidence": 0.22,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.1",
+      "confidence": 0.2,
+      "correct_option": "C",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "LOW_EXPERT_CLASSIFICATION_CONFIDENCE",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

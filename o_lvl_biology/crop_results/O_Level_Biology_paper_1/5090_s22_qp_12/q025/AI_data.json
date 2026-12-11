@@ -1,0 +1,200 @@
+{
+  "question_id": "o_level.biology.5090.2022.s.12.q025",
+  "status": "ok",
+  "question_explanation": "The question asks which condition leads to an increased blood glucose concentration, testing knowledge of hormone effects on glucose levels.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.3",
+    "subtopic_name": "Mammalian hormones",
+    "confidence": 0.98,
+    "alternate_topics": [
+      "O-BIO-14.6"
+    ],
+    "evidence": [
+      "Adrenaline (epinephrine) is a mammalian hormone that raises blood glucose concentration by stimulating glycogenolysis.",
+      "The syllabus for O-BIO-14.3 explicitly lists adrenaline and its role in increasing blood glucose concentration.",
+      "The syllabus for O-BIO-14.6 focuses on insulin and glucagon regulation and does not cover adrenaline."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Recall of which hormone raises blood glucose.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Straightforward recall question with a clear correct answer from the mark scheme.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall of hormone effects on blood glucose"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing insulin (which lowers blood glucose) with adrenaline (which raises it)."
+    ],
+    "keywords": [
+      "adrenaline",
+      "blood glucose",
+      "hormone",
+      "glycogenolysis"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Adrenaline stimulates glycogen breakdown, releasing glucose into the bloodstream, thereby increasing blood glucose concentration.",
+    "solution_steps": [
+      "Recognise that adrenaline (epinephrine) is a hormone released by the adrenal glands.",
+      "Recall that adrenaline binds to β‑adrenergic receptors, raising cAMP levels.",
+      "Elevated cAMP activates glycogen phosphorylase, causing glycogenolysis.",
+      "Glycogenolysis releases glucose into the blood, increasing blood glucose concentration."
+    ],
+    "option_explanations": {
+      "A": "Reduced food intake would lower blood glucose, not raise it.",
+      "B": "Too much insulin would cause a decrease in blood glucose concentration.",
+      "C": "A reduction in red blood cells affects oxygen transport, not glucose levels.",
+      "D": "Correct – excess adrenaline raises blood glucose concentration."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 5.8,
+          "matched_terms": [
+            "blood",
+            "concentration",
+            "glucose",
+            "increased",
+            "insulin"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 4.65,
+          "matched_terms": [
+            "blood",
+            "causing",
+            "cells",
+            "food",
+            "glucose",
+            "red"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.2",
+          "subtopic_name": "Genetic modification",
+          "score": 3.3,
+          "matched_terms": [
+            "genetic",
+            "insulin"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 3.15,
+          "matched_terms": [
+            "food",
+            "number",
+            "present"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 2.5,
+          "matched_terms": [
+            "blood",
+            "causes",
+            "causing",
+            "food",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.6",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-14.3",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.3",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

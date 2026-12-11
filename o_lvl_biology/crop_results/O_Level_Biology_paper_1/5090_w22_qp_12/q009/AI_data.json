@@ -1,0 +1,238 @@
+{
+  "question_id": "o_level.biology.5090.2022.w.12.q009",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of which mineral or vitamin deficiencies produce which clinical symptoms, requiring recall of deficiency disease associations.",
+  "classified_topics": {
+    "topic_id": "O-BIO-08",
+    "topic_name": "Human nutrition",
+    "subtopic_id": "O-BIO-08.1",
+    "subtopic_name": "Diet",
+    "confidence": 0.98,
+    "evidence": [
+      "Deficiencies in vitamins and minerals linked to specific symptoms such as anemia (iron), bone deformities (calcium, vitamin D), bleeding gums (vitamin C)."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires recalling specific deficiency-statement pairs and matching to the table; straightforward but needs correct association.",
+    "drivers": [
+      "recall",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard question with clear answer; low risk of hidden complexity.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "conceptual"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Assuming bleeding gums always indicates calcium deficiency; confusing vitamin D with vitamin C effects."
+    ],
+    "keywords": [
+      "vitamin C",
+      "vitamin D",
+      "iron",
+      "calcium",
+      "deficiency disease",
+      "anemia",
+      "bone deformity"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Iron deficiency causes anemia (few red blood cells) and vitamin D deficiency causes bone deformities, matching option D.",
+    "solution_steps": [
+      "Recall that iron deficiency leads to anemia (too few RBC).",
+      "Recall that vitamin D deficiency leads to weak/brittle bones and deformities.",
+      "Match symptoms to deficiencies in the table; option D gives iron and vitamin D with the matching symptoms."
+    ],
+    "option_explanations": {
+      "A": "Causes calcium and vitamin C deficiency; symptoms would be bone weakness and scurvy but not anemia.",
+      "B": "Calcium and vitamin D deficiencies both lead to bone problems; bleeding gums is a vitamin C symptom but not associated with vitamin D.",
+      "C": "Iron and vitamin C: iron deficiency causes anemia, vitamin C deficiency causes bleeding gums; option lists bone symptoms incorrectly.",
+      "D": "Iron deficiency causes anemia (too few RBC) and vitamin D deficiency causes bone deformities—correct match."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "The table is fully visible and contains all necessary information for solving the MCQ.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 6.15,
+          "matched_terms": [
+            "calcium",
+            "can",
+            "deficiencies",
+            "diet",
+            "diseases",
+            "iron",
+            "symptoms",
+            "vitamin",
+            "vitamins"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 5.65,
+          "matched_terms": [
+            "blood",
+            "body",
+            "can",
+            "cells",
+            "deficiency",
+            "lead",
+            "red",
+            "vitamins"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.2",
+          "subtopic_name": "Organisation of cells",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.3",
+          "subtopic_name": "Specialised cells and microscopy",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 2.15,
+          "matched_terms": [
+            "can",
+            "cells",
+            "such"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "A table with columns 'deficiencies in diet' and 'symptoms in body' listing options A to D with corresponding mineral/vitamin deficiencies and symptoms.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "The table is fully visible and contains all necessary information for solving the MCQ.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.1",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

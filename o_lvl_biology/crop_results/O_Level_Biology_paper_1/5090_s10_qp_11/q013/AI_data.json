@@ -1,0 +1,256 @@
+{
+  "question_id": "o_level.biology.5090.2010.s.11.q013",
+  "status": "ok",
+  "question_explanation": "Interpret the pH‑time graph for saliva after eating sugar and identify the time interval when the mouth is most acidic, favouring tooth decay.",
+  "classified_topics": {
+    "topic_id": "O-BIO-08",
+    "topic_name": "Human nutrition",
+    "subtopic_id": "O-BIO-08.3",
+    "subtopic_name": "Digestion and absorption",
+    "confidence": 0.92,
+    "alternate_topics": [
+      "O-BIO-04.2",
+      "O-BIO-05.2"
+    ],
+    "evidence": [
+      "The question asks about the pH of saliva after eating sugar, which is part of the digestive process.",
+      "Saliva pH changes are covered under digestion and absorption (role of saliva, enzymes and pH).",
+      "The skill required is interpreting a pH‑time graph to identify the period of greatest acidity, linking it to tooth decay."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Candidates must read a graph, recognise the lowest pH interval and relate acidic conditions to enamel demineralisation.",
+    "drivers": [
+      "graph_interpretation",
+      "data_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "A typical O‑Level question with a clear answer; no special review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "graph_interpretation",
+      "data_interpretation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming the initial rapid drop (0‑5 min) is the most acidic period.",
+      "Thinking a higher pH (more alkaline) increases the risk of decay."
+    ],
+    "keywords": [
+      "pH",
+      "saliva",
+      "tooth decay",
+      "acidic",
+      "sugar",
+      "digestion"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Between 5 and 25 minutes the pH remains around 5, the most acidic range, allowing demineralisation of enamel and thus the greatest risk of tooth decay.",
+    "solution_steps": [
+      "Read the graph of pH versus time.",
+      "Identify the interval where the pH is lowest (most acidic).",
+      "Match that interval to the answer choices."
+    ],
+    "option_explanations": {
+      "A": "pH drops quickly here but rises again; the acidic period is brief.",
+      "B": "pH stays low (≈5) for a prolonged 20‑minute period – highest risk for decay.",
+      "C": "pH is rising toward neutral, reducing the risk of decay.",
+      "D": "pH has returned to near neutral, minimal risk of decay."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full question, graph, and options visible",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Complete graph visible showing pH trend over time",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.2",
+          "subtopic_name": "Effects of temperature and pH",
+          "score": 2.15,
+          "matched_terms": [
+            "ph"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 2.0,
+          "matched_terms": [
+            "data",
+            "graph",
+            "most",
+            "ph"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 1.5,
+          "matched_terms": [
+            "most",
+            "mouth",
+            "saliva"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 1.0,
+          "matched_terms": [
+            "most",
+            "ph"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.1",
+          "subtopic_name": "Biotechnology",
+          "score": 1.0,
+          "matched_terms": [
+            "conditions",
+            "ph"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing pH of saliva vs time after eating sugar. Y-axis pH 1-9, X-axis time 0-60 mins. Labels: alkaline, neutral (pH 7), acid. Trend: sharp drop to pH 5 (0-5 min), flat low pH (5-25 min), rise to neutral (25-45 min). Options A-D listed below.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full question, graph, and options visible",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Complete graph visible showing pH trend over time",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.2",
+      "confidence": 0.78,
+      "second_choice_subtopic_id": "O-BIO-05.2",
+      "second_choice_confidence": 0.32,
+      "uncertainty_reason": "question focuses on pH measurement rather than enzyme activity"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.3",
+      "confidence": 0.95,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "question_id": "o_level.biology.5090.2025.s.11.q032",
+  "status": "ok",
+  "question_explanation": "The question asks which statements about human embryonic stem cells are correct, testing knowledge of their unspecialised nature, ability to divide by mitosis, and chromosome set.",
+  "classified_topics": {
+    "topic_id": "O-BIO-16",
+    "topic_name": "Development of organisms and continuity of life",
+    "subtopic_id": "O-BIO-16.1",
+    "subtopic_name": "Nuclear division",
+    "confidence": 0.96,
+    "alternate_topics": [
+      "O-BIO-01.1"
+    ],
+    "evidence": [
+      "Stem cells are unspecialised cells that divide by mitosis (a form of nuclear division).",
+      "The O-BIO-16.1 syllabus includes description of mitosis and its role in growth and repair, with stem cells given as an example."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires simple factual recall of cell biology concepts.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "No ambiguity, extraction errors, or content issues detected.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Stem cells are haploid"
+    ],
+    "keywords": [
+      "stem cells",
+      "unspecialised",
+      "mitosis",
+      "haploid"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Stem cells are unspecialised diploid cells that divide by mitosis; they are not haploid.",
+    "solution_steps": [
+      "Recognise that stem cells are a type of unspecialised cell.",
+      "Recall that stem cells proliferate by mitosis, a form of nuclear division.",
+      "Know that stem cells are diploid, not haploid, so statement 3 is false.",
+      "Select the option that includes statements 1 and 2 only."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – includes statement 3, which is false.",
+      "B": "Correct – statements 1 and 2 are true, statement 3 is false.",
+      "C": "Incorrect – includes statement 3, which is false.",
+      "D": "Incorrect – omits statement 1, which is true."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.05,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.1",
+          "subtopic_name": "Nuclear division",
+          "score": 4.5,
+          "matched_terms": [
+            "can",
+            "cells",
+            "divide",
+            "haploid",
+            "human",
+            "mitosis",
+            "not",
+            "stem",
+            "unspecialised"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.2",
+          "subtopic_name": "Organisation of cells",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.3",
+          "subtopic_name": "Specialised cells and microscopy",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 2.15,
+          "matched_terms": [
+            "can",
+            "human",
+            "only"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 1.65,
+          "matched_terms": [
+            "can",
+            "cells"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-16",
+      "subtopic_id": "O-BIO-16.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-01.1",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01.1",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 1.0,
+      "correct_option": "B",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "EXPERT_CLASSIFIER_TAXONOMY_INVALID",
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

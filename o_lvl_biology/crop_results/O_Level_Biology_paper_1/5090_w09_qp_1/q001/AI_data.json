@@ -1,0 +1,196 @@
+{
+  "question_id": "o_level.biology.5090.2009.w.1.q001",
+  "status": "ok",
+  "question_explanation": "Tests understanding of which transport mechanisms (active transport, diffusion, osmosis) can operate in a root hair cell when oxygen is absent.",
+  "classified_topics": {
+    "topic_id": "O-BIO-03",
+    "topic_name": "Movement into and out of cells",
+    "subtopic_id": "O-BIO-03.1",
+    "subtopic_name": "Diffusion",
+    "confidence": 0.92,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks which processes can occur in a root hair cell when oxygen is unavailable, requiring knowledge that passive processes (diffusion and osmosis) do not need ATP, whereas active transport does.",
+      "The correct answer (D) is based on the fact that diffusion and osmosis are passive and can operate without oxygen."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Candidate must recall that active transport needs ATP (generated aerobically) while diffusion and osmosis are passive and can occur without oxygen.",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The answer is provided in the official mark scheme and the question is straightforward; no ambiguity detected.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall of transport processes",
+      "Understanding ATP dependence of active transport"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Active transport can occur without oxygen",
+      "Diffusion and osmosis require oxygen"
+    ],
+    "keywords": [
+      "root hair cell",
+      "oxygen",
+      "active transport",
+      "diffusion",
+      "osmosis",
+      "anaerobic"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Without oxygen, ATP production is limited, so only passive processes that do not require ATP—diffusion and osmosis—can occur.",
+    "solution_steps": [
+      "Recognise that lack of oxygen prevents aerobic respiration, reducing ATP availability.",
+      "Recall that active transport requires ATP, whereas diffusion and osmosis are passive and ATP‑independent.",
+      "Select the option that lists only the passive processes."
+    ],
+    "option_explanations": {
+      "A": "Active transport needs ATP; without oxygen ATP is insufficient.",
+      "B": "Diffusion can occur, but the option omits osmosis, which also can occur.",
+      "C": "Includes active transport, which cannot occur without sufficient ATP.",
+      "D": "Both diffusion and osmosis are passive and can operate without oxygen."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 5.5486,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 9.6986,
+          "matched_terms": [
+            "Active transport",
+            "active",
+            "oxygen",
+            "transport"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 4.15,
+          "matched_terms": [
+            "active",
+            "cell",
+            "diffusion",
+            "osmosis",
+            "transport"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 3.15,
+          "matched_terms": [
+            "available",
+            "can",
+            "cell"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 2.3,
+          "matched_terms": [
+            "not",
+            "osmosis"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 2.15,
+          "matched_terms": [
+            "hair",
+            "root",
+            "transport"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.1",
+      "confidence": 0.8,
+      "second_choice_subtopic_id": "O-BIO-03.2",
+      "second_choice_confidence": 0.7,
+      "uncertainty_reason": "Question involves both diffusion and osmosis, but syllabus lists them as separate subtopics"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.1",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

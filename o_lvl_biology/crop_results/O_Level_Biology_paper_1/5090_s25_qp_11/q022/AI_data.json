@@ -1,0 +1,195 @@
+{
+  "question_id": "o_level.biology.5090.2025.s.11.q022",
+  "status": "ok",
+  "question_explanation": "The question asks which of the listed diseases can be treated with antibiotics, testing knowledge of antibiotic use against bacterial infections.",
+  "classified_topics": {
+    "topic_id": "O-BIO-12",
+    "topic_name": "Disease and immunity",
+    "subtopic_id": "O-BIO-12.2",
+    "subtopic_name": "Antibiotics",
+    "confidence": 0.97,
+    "alternate_topics": [],
+    "evidence": [
+      "Antibiotics are used to treat bacterial infections.",
+      "Cholera is caused by the bacterium Vibrio cholerae, therefore it can be treated with antibiotics.",
+      "The syllabus subtopic O-BIO-12.2 specifically covers the use of antibiotics for the treatment of bacterial disease."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The candidate only needs to recall that antibiotics treat bacterial diseases and know the causative agent of each option.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question has a single clear correct answer and matches the mark scheme; no ambiguity or special handling required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identify disease treatable with antibiotics"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing viral infections (HIV) with bacterial ones",
+      "thinking malaria is bacterial rather than parasitic",
+      "believing nutritional deficiencies (scurvy) are treated with antibiotics"
+    ],
+    "keywords": [
+      "antibiotics",
+      "cholera",
+      "bacterial infection"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Antibiotics target bacteria; cholera is caused by a bacterium and can be treated with antibiotics.",
+    "solution_steps": [
+      "Identify the type of pathogen that causes each disease listed.",
+      "Recall that antibiotics are effective only against bacterial infections.",
+      "Select the disease caused by a bacterium (cholera).",
+      "Exclude viral (HIV), parasitic (malaria), and nutritional deficiency (scurvy) options."
+    ],
+    "option_explanations": {
+      "A": "Correct – cholera is a bacterial infection treatable with antibiotics.",
+      "B": "Incorrect – HIV is a viral infection; antiretroviral drugs are required.",
+      "C": "Incorrect – malaria is caused by a parasite; antimalarial drugs are required.",
+      "D": "Incorrect – scurvy results from vitamin C deficiency and is treated with supplementation."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 4.45,
+          "matched_terms": [
+            "antibiotics",
+            "can",
+            "disease",
+            "not",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 3.8,
+          "matched_terms": [
+            "cholera",
+            "disease",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.0,
+          "matched_terms": [
+            "can",
+            "disease",
+            "hiv",
+            "malaria"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.3",
+          "subtopic_name": "Immunity",
+          "score": 1.8,
+          "matched_terms": [
+            "disease",
+            "hiv",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.5",
+          "subtopic_name": "Conservation",
+          "score": 1.5,
+          "matched_terms": [
+            "can",
+            "not",
+            "using"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.2",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": "O-BIO-12.1",
+      "second_choice_confidence": 0.85,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 0.95,
+      "correct_option": "A",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

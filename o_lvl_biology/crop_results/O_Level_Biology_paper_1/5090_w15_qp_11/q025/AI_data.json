@@ -1,0 +1,260 @@
+{
+  "question_id": "o_level.biology.5090.2015.w.11.q025",
+  "status": "ok",
+  "question_explanation": "Interpret a multi‑line graph of relative lung‑cancer risk against years of smoking and daily cigarette consumption, and decide which statements about the dependence of risk are supported.",
+  "classified_topics": {
+    "topic_id": "O-BIO-09",
+    "topic_name": "Human gas exchange",
+    "subtopic_id": "O-BIO-09.3",
+    "subtopic_name": "Effects of smoking",
+    "confidence": 0.96,
+    "alternate_topics": [
+      "O-BIO-12.1"
+    ],
+    "evidence": [
+      "Graph shows relative risk of lung cancer versus years of smoking and cigarettes per day",
+      "Question asks which statements about the dependence of lung cancer risk are supported by the data",
+      "Syllabus subtopic O-BIO-09.3 covers effects of smoking"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Candidates must read a graph with three lines, compare trends, and match statements to the observed patterns.",
+    "drivers": [
+      "data_interpretation",
+      "graph_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question, answer and supporting evidence are clear; no ambiguity or extraction issues detected.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "data interpretation",
+      "graph reading"
+    ],
+    "cognitive_level": "analysis",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming all three statements are true",
+      "Confusing tar content with amount of smoking"
+    ],
+    "keywords": [
+      "lung cancer",
+      "relative risk",
+      "years of smoking",
+      "cigarettes per day",
+      "smoking effects"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The graph shows that risk varies with the number of cigarettes smoked per day (statement 1) and increases with years of smoking (statement 2); it gives no information about tar content (statement 3).",
+    "solution_steps": [
+      "Identify the three lines representing <10, 10‑19, and >20 cigarettes per day.",
+      "Observe that at any given year, the three lines have different risk values → statement 1 is supported.",
+      "Observe that each line rises as years of smoking increase → statement 2 is supported.",
+      "Note that the graph does not mention tar content, so statement 3 is not supported."
+    ],
+    "option_explanations": {
+      "A": "Would require statements 1, 2 and 3 – statement 3 is not shown.",
+      "B": "Matches statements 1 and 2 only – consistent with the graph.",
+      "C": "Would require statements 1 and 3 – statement 3 is not shown.",
+      "D": "Would require all three statements – statement 3 is not shown."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "Statement 1 and statement 2 are supported by the graph (correct option B)."
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full question, graph, and table visible.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full graph visible.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.2,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 6.6,
+          "matched_terms": [
+            "10",
+            "exchange",
+            "gas",
+            "system"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.3",
+          "subtopic_name": "Effects of smoking",
+          "score": 3.4,
+          "matched_terms": [
+            "exchange",
+            "gas",
+            "smoking"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.1",
+          "subtopic_name": "Circulatory system",
+          "score": 2.65,
+          "matched_terms": [
+            "each",
+            "system"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.1",
+          "subtopic_name": "Mammalian nervous system",
+          "score": 2.65,
+          "matched_terms": [
+            "10",
+            "system"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 2.5,
+          "matched_terms": [
+            "data",
+            "graph",
+            "made",
+            "number",
+            "table"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing relative risk vs years of smoking for different cigarette amounts; Table with statements 1, 2, 3 and options A-D.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full question, graph, and table visible.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full graph visible.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-12.1",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 0.98,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

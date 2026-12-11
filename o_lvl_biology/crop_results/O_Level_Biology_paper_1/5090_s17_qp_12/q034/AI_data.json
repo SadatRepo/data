@@ -1,0 +1,260 @@
+{
+  "question_id": "o_level.biology.5090.2017.s.12.q034",
+  "status": "ok",
+  "question_explanation": "Determine the chromosome numbers in a cell after mitosis and in a sperm cell after meiosis, given the diploid chromosome count of the original cell.",
+  "classified_topics": {
+    "topic_id": "O-BIO-16",
+    "topic_name": "Development of organisms and continuity of life",
+    "subtopic_id": "O-BIO-16.1",
+    "subtopic_name": "Nuclear division",
+    "confidence": 0.96,
+    "alternate_topics": [
+      "O-BIO-01.1",
+      "O-BIO-17.3"
+    ],
+    "evidence": [
+      "Question asks for chromosome numbers after mitosis (cell Y) and after meiosis (cell Z).",
+      "Syllabus subtopic O-BIO-16.1 covers nuclear division, including chromosome number changes in mitosis and meiosis."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "Requires interpretation of a diagram showing mitosis and meiosis and applying knowledge of chromosome number changes.",
+    "drivers": [
+      "diagram_interpretation",
+      "table_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard curriculum question with clear visual information; no known issues.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "interpret diagrams",
+      "apply genetics concepts",
+      "understand chromosome number changes during cell division"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing meiosis with mitosis and assuming chromosome number stays the same after meiosis",
+      "Thinking that all cell divisions maintain the original chromosome number"
+    ],
+    "keywords": [
+      "mitosis",
+      "meiosis",
+      "chromosome number",
+      "diploid",
+      "haploid",
+      "fruit fly"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Mitosis maintains chromosome number (8), while meiosis halves it, giving a haploid sperm cell with 4 chromosomes.",
+    "solution_steps": [
+      "Cell X is diploid with 8 chromosomes.",
+      "Cell Y results from mitosis of cell X, so it remains diploid with 8 chromosomes.",
+      "Cell Y then undergoes meiosis, producing haploid sperm cells (cell Z) with half the chromosome number, i.e., 4 chromosomes.",
+      "Therefore, cell Y has 8 chromosomes and cell Z has 4 chromosomes."
+    ],
+    "option_explanations": {
+      "A": "Both cells having 4 chromosomes is incorrect because cell Y (post‑mitosis) should retain the diploid number.",
+      "B": "Y having 4 and Z having 8 reverses the expected pattern; meiosis reduces, not increases, chromosome number.",
+      "C": "Y retains 8 chromosomes after mitosis; Z, as a sperm cell, has 4 chromosomes after meiosis – correct.",
+      "D": "Both cells having 8 chromosomes is incorrect because the sperm cell (Z) should be haploid."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C (8 chromosomes in cell Y and 4 chromosomes in cell Z)"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and diagram visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete diagram visible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.1",
+          "subtopic_name": "Nuclear division",
+          "score": 3.65,
+          "matched_terms": [
+            "cell",
+            "chromosomes",
+            "division",
+            "stages"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 2.15,
+          "matched_terms": [
+            "cell"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.2",
+          "subtopic_name": "Mammalian sense organs",
+          "score": 1.5,
+          "matched_terms": [
+            "contains",
+            "diagram",
+            "some"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.3",
+          "subtopic_name": "Inheritance",
+          "score": 1.5,
+          "matched_terms": [
+            "cell",
+            "chromosomes",
+            "some"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.1",
+          "subtopic_name": "Respiration",
+          "score": 1.0,
+          "matched_terms": [
+            "cell",
+            "division"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram showing cell division stages: cell X (8 chromosomes) undergoes mitosis to form a cell, which then divides. Cell Y undergoes meiosis to form cell Z (sperm cell). Table lists options for chromosome counts in cell Y and cell Z.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and diagram visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete diagram visible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-16",
+      "subtopic_id": "O-BIO-16.1",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-17.3",
+      "second_choice_confidence": 0.4,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.95,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

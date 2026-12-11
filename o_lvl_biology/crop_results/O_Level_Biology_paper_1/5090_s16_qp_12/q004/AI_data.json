@@ -1,0 +1,275 @@
+{
+  "question_id": "o_level.biology.5090.2016.s.12.q004",
+  "status": "warning",
+  "question_explanation": "The question tests knowledge of the colour changes produced by Benedict’s, biuret and iodine tests on an amylase solution.",
+  "classified_topics": {
+    "topic_id": "O-BIO-04",
+    "topic_name": "Biological molecules",
+    "subtopic_id": "O-BIO-04.2",
+    "subtopic_name": "Food tests",
+    "confidence": 0.97,
+    "alternate_topics": [
+      "O-BIO-05.1"
+    ],
+    "evidence": [
+      "The question asks for the colours obtained when amylase solution is tested with Benedict’s, biuret and iodine solutions.",
+      "Benedict’s, biuret and iodine are standard food tests for reducing sugars, proteins and starch respectively.",
+      "The correct answer requires knowledge of the outcomes of these food tests, not the detailed mechanism of enzyme action."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "The candidate must recall the colour outcomes of three standard biochemical tests and apply the fact that amylase is a protein that hydrolyses starch.",
+    "drivers": [
+      "recall",
+      "conceptual",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question is clear, visual information is correctly extracted, and there are no ambiguities.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identify colour outcomes of food tests",
+      "apply knowledge of enzyme action to interpret test results"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming amylase presence gives a positive Benedict’s (red) result.",
+      "Thinking the biuret test gives blue for any solution containing enzymes."
+    ],
+    "keywords": [
+      "amylase",
+      "Benedict’s solution",
+      "biuret solution",
+      "iodine solution",
+      "reducing sugars",
+      "protein test",
+      "starch test"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Amylase is a protein (purple with biuret), it hydrolyses starch (no starch left, iodine turns brown) and does not produce reducing sugars (Benedict remains blue).",
+    "solution_steps": [
+      "Recognise that amylase is a protein enzyme.",
+      "Biuret test gives a purple colour in the presence of protein.",
+      "Amylase hydrolyses starch into maltose; however the solution tested contains only the enzyme, not its reaction products, so no reducing sugars are present and Benedict’s solution stays blue.",
+      "Because the starch has been broken down (or is absent), iodine does not form the blue‑black complex and the colour observed is brown."
+    ],
+    "option_explanations": {
+      "A": "Biuret should be purple (protein present), not blue; iodine should be brown because starch is absent.",
+      "B": "Biuret should be purple, not blue; iodine colour is correct but other parts are wrong.",
+      "C": "All three colours match the expected outcomes for an amylase solution.",
+      "D": "Benedict’s should be blue (no reducing sugars); iodine should be brown, not blue‑black."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "review",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [
+      "ASSET_REVIEW_REQUIRED"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Table with all required options and headers is fully visible",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "review",
+        "complete": false,
+        "contains_required_content": false,
+        "missing_edges": [
+          "top",
+          "right",
+          "bottom",
+          "left"
+        ],
+        "missing_content": [
+          "content inside figure"
+        ],
+        "notes": "Figure is blank, but table is in question image so not needed for solving"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 1.5,
+          "matched_terms": [
+            "blue",
+            "iodine",
+            "solution"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 0.5,
+          "matched_terms": [
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 0.5,
+          "matched_terms": [
+            "solution"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 0.5,
+          "matched_terms": [
+            "amylase"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 0.5,
+          "matched_terms": [
+            "red"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table with options A-D showing colours for Benedict's, biuret, and iodine solutions",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "review",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [
+          "ASSET_REVIEW_REQUIRED"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Table with all required options and headers is fully visible",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "review",
+            "complete": false,
+            "contains_required_content": false,
+            "missing_edges": [
+              "top",
+              "right",
+              "bottom",
+              "left"
+            ],
+            "missing_content": [
+              "content inside figure"
+            ],
+            "notes": "Figure is blank, but table is in question image so not needed for solving"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-05",
+      "subtopic_id": "O-BIO-05.1",
+      "confidence": 0.95,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "AI_CROP_REVIEW_REVIEW",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REVIEW"
+    ]
+  }
+}

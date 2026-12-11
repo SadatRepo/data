@@ -1,0 +1,269 @@
+{
+  "question_id": "o_level.biology.5090.2023.s.11.q006",
+  "status": "ok",
+  "question_explanation": "Interprets how varying substrate concentration affects the rate of an enzyme‐controlled reaction, explaining the saturation phase up to point Y.",
+  "classified_topics": {
+    "topic_id": "O-BIO-05",
+    "topic_name": "Enzymes",
+    "subtopic_id": "O-BIO-05.1",
+    "subtopic_name": "Enzyme action",
+    "confidence": 0.99,
+    "evidence": [
+      "Graph shows initial linear increase from X to Y, plateauing where all enzyme active sites are occupied according to Michaelis-Menten kinetics"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires conceptual understanding of Michaelis–Menten kinetics and interpretation of a rate–substrate graph.",
+    "drivers": [
+      "graph_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Mark‑scheme answer provided; no conflict. Recommended action: accept.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "conceptual understanding",
+      "graph interpretation"
+    ],
+    "cognitive_level": "conceptual",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Believing the relationship between substrate and rate is linear through all concentrations",
+      "Not recognising enzyme saturation"
+    ],
+    "keywords": [
+      "enzyme",
+      "substrate concentration",
+      "reaction rate",
+      "active sites",
+      "saturation",
+      "Michaelis–Menten"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "From X to Y the substrate becomes abundant enough that all enzyme active sites are occupied, so increasing substrate no longer increases rate.",
+    "solution_steps": [
+      "Identify that the graph is rate vs substrate concentration.",
+      "Recognise initial linear increase (unsaturated).",
+      "Note plateau after point Y (saturated).",
+      "Select option explaining saturation of active sites."
+    ],
+    "option_explanations": {
+      "A": "Denaturation would change with temperature, not cause saturation at constant 30°C.",
+      "B": "Correct: saturation of active sites leads to plateau.",
+      "C": "Concentration of substrate is increasing, not decreasing.",
+      "D": "Effective collisions would increase with higher substrate, not decrease."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question text and graph visible",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Graph crop is complete and matches main figure",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.1",
+          "subtopic_name": "Enzyme action",
+          "score": 5.65,
+          "matched_terms": [
+            "active",
+            "all",
+            "enzyme",
+            "not",
+            "rate",
+            "reaction",
+            "shape",
+            "substrate"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.2",
+          "subtopic_name": "Effects of temperature and pH",
+          "score": 5.65,
+          "matched_terms": [
+            "collisions",
+            "denaturation",
+            "effect",
+            "effective",
+            "enzyme",
+            "frequency",
+            "shape",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 3.8,
+          "matched_terms": [
+            "active",
+            "effect",
+            "rate",
+            "temperature",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 3.3,
+          "matched_terms": [
+            "controlled",
+            "data",
+            "graph",
+            "molecules",
+            "results",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 2.5,
+          "matched_terms": [
+            "active",
+            "concentration",
+            "molecules",
+            "temperature",
+            "using"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing rate of reaction vs substrate concentration with points X and Y",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question text and graph visible",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Graph crop is complete and matches main figure",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-05",
+      "subtopic_id": "O-BIO-05.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-05",
+      "subtopic_id": "O-BIO-05.1",
+      "confidence": 0.99,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

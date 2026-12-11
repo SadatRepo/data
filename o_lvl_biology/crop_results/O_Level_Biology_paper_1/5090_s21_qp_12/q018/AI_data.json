@@ -1,0 +1,200 @@
+{
+  "question_id": "o_level.biology.5090.2021.s.12.q018",
+  "status": "ok",
+  "question_explanation": "Tests understanding of the physiological effect of increased ventilation during exercise.",
+  "classified_topics": {
+    "topic_id": "O-BIO-09",
+    "topic_name": "Human gas exchange",
+    "subtopic_id": "O-BIO-09.2",
+    "subtopic_name": "Breathing and ventilation",
+    "confidence": 0.9615,
+    "alternate_topics": [],
+    "evidence": [
+      "Increase in ventilation rate and depth improves alveolar gas exchange, particularly CO2 elimination"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Simple recall of respiratory physiology.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Clear, straightforward question; no ambiguity.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "knowledge of gas exchange"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Assuming increased ventilation reduces heat loss or glucose delivery"
+    ],
+    "keywords": [
+      "ventilation",
+      "CO2 removal",
+      "exercise"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Higher ventilation removes CO2 faster than it is produced.",
+    "solution_steps": [
+      "During exercise the body produces more CO2.",
+      "Breathing more deeply and frequently increases alveolar ventilation.",
+      "Increased ventilation enhances CO2 elimination via diffusion into alveolar air.",
+      "Therefore carbon dioxide is removed more rapidly."
+    ],
+    "option_explanations": {
+      "A": "True – increased ventilation improves removal of CO2.",
+      "B": "False – ventilation tends to increase heat loss through evaporation, not decrease it.",
+      "C": "False – blood flow to working muscles rises, delivering more glucose.",
+      "D": "False – oxygen diffusion into the blood increases with ventilation."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 4.65,
+          "matched_terms": [
+            "blood",
+            "carbon",
+            "dioxide",
+            "glucose",
+            "loss",
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 4.3,
+          "matched_terms": [
+            "blood",
+            "during",
+            "exercise",
+            "glucose",
+            "into",
+            "muscles",
+            "oxygen",
+            "removed"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 4.3,
+          "matched_terms": [
+            "blood",
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 3.5,
+          "matched_terms": [
+            "blood",
+            "during",
+            "exercise",
+            "glucose",
+            "muscles",
+            "oxygen",
+            "removed"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 3.0,
+          "matched_terms": [
+            "blood",
+            "carbon",
+            "during",
+            "into",
+            "loss",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.2",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": "O-BIO-09.1",
+      "second_choice_confidence": 0.2,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.2",
+      "confidence": 0.9,
+      "correct_option": "A",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

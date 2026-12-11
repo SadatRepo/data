@@ -1,0 +1,192 @@
+{
+  "question_id": "o_level.biology.5090.2016.w.12.q036",
+  "status": "ok",
+  "question_explanation": "This multiple‑choice question asks the candidate to recall the primary functions of the amniotic sac and fluid during human pregnancy, focusing on protection and fetal movement.",
+  "classified_topics": {
+    "topic_id": "O-BIO-16",
+    "topic_name": "Development of organisms and continuity of life",
+    "subtopic_id": "O-BIO-16.4",
+    "subtopic_name": "Sexual reproduction in humans",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Functions of amniotic sac and fluid are part of human embryonic development"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question tests straightforward recall of factual information about amniotic sac functions (protective role and facilitating fetal movement).",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard question, low risk of mis‑extraction, routine data entry.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall of knowledge about pregnancy structures"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing nutrients transport with amniotic fluid function",
+      "Mixing oxygen transport with cord function"
+    ],
+    "keywords": [
+      "amniotic sac",
+      "amniotic fluid",
+      "shock protection",
+      "fetal movement"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The amniotic sac protects the fetus from physical shock and allows the fetus to move freely.",
+    "solution_steps": [],
+    "option_explanations": {
+      "A": "While the amniotic sac does provide a barrier to some bacteria, the transfer of antibodies occurs via the placenta, not the fluid.  The sac’s main role is not immune transfer.",
+      "B": "Correct—amniotic fluid cushions the fetus and allows movement and normal development of limbs and organs.",
+      "C": "The amniotic fluid contains very small amounts of nutrients; the placenta supplies glucose and ions to the fetus.  Thus this statement is incorrect.",
+      "D": "Oxygen and carbon dioxide are exchanged via the placenta and umbilical cord, not the amniotic fluid.  This function is of the umbilical vessels. "
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 4.5,
+          "matched_terms": [
+            "carbon",
+            "dioxide",
+            "fluid",
+            "functions",
+            "glucose",
+            "ions",
+            "oxygen",
+            "soluble",
+            "transfer"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 4.0,
+          "matched_terms": [
+            "amniotic",
+            "fetus",
+            "fluid",
+            "functions",
+            "not",
+            "nutrients",
+            "sac",
+            "some"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 2.3,
+          "matched_terms": [
+            "ions",
+            "mineral"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.15,
+          "matched_terms": [
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.0,
+          "matched_terms": [
+            "glucose",
+            "oxygen",
+            "passage",
+            "supply"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-16",
+      "subtopic_id": "O-BIO-16.4",
+      "confidence": 0.92,
+      "second_choice_subtopic_id": "O-BIO-16.2",
+      "second_choice_confidence": 0.35,
+      "uncertainty_reason": "question not explicitly listed in retrieval snippet"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-16",
+      "subtopic_id": "O-BIO-16.4",
+      "confidence": 0.99,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

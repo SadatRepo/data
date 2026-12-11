@@ -1,0 +1,191 @@
+{
+  "question_id": "o_level.biology.5090.2025.w.12.q011",
+  "status": "ok",
+  "question_explanation": "Identify the nutrient deficiency indicated by the given clinical symptoms and select the blood test required.",
+  "classified_topics": {
+    "topic_id": "O-BIO-08",
+    "topic_name": "Human nutrition",
+    "subtopic_id": "O-BIO-08.1",
+    "subtopic_name": "Diet",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Symptoms (severe joint and leg pain, swollen and bleeding gums, easy bruising) are classic signs of scurvy, a deficiency of vitamin C.",
+      "The question asks which blood component should be tested, i.e., the concentration of vitamin C.",
+      "The syllabus O-BIO-08.1 requires candidates to list diseases and describe symptoms resulting from deficiencies of vitamin C."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "Candidates must recall the symptom pattern of scurvy and link it to vitamin C deficiency.",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward symptom‑disease matching with no ambiguity.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "identify disease based on symptoms"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing scurvy symptoms with iron deficiency, vitamin D deficiency or calcium deficiency."
+    ],
+    "keywords": [
+      "scurvy",
+      "vitamin C",
+      "joint pain",
+      "bleeding gums",
+      "easy bruising",
+      "nutrient deficiency"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The described symptoms are characteristic of scurvy, which is caused by a deficiency of vitamin C; therefore the blood should be tested for vitamin C concentration.",
+    "solution_steps": [
+      "Recognise the symptom cluster (joint pain, swollen bleeding gums, easy bruising).",
+      "Recall that these are classic signs of scurvy, a vitamin C deficiency.",
+      "Select the answer that asks for testing the concentration of vitamin C in the blood."
+    ],
+    "option_explanations": {
+      "A": "Correct – low vitamin C causes scurvy with the listed symptoms.",
+      "B": "Incorrect – vitamin D deficiency leads to bone problems (rickets), not the given symptoms.",
+      "C": "Incorrect – iron deficiency causes anaemia and pallor, not bleeding gums or bruising.",
+      "D": "Incorrect – calcium deficiency affects bone health and can cause tetany, not the described gum or bruising issues."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "skin"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "concentration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 2.0,
+          "matched_terms": [
+            "calcium",
+            "iron",
+            "symptoms",
+            "vitamin"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 1.5,
+          "matched_terms": [
+            "blood",
+            "not",
+            "should"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.1",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.1",
+      "confidence": 0.98,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

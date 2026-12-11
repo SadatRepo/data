@@ -1,0 +1,194 @@
+{
+  "question_id": "o_level.biology.5090.2006.w.1.q014",
+  "status": "ok",
+  "question_explanation": "The question asks which statement correctly describes a compositional difference between tissue fluid and blood plasma.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.4",
+    "subtopic_name": "Blood",
+    "confidence": 0.96,
+    "alternate_topics": [],
+    "evidence": [
+      "Tissue (interstitial) fluid is formed by filtration of plasma through capillary walls; proteins are largely retained in plasma, so tissue fluid contains less protein.",
+      "The syllabus for O-BIO-11.4 lists plasma components and functions, which includes the distinction that plasma contains proteins that are not present in tissue fluid."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The candidate only needs to recall the fact that tissue fluid has a lower protein concentration than plasma.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard recall question with a clear, unambiguous answer; no further review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Believing tissue fluid lacks dissolved oxygen",
+      "Thinking tissue fluid contains no white blood cells"
+    ],
+    "keywords": [
+      "tissue fluid",
+      "blood plasma",
+      "protein concentration",
+      "interstitial fluid"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Tissue fluid contains less protein than blood plasma because proteins are retained in plasma during capillary filtration.",
+    "solution_steps": [
+      "Recall that tissue fluid (interstitial fluid) is formed by filtration of plasma through capillary walls.",
+      "Recognise that large plasma proteins are not filtered and therefore remain in the plasma.",
+      "Select the option that states tissue fluid has less protein."
+    ],
+    "option_explanations": {
+      "A": "Both plasma and tissue fluid contain dissolved nutrients such as glucose; this is not a distinguishing feature.",
+      "B": "Correct – proteins are largely retained in plasma, so tissue fluid has a lower protein concentration.",
+      "C": "Oxygen is dissolved in both plasma and tissue fluid; both transport it to cells.",
+      "D": "White blood cells can be present in tissue fluid, though in lower numbers; the statement is not the key difference."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 5.65,
+          "matched_terms": [
+            "blood",
+            "cells",
+            "fluid",
+            "food",
+            "oxygen",
+            "plasma",
+            "tissue",
+            "white"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 2.65,
+          "matched_terms": [
+            "food",
+            "present"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "tissue"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 2.5,
+          "matched_terms": [
+            "blood",
+            "cells",
+            "dissolved",
+            "fluid",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.2",
+          "subtopic_name": "Organisation of cells",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.4",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.2",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

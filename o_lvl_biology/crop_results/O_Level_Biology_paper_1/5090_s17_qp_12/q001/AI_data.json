@@ -1,0 +1,261 @@
+{
+  "question_id": "o_level.biology.5090.2017.s.12.q001",
+  "status": "ok",
+  "question_explanation": "Identify which labelled leaf cell structure contains a high concentration of magnesium by interpreting a leaf cell diagram.",
+  "classified_topics": {
+    "topic_id": "O-BIO-06",
+    "topic_name": "Plant nutrition",
+    "subtopic_id": "O-BIO-06.3",
+    "subtopic_name": "Mineral nutrition",
+    "confidence": 0.95,
+    "alternate_topics": [
+      "O-BIO-01.1"
+    ],
+    "evidence": [
+      "Magnesium is a mineral nutrient required for the synthesis of chlorophyll.",
+      "Chlorophyll is located in chloroplasts, which are abundant in mesophyll cells of a leaf.",
+      "The diagram labels the mesophyll cells as option B, therefore the structure with high Mg concentration is B.",
+      "The syllabus O-BIO-06.3 explicitly covers the importance of magnesium ions for making chlorophyll."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Candidates must recall that magnesium is a component of chlorophyll, recognise chloroplast‑rich mesophyll cells in the diagram, and select the corresponding label.",
+    "drivers": [
+      "recall",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is straightforward, the answer is confirmed by the mark‑scheme, and no further review is required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "diagram interpretation",
+      "recall of mineral nutrition",
+      "identification of leaf cell types"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Believing magnesium is uniformly distributed in all leaf cell organelles",
+      "Confusing the location of chloroplasts with other organelles such as vacuoles or mitochondria"
+    ],
+    "keywords": [
+      "magnesium",
+      "chlorophyll",
+      "chloroplast",
+      "mesophyll",
+      "leaf cells"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Magnesium is a central atom of chlorophyll, which is found in chloroplasts that are abundant in mesophyll cells (labelled B).",
+    "solution_steps": [
+      "Identify that the question asks for the structure with high magnesium concentration.",
+      "Recall that magnesium is a key component of chlorophyll.",
+      "Recognise that chlorophyll resides in chloroplasts, which are plentiful in mesophyll cells of a leaf.",
+      "From the diagram, locate the label that corresponds to mesophyll cells (option B).",
+      "Select option B as the answer."
+    ],
+    "option_explanations": {
+      "A": "Guard cells control stomatal opening; they contain few chloroplasts and thus low magnesium.",
+      "B": "Mesophyll cells contain many chloroplasts, the site of chlorophyll synthesis, so they have high magnesium.",
+      "C": "Spongy mesophyll has fewer chloroplasts than palisade mesophyll and is not the best answer for highest magnesium.",
+      "D": "Palisade mesophyll also contains chloroplasts but in this diagram the label for the chloroplast‑rich region is B."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and diagram labels visible",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full diagram with all labels A-D present",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.45,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.2",
+          "subtopic_name": "Leaf structure",
+          "score": 5.25,
+          "matched_terms": [
+            "cells",
+            "leaf",
+            "plant",
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 3.8,
+          "matched_terms": [
+            "cells",
+            "plant",
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 2.8,
+          "matched_terms": [
+            "cells",
+            "leaf",
+            "magnesium",
+            "plant",
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.2",
+          "subtopic_name": "Organisation of cells",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.3",
+          "subtopic_name": "Specialised cells and microscopy",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of plant leaf cells with labels A, B, C, D indicating different cell structures",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and diagram labels visible",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full diagram with all labels A-D present",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.3",
+      "confidence": 0.78,
+      "second_choice_subtopic_id": "O-BIO-06.2",
+      "second_choice_confidence": 0.22,
+      "uncertainty_reason": "could also be considered part of leaf structure"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.99,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

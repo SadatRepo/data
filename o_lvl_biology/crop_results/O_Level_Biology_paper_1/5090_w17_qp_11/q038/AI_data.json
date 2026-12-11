@@ -1,0 +1,205 @@
+{
+  "question_id": "o_level.biology.5090.2017.w.11.q038",
+  "status": "ok",
+  "question_explanation": "Tests knowledge of biotechnological steps required to produce therapeutic proteins using genetically engineered bacteria.",
+  "classified_topics": {
+    "topic_id": "O-BIO-18",
+    "topic_name": "Biotechnology and genetic modification",
+    "subtopic_id": "O-BIO-18.2",
+    "subtopic_name": "Genetic modification",
+    "confidence": 0.99,
+    "evidence": [
+      "gene transfer from human pancreatic cells to harmless bacterium",
+      "use of engineered bacteria for therapeutic protein production"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The question requires recall of biotechnological procedures and application of the correct next step in a multi‑step process.",
+    "drivers": [
+      "recall",
+      "conceptual",
+      "practical_skill"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 2,
+    "reasoning": "Standard curriculum content with clear answer; minimal need for review.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "application of biotechnological techniques"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Injecting genetically modified bacteria directly into blood",
+      "Adding engineered bacteria to food as a delivery method"
+    ],
+    "keywords": [
+      "gene transfer",
+      "genetic modification",
+      "bacterium",
+      "fermenter",
+      "insulin production",
+      "biotechnology"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The engineered bacterium must first be grown in large quantities to produce sufficient insulin before it can be used in therapy.",
+    "solution_steps": [
+      "1. Transfer insulin gene to harmless bacterium.\n2. Culture the bacterium in a fermenter to multiply rapidly.\n3. Harvest and purify the protein for use in treatment."
+    ],
+    "option_explanations": {
+      "A": "Adding the bacterium to human food would not present consistent, safe dosing or controlled expression of insulin.",
+      "B": "Injecting the bacterium directly into the bloodstream risks infection and immune reactions; the bacterium must first be grown and the protein purified.",
+      "C": "Correct – a fermenter is required for large‑scale bacterial growth and insulin production.",
+      "D": "A nasal spray is not a practical or approved route for delivering recombinant insulin produced by bacteria."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.2",
+          "subtopic_name": "Genetic modification",
+          "score": 6.3,
+          "matched_terms": [
+            "gene",
+            "genetic",
+            "human",
+            "insulin",
+            "into",
+            "material",
+            "production",
+            "use"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 4.65,
+          "matched_terms": [
+            "blood",
+            "can",
+            "cells",
+            "food",
+            "human",
+            "production"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 4.15,
+          "matched_terms": [
+            "food",
+            "present",
+            "process",
+            "use",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 3.65,
+          "matched_terms": [
+            "can",
+            "cells",
+            "into",
+            "material",
+            "use",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 3.6,
+          "matched_terms": [
+            "cells",
+            "food",
+            "into",
+            "not",
+            "use",
+            "using"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-18.1",
+      "second_choice_confidence": 0.35,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.2",
+      "confidence": 1,
+      "correct_option": "C",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

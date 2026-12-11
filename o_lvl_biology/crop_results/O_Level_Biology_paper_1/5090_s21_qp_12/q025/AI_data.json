@@ -1,0 +1,211 @@
+{
+  "question_id": "o_level.biology.5090.2021.s.12.q025",
+  "status": "ok",
+  "question_explanation": "Identify which smoking‑related effect also occurs when nicotine is inhaled via electronic cigarettes.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.1",
+    "subtopic_name": "Circulatory system",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks which smoking effect also occurs with e‑cigarettes.",
+      "Option A describes increased heart rate, arteriolar constriction and raised blood pressure – effects caused by nicotine, which is present in e‑cigarettes.",
+      "These effects relate directly to the circulatory system (heart rate, blood vessel tone, blood pressure)."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The answer requires simple recall of nicotine’s cardiovascular actions.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Straight‑forward factual question; no ambiguity or complex reasoning required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Electronic cigarettes have no cardiovascular effects",
+      "Nicotine is harmless to the heart and blood vessels"
+    ],
+    "keywords": [
+      "nicotine",
+      "electronic cigarette",
+      "heart rate",
+      "blood pressure",
+      "arterioles",
+      "smoking effects"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Nicotine stimulates the sympathetic nervous system, causing tachycardia, arteriolar constriction and a rise in blood pressure; these effects are present with both cigarettes and e‑cigarettes.",
+    "solution_steps": [
+      "Recognise that e‑cigarettes deliver nicotine without the tar and carbon monoxide of tobacco smoke.",
+      "Recall that nicotine increases heart rate and causes vasoconstriction, raising blood pressure.",
+      "Match this effect to the answer choices – only option A describes these cardiovascular changes.",
+      "Select option A."
+    ],
+    "option_explanations": {
+      "A": "Correct – nicotine raises heart rate, narrows arterioles and increases blood pressure.",
+      "B": "Incorrect – airway irritation and mucus production are mainly due to smoke particulates, not nicotine.",
+      "C": "Incorrect – reduced oxygen carriage is caused by carbon monoxide binding haemoglobin, absent in e‑cigarettes.",
+      "D": "Incorrect – airway narrowing and coughing stem from irritant chemicals in smoke, not from nicotine alone."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.85,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 5.65,
+          "matched_terms": [
+            "blood",
+            "cells",
+            "components",
+            "mucus",
+            "other",
+            "oxygen",
+            "production",
+            "red"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 4.8,
+          "matched_terms": [
+            "blood",
+            "cells",
+            "heart",
+            "oxygen",
+            "pressure",
+            "rate",
+            "tissues",
+            "using",
+            "without"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 4.0,
+          "matched_terms": [
+            "blood",
+            "components",
+            "effects",
+            "heart",
+            "nicotine",
+            "not",
+            "smoke",
+            "smoking"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 3.65,
+          "matched_terms": [
+            "blood",
+            "heart",
+            "rate",
+            "smoking"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.3",
+          "subtopic_name": "Effects of smoking",
+          "score": 3.6,
+          "matched_terms": [
+            "effects",
+            "smoking"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-11.2",
+      "second_choice_confidence": 0.35,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 1.0,
+      "correct_option": "A",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

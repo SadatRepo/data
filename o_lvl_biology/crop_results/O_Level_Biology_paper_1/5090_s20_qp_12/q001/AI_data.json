@@ -1,0 +1,194 @@
+{
+  "question_id": "o_level.biology.5090.2020.s.12.q001",
+  "status": "ok",
+  "question_explanation": "Tests the candidate’s knowledge of the hierarchical size relationship of biological structures from gene up to tissue.",
+  "classified_topics": {
+    "topic_id": "O-BIO-01",
+    "topic_name": "Cells",
+    "subtopic_id": "O-BIO-01.1",
+    "subtopic_name": "Cell structure and function",
+    "confidence": 0.99,
+    "evidence": [
+      "gene, chromosome, nucleus, cell and tissue are hierarchical cell components"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The question requires recalling the natural order of cellular components, a basic definition-based task for an O-level student.",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Clear, unambiguous question with established mark scheme answer; no immediate human review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "understanding"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "definition",
+    "common_misconceptions": [
+      "Confusing the order of gene, chromosome, nucleus, cell, tissue"
+    ],
+    "keywords": [
+      "gene",
+      "chromosome",
+      "nucleus",
+      "cell",
+      "tissue",
+      "organism",
+      "size order"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Starting from the smallest component: a gene is part of a chromosome, which is part of a nucleus, which is inside a cell, which forms a tissue.",
+    "solution_steps": [
+      "Identify relative sizes: gene < chromosome < nucleus < cell < tissue.",
+      "Select the option that lists them in ascending order.",
+      "Confirm option C matches this order."
+    ],
+    "option_explanations": {
+      "A": "Incorrect: gene cannot be smaller than chromosome? Actually chromosome contains genes, so gene is smallest but option A puts chromosome before gene.",
+      "B": "Incorrect: tissue placed before cell; order reversed.",
+      "C": "Correct: gene → chromosome → nucleus → cell → tissue.",
+      "D": "Incorrect: tissue placed before cell, reversing the correct order."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 3.65,
+          "matched_terms": [
+            "cell",
+            "nucleus",
+            "organism",
+            "tissue"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.1",
+          "subtopic_name": "Nuclear division",
+          "score": 2.0,
+          "matched_terms": [
+            "cell",
+            "chromosome",
+            "not",
+            "nucleus"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.2",
+          "subtopic_name": "DNA",
+          "score": 2.0,
+          "matched_terms": [
+            "cell",
+            "gene",
+            "not",
+            "sequence"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.3",
+          "subtopic_name": "Inheritance",
+          "score": 2.0,
+          "matched_terms": [
+            "cell",
+            "chromosome",
+            "gene",
+            "sequence"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.3",
+          "subtopic_name": "Translocation",
+          "score": 1.5,
+          "matched_terms": [
+            "cell",
+            "not",
+            "parts"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-17.2",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 1,
+      "correct_option": "C",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

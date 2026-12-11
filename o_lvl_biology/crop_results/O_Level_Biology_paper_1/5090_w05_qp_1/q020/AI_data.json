@@ -1,0 +1,264 @@
+{
+  "question_id": "o_level.biology.5090.2005.w.1.q020",
+  "status": "ok",
+  "question_explanation": "The question asks candidates to interpret a breathing apparatus with limewater test tubes and determine which tube will turn cloudy when a person exhales through the inlet.",
+  "classified_topics": {
+    "topic_id": "O-BIO-09",
+    "topic_name": "Human gas exchange",
+    "subtopic_id": "O-BIO-09.2",
+    "subtopic_name": "Breathing and ventilation",
+    "confidence": 0.97,
+    "alternate_topics": [],
+    "evidence": [
+      "The apparatus uses limewater to detect CO₂ in exhaled air",
+      "The question asks what happens when a person breathes out through tube M",
+      "Exhaled air contains higher CO₂ concentration than inhaled air"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires interpretation of a simple diagram and understanding that exhaled air contains CO₂ which precipitates limewater, while inhaled air does not.",
+    "drivers": [
+      "diagram_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard curriculum question; no urgent issues identified.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "diagram_interpretation",
+      "gas_exchange_overview"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming both test tubes receive CO₂ and therefore both turn cloudy",
+      "Thinking that inhaled air contains enough CO₂ to affect limewater"
+    ],
+    "keywords": [
+      "CO₂",
+      "limewater",
+      "exhalation",
+      "breathing",
+      "ventilation",
+      "gas exchange"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Exhaled air is rich in CO₂, which reacts with limewater in tube Y to form a cloudy precipitate, while tube X receives air with negligible CO₂ and remains clear.",
+    "solution_steps": [
+      "1. The person exhales into tube M.",
+      "2. The exhaled air splits; one branch leads to test tube Y.",
+      "3. CO₂ in the exhaled air reacts with the calcium hydroxide in the limewater of Y, forming calcium carbonate and turning the solution cloudy.",
+      "4. The other branch leads to test tube X, which receives air with little CO₂, so the limewater stays clear."
+    ],
+    "option_explanations": {
+      "A": "Both tubes would only turn cloudy if CO₂ entered both, which does not happen in this set‑up.",
+      "B": "Correct – only the tube that receives the CO₂‑rich exhaled air (Y) becomes cloudy.",
+      "C": "Incorrect – the tube X does not receive CO₂‑rich air, so it stays clear.",
+      "D": "Incorrect – tube T is simply an outlet; the flow does not force the solution out of X."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full question and diagram visible.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full diagram visible showing connections between M, X, and Y.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.7,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 7.1,
+          "matched_terms": [
+            "breathing",
+            "exchange",
+            "gas",
+            "investigate",
+            "out"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.2",
+          "subtopic_name": "Breathing and ventilation",
+          "score": 3.4,
+          "matched_terms": [
+            "breathing",
+            "exchange",
+            "gas"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 3.15,
+          "matched_terms": [
+            "during",
+            "investigate",
+            "out",
+            "solutions",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.8,
+          "matched_terms": [
+            "breathing",
+            "during",
+            "investigate",
+            "out",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 2.0,
+          "matched_terms": [
+            "investigate",
+            "solution",
+            "through",
+            "used"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram shows a U-tube setup with two test tubes (X and Y) containing limewater solution. Tube M is the breathing inlet. Air flows from M into the left branch (towards X) and right branch (towards Y).",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full question and diagram visible.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full diagram visible showing connections between M, X, and Y.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.2",
+      "confidence": 0.78,
+      "second_choice_subtopic_id": "O-BIO-09.1",
+      "second_choice_confidence": 0.32,
+      "uncertainty_reason": "could also be considered under gas exchange surfaces"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.2",
+      "confidence": 0.97,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

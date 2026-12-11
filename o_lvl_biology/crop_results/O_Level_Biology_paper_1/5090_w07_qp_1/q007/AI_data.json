@@ -1,0 +1,263 @@
+{
+  "question_id": "o_level.biology.5090.2007.w.1.q007",
+  "status": "ok",
+  "question_explanation": "This question asks the examinee to interpret a graph showing how photosynthetic rate varies with light intensity under different CO₂ levels, requiring inference about which factors limit the rate.",
+  "classified_topics": {
+    "topic_id": "O-BIO-06",
+    "topic_name": "Plant nutrition",
+    "subtopic_id": "O-BIO-06.1",
+    "subtopic_name": "Photosynthesis",
+    "confidence": 0.99,
+    "evidence": [
+      "Graph plots rate of photosynthesis (y-axis) against light intensity (x-axis) for high and low CO₂ concentrations",
+      "Both curves rise and level off, indicating a limiting factor influenced by CO₂ and light intensity"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires reading the plotted curves and understanding that both light intensity and CO₂ can act as limiting factors; moderate conceptual knowledge of photosynthesis.",
+    "drivers": [
+      "conceptual",
+      "graph_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is straightforward, no ambiguity in the extracted text or figure, and it aligns with standard curriculum content.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "data_interpretation",
+      "conceptual_understanding"
+    ],
+    "cognitive_level": "analysis",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming only light limits photosynthesis",
+      "Misunderstanding plateaus as evidence of maximum capacity"
+    ],
+    "keywords": [
+      "photosynthesis",
+      "light intensity",
+      "CO₂",
+      "limiting factor"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The graph shows two curves: one for high CO₂ and one for low CO₂. Both curves rise with light intensity and then level off, indicating that increases in either light or CO₂ can increase the rate until a limiting plateau is reached. Thus both factors limit photosynthesis.",
+    "solution_steps": [
+      "Identify axes: rate of photosynthesis vs light intensity.",
+      "Note two curves labeled high CO₂ and low CO₂.",
+      "Observe that both curves start at zero, rise, then plateau.",
+      "Infer that increases in light intensity increase rate until a plateau that depends on CO₂ level.",
+      "Conclude that both light intensity and CO₂ act as limiting factors."
+    ],
+    "option_explanations": {
+      "A": "The graph does not show a pronounced restriction of the low-CO₂ curve at low light levels; both curves increase at low light, contradicting this statement.",
+      "B": "The shapes of both curves demonstrate that both light intensity and CO₂ concentration influence the maximum rate achievable; thus this statement is supported by the graph.",
+      "C": "While the curves rise with light intensity, they do not follow a straight proportional line; they approach a plateau, refuting strict proportionality.",
+      "D": "Temperature is not represented in this graph; no evidence can be drawn about its effect."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question text and graph visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full graph visible with clear labels.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.85,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 5.15,
+          "matched_terms": [
+            "carbon",
+            "dioxide",
+            "intensity",
+            "light",
+            "photosynthesis",
+            "rate",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.2",
+          "subtopic_name": "Effects of temperature and pH",
+          "score": 4.3,
+          "matched_terms": [
+            "effects",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.4",
+          "subtopic_name": "Effects of humans on ecosystems",
+          "score": 3.65,
+          "matched_terms": [
+            "both",
+            "carbon",
+            "dioxide",
+            "effects"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 2.5,
+          "matched_terms": [
+            "effects",
+            "intensity",
+            "light",
+            "rate",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 2.5,
+          "matched_terms": [
+            "effects",
+            "intensity",
+            "light",
+            "rate",
+            "temperature"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing rate of photosynthesis vs light intensity for high and low CO2 levels.",
+      "missing_or_ambiguous": [
+        "None",
+        "All required visual elements (axes, labels, curves) are present in the main figure."
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question text and graph visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full graph visible with clear labels.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.1",
+      "confidence": 0.97,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

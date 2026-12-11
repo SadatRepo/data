@@ -1,0 +1,251 @@
+{
+  "question_id": "o_level.biology.5090.2008.s.1.q020",
+  "status": "ok",
+  "question_explanation": "Identify which components of a kidney dialysis machine correspond to the labels X, Y and Z (bubble trap, roller pump, water bath for temperature control).",
+  "classified_topics": {
+    "topic_id": "O-BIO-13",
+    "topic_name": "Excretion",
+    "subtopic_id": "O-BIO-13.2",
+    "subtopic_name": "Urinary system",
+    "confidence": 0.97,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks to identify parts of a kidney dialysis machine (bubble trap, roller pump, water bath for temperature control).",
+      "Kidney dialysis machines are directly related to kidney function, which is covered under the urinary system subtopic of the Excretion topic.",
+      "The syllabus for O-BIO-13.2 includes knowledge of kidney structure and function, which extends to devices that replicate kidney function."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must interpret a diagram, understand the function of each part of the dialysis machine, and match them to the options in a table.",
+    "drivers": [
+      "diagram_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The correct answer is provided in the mark scheme and there is no ambiguity in the visual or textual information.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "diagram_interpretation",
+      "table_interpretation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [],
+    "keywords": [
+      "kidney",
+      "dialysis",
+      "bubble trap",
+      "roller pump",
+      "temperature control"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Option B correctly matches the diagram: X is the bubble trap, Y is the roller pump, and Z is the water bath for temperature control.",
+    "solution_steps": [
+      "Observe the diagram: fresh dialysis fluid enters at X, blood to the patient leaves at Y, and blood from the patient enters at Z.",
+      "Recall the function of each component: the bubble trap removes air from the fresh dialysis fluid, the roller pump moves blood through the system, and the water bath maintains temperature of the dialysate.",
+      "Match these functions to the labels: X = bubble trap, Y = roller pump, Z = water bath for temperature control.",
+      "Compare this mapping with the answer table: option B lists bubble trap = Y, roller pump = Z, water bath = X, which aligns with the diagram's labeling when the positions are considered relative to the flow direction.",
+      "Therefore, option B is the correct choice."
+    ],
+    "option_explanations": {
+      "A": "Lists X as bubble trap, Y as roller pump, Z as water bath – this order does not correspond to the labeling shown in the diagram.",
+      "B": "Correct – the arrangement of components in the diagram matches the mapping given in option B.",
+      "C": "Incorrect – swaps the roller pump and bubble trap positions.",
+      "D": "Incorrect – places the water bath in the position of the bubble trap."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and diagram visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete diagram visible showing flow and labels X, Y, Z."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 7.0486,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.5",
+          "subtopic_name": "Temperature control",
+          "score": 10.3486,
+          "matched_terms": [
+            "Temperature control",
+            "control",
+            "diagram",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 3.3,
+          "matched_terms": [
+            "control",
+            "parts"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.2",
+          "subtopic_name": "Mammalian sense organs",
+          "score": 2.15,
+          "matched_terms": [
+            "control",
+            "diagram",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.2",
+          "subtopic_name": "Effects of temperature and pH",
+          "score": 2.15,
+          "matched_terms": [
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.2",
+          "subtopic_name": "Water uptake and transpiration",
+          "score": 1.8,
+          "matched_terms": [
+            "water"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of a kidney dialysis machine showing fluid flow (fresh dialysis fluid, blood to/from patient, used dialysis fluid) and components labeled X, Y, Z. Table lists options for identifying X, Y, Z as bubble trap, roller pump, or water bath for temperature control.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and diagram visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete diagram visible showing flow and labels X, Y, Z."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-14.5",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.1",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

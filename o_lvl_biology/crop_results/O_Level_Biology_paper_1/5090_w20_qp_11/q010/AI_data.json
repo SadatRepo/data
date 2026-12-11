@@ -1,0 +1,198 @@
+{
+  "question_id": "o_level.biology.5090.2020.w.11.q010",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of the disease scurvy (vitamin C deficiency) and the food that supplies the missing nutrient.",
+  "classified_topics": {
+    "topic_id": "O-BIO-08",
+    "topic_name": "Human nutrition",
+    "subtopic_id": "O-BIO-08.1",
+    "subtopic_name": "Diet",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "Symptoms described (weakness, fatigue, aching joints, swollen soft gums) match scurvy, a vitamin C deficiency.",
+      "Oranges are a rich source of vitamin C, the nutrient lacking in scurvy.",
+      "The syllabus O-BIO-08.1 requires knowledge of dietary sources of vitamins, including vitamin C."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "Requires recall of scurvy symptomatology and linking it to a vitamin C‑rich food.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward with clear wording and no ambiguous elements.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing vitamin C deficiency with vitamin D deficiency"
+    ],
+    "keywords": [
+      "scurvy",
+      "vitamin C deficiency",
+      "oranges",
+      "weakness",
+      "fatigue",
+      "swollen gums"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The symptoms describe scurvy, a vitamin C deficiency; oranges provide vitamin C to treat it.",
+    "solution_steps": [
+      "Identify the symptom pattern as scurvy.",
+      "Recall that scurvy is caused by a lack of vitamin C.",
+      "Select a food high in vitamin C – oranges.",
+      "Choose option D."
+    ],
+    "option_explanations": {
+      "A": "Liver supplies iron, not vitamin C.",
+      "B": "Milk supplies calcium, not vitamin C.",
+      "C": "Oily fish supplies vitamin D, not vitamin C.",
+      "D": "Oranges are rich in vitamin C, treating scurvy."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 4.3,
+          "matched_terms": [
+            "disease",
+            "food",
+            "liver",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 3.15,
+          "matched_terms": [
+            "food",
+            "present",
+            "used"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 3.0,
+          "matched_terms": [
+            "calcium",
+            "food",
+            "iron",
+            "liver",
+            "symptoms",
+            "vitamin"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.3",
+          "subtopic_name": "Immunity",
+          "score": 2.3,
+          "matched_terms": [
+            "11",
+            "disease",
+            "milk",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 1.5,
+          "matched_terms": [
+            "11",
+            "disease",
+            "food"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.1",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "question_id": "o_level.biology.5090.2025.s.11.q033",
+  "status": "ok",
+  "question_explanation": "Identify which substance diffuses from the embryonic blood to the maternal blood across the placenta down its concentration gradient.",
+  "classified_topics": {
+    "topic_id": "O-BIO-09",
+    "topic_name": "Human gas exchange",
+    "subtopic_id": "O-BIO-09.1",
+    "subtopic_name": "Gas exchange surfaces",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "Placental gas exchange occurs by diffusion across a thin membrane, a gas‑exchange surface.",
+      "Carbon dioxide moves from the fetal (embryo) circulation to the maternal circulation down its concentration gradient, while oxygen moves in the opposite direction."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires recall of the direction of gas exchange in the placenta.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Straightforward factual recall; no ambiguity or complex reasoning required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing the direction of oxygen and carbon dioxide movement across the placenta",
+      "Assuming glucose or amino acids move down a concentration gradient from embryo to mother"
+    ],
+    "keywords": [
+      "placenta",
+      "concentration gradient",
+      "diffusion",
+      "carbon dioxide",
+      "oxygen",
+      "gas exchange"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Carbon dioxide diffuses from the embryo’s blood to the mother’s blood down its concentration gradient.",
+    "solution_steps": [
+      "Recognise that exchange across the placenta occurs by diffusion.",
+      "Know that oxygen moves from mother to embryo, whereas carbon dioxide moves from embryo to mother.",
+      "Select carbon dioxide as the substance that moves from embryo to mother down a concentration gradient."
+    ],
+    "option_explanations": {
+      "A": "Amino acids are actively transported from the mother to the embryo, not by simple diffusion.",
+      "B": "Carbon dioxide diffuses from the embryo’s blood to the mother’s blood down its concentration gradient.",
+      "C": "Glucose is actively transported from the mother to the embryo.",
+      "D": "Oxygen moves from the mother’s blood to the embryo’s blood, opposite to the direction asked."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 5.15,
+          "matched_terms": [
+            "acids",
+            "amino",
+            "blood",
+            "carbon",
+            "dioxide",
+            "glucose",
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 4.8,
+          "matched_terms": [
+            "blood",
+            "concentration",
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 2.5,
+          "matched_terms": [
+            "acids",
+            "amino",
+            "blood",
+            "glucose",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 2.5,
+          "matched_terms": [
+            "blood",
+            "embryo",
+            "mother",
+            "not",
+            "placenta"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.1",
+      "confidence": 0.8,
+      "second_choice_subtopic_id": "O-BIO-11.4",
+      "second_choice_confidence": 0.4,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.1",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "question_id": "o_level.biology.5090.2009.w.1.q025",
+  "status": "ok",
+  "question_explanation": "Identifies the likely cause of a sore throat based on the prescription of an antibiotic.",
+  "classified_topics": {
+    "topic_id": "O-BIO-12",
+    "topic_name": "Disease and immunity",
+    "subtopic_id": "O-BIO-12.2",
+    "subtopic_name": "Antibiotics",
+    "confidence": 0.97,
+    "alternate_topics": [
+      "O-BIO-12.1"
+    ],
+    "evidence": [
+      "Doctor prescribed an antibiotic",
+      "Question asks for cause of sore throat"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires recall that antibiotics are effective only against bacterial infections.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard factual content with no ambiguity; mark‑scheme confirms answer.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Believing antibiotics work against viruses or yeasts"
+    ],
+    "keywords": [
+      "sore throat",
+      "antibiotic",
+      "bacterial infection",
+      "virus",
+      "yeast",
+      "tobacco smoke"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Antibiotics are used only to treat bacterial infections, so the sore throat must have been caused by bacteria.",
+    "solution_steps": [
+      "Note that the doctor prescribed an antibiotic.",
+      "Recall that antibiotics kill bacteria but do not affect viruses, yeasts, or irritants.",
+      "Eliminate the non‑bacterial options.",
+      "Select the bacterial cause."
+    ],
+    "option_explanations": {
+      "A": "Correct – antibiotics treat bacterial infections.",
+      "B": "Incorrect – tobacco smoke causes irritation, not an infection treated with antibiotics.",
+      "C": "Incorrect – viruses are not affected by antibiotics.",
+      "D": "Incorrect – yeasts cause infections that require antifungal treatment, not antibiotics."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "The sore throat was caused by bacteria."
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 2.5,
+          "matched_terms": [
+            "antibiotic",
+            "bacteria",
+            "not",
+            "treatment",
+            "viruses"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 2.0,
+          "matched_terms": [
+            "not",
+            "smoke",
+            "tobacco",
+            "treatment"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 1.0,
+          "matched_terms": [
+            "not",
+            "viruses"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.4",
+          "subtopic_name": "Selection",
+          "score": 1.0,
+          "matched_terms": [
+            "antibiotic",
+            "bacteria"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.2",
+          "subtopic_name": "Nutrient cycles",
+          "score": 1.0,
+          "matched_terms": [
+            "bacteria",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-12.1",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 1.0,
+      "correct_option": "A",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

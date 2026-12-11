@@ -1,0 +1,195 @@
+{
+  "question_id": "o_level.biology.5090.2004.w.1.q002",
+  "status": "ok",
+  "question_explanation": "Tests knowledge of the mechanism (active transport) used to uptake glucose from the small intestine into villi cells.",
+  "classified_topics": {
+    "topic_id": "O-BIO-03",
+    "topic_name": "Movement into and out of cells",
+    "subtopic_id": "O-BIO-03.3",
+    "subtopic_name": "Active transport",
+    "confidence": 0.99,
+    "evidence": [
+      "Movement of glucose into intestinal villi cells against concentration gradient requires energy"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Straightforward recall of the transport mechanism.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "No ambiguity, straightforward",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Glucose moves by diffusion"
+    ],
+    "keywords": [
+      "glucose",
+      "villi",
+      "active transport",
+      "concentration gradient"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Glucose uptake into villi cells occurs against the concentration gradient, requiring active transport.",
+    "solution_steps": [
+      "Glucose from small intestine enters cells by an active transport system"
+    ],
+    "option_explanations": {
+      "A": "Correct – transport against gradient",
+      "B": "Wrong – transport against gradient, so with gradient is incorrect",
+      "C": "Wrong – diffusion cannot go against gradient",
+      "D": "Wrong – diffusion cannot go against gradient"
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 5.6986,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 11.9986,
+          "matched_terms": [
+            "Active transport",
+            "active",
+            "cells",
+            "glucose",
+            "low",
+            "small",
+            "transport",
+            "up"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 6.3,
+          "matched_terms": [
+            "active",
+            "against",
+            "cells",
+            "concentration",
+            "diffusion",
+            "digestion",
+            "gradient",
+            "transport"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 2.65,
+          "matched_terms": [
+            "cells",
+            "taken",
+            "transport",
+            "up"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.65,
+          "matched_terms": [
+            "concentration",
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.3",
+          "subtopic_name": "Immunity",
+          "score": 2.5,
+          "matched_terms": [
+            "active",
+            "against",
+            "cells",
+            "not",
+            "produced"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.3",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": "O-BIO-03.1",
+      "second_choice_confidence": 0.01,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.3",
+      "confidence": 0.95,
+      "correct_option": "A",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "question_id": "o_level.biology.5090.2010.s.11.q015",
+  "status": "ok",
+  "question_explanation": "Identify the arrows that represent the movement of glucose, carbon dioxide and oxygen between the blood capillary and a surrounding cell.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.4",
+    "subtopic_name": "Blood",
+    "confidence": 0.96,
+    "alternate_topics": [],
+    "evidence": [
+      "The diagram depicts a capillary with labelled red blood cells, plasma, capillary wall, tissue fluid and an adjacent cell, and arrows P, Q, R, S showing the direction of substance movement across the capillary wall.",
+      "The question asks which arrows correspond to the movement of glucose, carbon dioxide and oxygen – all substances listed in the syllabus scope for O-BIO-11.4 (Blood) as being transported in the blood.",
+      "Syllabus O-BIO-11.4 specifies that blood transports glucose, oxygen and carbon dioxide between the circulatory system and body cells."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must interpret a diagram, understand diffusion directions based on concentration gradients, and match those directions to the correct arrows in a table.",
+    "drivers": [
+      "diagram_interpretation",
+      "table_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is clear, the figure is legible and the answer is provided in the mark scheme; no further review is required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "diagram_interpretation",
+      "table_interpretation",
+      "conceptual_understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing the direction of diffusion for gases (oxygen enters the cell, carbon dioxide leaves the cell).",
+      "Assuming glucose moves in the same direction as oxygen."
+    ],
+    "keywords": [
+      "glucose",
+      "oxygen",
+      "carbon dioxide",
+      "capillary",
+      "diffusion",
+      "blood plasma",
+      "tissue fluid"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Glucose moves from blood into the cell (arrow S), carbon dioxide moves from the cell into the blood (arrow P), and oxygen moves from blood into the cell (arrow R).",
+    "solution_steps": [
+      "Identify the concentration gradients: blood plasma has high glucose and oxygen, low carbon dioxide; the cell has low glucose and oxygen, high carbon dioxide.",
+      "Determine the direction of diffusion for each substance across the capillary wall.",
+      "Match these directions to the labelled arrows P, Q, R, S in the diagram.",
+      "Select the option whose column entries correspond to the identified arrows."
+    ],
+    "option_explanations": {
+      "A": "Places glucose on arrow P (blood to cell) which is actually the direction of carbon dioxide, so incorrect.",
+      "B": "Assigns carbon dioxide to arrow S (cell to blood) which is the direction of glucose, so incorrect.",
+      "C": "Swaps the directions of oxygen and carbon dioxide, giving an incorrect mapping.",
+      "D": "Correctly matches glucose → S, carbon dioxide → P, oxygen → R."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question text, diagram, and table are visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Diagram shows all necessary labels and arrows.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.85,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 6.65,
+          "matched_terms": [
+            "between",
+            "blood",
+            "carbon",
+            "dioxide",
+            "glucose",
+            "oxygen",
+            "plasma",
+            "red",
+            "substances",
+            "transfer"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 4.8,
+          "matched_terms": [
+            "blood",
+            "cell",
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 3.15,
+          "matched_terms": [
+            "cell",
+            "represent",
+            "wall"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "wall"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 2.0,
+          "matched_terms": [
+            "carbon",
+            "cell",
+            "dioxide",
+            "glucose"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram shows a blood capillary with red blood cells, blood plasma, capillary wall, tissue fluid, and a cell. Arrows P, Q, R, S indicate substance transfer. Table lists options A-D mapping arrows to glucose, carbon dioxide, and oxygen.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question text, diagram, and table are visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Diagram shows all necessary labels and arrows.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.4",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-11.3",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 0.98,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "question_id": "o_level.biology.5090.2015.w.12.q037",
+  "status": "ok",
+  "question_explanation": "Identify which hormone is responsible for maintaining the uterine lining after ovulation.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.3",
+    "subtopic_name": "Mammalian hormones",
+    "confidence": 1.0,
+    "evidence": [
+      "Progesterone secreted by the corpus luteum maintains the uterine lining after ovulation",
+      "The question asks for the hormone whose main function is to maintain the uterus lining after ovulation"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires direct recall of the function of a specific hormone.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Standard factual recall question with no ambiguity or special handling required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall hormone function"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing estrogen with progesterone as the hormone that maintains the uterine lining after ovulation",
+      "Thinking FSH or LH directly maintain the uterine lining"
+    ],
+    "keywords": [
+      "progesterone",
+      "uterine lining",
+      "ovulation",
+      "hormone function",
+      "corpus luteum"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Progesterone, produced by the corpus luteum after ovulation, sustains the endometrial lining.",
+    "solution_steps": [
+      "Recognise that after ovulation the corpus luteum forms and secretes progesterone.",
+      "Recall that progesterone’s main role is to maintain the uterine (endometrial) lining for possible implantation.",
+      "Eliminate other options: FSH stimulates follicle development, LH triggers ovulation, estrogen promotes earlier endometrial growth but not its maintenance post‑ovulation."
+    ],
+    "option_explanations": {
+      "A": "FSH stimulates follicle development; it does not maintain the uterine lining.",
+      "B": "LH triggers ovulation and luteal formation but does not directly maintain the lining.",
+      "C": "Estrogen promotes the initial growth of the endometrium before ovulation, not its maintenance after ovulation.",
+      "D": "Progesterone maintains the uterine lining after ovulation."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 5.0,
+          "matched_terms": [
+            "12",
+            "fsh",
+            "function",
+            "hormone",
+            "lh",
+            "lining",
+            "not",
+            "oestrogen",
+            "progesterone",
+            "uterus"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.3",
+          "subtopic_name": "Mammalian hormones",
+          "score": 2.5,
+          "matched_terms": [
+            "fsh",
+            "hormone",
+            "lh",
+            "oestrogen",
+            "progesterone"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 1.8,
+          "matched_terms": [
+            "function"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.1",
+          "subtopic_name": "Enzyme action",
+          "score": 1.0,
+          "matched_terms": [
+            "function",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.3",
+          "subtopic_name": "Translocation",
+          "score": 1.0,
+          "matched_terms": [
+            "function",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.3",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

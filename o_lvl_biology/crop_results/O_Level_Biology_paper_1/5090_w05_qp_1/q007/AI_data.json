@@ -1,0 +1,237 @@
+{
+  "question_id": "o_level.biology.5090.2005.w.1.q007",
+  "status": "ok",
+  "question_explanation": "The candidate must identify which food sample shows positive results for both the glucose test (Benedict's) and the oil test (ethanol emulsion) from a table of biochemical test outcomes.",
+  "classified_topics": {
+    "topic_id": "O-BIO-04",
+    "topic_name": "Biological molecules",
+    "subtopic_id": "O-BIO-04.2",
+    "subtopic_name": "Food tests",
+    "confidence": 0.98,
+    "alternate_topics": [],
+    "evidence": [
+      "Benedict's test positive indicates presence of glucose (a carbohydrate).",
+      "Ethanol emulsion test positive indicates presence of oil (a lipid).",
+      "Option B shows '+' for both Benedict's test and ethanol emulsion test, therefore contains both glucose and oil."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The task requires reading a formatted table, recalling the meaning of each biochemical test, and matching the pattern of positives to the correct food.",
+    "drivers": [
+      "table_interpretation",
+      "recall",
+      "data_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is a standard table‑interpretation item with no ambiguity; the answer is clearly indicated in the mark scheme.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "interpret biochemical test results",
+      "match tests to substances"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing Benedict's test (glucose) with the biuret test (protein).",
+      "Mistaking the ethanol emulsion test as a test for alcohol rather than oil."
+    ],
+    "keywords": [
+      "Benedict's test",
+      "ethanol emulsion test",
+      "glucose",
+      "oil",
+      "lipid",
+      "carbohydrate",
+      "food tests"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Option B is the only food that gives a positive Benedict’s test (glucose) and a positive ethanol emulsion test (oil).",
+    "solution_steps": [
+      "Read the table and note which tests are positive (+) for each food.",
+      "Recall that a positive Benedict’s test detects glucose and a positive ethanol emulsion test detects oil.",
+      "Identify the food that shows '+' for both of these tests.",
+      "Option B shows '+' for Benedict’s and '+' for ethanol emulsion, while the other options lack one or both positives.",
+      "Select option B."
+    ],
+    "option_explanations": {
+      "A": "Positive for glucose only (Benedict’s +) but negative for oil (ethanol emulsion –).",
+      "B": "Positive for both glucose (Benedict’s +) and oil (ethanol emulsion +).",
+      "C": "Positive for oil only (ethanol emulsion +) but negative for glucose (Benedict’s –).",
+      "D": "Negative for both glucose and oil (both tests –)."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full table and question text are clearly visible and complete.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 3.15,
+          "matched_terms": [
+            "food",
+            "results",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.15,
+          "matched_terms": [
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.1",
+          "subtopic_name": "Biotechnology",
+          "score": 1.5,
+          "matched_terms": [
+            "alcohol",
+            "alcohols",
+            "ethanol"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 1.0,
+          "matched_terms": [
+            "different",
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 1.0,
+          "matched_terms": [
+            "food",
+            "foods"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table showing test results for four foods (A, B, C, D) across Benedict's test, biuret test, ethanol emulsion test, and iodine test.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full table and question text are clearly visible and complete.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.2",
+      "confidence": 0.97,
+      "second_choice_subtopic_id": "O-BIO-04.1",
+      "second_choice_confidence": 0.35,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.1",
+      "confidence": 0.99,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "question_id": "o_level.biology.5090.2024.w.12.q034",
+  "status": "warning",
+  "question_explanation": "Calculates the probability that the third child is a boy with blood group B given parental and sibling blood group information.",
+  "classified_topics": {
+    "topic_id": "O-BIO-17",
+    "topic_name": "Inheritance",
+    "subtopic_id": "O-BIO-17.3",
+    "subtopic_name": "Inheritance",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "blood group inheritance follows Mendelian genetics",
+      "requires knowledge of ABO alleles and Punnett squares"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires deduction of parental genotypes from observed phenotypes and a simple Punnett square calculation.",
+    "drivers": [
+      "conceptual",
+      "calculation",
+      "multi_step"
+    ]
+  },
+  "priority": {
+    "level": "high",
+    "score": 4,
+    "reasoning": "Reasoning expert failed; answer must be verified and classification corrected.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Mendelian inheritance",
+      "ABO blood group genetics",
+      "Probability calculation"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "calculation",
+    "common_misconceptions": [
+      "Assuming father genotype IBIB without considering the A child",
+      "Confusing phenotype with genotype"
+    ],
+    "keywords": [
+      "blood group",
+      "ABO",
+      "genotype",
+      "phenotype",
+      "probability",
+      "Punnett square"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Father must be genotype IBi and mother IAi; probability of a boy (0.5) times probability of B phenotype (1/4) = 0.125.",
+    "solution_steps": [
+      "1. Father phenotype B ⇒ genotype could be IBIB or IBi. The existence of an A‑type daughter requires father to supply an i allele, so father must be IBi.",
+      "2. To obtain an O‑type daughter, both parents must contribute i alleles; therefore mother must carry an i allele and also an A allele (to give the A‑type daughter). Hence mother is IAi.",
+      "3. Set up Punnett square for IAi (mother) × IBi (father):",
+      "   - IA + IB = AB",
+      "   - IA + i  = A",
+      "   - i  + IB = B",
+      "   - i  + i  = O",
+      "   Each genotype occurs with probability 1/4.",
+      "4. Probability child is blood group B = 1/4.",
+      "5. Probability child is a boy = 1/2.",
+      "6. Combined probability = (1/2) × (1/4) = 1/8 = 0.125."
+    ],
+    "option_explanations": {
+      "A": "0.125 – correct calculation as shown above.",
+      "B": "0.25 – would be correct if sex were ignored (probability of B phenotype only).",
+      "C": "0.50 – probability of being a boy only, ignoring blood type.",
+      "D": "1.00 – impossible; would require certainty of both sex and blood type."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "0.125"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 1.0,
+          "matched_terms": [
+            "blood",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 1.0,
+          "matched_terms": [
+            "blood",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.4",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": true,
+      "error": "reasoning_expert failed after 4 attempts: invalid final result shape: MISSING_ANSWER_OPTION_EXPLANATIONS, MISSING_ANSWER_ANSWER_CONFIDENCE",
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.4",
+      "confidence": 0.0,
+      "correct_option": "A",
+      "answer_confidence": 0.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "REASONING_EXPERT_FAILED",
+        "LOW_EXPERT_CLASSIFICATION_CONFIDENCE",
+        "LOW_EXPERT_ANSWER_CONFIDENCE"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "REASONING_EXPERT_FAILED"
+    ]
+  }
+}

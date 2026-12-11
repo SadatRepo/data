@@ -1,0 +1,202 @@
+{
+  "question_id": "o_level.biology.5090.2025.w.12.q036",
+  "status": "ok",
+  "question_explanation": "Asks the student to order the stages in the recombinant production of human insulin.",
+  "classified_topics": {
+    "topic_id": "O-BIO-18",
+    "topic_name": "Biotechnology and genetic modification",
+    "subtopic_id": "O-BIO-18.2",
+    "subtopic_name": "Genetic modification",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Sequence involves obtaining the gene, inserting it into bacteria, growing bacteria, and purification"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Simple recall of a standard biotech protocol.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Common knowledge, clear question",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing the order of gene insertion and bacterial growth",
+      "Assuming insulin must be purged before gene insertion"
+    ],
+    "keywords": [
+      "insulin",
+      "genetically modified E. coli",
+      "fermenter",
+      "gene insertion",
+      "purification"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The production begins with obtaining the gene, inserting it into E. coli, cultivating the modified cells, then extracting the insulin.",
+    "solution_steps": [
+      "Obtain human insulin gene from pancreas cells (step 3).",
+      "Insert the gene into the DNA of E. coli (step 2).",
+      "Grow the genetically modified bacteria in large fermenters (step 1).",
+      "Extract and purify the insulin produced (step 4)."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – step 1 precedes gene insertion.",
+      "B": "Incorrect – purification cannot precede gene isolation.",
+      "C": "Incorrect – purification occurs after bacterial growth, not before.",
+      "D": "Correct sequence of the production stages."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.2",
+          "subtopic_name": "DNA",
+          "score": 4.15,
+          "matched_terms": [
+            "dna",
+            "gene",
+            "not",
+            "production",
+            "sequence"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.2",
+          "subtopic_name": "Genetic modification",
+          "score": 4.0,
+          "matched_terms": [
+            "bacteria",
+            "dna",
+            "gene",
+            "human",
+            "inserted",
+            "insulin",
+            "into",
+            "production"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.1",
+          "subtopic_name": "Nuclear division",
+          "score": 3.5,
+          "matched_terms": [
+            "cells",
+            "dna",
+            "genetically",
+            "human",
+            "not",
+            "production",
+            "stages"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 2.65,
+          "matched_terms": [
+            "human",
+            "into",
+            "large",
+            "pancreas"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 2.6,
+          "matched_terms": [
+            "cells",
+            "into",
+            "not",
+            "sequence"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.2",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": "O-BIO-18.1",
+      "second_choice_confidence": 0.65,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.2",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "question_id": "o_level.biology.5090.2010.w.11.q024",
+  "status": "ok",
+  "question_explanation": "The question tests whether candidates know that antibiotics are effective only against bacterial or fungal infections.",
+  "classified_topics": {
+    "topic_id": "O-BIO-12",
+    "topic_name": "Disease and immunity",
+    "subtopic_id": "O-BIO-12.2",
+    "subtopic_name": "Antibiotics",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Antibiotics are used to treat infections caused by bacteria or fungi, not viruses or cancer cells.",
+      "The question asks when antibiotics are most effective, which directly tests knowledge of the antibiotic subtopic."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The answer requires simple recall of the spectrum of activity of antibiotics.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Straightforward recall question with clear correct answer; no ambiguity.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall of antibiotic spectrum"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Antibiotics treat viral infections",
+      "Antibiotics cure cancer"
+    ],
+    "keywords": [
+      "antibiotics",
+      "bacteria",
+      "fungi",
+      "virus",
+      "cancer"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Antibiotics inhibit the growth of bacteria and fungi but have no effect on viruses or cancer cells, and are ineffective if the pathogen can digest the drug.",
+    "solution_steps": [
+      "Identify the type of infectious agent described in each option.",
+      "Determine whether antibiotics are effective against that type of agent."
+    ],
+    "option_explanations": {
+      "A": "Correct: antibiotics are designed to treat bacterial or fungal infections.",
+      "B": "Incorrect: antibiotics do not work against viruses.",
+      "C": "Incorrect: antibiotics are not used to treat cancer.",
+      "D": "Incorrect: if a pathogen can digest the antibiotic, the drug will be ineffective."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 5.45,
+          "matched_terms": [
+            "antibiotic",
+            "antibiotics",
+            "can",
+            "disease",
+            "infection",
+            "not",
+            "when"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 3.8,
+          "matched_terms": [
+            "bacterium",
+            "disease",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.5,
+          "matched_terms": [
+            "can",
+            "disease",
+            "infection",
+            "pathogen",
+            "virus"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.3",
+          "subtopic_name": "Immunity",
+          "score": 2.3,
+          "matched_terms": [
+            "disease",
+            "infection",
+            "not",
+            "pathogen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-02",
+          "topic_name": "Classification",
+          "subtopic_id": "O-BIO-02.2",
+          "subtopic_name": "Features of organisms",
+          "score": 1.0,
+          "matched_terms": [
+            "can",
+            "fungus"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.2",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": "O-BIO-12.1",
+      "second_choice_confidence": 0.2,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 0.99,
+      "correct_option": "A",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

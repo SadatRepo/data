@@ -1,0 +1,253 @@
+{
+  "question_id": "o_level.biology.5090.2019.s.12.q008",
+  "status": "ok",
+  "question_explanation": "The question asks which structure in the wall of the small intestine absorbs most dietary lipids for transport to the rest of the body.",
+  "classified_topics": {
+    "topic_id": "O-BIO-08",
+    "topic_name": "Human nutrition",
+    "subtopic_id": "O-BIO-08.3",
+    "subtopic_name": "Digestion and absorption",
+    "confidence": 0.97,
+    "alternate_topics": [],
+    "evidence": [
+      "Diagram of small intestine wall section shows lacteal (label A)",
+      "Lipids are absorbed into lymphatic vessels (lacteals) for transport via the lymphatic system"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "Requires recall of the site of lipid absorption and interpretation of the diagram.",
+    "drivers": [
+      "recall",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard curriculum question with clear visual information; no exceptional issues.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Thinking lipids are absorbed directly into blood capillaries",
+      "Confusing lacteals with blood capillaries"
+    ],
+    "keywords": [
+      "lipid absorption",
+      "lacteal",
+      "lymphatic vessel",
+      "small intestine"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Lipids are absorbed into the lacteal (lymphatic vessel) of the villi for transport via the lymphatic system.",
+    "solution_steps": [
+      "Identify the labelled structures in the diagram.",
+      "Recall that dietary lipids are taken up by lacteals, not by blood capillaries.",
+      "Match the label that corresponds to the lacteal (label A)."
+    ],
+    "option_explanations": {
+      "A": "Lacteal – the lymphatic vessel that absorbs dietary lipids.",
+      "B": "Epithelial layer – absorbs nutrients but not the primary site for lipid transport.",
+      "C": "Blood capillary – transports glucose, amino acids, etc., not bulk lipids.",
+      "D": "Lymphatic vessel – another lymphatic structure but the diagram’s primary lacteal is labelled A."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and diagram labels visible"
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Diagram is complete with all labels A-D visible"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.2,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 5.15,
+          "matched_terms": [
+            "absorbed",
+            "diet",
+            "intestine",
+            "into",
+            "most",
+            "small",
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 3.95,
+          "matched_terms": [
+            "body",
+            "into",
+            "small",
+            "transport"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 3.15,
+          "matched_terms": [
+            "into",
+            "structure",
+            "wall"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.2",
+          "subtopic_name": "Leaf structure",
+          "score": 2.3,
+          "matched_terms": [
+            "most",
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 2.15,
+          "matched_terms": [
+            "into",
+            "transport",
+            "wall"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of small intestine wall section with labels A (lacteal), B (epithelium), C (blood capillary), D (lymphatic vessel)",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and diagram labels visible"
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Diagram is complete with all labels A-D visible"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-08.2",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.3",
+      "confidence": 0.97,
+      "correct_option": "A",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

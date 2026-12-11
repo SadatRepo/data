@@ -1,0 +1,259 @@
+{
+  "question_id": "o_level.biology.5090.2016.s.11.q015",
+  "status": "ok",
+  "question_explanation": "This question tests the candidate’s ability to interpret a cardiac pressure-time graph and determine the state of the atrioventricular and semi‑lunar valves at a specific moment.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.2",
+    "subtopic_name": "Heart",
+    "confidence": 0.99,
+    "evidence": [
+      "Graph shows pressure of left atrium and left ventricle, heart valve states are a key concept in the Heart subtopic",
+      "Answer requires knowledge of valve function during cardiac cycle"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The problem involves reading a graph, identifying the phase of the cardiac cycle, and applying knowledge of valve operation.",
+    "drivers": [
+      "graph_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The information is straightforward and verified by the mark scheme; no immediate issue detected.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "graph interpretation",
+      "table interpretation"
+    ],
+    "cognitive_level": "analysis",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Believing the mitral valve is open when ventricular pressure rises; confusion between atrial/ventricular pressure peaks"
+    ],
+    "keywords": [
+      "heart valves",
+      "atrioventricular valve",
+      "semi‑lunar valve",
+      "left atrium",
+      "left ventricle",
+      "pressure",
+      "cardiac cycle"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "At point X the left ventricular pressure is rising sharply while atrial pressure falls; the mitral (atrioventricular) valve closes and the aortic (semi‑lunar) valve opens.",
+    "solution_steps": [
+      "Note that ventricular pressure precedes atrial pressure during systole.",
+      "At X the ventricular pressure is increasing from near zero to a peak; atrial pressure is dropping.",
+      "A rising ventricular pressure opens the aortic valve and closes the mitral valve.",
+      "Therefore the mitral valve is closed; the aortic valve is open.",
+      "Option B matches this state."
+    ],
+    "option_explanations": {
+      "A": "Both valves closed – wrong, because aortic valve must open when ventricular pressure rises.",
+      "B": "Mitral closed, aortic open – correct.",
+      "C": "Mitral open, aortic closed – wrong, aortic must open during ventricular systole.",
+      "D": "Both valves open – impossible during this phase."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and table visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete graph with axes, labels, legend, and point X visible."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 4.15,
+          "matched_terms": [
+            "heart",
+            "heartbeat",
+            "left",
+            "state",
+            "valves"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.5,
+          "matched_terms": [
+            "during",
+            "heart",
+            "pressure",
+            "state",
+            "valves"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.0,
+          "matched_terms": [
+            "aorta",
+            "heart",
+            "pressure",
+            "valves"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 1.5,
+          "matched_terms": [
+            "changes",
+            "pressure",
+            "state"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 1.5,
+          "matched_terms": [
+            "during",
+            "heart",
+            "state"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing pressure vs time for left atrium (dotted) and left ventricle (solid). Point X marks the start of ventricular systole where ventricular pressure rises and atrial pressure falls. Table lists valve states for options A-D.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and table visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete graph with axes, labels, legend, and point X visible."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-11.1",
+      "second_choice_confidence": 0.4,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.2",
+      "confidence": 0.97,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

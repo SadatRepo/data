@@ -1,0 +1,200 @@
+{
+  "question_id": "o_level.biology.5090.2024.w.11.q005",
+  "status": "warning",
+  "question_explanation": "The question tests factual knowledge of the basic chemical composition of DNA, glycogen and lipids.",
+  "classified_topics": {
+    "topic_id": "O-BIO-04",
+    "topic_name": "Biological molecules",
+    "subtopic_id": "O-BIO-04.1",
+    "subtopic_name": "Carbohydrates, proteins and lipids",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "DNA is composed of many nucleotides.",
+      "Glycogen is a polymer made of many glucose molecules.",
+      "Lipids are composed of glycerol and fatty acids, not amino acids."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The candidate only needs to recall the constituent units of three common biological macromolecules.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Mark‑scheme answer matches the reasoning expert; no ambiguity or conflict.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "understanding"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Lipid contains amino acids",
+      "Glycogen contains sugars other than glucose",
+      "DNA is a protein"
+    ],
+    "keywords": [
+      "DNA",
+      "nucleotides",
+      "glycogen",
+      "glucose",
+      "lipid",
+      "glycerol",
+      "fatty acids"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Statements 1 and 2 correctly describe DNA and glycogen; statement 3 is false because lipids contain fatty acids, not amino acids.",
+    "solution_steps": [
+      "Recognise that a DNA molecule is a polymer of nucleotides.",
+      "Recognise that glycogen is a polysaccharide made of glucose units.",
+      "Recall that typical lipids are formed from glycerol and fatty acids (not amino acids)."
+    ],
+    "option_explanations": {
+      "A": "Includes statement 3, which is incorrect.",
+      "B": "Both statements 1 and 2 are correct; statement 3 is incorrect.",
+      "C": "Statement 3 is incorrect and statement 2 is omitted.",
+      "D": "Statement 3 is incorrect and statement 1 is omitted."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "1 and 2 only (Option B)"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.05,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.2",
+          "subtopic_name": "DNA",
+          "score": 4.65,
+          "matched_terms": [
+            "amino",
+            "dna",
+            "molecule",
+            "molecules",
+            "not",
+            "nucleotides"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.3",
+          "subtopic_name": "DNA as genetic material",
+          "score": 2.6,
+          "matched_terms": [
+            "dna",
+            "molecules"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.15,
+          "matched_terms": [
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 1.5,
+          "matched_terms": [
+            "acid",
+            "amino",
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 1.5,
+          "matched_terms": [
+            "amino",
+            "glucose",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "retrieval_fallback",
+      "failed": true,
+      "error": "fast_classifier failed after 2 attempts: NVIDIA response did not contain choices[0].message.content",
+      "topic_id": "O-BIO-17",
+      "subtopic_id": "O-BIO-17.2",
+      "confidence": 0.0,
+      "second_choice_subtopic_id": "O-BIO-04.3",
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": "hosted fast classifier failed"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.1",
+      "confidence": 0.99,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "LOW_FAST_CLASSIFIER_CONFIDENCE",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "FAST_CLASSIFIER_FAILED"
+    ]
+  }
+}

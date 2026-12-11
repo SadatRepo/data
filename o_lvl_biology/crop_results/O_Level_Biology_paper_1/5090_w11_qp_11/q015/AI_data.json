@@ -1,0 +1,260 @@
+{
+  "question_id": "o_level.biology.5090.2011.w.11.q015",
+  "status": "ok",
+  "question_explanation": "Candidates must match typical blood pressure values to the labelled vessels in a heart‑circulation diagram.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.3",
+    "subtopic_name": "Blood vessels",
+    "confidence": 0.95,
+    "alternate_topics": [
+      "O-BIO-11.2"
+    ],
+    "evidence": [
+      "The question provides a diagram of the heart and major blood vessels labelled P, Q, R, S.",
+      "It asks for the possible blood pressures (in kPa) in those vessels.",
+      "The syllabus for O-BIO-11.3 includes explaining how the structure of arteries, veins and capillaries is related to the pressure of the blood they transport."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires interpretation of the diagram, recall of normal pressure ranges in different parts of the circulatory system, and matching to the numeric options.",
+    "drivers": [
+      "diagram_interpretation",
+      "table_interpretation",
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The correct answer is provided in the mark‑scheme and the visual information is clear; no immediate review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identify blood pressure ranges",
+      "apply knowledge of circulation to diagram"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing systemic with pulmonary pressures",
+      "mixing systolic with diastolic values"
+    ],
+    "keywords": [
+      "blood pressure",
+      "aorta",
+      "pulmonary artery",
+      "systemic veins",
+      "vena cava",
+      "heart"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Option C correctly assigns high pressure to the aorta (P = 16 kPa), low pressure to the pulmonary artery (Q = 2 kPa), moderate pressure to systemic veins (R = 4 kPa) and the lowest pressure to the vena cava (S = 1 kPa).",
+    "solution_steps": [
+      "Identify the type of each labelled vessel from the diagram: P is the aorta, Q the pulmonary artery, R the systemic veins, S the vena cava.",
+      "Recall typical pressure ranges (in kPa): aorta ≈ 16 kPa, pulmonary artery ≈ 2 kPa, systemic veins ≈ 4 kPa, vena cava ≈ 1 kPa.",
+      "Match these values to the options given in the table.",
+      "Select the option that matches all four values – option C."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – pressure for P (aorta) is too low and S (vena cava) is too high.",
+      "B": "Incorrect – P is too low and Q (pulmonary artery) is too high.",
+      "C": "Correct – matches the physiological pressure hierarchy of the vessels.",
+      "D": "Incorrect – values for R and S are interchanged."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and diagram visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete diagram visible."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 6.8986,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 10.0486,
+          "matched_terms": [
+            "Blood vessels",
+            "blood",
+            "heart",
+            "vessels"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 3.15,
+          "matched_terms": [
+            "blood",
+            "heart",
+            "possible"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.65,
+          "matched_terms": [
+            "16",
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 2.0,
+          "matched_terms": [
+            "16",
+            "blood",
+            "heart",
+            "major"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of heart and circulation with labels head, lungs, body, R, S, P, Q. Table with options A-D showing blood pressure values for P, Q, R, S.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and diagram visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete diagram visible."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.3",
+      "confidence": 0.8,
+      "second_choice_subtopic_id": "O-BIO-11.2",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": "Could also be considered under heart subtopic"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.4",
+      "confidence": 0.99,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "question_id": "o_level.biology.5090.2022.s.11.q010",
+  "status": "ok",
+  "question_explanation": "Determine which white powder contains a carbohydrate, a fat and a protein based on laboratory test results shown in a table.",
+  "classified_topics": {
+    "topic_id": "O-BIO-04",
+    "topic_name": "Biological molecules",
+    "subtopic_id": "O-BIO-04.2",
+    "subtopic_name": "Food tests",
+    "confidence": 0.987,
+    "evidence": [
+      "Benedict’s test indicates the presence of carbohydrate",
+      "Biuret test indicates protein",
+      "Ethanol emulsion test indicates fat"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Table interpretation combined with knowledge of food tests; requires applying test characteristics to identify product containing all three macromolecules.",
+    "drivers": [
+      "table_interpretation",
+      "data_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Clear visual, no extraction issues present. The question is straightforward and can be automatically graded.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "interpret laboratory test results",
+      "recall properties of carbohydrate, protein, and fat tests"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing negative and positive test colours",
+      "confusing iodine and Benedict tests for carbohydrate"
+    ],
+    "keywords": [
+      "Benedict's test",
+      "Biuret test",
+      "ethanol emulsion test",
+      "iodine solution test",
+      "carbohydrate",
+      "protein",
+      "fat"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Only powder A gives positive results for all three tests (carbohydrate, protein and fat).",
+    "solution_steps": [
+      "Identify test that detects carbohydrate – Benedict’s and iodine solution (A gives blue‑black).",
+      "Identify test for protein – biuret (violet indicates protein, A is violet).",
+      "Identify test for fat – ethanol emulsion (milky indicates fat, A is milky).",
+      "Conclusion: A satisfies all three.",
+      "Option B lacks protein (blue color).",
+      "Option C lacks fat (clear).",
+      "Option D shows no positive results for any test."
+    ],
+    "option_explanations": {
+      "A": "Shows positive for carbohydrate, protein and fat.",
+      "B": "Carbohydrate and fat positive, protein negative.",
+      "C": "Carbohydrate positive, protein present (violet), but fat negative (clear).",
+      "D": "All tests negative."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "Option A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question and table visible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 8.5486,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 10.5486,
+          "matched_terms": [
+            "Food tests",
+            "food",
+            "results",
+            "table",
+            "tests"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.2",
+          "subtopic_name": "DNA",
+          "score": 2.0,
+          "matched_terms": [
+            "contains",
+            "different",
+            "each",
+            "protein"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.1",
+          "subtopic_name": "Biotechnology",
+          "score": 2.0,
+          "matched_terms": [
+            "alcohol",
+            "alcohols",
+            "ethanol",
+            "powders"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 1.8,
+          "matched_terms": [
+            "food",
+            "out",
+            "tests"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 1.65,
+          "matched_terms": [
+            "different",
+            "out"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table showing results of four food tests (Benedict's, biuret, ethanol emulsion, iodine solution) on four powders (A, B, C, D).",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question and table visible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.2",
+      "confidence": 0.97,
+      "second_choice_subtopic_id": "O-BIO-04.1",
+      "second_choice_confidence": 0.35,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.2",
+      "confidence": 0.95,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

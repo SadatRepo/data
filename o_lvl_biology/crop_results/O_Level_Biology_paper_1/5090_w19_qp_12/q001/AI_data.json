@@ -1,0 +1,206 @@
+{
+  "question_id": "o_level.biology.5090.2019.w.12.q001",
+  "status": "ok",
+  "question_explanation": "Identifies which common cell structures are present in both an animal cheek cell and a plant mesophyll cell.",
+  "classified_topics": {
+    "topic_id": "O-BIO-01",
+    "topic_name": "Cells",
+    "subtopic_id": "O-BIO-01.1",
+    "subtopic_name": "Cell structure and function",
+    "confidence": 0.99,
+    "evidence": [
+      "Both human cheek cells and plant mesophyll cells share a cytoplasmic membrane, have a nucleus, and contain cytoplasm. Plant cells additionally have a cell wall, but animal cells do not."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Requires recall of basic cell components in plant and animal cells.",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Standard biology fact; minimal risk of error.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recognise key cell structures"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "definition",
+    "common_misconceptions": [
+      "Thinking all cells have a cell wall",
+      "Assuming nuclei only in animal cells"
+    ],
+    "keywords": [
+      "cell membrane",
+      "nucleus",
+      "cytoplasm",
+      "cell wall",
+      "plant cell",
+      "animal cell"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Both cells contain a plasma membrane, nucleus and cytoplasm; only plant cells have a cell wall.",
+    "solution_steps": [
+      "1. Recall that all eukaryotic cells have a nucleus, cytoplasm and a plasma membrane.",
+      "2. Recall that the only difference between plant and animal cells in this context is the presence of a cell wall in the plant cell.",
+      "3. Identify the common structures across the two cell types – membrane, nucleus, cytoplasm – which corresponds to option A.",
+      "4. Discard options that include the cell wall, which is not present in the cheek cell. ",
+      "5. Select option A as the correct answer."
+    ],
+    "option_explanations": {
+      "A": "Correct – membrane, nucleus and cytoplasm are present in both a human cheek cell (animal) and a spongy mesophyll cell (plant).",
+      "B": "Incorrect – plant cells have a cell wall but cheek cells do not, so this combination is not shared by both.",
+      "C": "Incorrect – includes cell wall, which the cheek cell lacks. Cytoplasm and membrane are shared though.",
+      "D": "Incorrect – includes cell wall and omits the membrane, which is shared. "
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 7.3,
+          "matched_terms": [
+            "cell",
+            "cells",
+            "cytoplasm",
+            "examined",
+            "membrane",
+            "microscope",
+            "nucleus",
+            "structures",
+            "under",
+            "wall"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.2",
+          "subtopic_name": "Leaf structure",
+          "score": 4.65,
+          "matched_terms": [
+            "cells",
+            "leaf",
+            "mesophyll",
+            "seen",
+            "spongy",
+            "structures"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 2.65,
+          "matched_terms": [
+            "cell",
+            "cells",
+            "membrane",
+            "wall"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.3",
+          "subtopic_name": "Translocation",
+          "score": 2.5,
+          "matched_terms": [
+            "cell",
+            "cells",
+            "human",
+            "not",
+            "seen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.5,
+          "matched_terms": [
+            "cells",
+            "human",
+            "microscope",
+            "seen",
+            "under"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-01.2",
+      "second_choice_confidence": 0.05,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 1,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "question_id": "o_level.biology.5090.2005.s.1.q012",
+  "status": "warning",
+  "question_explanation": "Tests knowledge of why a young plant wilts after being dug up and re‑planted, focusing on the role of root surface area in water uptake.",
+  "classified_topics": {
+    "topic_id": "O-BIO-07",
+    "topic_name": "Transport in flowering plants",
+    "subtopic_id": "O-BIO-07.2",
+    "subtopic_name": "Water uptake and transpiration",
+    "confidence": 1,
+    "evidence": [
+      "Root surface area reduction reduces water absorption leading to wilting in a young plant when uprooted"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "conceptual",
+    "drivers": [
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Answer is supplied in the mark scheme, no obvious extraction issues.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "understanding of plant water transport",
+      "identify effects of root damage"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Belief that wilting is due to leaf water loss reduction",
+      "Assumes root cannot absorb minerals instead of water"
+    ],
+    "keywords": [
+      "wilting",
+      "root surface area",
+      "water uptake",
+      "transpiration",
+      "young plant"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The wilting is caused by a reduced root surface area, limiting water uptake.",
+    "solution_steps": [
+      "Young plants have fragile, undeveloped root systems.",
+      "Digging uproots damages the roots and cuts the effective surface area available for water absorption.",
+      "Reduced water absorption leads to a deficit and wilting."
+    ],
+    "option_explanations": {
+      "A": "Leaves actually lose more water when the plant is stressed, so this cannot explain wilting.",
+      "B": "While mineral uptake may be affected, wilting is primarily due to water deficit, not salt uptake.",
+      "C": "The stem can still transport water; the problem is lack of absorption at the root.",
+      "D": "Correct – loss of root surface area limits water uptake, causing wilting."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.45,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 5.6,
+          "matched_terms": [
+            "leaves",
+            "mineral",
+            "plant",
+            "root",
+            "stem",
+            "transport",
+            "up",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 4.15,
+          "matched_terms": [
+            "leaves",
+            "mineral",
+            "root",
+            "stem",
+            "transport",
+            "up",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.3",
+          "subtopic_name": "Translocation",
+          "score": 3.15,
+          "matched_terms": [
+            "mineral",
+            "not",
+            "roots",
+            "transport",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.65,
+          "matched_terms": [
+            "transport",
+            "up"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.2",
+          "subtopic_name": "Water uptake and transpiration",
+          "score": 2.6,
+          "matched_terms": [
+            "transport",
+            "water"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-07",
+      "subtopic_id": "O-BIO-07.2",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-06.3",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-07",
+      "subtopic_id": "O-BIO-07.2",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": true,
+      "error": "adjudicator failed after 2 attempts: HTTPSConnectionPool(host='integrate.api.nvidia.com', port=443): Read timed out. (read timeout=180.0)"
+    },
+    "audit_issues": [
+      "ADJUDICATOR_FAILED"
+    ]
+  }
+}

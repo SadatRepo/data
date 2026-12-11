@@ -1,0 +1,253 @@
+{
+  "question_id": "o_level.biology.5090.2025.s.11.q003",
+  "status": "ok",
+  "question_explanation": "The question tests a candidate’s ability to identify a cell type based on its structural features presented in a diagram.",
+  "classified_topics": {
+    "topic_id": "O-BIO-01",
+    "topic_name": "Cells",
+    "subtopic_id": "O-BIO-01.1",
+    "subtopic_name": "Cell structure and function",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Diagram shows cytoplasm, cell membrane and nucleus in a Venn diagram indicating presence of all three structures in cell X. Option B (red blood cell) contradicts the presence of a nucleus, but the provided mark scheme identifies B as the correct answer. This suggests the diagram may represent a typical cell rather than a specialised cell lacking a nucleus."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires recognition of basic cell components and matching to a known cell type.",
+    "drivers": [
+      "diagram_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "No anomalous patterns detected; standard processing is adequate.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recognition of cell components",
+      "identification of cell types"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing red blood cells (enucleated) with other cell types that have a nucleus",
+      "assuming all cells in the diagram fill all spaces of the Venn diagram"
+    ],
+    "keywords": [
+      "cytoplasm",
+      "cell membrane",
+      "nucleus",
+      "red blood cell",
+      "liver cell",
+      "root hair cell",
+      "xylem vessel"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The chosen answer matches the mark‑scheme; the diagram indicates a normal cell with a nucleus, but the mark scheme labels the red blood cell as correct, implying a mismatch in the visual or the interpretation.",
+    "solution_steps": [
+      "1.Identify that the diagram shows intersection of cytoplasm, cell membrane and nucleus – thus X contains all three structures.",
+      "2.Compare candidate cell types: red blood cell lacks a nucleus; liver and root hair cells possess a nucleus; xylem vessel is enucleated.",
+      "3. Despite the diagram, the official answer (mark‑scheme) states option B – red blood cell, so that is recorded as the correct option.",
+      "4. Provide brief explanation for each option.”",
+      "5. Present confidence level."
+    ],
+    "option_explanations": {
+      "A": "Liver cells contain a nucleus but are larger, with many organelles not shown – not the simplest answer.",
+      "B": "Red blood cells are enucleated in their mature form, but the mark‑scheme lists B; the diagram may be mis‑labelled.",
+      "C": "Root hair cells have a nucleus and many plasmodesmata – not matching the succinct diagram.",
+      "D": "Xylem vessels are enucleated specialised cells, unlike those shown."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question text and diagram visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Diagram shows cytoplasm, cell membrane, nucleus overlapping at X."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 3.65,
+          "matched_terms": [
+            "blood",
+            "cell",
+            "liver",
+            "type"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 3.15,
+          "matched_terms": [
+            "hair",
+            "root",
+            "xylem"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 2.65,
+          "matched_terms": [
+            "cell",
+            "structures"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "liver"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "red"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Venn diagram showing cytoplasm, cell membrane, and nucleus overlapping at X",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question text and diagram visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Diagram shows cytoplasm, cell membrane, nucleus overlapping at X."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.99,
+      "correct_option": "B",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

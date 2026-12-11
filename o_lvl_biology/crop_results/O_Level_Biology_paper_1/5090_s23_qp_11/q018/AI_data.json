@@ -1,0 +1,195 @@
+{
+  "question_id": "o_level.biology.5090.2023.s.11.q018",
+  "status": "ok",
+  "question_explanation": "Recall which blood component is responsible for engulfing (phagocytosing) pathogens.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.4",
+    "subtopic_name": "Blood",
+    "confidence": 0.99,
+    "alternate_topics": [
+      "O-BIO-12.3"
+    ],
+    "evidence": [
+      "The question asks for the blood component that engulfs pathogens.",
+      "Syllabus O-BIO-11.4 lists the function of white blood cells: lymphocytes produce antibodies and phagocytes engulf pathogens.",
+      "Phagocytes are explicitly named as the correct answer in the mark scheme."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires a single factual recall of the function of a blood cell type.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question is straightforward and matches the syllabus; no ambiguity or visual data needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Lymphocytes are sometimes thought to engulf pathogens.",
+      "Platelets are sometimes thought to have immune functions.",
+      "Red blood cells are sometimes thought to have phagocytic ability."
+    ],
+    "keywords": [
+      "phagocytes",
+      "engulf",
+      "pathogens",
+      "white blood cells",
+      "blood components"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Phagocytes are the white blood cells that engulf and destroy pathogens.",
+    "solution_steps": [
+      "Identify which blood component performs phagocytosis.",
+      "Select the option that names phagocytes."
+    ],
+    "option_explanations": {
+      "A": "Lymphocytes are involved in antibody production, not phagocytosis.",
+      "B": "Phagocytes are specialised white blood cells that engulf and destroy pathogens.",
+      "C": "Platelets function in clotting, not in engulfing pathogens.",
+      "D": "Red blood cells transport oxygen and do not have phagocytic activity."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 5.15,
+          "matched_terms": [
+            "blood",
+            "cells",
+            "lymphocytes",
+            "pathogens",
+            "phagocytes",
+            "platelets",
+            "red"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.3",
+          "subtopic_name": "Immunity",
+          "score": 2.5,
+          "matched_terms": [
+            "cells",
+            "lymphocytes",
+            "not",
+            "pathogens",
+            "phagocytes"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.2",
+          "subtopic_name": "Organisation of cells",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.3",
+          "subtopic_name": "Specialised cells and microscopy",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.4",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": "O-BIO-12.3",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.3",
+      "confidence": 1.0,
+      "correct_option": "B",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

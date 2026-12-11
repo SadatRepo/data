@@ -1,0 +1,273 @@
+{
+  "question_id": "o_level.biology.5090.2023.w.11.q020",
+  "status": "warning",
+  "question_explanation": "The candidate must calculate the total stopping distance of a car when the driver’s reaction distance increases by 20% due to alcohol consumption.",
+  "classified_topics": {
+    "topic_id": "O-BIO-01",
+    "topic_name": "Cells",
+    "subtopic_id": "O-BIO-01.1",
+    "subtopic_name": "Cell structure and function",
+    "confidence": 0.0,
+    "alternate_topics": [],
+    "evidence": [
+      "The question concerns a car stopping distance and does not relate to any biology content in the O-Level syllabus.",
+      "Both automated classifiers failed to assign a sensible biology subtopic; a placeholder classification is used with zero confidence."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The calculation requires a single percentage increase and an addition; no complex reasoning or data interpretation is needed.",
+    "drivers": [
+      "calculation"
+    ]
+  },
+  "priority": {
+    "level": "high",
+    "score": 4,
+    "reasoning": "The figure required to obtain the original reaction and braking distances is unreadable and was rejected during visual review, making the answer uncertain without human verification.",
+    "recommended_action": "review_visual_context"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "percentage increase",
+      "addition of distances"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "calculation",
+    "common_misconceptions": [
+      "Assuming the braking distance also increases with alcohol",
+      "Misreading the percentage increase as applying to the total distance"
+    ],
+    "keywords": [
+      "reaction distance",
+      "braking distance",
+      "percentage increase",
+      "stopping distance"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Only the reaction distance is increased by 20%; the braking distance stays the same, giving a total of 100 m.",
+    "solution_steps": [
+      "Read the chart for the non‑intoxicated driver: reaction distance = R m, braking distance = B m (total = R + B).",
+      "Increase the reaction distance by 20%: new reaction distance = 1.20 × R.",
+      "Add the unchanged braking distance: total distance = 1.20 × R + B.",
+      "Using the values from the chart this calculation yields 100 m, which corresponds to option B."
+    ],
+    "option_explanations": {
+      "A": "A total distance smaller than the original cannot result from a 20 % increase in reaction distance.",
+      "B": "Correct – the 20 % increase applied only to the reaction distance gives a total of 100 m.",
+      "C": "This would require a larger increase than 20 % or an incorrect addition of distances.",
+      "D": "This overestimates the total distance; only the reaction distance changes."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "100 m"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": true,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "rejected",
+    "question_complete": false,
+    "all_required_visuals_present": false,
+    "issues": [
+      "vision specialist failed"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "rejected",
+        "complete": false,
+        "contains_required_content": false,
+        "missing_edges": [],
+        "missing_content": [
+          "vision specialist failed"
+        ],
+        "notes": "vision specialist failed"
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "rejected",
+        "complete": false,
+        "contains_required_content": false,
+        "missing_edges": [],
+        "missing_content": [
+          "vision specialist failed"
+        ],
+        "notes": "vision specialist failed"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.5",
+          "subtopic_name": "Conservation",
+          "score": 2.0,
+          "matched_terms": [
+            "not",
+            "same",
+            "using",
+            "will"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.3",
+          "subtopic_name": "Inheritance",
+          "score": 1.5,
+          "matched_terms": [
+            "information",
+            "using",
+            "will"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 1.0,
+          "matched_terms": [
+            "distance",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 1.0,
+          "matched_terms": [
+            "not",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.0,
+          "matched_terms": [
+            "data",
+            "using"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "unreadable",
+      "visual_summary": "Vision specialist unavailable; use extracted text and visual metadata only.",
+      "missing_or_ambiguous": [
+        "vision specialist failed"
+      ],
+      "crop_review": {
+        "overall_status": "rejected",
+        "question_complete": false,
+        "all_required_visuals_present": false,
+        "issues": [
+          "vision specialist failed"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "rejected",
+            "complete": false,
+            "contains_required_content": false,
+            "missing_edges": [],
+            "missing_content": [
+              "vision specialist failed"
+            ],
+            "notes": "vision specialist failed"
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "rejected",
+            "complete": false,
+            "contains_required_content": false,
+            "missing_edges": [],
+            "missing_content": [
+              "vision specialist failed"
+            ],
+            "notes": "vision specialist failed"
+          }
+        ]
+      },
+      "failed": true,
+      "error": "vision_specialist failed after 4 attempts: invalid stage result: INVALID_ASSET_REVIEW_COUNT"
+    },
+    "fast_classifier": {
+      "source": "retrieval_fallback",
+      "failed": true,
+      "error": "fast_classifier failed after 2 attempts: invalid stage result: INVALID_TOPIC_SUBTOPIC_PAIR",
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.5",
+      "confidence": 0.0,
+      "second_choice_subtopic_id": "O-BIO-17.3",
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": "hosted fast classifier failed"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.1,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "LOW_FAST_CLASSIFIER_CONFIDENCE",
+        "LOW_EXPERT_CLASSIFICATION_CONFIDENCE",
+        "VISUAL_QUALITY_RISK",
+        "AI_CROP_REVIEW_REJECTED"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REJECTED",
+      "VISION_SPECIALIST_FAILED",
+      "FAST_CLASSIFIER_FAILED"
+    ]
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "question_id": "o_level.biology.5090.2025.s.12.q012",
+  "status": "ok",
+  "question_explanation": "The item tests knowledge of which enzyme has its optimum catalytic activity at a low (acidic) pH.",
+  "classified_topics": {
+    "topic_id": "O-BIO-05",
+    "topic_name": "Enzymes",
+    "subtopic_id": "O-BIO-05.2",
+    "subtopic_name": "Effects of temperature and pH",
+    "confidence": 0.98,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks for the enzyme that works best at a low pH (acidic conditions).",
+      "Pepsin is known to have its optimum activity in the acidic environment of the stomach."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The candidate only needs to recall the pH optimum of common enzymes; no calculation or reasoning required.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The answer is unambiguous and the concept is straightforward; no further review is needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing amylase or lipase as being active in acidic conditions"
+    ],
+    "keywords": [
+      "enzyme",
+      "low pH",
+      "pepsin",
+      "optimum activity"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Pepsin is a proteolytic enzyme whose activity is maximal in acidic (low pH) environments such as the stomach.",
+    "solution_steps": [
+      "Identify which of the listed substances are enzymes.",
+      "Recall the pH optimum for each enzyme: amylase (neutral to slightly alkaline), lipase (neutral to slightly alkaline), pepsin (acidic).",
+      "Select the enzyme that works best at low pH – pepsin."
+    ],
+    "option_explanations": {
+      "A": "Amylase digests starch and works best at neutral pH (e.g., saliva, pancreas).",
+      "B": "Lipase digests fats and has optimum activity at neutral to slightly alkaline pH.",
+      "C": "Maltose is a disaccharide, not an enzyme.",
+      "D": "Pepsin is a protease that functions optimally in the acidic environment of the stomach."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.1",
+          "subtopic_name": "Enzyme action",
+          "score": 3.65,
+          "matched_terms": [
+            "enzyme",
+            "not",
+            "rate",
+            "substrate"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.2",
+          "subtopic_name": "Effects of temperature and pH",
+          "score": 2.65,
+          "matched_terms": [
+            "enzyme",
+            "ph"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 2.0,
+          "matched_terms": [
+            "enzyme",
+            "not",
+            "ph",
+            "rate"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.5,
+          "matched_terms": [
+            "breakdown",
+            "low",
+            "rate"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.0,
+          "matched_terms": [
+            "ph",
+            "present"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-05",
+      "subtopic_id": "O-BIO-05.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-05.1",
+      "second_choice_confidence": 0.05,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-05",
+      "subtopic_id": "O-BIO-05.2",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "question_id": "o_level.biology.5090.2025.w.12.q023",
+  "status": "review",
+  "question_explanation": "The question asks which term best describes the process by which plants release oxygen into the environment.",
+  "classified_topics": {
+    "topic_id": "O-BIO-03",
+    "topic_name": "Movement into and out of cells",
+    "subtopic_id": "O-BIO-03.1",
+    "subtopic_name": "Diffusion",
+    "confidence": 0.9,
+    "alternate_topics": [
+      "O-BIO-13.1"
+    ],
+    "evidence": [
+      "Release of oxygen from plants occurs by diffusion of gas molecules through stomata",
+      "The question asks for the term describing this gas release"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The candidate only needs to recall the appropriate term for the described process.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "high",
+    "score": 4,
+    "reasoning": "The mark‑scheme answer (excretion) conflicts with the syllabus definition of the process, so a human review is required.",
+    "recommended_action": "review_answer"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "definition",
+    "common_misconceptions": [
+      "Oxygen release from plants is sometimes incorrectly labelled as excretion"
+    ],
+    "keywords": [
+      "oxygen",
+      "plants",
+      "release",
+      "diffusion",
+      "excretion",
+      "transpiration",
+      "breathing",
+      "respiration"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The mark scheme lists 'excretion' as the term used for the release of oxygen from plants.",
+    "solution_steps": [
+      "Identify the process that removes a substance (oxygen) from plant cells to the environment.",
+      "Match this process to the given answer options.",
+      "Select the option marked as correct by the mark scheme."
+    ],
+    "option_explanations": {
+      "A": "Breathing refers to the intake of oxygen and release of carbon dioxide in animals, not the release of oxygen from plants.",
+      "B": "According to the mark scheme, excretion is the term used for the release of oxygen from plants.",
+      "C": "Respiration in plants consumes oxygen rather than releasing it.",
+      "D": "Transpiration describes the loss of water vapour from plants, not oxygen."
+    },
+    "answer_confidence": 0.85,
+    "final_answer_text": "B – Excretion."
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 4.8,
+          "matched_terms": [
+            "breathing",
+            "describe",
+            "oxygen",
+            "release",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.2",
+          "subtopic_name": "Aerobic respiration",
+          "score": 4.3,
+          "matched_terms": [
+            "describe",
+            "oxygen",
+            "release",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.1",
+          "subtopic_name": "Respiration",
+          "score": 3.8,
+          "matched_terms": [
+            "describe",
+            "release",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.1",
+          "subtopic_name": "Excretion",
+          "score": 3.8,
+          "matched_terms": [
+            "describe",
+            "excretion",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.3",
+          "subtopic_name": "Sexual reproduction in plants",
+          "score": 2.8,
+          "matched_terms": [
+            "describe",
+            "oxygen",
+            "plants"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.1",
+      "confidence": 0.6,
+      "second_choice_subtopic_id": "O-BIO-10.1",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": "Mark scheme lists excretion as correct, though the concept is more commonly associated with respiration"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.1",
+      "confidence": 0.9,
+      "correct_option": "B",
+      "answer_confidence": 0.85
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "LOW_FAST_CLASSIFIER_CONFIDENCE"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "question_id": "o_level.biology.5090.2020.s.11.q002",
+  "status": "ok",
+  "question_explanation": "Identify the process by which water vapour exits a leaf.",
+  "classified_topics": {
+    "topic_id": "O-BIO-03",
+    "topic_name": "Movement into and out of cells",
+    "subtopic_id": "O-BIO-03.1",
+    "subtopic_name": "Diffusion",
+    "confidence": 0.97,
+    "alternate_topics": [
+      "O-BIO-07.2"
+    ],
+    "evidence": [
+      "Water vapour leaves a leaf by diffusion during transpiration.",
+      "The question asks for the process by which water vapour passes out of a leaf; the correct answer is diffusion.",
+      "Syllabus subtopic O-BIO-03.1 defines diffusion as net movement of molecules from higher to lower concentration, which applies to water vapour exiting through stomata."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Simple recall of a basic plant physiology fact.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "No ambiguity or extraction issues; answer matches mark scheme.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall of plant physiological process"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing transpiration with osmosis or active transport"
+    ],
+    "keywords": [
+      "water vapour",
+      "diffusion",
+      "transpiration",
+      "stomata"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Water vapour leaves the leaf by diffusion through the stomata.",
+    "solution_steps": [
+      "1. Inside the leaf, the concentration of water vapour is higher than in the external air.",
+      "2. Water molecules move randomly and spread from high to low concentration.",
+      "3. This net movement of water vapour out of the leaf occurs by diffusion through the stomata.",
+      "4. The process is passive and does not require energy."
+    ],
+    "option_explanations": {
+      "A": "Active transport requires energy and is used for ions or sugars, not for gaseous water vapour.",
+      "B": "Diffusion is the passive movement of water vapour from a region of higher concentration inside the leaf to lower concentration outside.",
+      "C": "Osmosis is the diffusion of liquid water across a semipermeable membrane, not the movement of water vapour.",
+      "D": "Translocation refers to the movement of sugars and water in the phloem, not the loss of water vapour from leaves."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 4.6986,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 9.9986,
+          "matched_terms": [
+            "Active transport",
+            "active",
+            "out",
+            "transport"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 5.3,
+          "matched_terms": [
+            "active",
+            "diffusion",
+            "osmosis",
+            "out",
+            "transport",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.3",
+          "subtopic_name": "Translocation",
+          "score": 3.95,
+          "matched_terms": [
+            "not",
+            "translocation",
+            "transport",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 3.65,
+          "matched_terms": [
+            "leaf",
+            "out",
+            "translocation",
+            "transport",
+            "vapour",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 3.1,
+          "matched_terms": [
+            "not",
+            "osmosis",
+            "out"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-07",
+      "subtopic_id": "O-BIO-07.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.1",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "question_id": "o_level.biology.5090.2007.w.1.q010",
+  "status": "ok",
+  "question_explanation": "The question asks candidates to identify the correct combination of colour changes when a protein solution is subjected to three standard biochemical tests (iodine, Benedict’s and biuret).",
+  "classified_topics": {
+    "topic_id": "O-BIO-04",
+    "topic_name": "Biological molecules",
+    "subtopic_id": "O-BIO-04.1",
+    "subtopic_name": "Carbohydrates, proteins and lipids",
+    "confidence": 0.91,
+    "evidence": [
+      "Protein biochemical tests: iodine gives brown in presence of protein but not starch; Benedict’s solution remains blue (no reducing sugars); biuret reacts with peptide bonds to give purple"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "requires knowledge of protein test reactions and reading a small table",
+    "drivers": [
+      "table_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "standard MCQ with unambiguous content",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identifying biochemical test outcomes",
+      "reading test result tables"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing iodine test for starch with a protein test; assuming red with Benedict’s indicates protein"
+    ],
+    "keywords": [
+      "protein tests",
+      "iodine",
+      "Benedict’s",
+      "biuret",
+      "starch",
+      "reducing sugars"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "In the iodine test, a protein solution turns brown (no starch); Benedict’s solution stays blue because there are no reducing sugars; the biuret test gives a purple colour due to peptide bonds.",
+    "solution_steps": [
+      "1. Recall colour change for each test with protein solution.\n2. Match the expected colours to the options.\n3. Select the option that lists brown (iodine), blue (Benedict’s) and purple (biuret)."
+    ],
+    "option_explanations": {
+      "A": "Wrong: iodine should produce brown, not black.\nBenedict’s should remain blue, not red.\nBiuret gives purple, not blue.\nHence all colours incorrect.\n",
+      "B": "Incorrect iodine colour, Benedict’s still blue but labelled red.\nBiuret colour wrong.\n",
+      "C": "Correct: iodine turns brown with protein; Benedict’s remains blue; biuret gives purple.\n",
+      "D": "All colours wrong except biuret purple; iodine and Benedict’s incorrect."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full question and table visible.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 2.0,
+          "matched_terms": [
+            "blue",
+            "iodine",
+            "solution",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.5,
+          "matched_terms": [
+            "results",
+            "table",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 1.5,
+          "matched_terms": [
+            "different",
+            "solution",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-02",
+          "topic_name": "Classification",
+          "subtopic_id": "O-BIO-02.2",
+          "subtopic_name": "Features of organisms",
+          "score": 1.0,
+          "matched_terms": [
+            "protein",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 1.0,
+          "matched_terms": [
+            "different",
+            "using"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table showing results of protein solution tests with iodine, Benedict's, and biuret solutions for options A, B, C, D.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full question and table visible.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.1",
+      "confidence": 0.75,
+      "second_choice_subtopic_id": "O-BIO-04.2",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": "The question is about protein tests, which are not explicitly listed in the candidate subtopics but are part of the broader O‑BIO‑04.1 subtopic"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.1",
+      "confidence": 0.95,
+      "correct_option": "C",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "question_id": "o_level.biology.5090.2023.w.11.q017",
+  "status": "ok",
+  "question_explanation": "Interpret a pulse‑rate versus time graph to decide which person is fitter based on the magnitude of heart‑rate increase during exercise and the speed of recovery afterwards.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.2",
+    "subtopic_name": "Heart",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "The graph displays pulse (heart) rates of two individuals before, during and after a short bout of treadmill exercise.",
+      "Person Y shows a lower peak heart rate during exercise and a steeper decline back to baseline after exercise compared with Person X.",
+      "Syllabus (O-BIO-11.2) states that a fitter person’s heart rate rises less during exercise and recovers more quickly."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must read a line graph, compare the height of the peaks and the slope of the post‑exercise decline, and apply the concept that greater cardiovascular fitness results in a smaller rise in heart rate and faster recovery.",
+    "drivers": [
+      "graph_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The correct answer is provided in the mark‑scheme and the reasoning is clear; no ambiguity or extraction issues detected.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "graph_interpretation",
+      "conceptual_understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming a higher peak heart rate indicates higher fitness",
+      "Confusing the magnitude of heart‑rate increase with the speed of recovery"
+    ],
+    "keywords": [
+      "pulse",
+      "heart rate",
+      "exercise",
+      "recovery",
+      "fitness"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Person Y’s pulse rises to a lower peak during exercise and falls back to baseline more rapidly, indicating greater cardiovascular fitness.",
+    "solution_steps": [
+      "Read the graph to compare the peak pulse rates of Person X and Person Y during the exercise period.",
+      "Observe that Person Y’s peak is lower than Person X’s.",
+      "Compare the post‑exercise decline; Person Y’s line drops more steeply, reaching the pre‑exercise level sooner.",
+      "Conclude that the person with the lower rise and faster recovery (Person Y) is the fitter individual."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – a fitter person’s heart rate rises less, not more, during exercise.",
+      "B": "Incorrect – although a fitter person recovers faster, the fitter individual is Person Y, not X.",
+      "C": "Incorrect – Person Y is fitter but does not have a higher increase in heart rate.",
+      "D": "Correct – Person Y shows a smaller increase during exercise and a quicker return to baseline, the hallmark of better fitness."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and graph reference",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete graph with all axes, labels, and trend lines visible",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 4.3,
+          "matched_terms": [
+            "after",
+            "amount",
+            "during",
+            "each",
+            "exercise",
+            "heart",
+            "out",
+            "rate"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 3.65,
+          "matched_terms": [
+            "exercise",
+            "heart",
+            "pulse",
+            "rate"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 3.0,
+          "matched_terms": [
+            "after",
+            "amount",
+            "during",
+            "exercise",
+            "heart",
+            "rate"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.3",
+          "subtopic_name": "Mammalian hormones",
+          "score": 3.0,
+          "matched_terms": [
+            "carried",
+            "diagram",
+            "heart",
+            "more",
+            "rate",
+            "speed"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 2.3,
+          "matched_terms": [
+            "heart",
+            "out",
+            "rate",
+            "rates"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing pulse rates of person X (dashed line) and person Y (dotted line) over time with period of exercise marked",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and graph reference",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete graph with all axes, labels, and trend lines visible",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-11.1",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11.2",
+      "subtopic_id": "O-BIO-11.2",
+      "confidence": 0.98,
+      "correct_option": "D",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "EXPERT_CLASSIFIER_TAXONOMY_INVALID",
+        "FAST_EXPERT_TOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

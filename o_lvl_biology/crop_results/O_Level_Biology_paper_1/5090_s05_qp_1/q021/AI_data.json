@@ -1,0 +1,197 @@
+{
+  "question_id": "o_level.biology.5090.2005.s.1.q021",
+  "status": "ok",
+  "question_explanation": "The question tests the candidate’s understanding of why emphysema leads to severe breathlessness, focusing on the reduction of alveolar surface area for gas exchange.",
+  "classified_topics": {
+    "topic_id": "O-BIO-09",
+    "topic_name": "Human gas exchange",
+    "subtopic_id": "O-BIO-09.1",
+    "subtopic_name": "Gas exchange surfaces",
+    "confidence": 0.97,
+    "alternate_topics": [],
+    "evidence": [
+      "Emphysema destroys alveolar walls",
+      "Reduction in alveolar surface area impairs gas exchange",
+      "Breathlessness results from reduced oxygen uptake"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Requires recall of the pathological effect of emphysema on lung surface area and its link to breathlessness.",
+    "drivers": [
+      "recall",
+      "conceptual",
+      "trick_distractor"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard curriculum question; no immediate review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Tar coating alveoli causes breathlessness",
+      "Destruction of cilia causes severe breathlessness",
+      "Lung cancer is the cause of breathlessness in emphysema"
+    ],
+    "keywords": [
+      "emphysema",
+      "breathlessness",
+      "alveolar surface area",
+      "gas exchange",
+      "lung disease"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Emphysema destroys alveolar walls, reducing the surface area available for gas exchange and therefore impairs oxygen uptake, causing severe breathlessness.",
+    "solution_steps": [
+      "Recognise that emphysema is a disease affecting the lung parenchyma.",
+      "Identify that the pathological change is destruction of alveolar walls.",
+      "Understand that this reduces the total surface area for gas exchange.",
+      "Link reduced surface area to decreased oxygen uptake and resultant breathlessness."
+    ],
+    "option_explanations": {
+      "A": "Tar coating alveoli is not a feature of emphysema and does not explain breathlessness.",
+      "B": "Cilia destruction leads to mucus clearance problems, not the primary cause of breathlessness in emphysema.",
+      "C": "Cancer is a separate condition; emphysema‑related breathlessness is due to loss of alveolar surface area.",
+      "D": "Correct – loss of alveolar surface area reduces gas‑exchange efficiency, causing severe breathlessness."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 2.5,
+          "matched_terms": [
+            "alveoli",
+            "area",
+            "lungs",
+            "surface",
+            "trachea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 2.0,
+          "matched_terms": [
+            "emphysema",
+            "not",
+            "reduced",
+            "tar"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 1.5,
+          "matched_terms": [
+            "area",
+            "surface",
+            "why"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 1.0,
+          "matched_terms": [
+            "area",
+            "surface"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.0,
+          "matched_terms": [
+            "lungs",
+            "why"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.1",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

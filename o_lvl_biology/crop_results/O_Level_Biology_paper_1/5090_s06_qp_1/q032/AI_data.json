@@ -1,0 +1,249 @@
+{
+  "question_id": "o_level.biology.5090.2006.s.1.q032",
+  "status": "ok",
+  "question_explanation": "Interpret a graph of dissolved oxygen along a river to identify the stations where organic matter concentration is lowest, considering the impact of a sewage outflow.",
+  "classified_topics": {
+    "topic_id": "O-BIO-19",
+    "topic_name": "Relationships of organisms with one another and with the environment",
+    "subtopic_id": "O-BIO-19.4",
+    "subtopic_name": "Effects of humans on ecosystems",
+    "confidence": 0.95,
+    "alternate_topics": [],
+    "evidence": [
+      "The question refers to a sewage outflow (human activity) affecting dissolved oxygen levels in a river.",
+      "Students must infer that high dissolved oxygen indicates low organic matter, linking pollution to ecosystem impact.",
+      "This aligns with the syllabus description of effects of humans on ecosystems, particularly water pollution."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must read a graph, understand the inverse relationship between dissolved oxygen and organic matter, and apply that to choose the correct stations.",
+    "drivers": [
+      "graph_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 3,
+    "reasoning": "The question is of typical difficulty for the syllabus and does not require urgent review.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "graph_interpretation",
+      "data_interpretation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming high dissolved oxygen corresponds to high organic matter"
+    ],
+    "keywords": [
+      "oxygen concentration",
+      "organic matter",
+      "sewage outflow",
+      "river",
+      "eutrophication"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Stations 1 and 5 show the highest dissolved oxygen, indicating the lowest organic matter concentrations.",
+    "solution_steps": [
+      "Examine the graph and note the oxygen concentration at each station.",
+      "Identify the stations with the highest oxygen levels (1 and 5).",
+      "Recall that higher dissolved oxygen means less organic matter present.",
+      "Select the pair of stations with the highest oxygen – option A."
+    ],
+    "option_explanations": {
+      "A": "Stations 1 and 5 have the highest oxygen, so organic matter is lowest there.",
+      "B": "Stations 2 and 3 have lower oxygen, indicating higher organic matter.",
+      "C": "Stations 3 and 4 are not the highest oxygen stations.",
+      "D": "Station 4 has lower oxygen than station 1, so the pair is incorrect."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": false,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question and options visible"
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full graph visible"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.4",
+          "subtopic_name": "Effects of humans on ecosystems",
+          "score": 2.0,
+          "matched_terms": [
+            "after",
+            "concentration",
+            "oxygen",
+            "sewage"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.5,
+          "matched_terms": [
+            "after",
+            "each",
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 1.0,
+          "matched_terms": [
+            "concentration",
+            "concentrations"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.0,
+          "matched_terms": [
+            "graph",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 1.0,
+          "matched_terms": [
+            "after",
+            "oxygen"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph shows oxygen concentration vs station number. High oxygen at stations 1 and 5 implies low organic matter. Low oxygen at station 2 implies high organic matter.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question and options visible"
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full graph visible"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.4",
+      "confidence": 0.92,
+      "second_choice_subtopic_id": "O-BIO-19.3",
+      "second_choice_confidence": 0.35,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.2",
+      "confidence": 0.9,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "question_id": "o_level.biology.5090.2016.w.12.q031",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of the malaria transmission cycle, specifically how many blood meals an uninfected mosquito needs before it can transmit the parasite to a human.",
+  "classified_topics": {
+    "topic_id": "O-BIO-12",
+    "topic_name": "Disease and immunity",
+    "subtopic_id": "O-BIO-12.1",
+    "subtopic_name": "Disease",
+    "confidence": 0.95,
+    "alternate_topics": [],
+    "evidence": [
+      "Malaria is a disease caused by Plasmodium parasites transmitted by Anopheles mosquitoes.",
+      "The question asks about the number of mosquito blood meals required for transmission, which is a factual detail about the malaria transmission cycle.",
+      "This falls under the Disease subtopic of the syllabus."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The answer requires recalling a single factual detail about malaria transmission; no calculation or multi‑step reasoning is needed.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The answer is unambiguous and matches the mark scheme; no further review is required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Some students think one bite is sufficient; others confuse mosquito feeding with parasite development"
+    ],
+    "keywords": [
+      "malaria",
+      "mosquito",
+      "transmission",
+      "blood meal",
+      "parasite development"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The parasite must first develop inside the mosquito after the first blood meal; transmission occurs on the second bite.",
+    "solution_steps": [
+      "Mosquito feeds on an infected human and ingests the malaria parasite (first blood meal).",
+      "The parasite undergoes development (sporogony) inside the mosquito.",
+      "When the mosquito feeds again on a new human (second blood meal), it transmits the mature sporozoites."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – the parasite cannot be transmitted on the first bite because it has not yet developed inside the mosquito.",
+      "B": "Correct – two blood meals are required: one to acquire the parasite and a second to transmit it.",
+      "C": "Incorrect – transmission occurs after the second bite, not after three or more.",
+      "D": "Incorrect – more than two bites are not necessary for transmission."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 4.15,
+          "matched_terms": [
+            "blood",
+            "human",
+            "malarial",
+            "mosquito",
+            "parasite"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 2.15,
+          "matched_terms": [
+            "human",
+            "must",
+            "only"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 1.5,
+          "matched_terms": [
+            "blood",
+            "not",
+            "times"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 0.7,
+      "second_choice_subtopic_id": "O-BIO-11.4",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": "syllabus does not explicitly list malaria under disease subtopic"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 0.92,
+      "correct_option": "B",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

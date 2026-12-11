@@ -1,0 +1,198 @@
+{
+  "question_id": "o_level.biology.5090.2007.w.1.q015",
+  "status": "ok",
+  "question_explanation": "Identifies which major blood vessel carries the lowest concentration of carbon dioxide after muscular exercise.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.3",
+    "subtopic_name": "Blood vessels",
+    "confidence": 0.97,
+    "alternate_topics": [],
+    "evidence": [
+      "Question asks which specific blood vessel has the lowest CO₂ concentration after exercise.",
+      "Syllabus O-BIO-11.3 lists main blood vessels and expects knowledge of their function regarding gas transport.",
+      "Correct answer (pulmonary vein) is one of the vessels defined in O-BIO-11.3."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires simple factual recall of CO₂ levels in major vessels.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard factual recall; no ambiguity or special review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing arteries with veins",
+      "assuming all veins carry high CO₂"
+    ],
+    "keywords": [
+      "CO₂ concentration",
+      "pulmonary vein",
+      "blood vessels",
+      "exercise"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Pulmonary veins carry oxygenated blood leaving the lungs, which contains the lowest CO₂ after exercise.",
+    "solution_steps": [
+      "Identify the type of blood each listed vessel carries (arterial or venous).",
+      "Recall that arterial blood returning from systemic tissues (e.g., hepatic artery, renal artery, vena cava) is rich in CO₂.",
+      "Recall that pulmonary veins contain blood that has just been oxygenated in the lungs and therefore have the lowest CO₂.",
+      "Select the pulmonary vein as the vessel with the lowest CO₂ concentration."
+    ],
+    "option_explanations": {
+      "A": "The hepatic artery carries oxygen‑rich arterial blood to the liver; it still contains CO₂ from systemic circulation.",
+      "B": "Pulmonary veins carry oxygen‑rich blood from the lungs, which has the lowest CO₂ after exercise.",
+      "C": "The renal artery carries arterial blood to the kidneys, which is high in CO₂.",
+      "D": "The vena cava returns systemic venous blood to the heart and is high in CO₂."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 5.65,
+          "matched_terms": [
+            "artery",
+            "blood",
+            "cava",
+            "hepatic",
+            "pulmonary",
+            "renal",
+            "vein",
+            "vena"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 3.15,
+          "matched_terms": [
+            "blood",
+            "carbon",
+            "dioxide"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "concentration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.4",
+          "subtopic_name": "Effects of humans on ecosystems",
+          "score": 2.0,
+          "matched_terms": [
+            "after",
+            "carbon",
+            "concentration",
+            "dioxide"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.5,
+          "matched_terms": [
+            "after",
+            "blood",
+            "exercise"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-11.4",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

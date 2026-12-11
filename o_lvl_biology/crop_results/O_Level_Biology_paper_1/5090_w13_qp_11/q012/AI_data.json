@@ -1,0 +1,248 @@
+{
+  "question_id": "o_level.biology.5090.2013.w.11.q012",
+  "status": "ok",
+  "question_explanation": "Candidates must compare water uptake and loss rates for four shoots and decide which will wilt based on net water balance.",
+  "classified_topics": {
+    "topic_id": "O-BIO-07",
+    "topic_name": "Transport in flowering plants",
+    "subtopic_id": "O-BIO-07.2",
+    "subtopic_name": "Water uptake and transpiration",
+    "confidence": 0.96,
+    "alternate_topics": [
+      "O-BIO-07.1",
+      "O-BIO-03.2"
+    ],
+    "evidence": [
+      "The question provides rates of water uptake and water loss for shoots.",
+      "Wilting is caused by a net loss of water, which relates to transpiration and water uptake in plants.",
+      "The syllabus subtopic O-BIO-07.2 specifically covers water uptake and transpiration."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Students need to subtract loss from uptake for each shoot, interpret the net balance and select the shoot with the greatest negative balance.",
+    "drivers": [
+      "calculation",
+      "data_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard data‑interpretation question; no ambiguity or content issues identified.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "data manipulation",
+      "basic calculation",
+      "interpretation of water balance"
+    ],
+    "cognitive_level": "analysis",
+    "knowledge_type": "data_handling",
+    "common_misconceptions": [
+      "Assuming the shoot with the highest uptake wilts",
+      "Confusing absolute uptake or loss values with the net balance"
+    ],
+    "keywords": [
+      "water uptake",
+      "water loss",
+      "transpiration",
+      "wilting",
+      "net balance"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Shoot B has a net water loss (10 mm³/min uptake – 12 mm³/min loss = –2), making it the most likely to wilt.",
+    "solution_steps": [
+      "List uptake and loss rates for each shoot.",
+      "Calculate net balance = uptake – loss.",
+      "A: 14 – 13 = +1 (gain).",
+      "B: 10 – 12 = –2 (loss).",
+      "C: 5 – 5 = 0 (neutral).",
+      "D: 4 – 2 = +2 (gain).",
+      "Select the shoot with the greatest negative net balance – shoot B."
+    ],
+    "option_explanations": {
+      "A": "Net gain of water; unlikely to wilt.",
+      "B": "Net loss of water; most likely to wilt.",
+      "C": "No net change; stable, not the most wilted.",
+      "D": "Net gain of water; unlikely to wilt."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and table visible"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.1,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.2",
+          "subtopic_name": "Water uptake and transpiration",
+          "score": 3.6,
+          "matched_terms": [
+            "uptake",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.3",
+          "subtopic_name": "Sexual reproduction in plants",
+          "score": 2.5,
+          "matched_terms": [
+            "10",
+            "12",
+            "13",
+            "conditions",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 2.0,
+          "matched_terms": [
+            "different",
+            "loss",
+            "uptake",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 2.0,
+          "matched_terms": [
+            "13",
+            "14",
+            "loss",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.5,
+          "matched_terms": [
+            "most",
+            "results",
+            "table"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table showing water uptake and water loss rates for shoots A, B, C, and D",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and table visible"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-07",
+      "subtopic_id": "O-BIO-07.2",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-07.1",
+      "second_choice_confidence": 0.2,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.2",
+      "confidence": 0.95,
+      "correct_option": "B",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

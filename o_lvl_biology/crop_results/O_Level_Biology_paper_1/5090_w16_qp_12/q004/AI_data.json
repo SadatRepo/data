@@ -1,0 +1,192 @@
+{
+  "question_id": "o_level.biology.5090.2016.w.12.q004",
+  "status": "ok",
+  "question_explanation": "The question asks why starch digestion ceases in the stomach, requiring knowledge that the acidic pH denatures amylase.",
+  "classified_topics": {
+    "topic_id": "O-BIO-05",
+    "topic_name": "Enzymes",
+    "subtopic_id": "O-BIO-05.2",
+    "subtopic_name": "Effects of temperature and pH",
+    "confidence": 0.99,
+    "evidence": [
+      "Starch digestion stops in the stomach because the acidic pH denatures amylase, an effect of pH on enzyme activity."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The answer is a straightforward recall of the effect of stomach acidity on amylase activity.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The mark‑scheme answer is clear and unambiguous; no further review is needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "All digestion occurs in the stomach",
+      "Stomach cells produce amylase"
+    ],
+    "keywords": [
+      "starch digestion",
+      "amylase",
+      "pH",
+      "stomach acid"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Stomach acid denatures amylase, stopping starch digestion there.",
+    "solution_steps": [
+      "Identify the enzyme responsible for starch digestion (amylase).",
+      "Recall that amylase works best at near‑neutral pH.",
+      "Note that the stomach environment is highly acidic (pH ≈ 2).",
+      "Conclude that the acidic pH alters the enzyme’s shape (denaturation) and inactivates it."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – not all starch is digested before the stomach; some reaches the duodenum.",
+      "B": "Incorrect – the issue is not the absence of amylase production in the stomach, but its inactivation by acid.",
+      "C": "Correct – the low pH in the stomach changes the shape of amylase, rendering it inactive.",
+      "D": "Incorrect – stomach temperature (~37 °C) is within the normal range for enzyme activity."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.3,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.2",
+          "subtopic_name": "Effects of temperature and pH",
+          "score": 4.8,
+          "matched_terms": [
+            "ph",
+            "shape",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 4.5,
+          "matched_terms": [
+            "amylase",
+            "before",
+            "digested",
+            "digestion",
+            "duodenum",
+            "mouth",
+            "starch",
+            "stomach",
+            "why"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.2",
+          "subtopic_name": "Organisation of cells",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.3",
+          "subtopic_name": "Specialised cells and microscopy",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 2.3,
+          "matched_terms": [
+            "cells",
+            "do",
+            "not",
+            "ph"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.3",
+      "confidence": 0.78,
+      "second_choice_subtopic_id": "O-BIO-05.2",
+      "second_choice_confidence": 0.22,
+      "uncertainty_reason": "Overlap between digestion and enzyme pH effect"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-05",
+      "subtopic_id": "O-BIO-05.2",
+      "confidence": 0.99,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

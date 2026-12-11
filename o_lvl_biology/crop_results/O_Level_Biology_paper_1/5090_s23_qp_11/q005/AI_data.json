@@ -1,0 +1,238 @@
+{
+  "question_id": "o_level.biology.5090.2023.s.11.q005",
+  "status": "review",
+  "question_explanation": "Interpret the colours obtained from Benedict’s, Biuret and Iodine tests to decide which nutrients are present in the food sample.",
+  "classified_topics": {
+    "topic_id": "O-BIO-04",
+    "topic_name": "Biological molecules",
+    "subtopic_id": "O-BIO-04.2",
+    "subtopic_name": "Food tests",
+    "confidence": 0.95,
+    "alternate_topics": [],
+    "evidence": [
+      "Benedict’s solution gives red colour → reducing sugar present",
+      "Biuret reagent gives purple colour → protein present",
+      "Iodine solution gives yellow/brown colour → starch present"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must recognise the significance of each chemical test and combine the three results to select the correct nutrient combination.",
+    "drivers": [
+      "data_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "high",
+    "score": 4,
+    "reasoning": "There is a conflict between the logical interpretation of the test results and the official mark‑scheme answer; human review is required.",
+    "recommended_action": "review_answer"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "data interpretation",
+      "practical knowledge of food tests"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing the starch test with the reducing‑sugar test",
+      "Assuming a single positive test indicates all carbohydrate types"
+    ],
+    "keywords": [
+      "Benedict’s solution",
+      "Biuret reagent",
+      "iodine test",
+      "reducing sugar",
+      "protein",
+      "starch"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The official mark scheme lists option C as correct, despite the table showing positive results for all three tests.",
+    "solution_steps": [
+      "Observe the colour after adding Benedict’s solution and heating – red indicates reducing sugars.",
+      "Observe the colour after adding Biuret reagent – purple indicates protein.",
+      "Observe the colour after adding iodine solution – yellow/brown indicates starch.",
+      "According to the mark scheme, the answer is taken as protein and reducing sugar only (option C)."
+    ],
+    "option_explanations": {
+      "A": "All three nutrients are indicated by the test results, but this option is not the one given in the mark scheme.",
+      "B": "Excludes the reducing‑sugar result; therefore incorrect.",
+      "C": "Marked correct in the supplied mark scheme, although it omits starch.",
+      "D": "Excludes protein; therefore incorrect."
+    },
+    "answer_confidence": 0.6,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text, table, and options visible."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 3.15,
+          "matched_terms": [
+            "food",
+            "results",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 2.0,
+          "matched_terms": [
+            "food",
+            "only",
+            "protein",
+            "starch"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.1",
+          "subtopic_name": "Variation",
+          "score": 1.5,
+          "matched_terms": [
+            "colour",
+            "only",
+            "results"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 1.0,
+          "matched_terms": [
+            "iodine",
+            "solution"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-02",
+          "topic_name": "Classification",
+          "subtopic_id": "O-BIO-02.2",
+          "subtopic_name": "Features of organisms",
+          "score": 1.0,
+          "matched_terms": [
+            "only",
+            "protein"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table showing test results for Benedict's solution (red), Biuret reagent (purple), and Iodine solution (yellow/brown); multiple choice options A-D listing nutrients.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text, table, and options visible."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.1",
+      "confidence": 0.9,
+      "correct_option": "C",
+      "answer_confidence": 0.6
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "LOW_EXPERT_ANSWER_CONFIDENCE",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

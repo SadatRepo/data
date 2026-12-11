@@ -1,0 +1,337 @@
+{
+  "question_id": "o_level.biology.5090.2006.s.1.q033",
+  "status": "warning",
+  "question_explanation": "Identify which diagram correctly shows the two daughter cells produced after a single mitotic division of a parent cell.",
+  "classified_topics": {
+    "topic_id": "O-BIO-16",
+    "topic_name": "Development of organisms and continuity of life",
+    "subtopic_id": "O-BIO-16.1",
+    "subtopic_name": "Nuclear division",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks for the product of one mitotic division, which directly tests understanding of chromosome number maintenance during nuclear division (mitosis).",
+      "Syllabus O-BIO-16.1 explicitly requires description of mitosis and that chromosome number is maintained."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must recall that mitosis yields two genetically identical daughter cells with the same chromosome number as the parent and interpret the diagrams to choose the correct one.",
+    "drivers": [
+      "recall",
+      "conceptual",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question is clear, the correct answer is unambiguous in the mark scheme, and there are no extraction or visual‑crop issues.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "diagram_interpretation",
+      "conceptual_understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming chromosome number doubles in daughter cells after mitosis"
+    ],
+    "keywords": [
+      "mitosis",
+      "chromosomes",
+      "daughter cells",
+      "cell division"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Mitosis produces two daughter cells each containing the same number of chromosomes as the parent cell; option B correctly depicts this.",
+    "solution_steps": [
+      "Observe the original diagram: the parent cell contains four chromosomes (two homologous pairs).",
+      "Recall that mitosis results in two genetically identical daughter cells, each retaining the original chromosome number (four chromosomes, two pairs).",
+      "Examine each answer diagram and count the chromosomes shown in each daughter cell.",
+      "Select the diagram that shows two cells each with four chromosomes (two pairs)."
+    ],
+    "option_explanations": {
+      "A": "Shows two cells each with only two chromosomes (half the original number); this would be the result of meiosis, not mitosis.",
+      "B": "Shows two cells each with four chromosomes (two pairs), matching the chromosome number of the parent cell – the correct outcome of mitosis.",
+      "C": "Shows the correct number of chromosomes but the chromosomes are not identical in shape/size, contradicting the fact that mitotic daughter cells are genetically identical.",
+      "D": "Shows each daughter cell with four chromosomes but the diagram suggests duplication of the whole set (appears as eight chromosomes total), implying a doubling rather than maintenance of chromosome number."
+    },
+    "answer_confidence": 0.98,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": true,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "rejected",
+    "question_complete": "true",
+    "all_required_visuals_present": "true",
+    "issues": [
+      "REQUIRED_CROP_CONTENT_MISSING"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "notes": "Full question text and diagram visible.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "notes": "Complete cell diagram with 4 chromosomes visible.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "Option A",
+        "filename": "option_A.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "notes": "Complete option A showing 2 daughter cells with 2 chromosomes each.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "Option B",
+        "filename": "option_B.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "notes": "Complete option B showing 2 daughter cells with 4 chromosomes each.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "Option C",
+        "filename": "option_C.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "notes": "Complete option C showing 2 daughter cells with 2 chromosomes each, but chromosomes differ.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "Option D",
+        "filename": "option_D.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "notes": "Complete option D showing 2 daughter cells with 4 chromosomes each.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.1",
+          "subtopic_name": "Nuclear division",
+          "score": 3.65,
+          "matched_terms": [
+            "cell",
+            "chromosomes",
+            "division",
+            "mitosis"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 2.15,
+          "matched_terms": [
+            "cell"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.1",
+          "subtopic_name": "Respiration",
+          "score": 1.0,
+          "matched_terms": [
+            "cell",
+            "division"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.3",
+          "subtopic_name": "Inheritance",
+          "score": 1.0,
+          "matched_terms": [
+            "cell",
+            "chromosomes"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 0.5,
+          "matched_terms": [
+            "cell"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Parent cell contains 4 chromosomes (2 pairs). Mitosis results in 2 daughter cells, each with 2 chromosomes (1 pair), identical to the parent.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "rejected",
+        "question_complete": "true",
+        "all_required_visuals_present": "true",
+        "issues": [
+          "REQUIRED_CROP_CONTENT_MISSING"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "notes": "Full question text and diagram visible.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "notes": "Complete cell diagram with 4 chromosomes visible.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "Option A",
+            "filename": "option_A.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "notes": "Complete option A showing 2 daughter cells with 2 chromosomes each.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "Option B",
+            "filename": "option_B.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "notes": "Complete option B showing 2 daughter cells with 4 chromosomes each.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "Option C",
+            "filename": "option_C.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "notes": "Complete option C showing 2 daughter cells with 2 chromosomes each, but chromosomes differ.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "Option D",
+            "filename": "option_D.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "notes": "Complete option D showing 2 daughter cells with 4 chromosomes each.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-16",
+      "subtopic_id": "O-BIO-16.1",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.95,
+      "correct_option": "B",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "AI_CROP_REVIEW_REJECTED",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REJECTED"
+    ]
+  }
+}

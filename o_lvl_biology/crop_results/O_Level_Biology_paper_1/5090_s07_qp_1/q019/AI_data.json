@@ -1,0 +1,255 @@
+{
+  "question_id": "o_level.biology.5090.2007.s.1.q019",
+  "status": "ok",
+  "question_explanation": "Identify whether the biceps and triceps are contracted or relaxed when an athlete holds a dipped (arm‑extended) position.",
+  "classified_topics": {
+    "topic_id": "O-BIO-01",
+    "topic_name": "Cells",
+    "subtopic_id": "O-BIO-01.3",
+    "subtopic_name": "Specialised cells and microscopy",
+    "confidence": 0.9,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks which muscle (biceps or triceps) is contracted or relaxed while an athlete holds a dipped position.",
+      "Muscles are specialised cells that contract to produce movement; this falls under the syllabus subtopic dealing with specialised cells.",
+      "No other syllabus subtopic (e.g., nervous system) directly addresses the state of muscle contraction/relaxation in a static pose.",
+      "Therefore the narrowest appropriate subtopic is O-BIO-01.3 – specialised cells (muscle cells)."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must interpret the diagram to determine elbow position, apply knowledge of agonist‑antagonist muscle actions, and select the correct combination from a table.",
+    "drivers": [
+      "conceptual",
+      "diagram_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The correct answer is provided in the mark scheme and the question is unambiguous; no urgent review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identify muscle action (contracted/relaxed) in a given posture",
+      "understand agonist‑antagonist relationships of upper‑limb muscles",
+      "interpret a diagram and table to answer a biology question"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Both biceps and triceps contract simultaneously in a dip position",
+      "Assuming the dip position involves a flexed elbow rather than an extended elbow"
+    ],
+    "keywords": [
+      "biceps",
+      "triceps",
+      "dipped position",
+      "muscle contraction",
+      "agonist",
+      "antagonist",
+      "elbow extension"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "In the dipped position the elbow is extended, so the triceps must contract to keep the arm straight while the biceps, the antagonist, remain relaxed.",
+    "solution_steps": [
+      "Examine the figure to see that the athlete’s elbows are straight (extended).",
+      "Recall that the triceps brachii extends the elbow, whereas the biceps brachii flexes it.",
+      "Therefore, to maintain an extended elbow the triceps must be contracted and the biceps relaxed.",
+      "Select the option that matches this combination."
+    ],
+    "option_explanations": {
+      "A": "Both muscles contracted – impossible because they are antagonists; only the extensor (triceps) should be active.",
+      "B": "Biceps contracted and triceps relaxed – would flex the elbow, not maintain the dip.",
+      "C": "Biceps relaxed and triceps contracted – correct; the triceps extends the elbow while the biceps is inactive.",
+      "D": "Both muscles relaxed – the arm would not be held in position without the triceps contracting."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full question text, diagram, and table are visible.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Diagram of athlete holding bar is complete and readable.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.1",
+          "subtopic_name": "Enzyme action",
+          "score": 2.15,
+          "matched_terms": [
+            "action"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.0,
+          "matched_terms": [
+            "diagrams",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.1",
+          "subtopic_name": "Mammalian nervous system",
+          "score": 1.0,
+          "matched_terms": [
+            "action",
+            "diagrams"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 0.5,
+          "matched_terms": [
+            "diagrams"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 0.5,
+          "matched_terms": [
+            "diagrams"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Question 19 asks about the actions of the biceps and triceps in a 'dipped' position held by an athlete. The visual includes a diagram of the athlete and a table with four options (A-D) describing muscle actions.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full question text, diagram, and table are visible.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Diagram of athlete holding bar is complete and readable.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.1",
+      "confidence": 0.6,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": "Syllabus does not contain a dedicated subtopic for muscle action; closest fit is mammalian nervous system"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.9,
+      "correct_option": "C",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "LOW_FAST_CLASSIFIER_CONFIDENCE",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

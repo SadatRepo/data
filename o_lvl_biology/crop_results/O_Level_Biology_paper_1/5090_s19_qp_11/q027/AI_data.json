@@ -1,0 +1,195 @@
+{
+  "question_id": "o_level.biology.5090.2019.s.11.q027",
+  "status": "ok",
+  "question_explanation": "Identify which of the listed foods are produced by bacteria rather than by yeast.",
+  "classified_topics": {
+    "topic_id": "O-BIO-18",
+    "topic_name": "Biotechnology and genetic modification",
+    "subtopic_id": "O-BIO-18.1",
+    "subtopic_name": "Biotechnology",
+    "confidence": 0.95,
+    "alternate_topics": [],
+    "evidence": [
+      "Bacteria are used in biotechnology to produce cheese and yogurt.",
+      "Yeast (a fungus) is used to produce alcohol and bread, not bacteria."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Simple recall of which foods are produced by bacteria versus yeast.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is clear, answer is unambiguous and matches the mark scheme.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall facts about microorganisms used in food production"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing yeast with bacteria for food production"
+    ],
+    "keywords": [
+      "bacteria",
+      "fermentation",
+      "cheese",
+      "yogurt",
+      "alcohol",
+      "bread"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Cheese and yogurt are produced by bacterial fermentation, whereas alcohol and bread are produced by yeast (fungi).",
+    "solution_steps": [
+      "Recall that bacteria are used to make fermented dairy products such as cheese and yogurt.",
+      "Recall that yeast, a fungus, is used to make alcoholic drinks and to leaven bread.",
+      "Match the items: 1 (alcohol) – yeast, 2 (bread) – yeast, 3 (cheese) – bacteria, 4 (yogurt) – bacteria.",
+      "Select the option that lists only the items produced by bacteria: option C (3 and 4 only)."
+    ],
+    "option_explanations": {
+      "A": "Includes bread and alcohol which are not produced by bacteria.",
+      "B": "Adds alcohol, which is produced by yeast, not bacteria.",
+      "C": "Correctly lists only cheese and yogurt, both bacterial products.",
+      "D": "Excludes cheese, which is also a bacterial product."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 2.5,
+          "matched_terms": [
+            "bacteria",
+            "can",
+            "not",
+            "only",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.1",
+          "subtopic_name": "Biotechnology",
+          "score": 2.0,
+          "matched_terms": [
+            "alcohol",
+            "bacteria",
+            "bread",
+            "can"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.5",
+          "subtopic_name": "Conservation",
+          "score": 2.0,
+          "matched_terms": [
+            "can",
+            "not",
+            "produced",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-02",
+          "topic_name": "Classification",
+          "subtopic_id": "O-BIO-02.2",
+          "subtopic_name": "Features of organisms",
+          "score": 1.5,
+          "matched_terms": [
+            "can",
+            "only",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 1.0,
+          "matched_terms": [
+            "can",
+            "using"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-02",
+      "subtopic_id": "O-BIO-02.2",
+      "confidence": 0.9,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

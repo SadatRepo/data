@@ -1,0 +1,195 @@
+{
+  "question_id": "o_level.biology.5090.2022.w.11.q027",
+  "status": "ok",
+  "question_explanation": "The item tests knowledge of the activity most strongly associated with causing lung disease, focusing on the health effects of cigarette smoking.",
+  "classified_topics": {
+    "topic_id": "O-BIO-09",
+    "topic_name": "Human gas exchange",
+    "subtopic_id": "O-BIO-09.3",
+    "subtopic_name": "Effects of smoking",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks which activity is most likely to cause lung disease.",
+      "Option D (smoking cigarettes) is directly linked to lung disease in the syllabus under Effects of smoking.",
+      "The syllabus subtopic O-BIO-09.3 specifically covers the impact of smoking on the respiratory system."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires recall of the specific health risk (lung disease) associated with cigarette smoking.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard multiple‑choice question with a clear, unambiguous answer; low review priority.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing alcohol or antibiotics as major causes of lung disease"
+    ],
+    "keywords": [
+      "lung disease",
+      "smoking",
+      "cigarettes",
+      "effects of smoking"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Cigarette smoking is the leading cause of chronic lung diseases such as chronic bronchitis and emphysema.",
+    "solution_steps": [
+      "Identify which activity listed is known to cause lung disease.",
+      "Recall that smoking cigarettes damages the respiratory tract and is the primary risk factor for lung disease."
+    ],
+    "option_explanations": {
+      "A": "Excessive use of antibiotics can cause resistance but does not directly cause lung disease.",
+      "B": "Excessive alcohol consumption mainly affects the liver and nervous system, not the lungs.",
+      "C": "Heroin injection can lead to infections but is not a primary cause of lung disease.",
+      "D": "Smoking cigarettes damages alveolar walls and airways, leading to chronic lung disease."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.8,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 6.6,
+          "matched_terms": [
+            "activity",
+            "exchange",
+            "gas",
+            "system"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 5.8,
+          "matched_terms": [
+            "alcohol",
+            "consumption",
+            "disease",
+            "excessive",
+            "lung",
+            "not",
+            "smoking"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 3.95,
+          "matched_terms": [
+            "antibiotics",
+            "disease",
+            "not",
+            "use"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.3",
+          "subtopic_name": "Effects of smoking",
+          "score": 3.4,
+          "matched_terms": [
+            "exchange",
+            "gas",
+            "smoking"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 2.8,
+          "matched_terms": [
+            "most",
+            "not",
+            "system"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.3",
+      "confidence": 0.99,
+      "correct_option": "D",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

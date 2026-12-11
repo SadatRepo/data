@@ -1,0 +1,236 @@
+{
+  "question_id": "o_level.biology.5090.2023.s.11.q017",
+  "status": "ok",
+  "question_explanation": "The question asks candidates to identify the correct set of blood pressure values for the pulmonary artery, capillaries and vein, testing knowledge of the normal pressure gradient in the pulmonary circuit.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.3",
+    "subtopic_name": "Blood vessels",
+    "confidence": 0.97,
+    "alternate_topics": [],
+    "evidence": [
+      "blood pressure in pulmonary artery, pulmonary capillaries, pulmonary vein",
+      "requires knowledge of pressure gradient in different blood vessels"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The task requires recalling the physiological order of pressures in the pulmonary circuit and interpreting a simple table of values; no calculations are needed.",
+    "drivers": [
+      "conceptual",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is straightforward, the correct answer is clearly indicated in the mark scheme, and there are no ambiguities or extraction issues.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "application",
+      "data_interpretation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming higher venous pressure than arterial",
+      "Confusing pulmonary with systemic circulation pressures"
+    ],
+    "keywords": [
+      "blood pressure",
+      "pulmonary circulation",
+      "artery",
+      "capillaries",
+      "vein"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "In the pulmonary circuit arterial pressure is highest, drops in the capillaries, and is lowest in the vein.",
+    "solution_steps": [
+      "Recall that blood pressure falls as blood moves from arteries → capillaries → veins.",
+      "Compare each option to the expected decreasing sequence.",
+      "Option A shows a decreasing order (14 kPa > 8 kPa > 5 kPa) which matches the physiological pattern.",
+      "Options B, C and D violate the normal pressure gradient and are therefore incorrect."
+    ],
+    "option_explanations": {
+      "A": "Correct: 14 kPa (artery) > 8 kPa (capillaries) > 5 kPa (vein) reflects the normal decline in pressure.",
+      "B": "Incorrect: venous pressure (8 kPa) is higher than capillary pressure (5 kPa), which contradicts physiology.",
+      "C": "Incorrect: pressures increase from artery to vein, opposite to the normal pattern.",
+      "D": "Incorrect: arterial pressure (5 kPa) is too low and the sequence does not follow the expected gradient."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "A (14 kPa, 8 kPa, 5 kPa)"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question and table are visible and readable.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 4.65,
+          "matched_terms": [
+            "artery",
+            "blood",
+            "capillaries",
+            "pressure",
+            "pulmonary",
+            "vein"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "capillaries"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 1.5,
+          "matched_terms": [
+            "blood",
+            "capillaries",
+            "pressure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.0,
+          "matched_terms": [
+            "blood",
+            "pressure"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "A table presenting four multiple-choice options (A-D) with blood pressure values in kPa for the pulmonary artery, pulmonary capillaries, and pulmonary vein.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question and table are visible and readable.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-11.4",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 0.99,
+      "correct_option": "A",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

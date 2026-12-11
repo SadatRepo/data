@@ -1,0 +1,252 @@
+{
+  "question_id": "o_level.biology.5090.2024.s.12.q002",
+  "status": "ok",
+  "question_explanation": "Identify the set of microscopic characteristics that indicate the plant pathogen could be a fungus, based on cell structure features.",
+  "classified_topics": {
+    "topic_id": "O-BIO-01",
+    "topic_name": "Cells",
+    "subtopic_id": "O-BIO-01.1",
+    "subtopic_name": "Cell structure and function",
+    "confidence": 1,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks which microscopic observations indicate the organism could be a fungus.",
+      "Fungal cells are characterised by long, thread‑like hyphae, lack of chloroplasts, presence of a cell wall, and a nucleus surrounded by a membrane.",
+      "These are all aspects of cell structure, which falls under O-BIO-01.1."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The task requires recalling typical fungal cell features and matching them to a table; no complex reasoning is needed.",
+    "drivers": [
+      "recall",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question is clear, the answer is unambiguous and matches the mark‑scheme.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall of cell features",
+      "table interpretation"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "definition",
+    "common_misconceptions": [
+      "Confusing fungal pathogens with bacterial or algal pathogens that may have chloroplasts.",
+      "Assuming all disease‑causing organisms have cell walls."
+    ],
+    "keywords": [
+      "fungus",
+      "hyphae",
+      "cell wall",
+      "chloroplasts",
+      "nucleus membrane"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Option A shows the combination of long, thread‑like structure, no chloroplasts, presence of cell walls and a membrane‑bound nucleus – all characteristic of fungi.",
+    "solution_steps": [
+      "Recall the typical microscopic features of fungi (hyphae, no chloroplasts, cell wall, nucleus with membrane).",
+      "Examine each option in the table for those four features.",
+      "Select the option that contains all four fungal traits."
+    ],
+    "option_explanations": {
+      "A": "Correct – displays all fungal characteristics.",
+      "B": "Incorrect – missing one or more key fungal traits.",
+      "C": "Incorrect – includes features not typical of fungi.",
+      "D": "Incorrect – does not match the full set of fungal characteristics."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and table visible."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 4.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 8.8,
+          "matched_terms": [
+            "cell",
+            "chloroplasts",
+            "examined",
+            "into",
+            "membrane",
+            "microscope",
+            "observations",
+            "organism",
+            "structure",
+            "they"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 4.3,
+          "matched_terms": [
+            "causing",
+            "disease",
+            "into",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 4.15,
+          "matched_terms": [
+            "chloroplasts",
+            "into",
+            "leaves",
+            "plants",
+            "structure",
+            "then",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.3",
+          "subtopic_name": "Translocation",
+          "score": 3.65,
+          "matched_terms": [
+            "cell",
+            "long",
+            "not",
+            "plants",
+            "structure",
+            "walls"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 3.15,
+          "matched_terms": [
+            "cell",
+            "into",
+            "membrane",
+            "plants",
+            "using"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "A table with four columns describing biological characteristics (long and thread-like structure, chloroplasts not present, cell walls present, nuclei surrounded by a membrane) and four rows labeled A, B, C, D containing checkmarks and crosses.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and table visible."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 1,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

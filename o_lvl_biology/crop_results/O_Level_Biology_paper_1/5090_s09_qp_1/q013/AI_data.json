@@ -1,0 +1,259 @@
+{
+  "question_id": "o_level.biology.5090.2009.s.1.q013",
+  "status": "ok",
+  "question_explanation": "Interpret a pressure‑time graph of the left heart to determine whether the atrio‑ventricular and semi‑lunar valves are open or closed between points W and X.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.2",
+    "subtopic_name": "Heart",
+    "confidence": 0.96,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks about the state (open/closed) of the atrio‑ventricular and semi‑lunar valves during a specific interval of a pressure‑time graph of the left side of the heart.",
+      "Syllabus O‑BIO‑11.2 explicitly requires candidates to describe the functioning of the heart in terms of the contraction of atrial and ventricular muscles and the action of the valves in a heartbeat."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must read the graph, understand pressure relationships that control valve opening, and apply that knowledge to choose the correct valve state.",
+    "drivers": [
+      "graph_interpretation",
+      "table_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard curriculum question with clear wording and no apparent errors.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "graph_interpretation",
+      "table_interpretation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing the timing of atrio‑ventricular valve closure with ventricular contraction.",
+      "Assuming the semi‑lunar valve opens as soon as ventricular pressure begins to rise."
+    ],
+    "keywords": [
+      "heart",
+      "atrioventricular valve",
+      "semilunar valve",
+      "isovolumetric contraction",
+      "pressure graph"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Between points W and X the atrial pressure is lower than ventricular pressure (so the AV valve is closed) and ventricular pressure has not yet exceeded aortic pressure (so the semi‑lunar valve is also closed).",
+    "solution_steps": [
+      "Identify the atrial, ventricular and aortic pressure curves on the graph.",
+      "Observe that between W and X the atrial pressure remains low while ventricular pressure is rising but still below aortic pressure.",
+      "Conclude the atrio‑ventricular valve is closed because atrial pressure < ventricular pressure.",
+      "Conclude the semi‑lunar valve is closed because ventricular pressure < aortic pressure.",
+      "Select the option that states both valves are closed."
+    ],
+    "option_explanations": {
+      "A": "Both valves are closed – this matches the pressure relationships during the isovolumetric contraction phase.",
+      "B": "Semi‑lunar valve would be open only after ventricular pressure exceeds aortic pressure, which has not happened yet.",
+      "C": "AV valve would be open only when atrial pressure exceeds ventricular pressure, which is not the case between W and X.",
+      "D": "Both valves cannot be open simultaneously during this interval."
+    },
+    "answer_confidence": 0.98,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and table visible",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full graph with all labels and points visible",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 3.15,
+          "matched_terms": [
+            "heart",
+            "left",
+            "valves"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.0,
+          "matched_terms": [
+            "during",
+            "heart",
+            "pressure",
+            "valves"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 1.5,
+          "matched_terms": [
+            "between",
+            "changes",
+            "pressure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.1",
+          "subtopic_name": "Circulatory system",
+          "score": 1.5,
+          "matched_terms": [
+            "heart",
+            "pressure",
+            "valves"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 1.5,
+          "matched_terms": [
+            "heart",
+            "pressure",
+            "valves"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing pressure changes in left heart with points W and X; table with valve options A-D",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and table visible",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full graph with all labels and points visible",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-11.1",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 0.95,
+      "correct_option": "A",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "question_id": "o_level.biology.5090.2014.w.11.q030",
+  "status": "ok",
+  "question_explanation": "The question asks which biochemical process in the nitrogen cycle is represented by the unlabeled step X in the diagram.",
+  "classified_topics": {
+    "topic_id": "O-BIO-19",
+    "topic_name": "Relationships of organisms with one another and with the environment",
+    "subtopic_id": "O-BIO-19.2",
+    "subtopic_name": "Nutrient cycles",
+    "confidence": 0.99,
+    "evidence": [
+      "Diagram shows flow of nitrogen from atmospheric N2 through a step labelled X before converting to amino acids",
+      "Process X corresponds to the conversion of atmospheric nitrogen into a usable form"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Candidate must recognise the nitrogen cycle pathway and identify nitrogen fixation as the step that links atmospheric nitrogen to plant nitrogen",
+    "drivers": [
+      "diagram_interpretation",
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Answer is straightforward, no ambiguities or extraction issues detected",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "conceptual understanding"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing nitrogen fixation with nitrification or decomposition",
+      "thinking nitrogen fixation only occurs in roots"
+    ],
+    "keywords": [
+      "nitrogen cycle",
+      "nitrogen fixation",
+      "atmospheric nitrogen",
+      "ammonia",
+      "nitrates"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Process X is the step that converts atmospheric N₂ to a form usable by plants, i.e. nitrogen fixation",
+    "solution_steps": [
+      "Identify the flow from nitrogen in air to amino acids in plants via X",
+      "Determine which nitrogen‑cycle step occurs between N₂ and useable nitrogen forms",
+      "Recognise this as nitrogen fixation"
+    ],
+    "option_explanations": {
+      "A": "Decomposition releases ammonia from animal protein via death and decay; it does not directly link atmospheric nitrogen and plant amino acids",
+      "B": "Nitrification converts ammonia to nitrate; it occurs after ammonification, not directly from atmospheric N₂",
+      "C": "Nitrogen fixation is the process of reducing atmospheric N₂ to ammonia or nitrate, making nitrogen available for amino acid synthesis",
+      "D": "Photosynthesis is unrelated to nitrogen conversion"
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "C nitrogen fixation (process that converts atmospheric nitrogen into a form usable by organisms)"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question and diagram visible",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Diagram clearly visible and complete",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.2",
+          "subtopic_name": "Nutrient cycles",
+          "score": 3.0,
+          "matched_terms": [
+            "cycle",
+            "decomposition",
+            "fixation",
+            "nitrification",
+            "nitrogen",
+            "photosynthesis"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 2.65,
+          "matched_terms": [
+            "photosynthesis",
+            "process"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 1.0,
+          "matched_terms": [
+            "nitrogen",
+            "some"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.2",
+          "subtopic_name": "Mammalian sense organs",
+          "score": 1.0,
+          "matched_terms": [
+            "diagram",
+            "some"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 1.0,
+          "matched_terms": [
+            "cycle",
+            "some"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of nitrogen cycle showing 'nitrogen in air', 'nitrates', 'ammonia', 'amino acids in plants', 'animal protein', 'death and decay', and 'process X' connecting 'nitrogen in air' to 'amino acids in plants'. Options A-D listed below.",
+      "missing_or_ambiguous": [
+        "None"
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question and diagram visible",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Diagram clearly visible and complete",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.2",
+      "confidence": 0.99,
+      "correct_option": "C",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "question_id": "o_level.biology.5090.2007.w.1.q014",
+  "status": "ok",
+  "question_explanation": "Identify the correct function (direction of blood flow) for each of the four numbered vessels shown in a vertical section of the heart.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.3",
+    "subtopic_name": "Blood vessels",
+    "confidence": 0.96,
+    "alternate_topics": [
+      "O-BIO-11.1"
+    ],
+    "evidence": [
+      "question asks for functions of numbered blood vessels in a heart diagram",
+      "options map vessel numbers to directions of blood flow (to body, to lungs, from lungs, from body)",
+      "syllabus scope for O-BIO-11.3 includes naming main blood vessels and their functions"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must interpret a heart diagram, recognise the four major vessels and recall their respective blood flow directions.",
+    "drivers": [
+      "diagram_interpretation",
+      "table_interpretation",
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The mark‑scheme answer is clear and the visual information is unambiguous; no further review required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identify functions of major blood vessels",
+      "recall circulatory pathways"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing the pulmonary artery (carries deoxygenated blood to lungs) with the pulmonary vein (carries oxygenated blood from lungs)",
+      "assuming all vessels carry oxygenated blood"
+    ],
+    "keywords": [
+      "aorta",
+      "pulmonary artery",
+      "pulmonary vein",
+      "vena cava",
+      "heart"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "In the diagram vessel 3 is the aorta (carries blood to the body), vessel 1 is the pulmonary artery (carries blood to the lungs), vessel 4 is the pulmonary vein (carries blood from the lungs), and vessel 2 is the vena cava (carries blood from the body).",
+    "solution_steps": [
+      "Locate the four numbered vessels in the heart diagram.",
+      "Identify each vessel by its anatomical position: aorta, pulmonary artery, pulmonary vein, and vena cava.",
+      "Match each vessel to its correct direction of blood flow using knowledge of the double circulation.",
+      "Select the option that lists the directions in the order 3‑1‑4‑2."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – assigns vessel 4 to carry blood from the body, but vessel 4 is the pulmonary vein (from lungs).",
+      "B": "Incorrect – places vessel 3 as carrying blood to the body (correct) but also assigns vessel 3 to carry blood from the lungs, which is wrong.",
+      "C": "Incorrect – swaps the vena cava (vessel 2) with the pulmonary artery (vessel 1).",
+      "D": "Correct – vessel 3 (aorta) to body, vessel 1 (pulmonary artery) to lungs, vessel 4 (pulmonary vein) from lungs, vessel 2 (vena cava) from body."
+    },
+    "answer_confidence": 0.97,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and table visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete heart diagram with labels 1-4 and left ventricle visible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 6.8986,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 10.5486,
+          "matched_terms": [
+            "Blood vessels",
+            "blood",
+            "heart",
+            "lungs",
+            "vessels"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 3.65,
+          "matched_terms": [
+            "blood",
+            "body",
+            "functions",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 3.0,
+          "matched_terms": [
+            "blood",
+            "body",
+            "heart",
+            "lungs",
+            "through",
+            "vessels"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.1",
+          "subtopic_name": "Circulatory system",
+          "score": 3.0,
+          "matched_terms": [
+            "blood",
+            "body",
+            "heart",
+            "lungs",
+            "through",
+            "vessels"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "heart"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of heart with numbered vessels 1-4 and a table asking for their functions (to body, to lungs, from lungs, from body).",
+      "missing_or_ambiguous": [
+        "none"
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and table visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete heart diagram with labels 1-4 and left ventricle visible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-11.1",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 0.9,
+      "correct_option": "D",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

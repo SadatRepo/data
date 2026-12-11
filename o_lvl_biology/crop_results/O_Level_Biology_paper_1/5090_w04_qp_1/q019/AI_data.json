@@ -1,0 +1,195 @@
+{
+  "question_id": "o_level.biology.5090.2004.w.1.q019",
+  "status": "ok",
+  "question_explanation": "The item asks the candidate to choose which process best illustrates the biological concept of excretion (removal of waste products).",
+  "classified_topics": {
+    "topic_id": "O-BIO-13",
+    "topic_name": "Excretion",
+    "subtopic_id": "O-BIO-13.1",
+    "subtopic_name": "Excretion",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "excretion",
+      "removal of carbon dioxide from the lungs"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires simple recall of the definition of excretion and the typical example taught in the syllabus.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward, the correct answer is unambiguous and matches the mark‑scheme.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "definition",
+    "common_misconceptions": [
+      "confusing hormone secretion with excretion",
+      "thinking sweat is an excretory product",
+      "believing faeces removal is the primary example of excretion"
+    ],
+    "keywords": [
+      "excretion",
+      "waste removal",
+      "carbon dioxide",
+      "lungs",
+      "metabolic waste"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Carbon dioxide is a metabolic waste gas that is removed from the body via the lungs, fitting the syllabus definition of excretion.",
+    "solution_steps": [
+      "Identify which options describe the removal of waste products of metabolism.",
+      "Adrenaline release is a hormone secretion, not waste removal.",
+      "Sweat release is a secretion for temperature regulation, not a primary excretory waste.",
+      "Faeces are undigested food residues, not metabolic waste products.",
+      "Carbon dioxide is a waste product of respiration and is excreted through the lungs."
+    ],
+    "option_explanations": {
+      "A": "Adrenaline release is a hormonal secretion, not an excretory process.",
+      "B": "Sweat is a secretion for thermoregulation; it is not the textbook example of excretion.",
+      "C": "Removal of carbon dioxide from the lungs is the classic example of excretion of a gaseous metabolic waste.",
+      "D": "Faeces are the removal of undigested material, not the metabolic waste highlighted in the syllabus."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 4.0486,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.2",
+          "subtopic_name": "Alimentary canal",
+          "score": 8.8486,
+          "matched_terms": [
+            "Alimentary canal",
+            "alimentary",
+            "canal"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.1",
+          "subtopic_name": "Excretion",
+          "score": 4.8,
+          "matched_terms": [
+            "carbon",
+            "dioxide",
+            "excretion",
+            "lungs",
+            "removal"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 2.15,
+          "matched_terms": [
+            "excretion",
+            "not",
+            "removal"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 1.5,
+          "matched_terms": [
+            "carbon",
+            "dioxide",
+            "example"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.0,
+          "matched_terms": [
+            "lungs",
+            "release"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.1",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": "O-BIO-13.2",
+      "second_choice_confidence": 0.2,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.1",
+      "confidence": 1.0,
+      "correct_option": "C",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

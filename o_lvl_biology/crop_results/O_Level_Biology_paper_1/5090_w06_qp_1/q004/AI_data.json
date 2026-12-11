@@ -1,0 +1,340 @@
+{
+  "question_id": "o_level.biology.5090.2006.w.1.q004",
+  "status": "warning",
+  "question_explanation": "The question tests knowledge of the effect of high temperature on an enzyme‑substrate system, specifically recognising that heating denatures the enzyme.",
+  "classified_topics": {
+    "topic_id": "O-BIO-05",
+    "topic_name": "Enzymes",
+    "subtopic_id": "O-BIO-05.2",
+    "subtopic_name": "Effects of temperature and pH",
+    "confidence": 0.96,
+    "evidence": [
+      "The question asks which diagram shows the enzyme and substrate after heating to 100 °C.",
+      "Heating to high temperature denatures the enzyme, altering its shape while the substrate remains unchanged.",
+      "Option C depicts a distorted enzyme with an unchanged substrate, matching the expected result of heat denaturation."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must recall that heat denatures proteins and interpret a diagram to select the correct representation; no calculations are required.",
+    "drivers": [
+      "recall",
+      "diagram_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The answer is clearly provided in the mark scheme and there is no ambiguity; routine acceptance is appropriate.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "diagram_interpretation"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Heat increases enzyme activity",
+      "Enzyme denaturation is reversible"
+    ],
+    "keywords": [
+      "enzyme",
+      "substrate",
+      "denaturation",
+      "temperature",
+      "active site"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Heating to 100 °C denatures the enzyme, destroying its specific shape, while the substrate remains unchanged.",
+    "solution_steps": [
+      "Recall that high temperature causes protein denaturation, altering enzyme shape and destroying the active site.",
+      "Identify the diagram that shows a distorted enzyme but an intact substrate.",
+      "Select that diagram as the correct answer."
+    ],
+    "option_explanations": {
+      "A": "Shows the enzyme and substrate separate – the initial, unheated state.",
+      "B": "Shows the substrate bound in the active site – a normal enzyme‑substrate complex, not a heat‑affected state.",
+      "C": "Depicts the enzyme with a wavy, distorted shape while the substrate is unchanged, representing denaturation after heating.",
+      "D": "Shows both molecules broken into fragments, which does not correspond to the effect of simple heating."
+    },
+    "answer_confidence": 0.97,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": true,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "rejected",
+    "question_complete": "true",
+    "all_required_visuals_present": "true",
+    "issues": [
+      "REQUIRED_CROP_CONTENT_MISSING"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "notes": "Full question text and all 4 options visible.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "notes": "Complete diagram showing enzyme and substrate labels.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "Option A",
+        "filename": "option_A.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "notes": "Complete diagram of initial state.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "Option B",
+        "filename": "option_B.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "notes": "Complete diagram of bound state.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "Option C",
+        "filename": "option_C.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "notes": "Complete diagram showing denatured enzyme.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "Option D",
+        "filename": "option_D.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "notes": "Complete diagram showing fragmented molecules.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.1",
+          "subtopic_name": "Enzyme action",
+          "score": 2.65,
+          "matched_terms": [
+            "enzyme",
+            "substrate"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 1.5,
+          "matched_terms": [
+            "diagrams",
+            "represent",
+            "they"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.3,
+          "matched_terms": [
+            "diagrams",
+            "molecules"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 1.0,
+          "matched_terms": [
+            "diagrams",
+            "enzyme"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 1.0,
+          "matched_terms": [
+            "molecules",
+            "they"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram showing enzyme and substrate before heating (Option A) and four options (A, B, C, D) depicting different states after heating.",
+      "missing_or_ambiguous": [
+        "None"
+      ],
+      "crop_review": {
+        "overall_status": "rejected",
+        "question_complete": "true",
+        "all_required_visuals_present": "true",
+        "issues": [
+          "REQUIRED_CROP_CONTENT_MISSING"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "notes": "Full question text and all 4 options visible.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "notes": "Complete diagram showing enzyme and substrate labels.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "Option A",
+            "filename": "option_A.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "notes": "Complete diagram of initial state.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "Option B",
+            "filename": "option_B.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "notes": "Complete diagram of bound state.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "Option C",
+            "filename": "option_C.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "notes": "Complete diagram showing denatured enzyme.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "Option D",
+            "filename": "option_D.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "notes": "Complete diagram showing fragmented molecules.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-05",
+      "subtopic_id": "O-BIO-05.1",
+      "confidence": 0.92,
+      "second_choice_subtopic_id": "O-BIO-05.2",
+      "second_choice_confidence": 0.68,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-05",
+      "subtopic_id": "O-BIO-05.2",
+      "confidence": 0.95,
+      "correct_option": "C",
+      "answer_confidence": 0.97
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "AI_CROP_REVIEW_REJECTED",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REJECTED"
+    ]
+  }
+}

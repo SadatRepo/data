@@ -1,0 +1,201 @@
+{
+  "question_id": "o_level.biology.5090.2018.s.12.q023",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of how insulin prevents glucose loss in urine by promoting glucose uptake into cells, i.e., its role in blood glucose control.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.6",
+    "subtopic_name": "Blood glucose control",
+    "confidence": 0.96,
+    "alternate_topics": [],
+    "evidence": [
+      "Insulin lowers blood glucose by increasing uptake of glucose into body cells, preventing the concentration from exceeding the renal threshold and thus preventing glucose appearing in urine."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The candidate only needs to recall the function of insulin in regulating blood glucose.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard recall question with no ambiguity or special instructional concerns.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Insulin increases water excretion in urine.",
+      "Insulin raises blood pressure."
+    ],
+    "keywords": [
+      "insulin",
+      "glucose uptake",
+      "diabetes",
+      "glucosuria",
+      "blood glucose"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Insulin stimulates the uptake of glucose into body cells, lowering blood glucose below the renal threshold and preventing glucose from being excreted in urine.",
+    "solution_steps": [
+      "Glucosuria occurs when plasma glucose exceeds the renal threshold (~180 mg/dL).",
+      "Insulin binds to receptors on muscle and adipose cells, triggering translocation of GLUT‑4 transporters to the cell membrane.",
+      "This increases the rate of glucose entry into cells, reducing plasma glucose concentration.",
+      "When plasma glucose falls below the renal threshold, glucose is retained in the blood and not lost in urine."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – insulin does not increase the amount of water in the urine.",
+      "B": "Correct – insulin’s primary action is to increase cellular uptake of glucose, lowering blood glucose and preventing glucosuria.",
+      "C": "Incorrect – insulin does not affect the digestion of starch into glucose.",
+      "D": "Incorrect – insulin is not involved in raising blood pressure."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 5.8,
+          "matched_terms": [
+            "blood",
+            "diabetes",
+            "glucose",
+            "insulin",
+            "urine"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 4.15,
+          "matched_terms": [
+            "blood",
+            "body",
+            "cells",
+            "glucose",
+            "prevent"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 4.1,
+          "matched_terms": [
+            "amount",
+            "blood",
+            "body",
+            "cells",
+            "glucose",
+            "into",
+            "pressure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 3.8,
+          "matched_terms": [
+            "cells",
+            "into",
+            "pressure",
+            "uptake",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.2",
+          "subtopic_name": "Water uptake and transpiration",
+          "score": 3.6,
+          "matched_terms": [
+            "uptake",
+            "water"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.6",
+      "confidence": 0.97,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.3",
+      "confidence": 0.95,
+      "correct_option": "B",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

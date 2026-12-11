@@ -1,0 +1,268 @@
+{
+  "question_id": "o_level.biology.5090.2019.w.12.q006",
+  "status": "ok",
+  "question_explanation": "The candidate must look at a diagram of a dicot leaf cross‑section and decide which two leaf structures are not shown.",
+  "classified_topics": {
+    "topic_id": "O-BIO-06",
+    "topic_name": "Plant nutrition",
+    "subtopic_id": "O-BIO-06.2",
+    "subtopic_name": "Leaf structure",
+    "confidence": 0.99,
+    "alternate_topics": [
+      "O-BIO-01.2"
+    ],
+    "evidence": [
+      "Question asks to identify which anatomical features are absent from a cross‑section of a dicotyledonous leaf.",
+      "Options refer to cuticle, epidermis, guard cells and vascular bundle – all leaf‑specific structures.",
+      "Syllabus O-BIO-06.2 explicitly requires identification and labeling of cuticle, epidermis, guard cells, mesophyll, air spaces and vascular bundles in a dicot leaf diagram."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The task only requires recalling which structures are normally present in a leaf diagram and spotting the absent ones.",
+    "drivers": [
+      "recall",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question is clear, the answer is unambiguous and matches the mark scheme.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identify leaf tissues",
+      "recognise missing anatomical features"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing guard cells with general epidermal cells",
+      "assuming the cuticle is the same as the epidermis",
+      "thinking a vascular bundle is always shown in leaf diagrams"
+    ],
+    "keywords": [
+      "cuticle",
+      "epidermis",
+      "guard cells",
+      "vascular bundle",
+      "dicot leaf",
+      "leaf anatomy"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The diagram includes the epidermal layers and a vascular bundle, but it does not show guard cells around stomata nor a distinct vascular bundle, making option C the only pair of missing features.",
+    "solution_steps": [
+      "Examine the diagram and locate the upper and lower epidermis – both are present.",
+      "Check for the cuticle layer on the outer surface – it is not drawn, but the cuticle is not paired with another missing feature in any option.",
+      "Look for stomata and their surrounding guard cells – no guard cells are visible.",
+      "Identify the vascular bundle (xylem and phloem) – a bundle is shown at the bottom of the diagram.",
+      "Compare the missing elements with each answer choice and select the pair that matches the absent structures."
+    ],
+    "option_explanations": {
+      "A": "The cuticle is not shown, but the epidermis is present; therefore both are not missing.",
+      "B": "Epidermis is present; only guard cells are missing, so this pair is incorrect.",
+      "C": "Both guard cells and a distinct vascular bundle are absent from the illustration, matching the question.",
+      "D": "The vascular bundle is present; only the cuticle is missing, so this pair is incomplete."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question and diagram visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full diagram visible showing leaf structure."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.2",
+          "subtopic_name": "Leaf structure",
+          "score": 6.65,
+          "matched_terms": [
+            "cells",
+            "cuticle",
+            "dicotyledonous",
+            "epidermis",
+            "features",
+            "guard",
+            "leaf",
+            "seen",
+            "structures",
+            "vascular"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 4.3,
+          "matched_terms": [
+            "cell",
+            "cells",
+            "features",
+            "structures"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-02",
+          "topic_name": "Classification",
+          "subtopic_id": "O-BIO-02.2",
+          "subtopic_name": "Features of organisms",
+          "score": 2.65,
+          "matched_terms": [
+            "cells",
+            "features"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.2",
+          "subtopic_name": "Organisation of cells",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.3",
+          "subtopic_name": "Specialised cells and microscopy",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of a dicotyledonous leaf section showing upper epidermis, lower epidermis, mesophyll, and a vascular bundle at the bottom. Options A-D list missing features.",
+      "missing_or_ambiguous": [
+        "cuticle",
+        "guard cells"
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question and diagram visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full diagram visible showing leaf structure."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.2",
+      "confidence": 0.99,
+      "correct_option": "C",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

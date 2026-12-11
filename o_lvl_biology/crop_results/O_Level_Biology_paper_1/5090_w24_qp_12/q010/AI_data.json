@@ -1,0 +1,250 @@
+{
+  "question_id": "o_level.biology.5090.2024.w.12.q010",
+  "status": "warning",
+  "question_explanation": "The stem tests how temperature and airflow (fans) influence the speed of water transport from a beaker to the leaf of a plant shoot.",
+  "classified_topics": {
+    "topic_id": "O-BIO-07",
+    "topic_name": "Transport in flowering plants",
+    "subtopic_id": "O-BIO-07.2",
+    "subtopic_name": "Water uptake and transpiration",
+    "confidence": 1,
+    "evidence": [
+      "The experiment involves measuring how quickly coloured water reaches the leaves of plant stems under different temperature and airflow conditions, which directly relates to the mechanisms of water uptake and transpiration in plants."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Conceptual understanding of transpiration plus interpretation of a simple table.",
+    "drivers": [
+      "conceptual",
+      "table_interpretation",
+      "data_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "All relevant information is clear; no conflicting evidence.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "understanding of plant water transport",
+      "analysis of environmental effects on transpiration"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming that a fan always slows down water transport due to evaporation of the solution."
+    ],
+    "keywords": [
+      "transpiration",
+      "water uptake",
+      "temperature",
+      "airflow",
+      "fan"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Higher temperature increases vapor pressure deficit and fan reduces boundary layer resistance, resulting in the greatest transpiration rate and fastest transport of coloured water.",
+    "solution_steps": [
+      "Recognise that the rate of transpiration is proportional to the vapor pressure deficit between leaf interior and surrounding air.",
+      "Higher temperatures raise the vapor pressure deficit, increasing transpiration.",
+      "A fan increases air movement over the leaf surface, further reducing the boundary layer resistance to water vapor diffusion.",
+      "Combine both effects (30 °C with a fan) to produce the highest transpiration rate, so the coloured water reaches the leaves fastest."
+    ],
+    "option_explanations": {
+      "A": "\"10 °C\" provides a relatively low temperature and no airflow; the transpiration rate will be moderate.",
+      "B": "\"10 °C with a fan\" adds some air movement, but the low temperature still limits the vapor pressure deficit; transpiration is higher than A but lower than C or D.",
+      "C": "\"30 °C\" increases the vapor pressure deficit, raising transpiration, but without a fan the boundary layer resistance remains higher than in D.",
+      "D": "\"30 °C with a fan\" gives both the greatest vapor pressure deficit and reduced boundary layer resistance, giving the fastest transport."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question and table are visible and readable."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.8,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 4.8,
+          "matched_terms": [
+            "air",
+            "cut",
+            "into",
+            "leaves",
+            "plant",
+            "stem",
+            "taken",
+            "up",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 4.0,
+          "matched_terms": [
+            "air",
+            "cut",
+            "into",
+            "leaves",
+            "stem",
+            "taken",
+            "up",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 2.65,
+          "matched_terms": [
+            "different",
+            "into",
+            "plant",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 2.65,
+          "matched_terms": [
+            "conditions",
+            "different",
+            "into",
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.1",
+          "subtopic_name": "Nuclear division",
+          "score": 2.5,
+          "matched_terms": [
+            "10",
+            "different",
+            "each",
+            "set",
+            "stem"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "A table listing four options (A, B, C, D) with corresponding room conditions (temperature and presence of a fan) for an experiment on water transport in plant stems.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question and table are visible and readable."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-07",
+      "subtopic_id": "O-BIO-07.2",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-07.1",
+      "second_choice_confidence": 0.1,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-07",
+      "subtopic_id": "O-BIO-07.2",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": true,
+      "error": "adjudicator failed after 2 attempts: HTTPSConnectionPool(host='integrate.api.nvidia.com', port=443): Read timed out. (read timeout=180.0)"
+    },
+    "audit_issues": [
+      "ADJUDICATOR_FAILED"
+    ]
+  }
+}

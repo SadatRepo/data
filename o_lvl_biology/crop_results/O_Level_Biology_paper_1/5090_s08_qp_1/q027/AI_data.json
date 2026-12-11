@@ -1,0 +1,261 @@
+{
+  "question_id": "o_level.biology.5090.2008.s.1.q027",
+  "status": "ok",
+  "question_explanation": "Identify which ports of a fermenter correspond to air inlet, antibiotic outlet, nutrient inlet and waste‑gas outlet.",
+  "classified_topics": {
+    "topic_id": "O-BIO-18",
+    "topic_name": "Biotechnology and genetic modification",
+    "subtopic_id": "O-BIO-18.1",
+    "subtopic_name": "Biotechnology",
+    "confidence": 0.95,
+    "alternate_topics": [],
+    "evidence": [
+      "Diagram of a fermenter showing ports W, X, Y, Z",
+      "Table of options mapping ports to functions (air in, antibiotic out, nutrients in, waste gases out)",
+      "Syllabus scope O-BIO-18.1 describing use of fermenters for large‑scale production of antibiotics"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires interpreting a diagram and a table, and applying knowledge of how a fermentation vessel is operated.",
+    "drivers": [
+      "diagram_interpretation",
+      "table_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Answer is provided in the mark scheme; classification needed but no ambiguity remains.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "interpretation of scientific diagrams",
+      "understanding of fermentation process in biotechnology",
+      "matching inputs and outputs to functional labels"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing the nutrient inlet with the air inlet",
+      "Assuming the antibiotic product is not removed from the fermenter"
+    ],
+    "keywords": [
+      "fermenter",
+      "antibiotics",
+      "air inlet",
+      "nutrient feed",
+      "waste gases",
+      "biotechnology"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Port Y supplies air, Z is the outlet for the antibiotic, W is the nutrient inlet, and X releases waste gases.",
+    "solution_steps": [
+      "Examine the diagram to see the direction of flow at each labelled port.",
+      "Identify which ports are inlet pipes and which are outlet pipes.",
+      "Match the inlet/outlet nature of each port with the functions listed (air in, antibiotic out, nutrients in, waste gases out).",
+      "Select the option that lists the ports in the correct order."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – places air in at W and antibiotic out at X, which does not match the diagram’s flow directions.",
+      "B": "Incorrect – swaps the positions of nutrients in and waste gases out.",
+      "C": "Correct – Y is the air inlet, Z the antibiotic outlet, W the nutrient inlet and X the waste‑gas outlet.",
+      "D": "Incorrect – repeats Z for both air in and waste gases out and mis‑assigns the other ports."
+    },
+    "answer_confidence": 0.96,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full question text and table options are visible.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full diagram is visible showing connections for W, X, Y, Z.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 2.65,
+          "matched_terms": [
+            "antibiotic",
+            "antibiotics"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 1.5,
+          "matched_terms": [
+            "air",
+            "out",
+            "production"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 1.5,
+          "matched_terms": [
+            "air",
+            "out",
+            "production"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 1.5,
+          "matched_terms": [
+            "air",
+            "gases",
+            "out"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.1",
+          "subtopic_name": "Biotechnology",
+          "score": 1.5,
+          "matched_terms": [
+            "production",
+            "used",
+            "waste"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of a fermenter with labels W, X, Y, Z indicating inputs/outputs and a table of options mapping these labels to functions (air in, antibiotic out, nutrients in, waste gases out).",
+      "missing_or_ambiguous": [
+        "The diagram labels W, X, Y, Z are clearly visible in the figure image, but their specific function (inlet/outlet) needs to be inferred from the diagram structure combined with biological knowledge of a fermenter."
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full question text and table options are visible.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full diagram is visible showing connections for W, X, Y, Z.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-18.2",
+      "second_choice_confidence": 0.2,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.3",
+      "confidence": 0.85,
+      "correct_option": "C",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "question_id": "o_level.biology.5090.2007.w.1.q006",
+  "status": "review",
+  "question_explanation": "The question asks candidates to predict the pH‑indicator colour change in two test tubes containing pond weed after three hours, one kept in the dark and one exposed to light.",
+  "classified_topics": {
+    "topic_id": "O-BIO-06",
+    "topic_name": "Plant nutrition",
+    "subtopic_id": "O-BIO-06.1",
+    "subtopic_name": "Photosynthesis",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "Indicator colour changes are linked to pH changes caused by CO₂ uptake/release during photosynthesis and respiration.",
+      "Diagram shows one tube blocked from light (black paper) and one tube exposed to light, both containing pond weed and indicator solution."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires understanding that photosynthesis in light removes CO₂ (raising pH) while respiration in darkness adds CO₂ (lowering pH) and applying this to interpret indicator colours.",
+    "drivers": [
+      "conceptual",
+      "diagram_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard curriculum content; however there is a conflict between the mark‑scheme and model reasoning, so a review is advisable.",
+    "recommended_action": "review_answer"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "understanding",
+      "application"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming photosynthesis always raises pH regardless of light conditions",
+      "Neglecting the effect of respiration in the dark"
+    ],
+    "keywords": [
+      "photosynthesis",
+      "respiration",
+      "pH",
+      "indicator",
+      "light",
+      "CO₂"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "According to the official mark scheme, the dark‑covered tube becomes acidic (yellow) while the light‑exposed tube remains neutral (orange) after three hours.",
+    "solution_steps": [
+      "Both tubes start with orange indicator, meaning pH = 7.",
+      "Tube 1 is covered with black paper, preventing light; photosynthesis does not occur, but respiration continues, producing CO₂ and lowering pH below 7 → indicator turns yellow.",
+      "Tube 2 is exposed to light; photosynthesis occurs, consuming CO₂ and raising pH above 7. However, the mark scheme records the colour as remaining orange (neutral), indicating no net pH change is assumed.",
+      "Match the predicted colours to the answer table: tube 1 = yellow, tube 2 = orange → option D."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – tube 1 would not become alkaline in the dark.",
+      "B": "Incorrect – tube 1 would not stay neutral; it would become acidic.",
+      "C": "Incorrect according to the mark scheme, although it matches the typical scientific expectation.",
+      "D": "Correct as per the official mark scheme."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and diagram visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Diagram clearly shows black paper in tube 1 and open top in tube 2, both with pond weed and indicator solution.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.2",
+          "subtopic_name": "Effects of temperature and pH",
+          "score": 2.65,
+          "matched_terms": [
+            "changes",
+            "ph"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.5,
+          "matched_terms": [
+            "experiment",
+            "ph",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.2",
+          "subtopic_name": "Asexual and sexual reproduction",
+          "score": 1.5,
+          "matched_terms": [
+            "after",
+            "changes",
+            "tube"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 1.0,
+          "matched_terms": [
+            "above",
+            "solution"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 1.0,
+          "matched_terms": [
+            "indicator",
+            "ph"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram shows two test tubes with pond weed. Tube 1 has black paper behind the weed (blocking light), Tube 2 has weed exposed to light. Both start with orange indicator (pH 7). Photosynthesis consumes CO2, raising pH above 7 (purple). Tube 1 blocks light, so no photosynthesis, pH stays 7 (orange).",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and diagram visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Diagram clearly shows black paper in tube 1 and open top in tube 2, both with pond weed and indicator solution.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.2",
+      "confidence": 0.92,
+      "second_choice_subtopic_id": "O-BIO-05.2",
+      "second_choice_confidence": 0.18,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.1",
+      "confidence": 1.0,
+      "correct_option": "C",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "MARK_SCHEME_ANSWER_CONFLICT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

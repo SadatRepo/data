@@ -1,0 +1,275 @@
+{
+  "question_id": "o_level.biology.5090.2005.w.1.q021",
+  "status": "warning",
+  "question_explanation": "Students must identify which diagram correctly shows skin blood vessel diameter after a decrease and after an increase in body temperature.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.5",
+    "subtopic_name": "Temperature control",
+    "confidence": 0.96,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks about changes in diameter of skin blood vessels with body temperature.",
+      "Syllabus O-BIO-14.5 explicitly covers vasodilation and vasoconstriction of arterioles supplying skin surface capillaries for temperature regulation."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "Requires recall of thermoregulatory vascular responses and interpretation of a simple table of circles.",
+    "drivers": [
+      "conceptual",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The correct answer is clearly indicated in the mark scheme and visual information is sufficient.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "conceptual understanding",
+      "table interpretation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing vasodilation with vasoconstriction when temperature rises",
+      "thinking all vessels dilate regardless of temperature"
+    ],
+    "keywords": [
+      "vasodilation",
+      "vasoconstriction",
+      "temperature regulation",
+      "blood vessels",
+      "skin"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "When body temperature rises, skin blood vessels dilate; when it falls, they constrict. Option B shows a small diameter after a decrease and a large diameter after an increase, matching this physiological response.",
+    "solution_steps": [
+      "Recall that increased body temperature triggers vasodilation of skin arterioles, while decreased temperature triggers vasoconstriction.",
+      "Interpret the table: the smaller circle represents a narrower vessel, the larger circle a wider vessel.",
+      "Select the option that pairs a small circle with a temperature decrease and a large circle with a temperature increase (Option B)."
+    ],
+    "option_explanations": {
+      "A": "Both columns show small circles – does not represent the increase in vessel diameter with higher temperature.",
+      "B": "Shows a small circle after a decrease (vasoconstriction) and a large circle after an increase (vasodilation) – correct.",
+      "C": "Shows the opposite pattern – large after decrease and small after increase – incorrect.",
+      "D": "Both columns show large circles – does not represent vasoconstriction when temperature falls."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": false,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "review",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [
+      "ASSET_REVIEW_REQUIRED"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question and table visible",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "review",
+        "complete": false,
+        "contains_required_content": false,
+        "missing_edges": [
+          "bottom",
+          "right"
+        ],
+        "notes": "This image appears to be a cropped crop of the table headers only, missing the rows with circles.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 5.3986,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 10.0486,
+          "matched_terms": [
+            "Blood vessels",
+            "blood",
+            "diameter",
+            "vessels"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.5",
+          "subtopic_name": "Temperature control",
+          "score": 4.65,
+          "matched_terms": [
+            "blood",
+            "body",
+            "skin",
+            "surface",
+            "temperature",
+            "vessels"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 3.15,
+          "matched_terms": [
+            "blood",
+            "body",
+            "skin"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.2",
+          "subtopic_name": "Effects of temperature and pH",
+          "score": 2.65,
+          "matched_terms": [
+            "changes",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.5,
+          "matched_terms": [
+            "after",
+            "blood",
+            "body",
+            "temperature",
+            "vessels"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table showing diameter of blood vessels for options A-D, comparing 'after a decrease in body temperature' vs 'after an increase in body temperature'",
+      "missing_or_ambiguous": [
+        "none"
+      ],
+      "crop_review": {
+        "overall_status": "review",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [
+          "ASSET_REVIEW_REQUIRED"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question and table visible",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "review",
+            "complete": false,
+            "contains_required_content": false,
+            "missing_edges": [
+              "bottom",
+              "right"
+            ],
+            "notes": "This image appears to be a cropped crop of the table headers only, missing the rows with circles.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.5",
+      "confidence": 0.85,
+      "second_choice_subtopic_id": "O-BIO-11.3",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": "question could also be classified under blood vessels structure"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.5",
+      "confidence": 0.95,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "POSSIBLE_EXTRACTION_ERROR",
+        "AI_CROP_REVIEW_REVIEW",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REVIEW"
+    ]
+  }
+}

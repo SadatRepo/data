@@ -1,0 +1,189 @@
+{
+  "question_id": "o_level.biology.5090.2011.w.12.q026",
+  "status": "ok",
+  "question_explanation": "The question asks which part of the central nervous system is responsible for regulating the body’s water balance.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.4",
+    "subtopic_name": "Homeostasis",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "hypothalamus regulates water balance through ADH secretion",
+      "question asks which CNS part controls the body’s water balance"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The answer requires simple recall of the hypothalamus’s role in water balance.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard factual recall question; no issues identified.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing the hypothalamus with the cerebellum, cerebrum or medulla"
+    ],
+    "keywords": [
+      "hypothalamus",
+      "water balance",
+      "homeostasis",
+      "CNS"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The hypothalamus senses blood osmolality and controls ADH secretion, thereby regulating the body’s water balance.",
+    "solution_steps": [
+      "Identify that water balance is a homeostatic function.",
+      "Recall that the hypothalamus is the brain region that monitors blood osmolality and regulates antidiuretic hormone (ADH) release.",
+      "Select the option that names the hypothalamus."
+    ],
+    "option_explanations": {
+      "A": "The cerebellum coordinates movement, not water balance.",
+      "B": "The cerebrum is involved in higher mental functions, not direct regulation of water balance.",
+      "C": "Correct – the hypothalamus controls water balance via ADH secretion.",
+      "D": "The medulla controls cardiorespiratory reflexes, not water balance."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C: hypothalamus"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.1",
+          "subtopic_name": "Mammalian nervous system",
+          "score": 5.3,
+          "matched_terms": [
+            "body",
+            "central",
+            "nervous",
+            "system"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 3.3,
+          "matched_terms": [
+            "not",
+            "part",
+            "system",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.1",
+          "subtopic_name": "Circulatory system",
+          "score": 2.65,
+          "matched_terms": [
+            "body",
+            "system"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.2",
+          "subtopic_name": "Water uptake and transpiration",
+          "score": 1.8,
+          "matched_terms": [
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.3",
+          "subtopic_name": "Immunity",
+          "score": 1.5,
+          "matched_terms": [
+            "body",
+            "not",
+            "system"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.1",
+      "confidence": 0.78,
+      "second_choice_subtopic_id": "O-BIO-14.3",
+      "second_choice_confidence": 0.55,
+      "uncertainty_reason": "question involves hormone regulation of water balance, which may also fit the hormones subtopic"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.4",
+      "confidence": 0.99,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

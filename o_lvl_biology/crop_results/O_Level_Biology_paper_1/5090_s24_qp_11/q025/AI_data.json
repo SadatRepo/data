@@ -1,0 +1,261 @@
+{
+  "question_id": "o_level.biology.5090.2024.s.11.q025",
+  "status": "ok",
+  "question_explanation": "The candidate must interpret a line graph of a person's body temperature over 60 hours and decide which of four statements about the data is correct.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.4",
+    "subtopic_name": "Homeostasis",
+    "confidence": 0.96,
+    "alternate_topics": [
+      "O-BIO-14.5"
+    ],
+    "evidence": [
+      "Graph of body temperature over a 60‑hour period",
+      "Question asks to interpret temperature data and identify the correct statement"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires reading several data points from a graph, calculating a mean value and range, and comparing these to the answer choices.",
+    "drivers": [
+      "graph_interpretation",
+      "data_interpretation",
+      "calculation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The visual is clear, the required calculations are straightforward and the correct answer is unambiguous.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "graph_interpretation",
+      "data_handling",
+      "calculation"
+    ],
+    "cognitive_level": "analysis",
+    "knowledge_type": "data_handling",
+    "common_misconceptions": [
+      "Assuming the maximum temperature equals the mean temperature",
+      "Confusing the range of the data with a 1.0 °C value",
+      "Misreading the temperature at 09:00 as 36.8 °C"
+    ],
+    "keywords": [
+      "body temperature",
+      "homeostasis",
+      "temperature regulation",
+      "graph interpretation",
+      "mean",
+      "range",
+      "circadian rhythm"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The average of the temperature readings taken at 18:00 over the period is 36.8 °C, matching option D.",
+    "solution_steps": [
+      "Identify all points on the graph that correspond to 18:00 on each day.",
+      "Read the temperature value at each of these points.",
+      "Add the values together and divide by the number of points to obtain the mean.",
+      "Compare the calculated mean (≈36.8 °C) with the statements; only D is correct."
+    ],
+    "option_explanations": {
+      "A": "At several days the temperature at 18:00 is higher than at 06:00, so the statement is false.",
+      "B": "The observed temperature range is about 1.3 °C (≈36.0 °C to 37.3 °C), not 1.0 °C.",
+      "C": "Nine hours after the start corresponds to roughly 09:00, where the temperature is about 37.1 °C, not 36.8 °C.",
+      "D": "The mean temperature at 18:00 across the recorded points is 36.8 °C, making this statement correct."
+    },
+    "answer_confidence": 0.98,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question with graph visible",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete graph with all axes and labels visible",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.2",
+          "subtopic_name": "Effects of temperature and pH",
+          "score": 2.65,
+          "matched_terms": [
+            "changes",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.5",
+          "subtopic_name": "Temperature control",
+          "score": 2.65,
+          "matched_terms": [
+            "body",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.5,
+          "matched_terms": [
+            "after",
+            "body",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.5,
+          "matched_terms": [
+            "data",
+            "graph",
+            "range"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.4",
+          "subtopic_name": "Selection",
+          "score": 1.5,
+          "matched_terms": [
+            "18",
+            "over",
+            "than"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph of body temperature over 60 hours with time of day on x-axis and temperature on y-axis",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question with graph visible",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete graph with all axes and labels visible",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.5",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-14.4",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14.4",
+      "subtopic_id": "O-BIO-14.4",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "EXPERT_CLASSIFIER_TAXONOMY_INVALID",
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

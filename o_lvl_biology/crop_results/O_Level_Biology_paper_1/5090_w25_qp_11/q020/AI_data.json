@@ -1,0 +1,264 @@
+{
+  "question_id": "o_level.biology.5090.2025.w.11.q020",
+  "status": "ok",
+  "question_explanation": "The question asks candidates to interpret a disc‑diffusion test diagram and decide which conclusion about antibiotic effectiveness or resistance is supported.",
+  "classified_topics": {
+    "topic_id": "O-BIO-12",
+    "topic_name": "Disease and immunity",
+    "subtopic_id": "O-BIO-12.2",
+    "subtopic_name": "Antibiotics",
+    "confidence": 0.97,
+    "evidence": [
+      "Disc diffusion (Kirby‑Bauer) test shown with zones of inhibition around antibiotic discs X, Y and Z.",
+      "Largest clear zone around antibiotic Y indicates bacterial sensitivity; no zone around Z indicates resistance."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Candidates must read the diagram, recognise that zones of inhibition reflect sensitivity, and select the statement that correctly reflects the observed pattern.",
+    "drivers": [
+      "data_interpretation",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is clear, the answer is unambiguous and matches the mark scheme; no further review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "data interpretation",
+      "diagram interpretation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "practical",
+    "common_misconceptions": [
+      "Confusing a larger inhibition zone with the antibiotic being ‘more resistant’ rather than ‘more effective’.",
+      "Assuming the patient is resistant to an antibiotic because the bacteria show no zone, rather than recognising the bacteria are resistant."
+    ],
+    "keywords": [
+      "antibiotic sensitivity",
+      "disc diffusion",
+      "inhibition zone",
+      "resistance"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The clear zone around antibiotic Y shows the bacteria are sensitive (not resistant) to Y.",
+    "solution_steps": [
+      "Observe the size of the clear zones around each antibiotic disc.",
+      "A large zone (Y) indicates strong inhibition → bacteria are not resistant to Y.",
+      "A small zone (X) indicates moderate inhibition → less effective than Y.",
+      "No zone (Z) indicates the bacteria grow despite the antibiotic → resistance."
+    ],
+    "option_explanations": {
+      "A": "Correct – the large inhibition zone around Y shows the bacteria are not resistant to Y.",
+      "B": "Incorrect – X shows a smaller zone than Y, so it is less effective, not more.",
+      "C": "Incorrect – the lack of a zone around Z shows the bacteria are resistant, not the patient.",
+      "D": "Incorrect – X is not the least effective; Z shows no effect, indicating resistance."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question text and options visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete diagram of Petri dish with all labels (X, Y, Z, bacteria) clearly visible."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 3.5,
+          "matched_terms": [
+            "antibiotic",
+            "bacteria",
+            "can",
+            "infection",
+            "not",
+            "resistant",
+            "treatment"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.1",
+          "subtopic_name": "Nuclear division",
+          "score": 3.0,
+          "matched_terms": [
+            "can",
+            "containing",
+            "different",
+            "each",
+            "not",
+            "produce"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.4",
+          "subtopic_name": "Selection",
+          "score": 3.0,
+          "matched_terms": [
+            "antibiotic",
+            "bacteria",
+            "can",
+            "produce",
+            "resistant",
+            "than"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.2",
+          "subtopic_name": "Nutrient cycles",
+          "score": 2.8,
+          "matched_terms": [
+            "bacteria",
+            "not",
+            "nutrient"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.3",
+          "subtopic_name": "Immunity",
+          "score": 2.0,
+          "matched_terms": [
+            "each",
+            "infection",
+            "not",
+            "produce"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Petri dish diagram showing bacterial growth inhibition zones around three antibiotic discs (X, Y, Z).",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question text and options visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete diagram of Petri dish with all labels (X, Y, Z, bacteria) clearly visible."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.1",
+      "confidence": 0.9,
+      "correct_option": "A",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

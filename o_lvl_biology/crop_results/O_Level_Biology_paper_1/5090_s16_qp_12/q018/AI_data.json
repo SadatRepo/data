@@ -1,0 +1,195 @@
+{
+  "question_id": "o_level.biology.5090.2016.s.12.q018",
+  "status": "ok",
+  "question_explanation": "Tests the candidate’s knowledge of which bodily processes rely on cellular respiration to supply ATP.",
+  "classified_topics": {
+    "topic_id": "O-BIO-10",
+    "topic_name": "Respiration",
+    "subtopic_id": "O-BIO-10.1",
+    "subtopic_name": "Respiration",
+    "confidence": 0.99,
+    "evidence": [
+      "Process 2 (muscle contraction) requires ATP produced by respiration",
+      "Process 3 (protein synthesis) requires ATP produced by respiration",
+      "Process 1 (movement of water into cells) is passive osmosis and does not require respiration"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Recall of energetic requirements of basic cellular processes",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Question is straightforward and low risk of error",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall of respiration’s role in cellular activity"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "All cell processes require respiration",
+      "Movement of water requires ATP"
+    ],
+    "keywords": [
+      "respiration",
+      "ATP",
+      "muscle contraction",
+      "protein synthesis",
+      "osmosis"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Respiration supplies ATP required for muscle contraction and protein synthesis, whereas water movement into cells is a passive process and does not rely on respiration.",
+    "solution_steps": [
+      "Identify energetic needs of each process",
+      "Recognise that muscle contraction and protein synthesis are ATP-dependent active processes",
+      "Recognise that water movement into cells occurs via passive osmosis"
+    ],
+    "option_explanations": {
+      "A": "Incorrect – water movement into cells does not require respiration.",
+      "B": "Incorrect – water movement into cells does not rely on respiration.",
+      "C": "Incorrect – only muscle contraction uses respiration, protein synthesis also requires respiration.",
+      "D": "Correct – both muscle contraction and protein synthesis require ATP from respiration."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.85,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.1",
+          "subtopic_name": "Respiration",
+          "score": 5.3,
+          "matched_terms": [
+            "cells",
+            "contraction",
+            "muscle",
+            "protein",
+            "respiration",
+            "synthesis"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 4.45,
+          "matched_terms": [
+            "cells",
+            "into",
+            "movement",
+            "respiration",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 3.4,
+          "matched_terms": [
+            "cells",
+            "into",
+            "movement",
+            "not",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.9,
+          "matched_terms": [
+            "cells",
+            "into",
+            "movement",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.2",
+          "subtopic_name": "Aerobic respiration",
+          "score": 2.8,
+          "matched_terms": [
+            "respiration"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.1",
+      "confidence": 0.98,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

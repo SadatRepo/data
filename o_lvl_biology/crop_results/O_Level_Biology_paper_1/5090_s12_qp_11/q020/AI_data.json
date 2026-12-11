@@ -1,0 +1,202 @@
+{
+  "question_id": "o_level.biology.5090.2012.s.11.q020",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of how a dialysis (kidney) machine prevents protein molecules from being lost from the blood.",
+  "classified_topics": {
+    "topic_id": "O-BIO-13",
+    "topic_name": "Excretion",
+    "subtopic_id": "O-BIO-13.2",
+    "subtopic_name": "Urinary system",
+    "confidence": 0.99,
+    "evidence": [
+      "The question refers to a kidney (dialysis) machine and asks how protein loss is prevented.",
+      "Protein retention in dialysis is due to the size‑exclusion property of the semi‑permeable membrane, which is directly related to kidney filtration mechanisms covered under the urinary system syllabus."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The answer requires recalling that the dialysis membrane blocks proteins because its pores are too small; no multi‑step reasoning is needed.",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Standard multiple‑choice question with clear wording and a single correct answer; no ambiguity or extraction issues.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Proteins are actively transported back into blood",
+      "Dialysis fluid contains protein to avoid diffusion gradient"
+    ],
+    "keywords": [
+      "dialysis",
+      "membrane",
+      "protein loss",
+      "kidney",
+      "filtration"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The semi‑permeable membrane used in dialysis has pores too small for protein molecules, so they cannot diffuse out of the blood.",
+    "solution_steps": [
+      "Identify that a dialysis machine uses a semi‑permeable membrane to separate blood from dialysis fluid.",
+      "Recall that the membrane allows small solutes (waste, ions, water) to pass but blocks large molecules such as proteins.",
+      "Conclude that this size‑exclusion property prevents protein loss from the blood."
+    ],
+    "option_explanations": {
+      "A": "Correct – the membrane’s pores are too small for proteins, so they are retained in the blood.",
+      "B": "Incorrect – there is no active transport of proteins in dialysis.",
+      "C": "Incorrect – proteins are present in the blood; they do not enter the dialysis chamber because of the membrane.",
+      "D": "Incorrect – dialysis fluid normally contains no protein; the lack of protein in the fluid creates a concentration gradient for waste removal, not for proteins."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.3,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 6.45,
+          "matched_terms": [
+            "dialysis",
+            "diffusion",
+            "gradient",
+            "into",
+            "loss",
+            "molecules",
+            "out"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 4.15,
+          "matched_terms": [
+            "blood",
+            "fluid",
+            "loss",
+            "prevent",
+            "proteins"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 3.0,
+          "matched_terms": [
+            "back",
+            "blood",
+            "into",
+            "kidney",
+            "not",
+            "proteins"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 2.6,
+          "matched_terms": [
+            "do",
+            "into",
+            "not",
+            "out"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.1",
+          "subtopic_name": "Carbohydrates, proteins and lipids",
+          "score": 2.6,
+          "matched_terms": [
+            "molecules",
+            "proteins"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.2",
+      "confidence": 0.97,
+      "second_choice_subtopic_id": "O-BIO-03.1",
+      "second_choice_confidence": 0.23,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11.1",
+      "subtopic_id": "O-BIO-11.4",
+      "confidence": 1,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "EXPERT_CLASSIFIER_TAXONOMY_INVALID",
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

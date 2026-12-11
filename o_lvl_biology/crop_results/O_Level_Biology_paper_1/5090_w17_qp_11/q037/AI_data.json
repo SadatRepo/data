@@ -1,0 +1,199 @@
+{
+  "question_id": "o_level.biology.5090.2017.w.11.q037",
+  "status": "ok",
+  "question_explanation": "Tests recall of the definition of a gene as a unit of inheritance that controls the production of a protein.",
+  "classified_topics": {
+    "topic_id": "O-BIO-17",
+    "topic_name": "Inheritance",
+    "subtopic_id": "O-BIO-17.3",
+    "subtopic_name": "Inheritance",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks for the product controlled by a gene, which is a protein.",
+      "Syllabus subtopic O-BIO-17.3 covers the definition of a gene as a unit of inheritance that codes for a protein."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires simple recall of a definition; no reasoning or calculation is needed.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Standard low‑difficulty factual question with a clear mark‑scheme answer; no immediate review required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "definition",
+    "common_misconceptions": [
+      "A gene produces a chromosome",
+      "A gene produces an allele",
+      "A gene produces DNA"
+    ],
+    "keywords": [
+      "gene",
+      "inheritance",
+      "protein",
+      "DNA",
+      "allele",
+      "chromosome"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "A gene contains the DNA sequence that codes for a protein.",
+    "solution_steps": [
+      "Recognise that a gene is a segment of DNA that encodes a specific protein.",
+      "Eliminate options that describe structures a gene does not produce (chromosome, allele, DNA).",
+      "Select the option that matches the product of gene expression: a protein."
+    ],
+    "option_explanations": {
+      "A": "A gene does not produce a chromosome; chromosomes are structures that contain many genes.",
+      "B": "An allele is a variant form of a gene, not something produced by a gene.",
+      "C": "A gene contains the template for synthesising a specific protein.",
+      "D": "DNA is the material that makes up a gene; a gene does not produce DNA."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.2",
+          "subtopic_name": "DNA",
+          "score": 5.45,
+          "matched_terms": [
+            "controls",
+            "dna",
+            "gene",
+            "inheritance",
+            "not",
+            "production",
+            "protein"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.3",
+          "subtopic_name": "Inheritance",
+          "score": 4.8,
+          "matched_terms": [
+            "allele",
+            "chromosome",
+            "dna",
+            "gene",
+            "inheritance"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.1",
+          "subtopic_name": "Nuclear division",
+          "score": 2.0,
+          "matched_terms": [
+            "chromosome",
+            "dna",
+            "not",
+            "production"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.2",
+          "subtopic_name": "Genetic modification",
+          "score": 2.0,
+          "matched_terms": [
+            "controls",
+            "dna",
+            "gene",
+            "production"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.3",
+          "subtopic_name": "DNA as genetic material",
+          "score": 1.8,
+          "matched_terms": [
+            "dna"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-17",
+      "subtopic_id": "O-BIO-17.2",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-17.3",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-17",
+      "subtopic_id": "O-BIO-17.3",
+      "confidence": 1,
+      "correct_option": "C",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

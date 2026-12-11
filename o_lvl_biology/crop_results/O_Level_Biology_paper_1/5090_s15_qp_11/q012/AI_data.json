@@ -1,0 +1,331 @@
+{
+  "question_id": "o_level.biology.5090.2015.s.11.q012",
+  "status": "warning",
+  "question_explanation": "Students must identify the diagram that correctly shows the uptake of black dye from the roots and its upward transport through the xylem in the stem.",
+  "classified_topics": {
+    "topic_id": "O-BIO-07",
+    "topic_name": "Transport in flowering plants",
+    "subtopic_id": "O-BIO-07.1",
+    "subtopic_name": "Xylem and phloem",
+    "confidence": 0.97,
+    "alternate_topics": [],
+    "evidence": [
+      "The dye is taken up by the root and moves upward through the xylem, producing a coloured centre in the root and coloured vascular bundles in the stem.",
+      "The question asks for the result of water (with dye) uptake and upward transport, which is the function of xylem."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "Requires recall of xylem function and interpretation of diagrams; no calculations.",
+    "drivers": [
+      "diagram_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Standard multiple‑choice question with clear visual answer; low risk of error.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "diagram_interpretation",
+      "conceptual_understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing xylem uptake with phloem transport",
+      "Thinking the dye would appear only in phloem"
+    ],
+    "keywords": [
+      "xylem",
+      "water transport",
+      "dye",
+      "root",
+      "stem"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The dye is absorbed by the root cells and moves upward via the xylem, giving a black centre in the root and coloured vascular bundles in the stem, as shown in option A.",
+    "solution_steps": [
+      "Root cells absorb the black‑dyed water.",
+      "Water (and dye) is conducted upward through the xylem vessels.",
+      "In the stem, the xylem appears as a ring of coloured vascular bundles.",
+      "Option A matches this pattern; other options do not."
+    ],
+    "option_explanations": {
+      "A": "Shows black centre in the root (dye uptake) and a ring of black vascular bundles in the stem (xylem transport).",
+      "B": "Shows dye only in the stem and not in the root, which is impossible.",
+      "C": "Shows uniform colour throughout, not characteristic of xylem transport.",
+      "D": "Shows dye in phloem rather than xylem, inconsistent with water uptake."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": true,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "rejected",
+    "question_complete": "true",
+    "all_required_visuals_present": "true",
+    "issues": [
+      "REQUIRED_CROP_CONTENT_MISSING"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": "true",
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question text and labels visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": "true",
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete diagram with root and stem labels."
+      },
+      {
+        "label": "Option A",
+        "filename": "option_A.png",
+        "status": "accepted",
+        "complete": "true",
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete option diagram."
+      },
+      {
+        "label": "Option B",
+        "filename": "option_B.png",
+        "status": "accepted",
+        "complete": "true",
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete option diagram."
+      },
+      {
+        "label": "Option C",
+        "filename": "option_C.png",
+        "status": "accepted",
+        "complete": "true",
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete option diagram."
+      },
+      {
+        "label": "Option D",
+        "filename": "option_D.png",
+        "status": "accepted",
+        "complete": "true",
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete option diagram."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.8,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 2.8,
+          "matched_terms": [
+            "plant",
+            "root",
+            "stem",
+            "taken",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 2.0,
+          "matched_terms": [
+            "root",
+            "stem",
+            "taken",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.4",
+          "subtopic_name": "Effects of humans on ecosystems",
+          "score": 2.0,
+          "matched_terms": [
+            "after",
+            "containing",
+            "plant",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.2",
+          "subtopic_name": "Water uptake and transpiration",
+          "score": 1.8,
+          "matched_terms": [
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-15",
+          "topic_name": "Coordination and response in plants",
+          "subtopic_id": "O-BIO-15.1",
+          "subtopic_name": "Plant hormones and tropisms",
+          "score": 1.8,
+          "matched_terms": [
+            "plant"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram showing plant cross-sections with root and stem labeled. Root shows central vascular tissue. Stem shows ring of vascular bundles. Black dye indicates water transport.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "rejected",
+        "question_complete": "true",
+        "all_required_visuals_present": "true",
+        "issues": [
+          "REQUIRED_CROP_CONTENT_MISSING"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": "true",
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question text and labels visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": "true",
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete diagram with root and stem labels."
+          },
+          {
+            "label": "Option A",
+            "filename": "option_A.png",
+            "status": "accepted",
+            "complete": "true",
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete option diagram."
+          },
+          {
+            "label": "Option B",
+            "filename": "option_B.png",
+            "status": "accepted",
+            "complete": "true",
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete option diagram."
+          },
+          {
+            "label": "Option C",
+            "filename": "option_C.png",
+            "status": "accepted",
+            "complete": "true",
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete option diagram."
+          },
+          {
+            "label": "Option D",
+            "filename": "option_D.png",
+            "status": "accepted",
+            "complete": "true",
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete option diagram."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-07",
+      "subtopic_id": "O-BIO-07.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-07.1",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-07",
+      "subtopic_id": "O-BIO-07.1",
+      "confidence": 0.95,
+      "correct_option": "A",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "AI_CROP_REVIEW_REJECTED",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REJECTED"
+    ]
+  }
+}

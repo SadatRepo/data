@@ -1,0 +1,191 @@
+{
+  "question_id": "o_level.biology.5090.2021.s.11.q027",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of a product that is manufactured using bacteria, specifically the bacterial fermentation that produces yoghurt.",
+  "classified_topics": {
+    "topic_id": "O-BIO-18",
+    "topic_name": "Biotechnology and genetic modification",
+    "subtopic_id": "O-BIO-18.1",
+    "subtopic_name": "Biotechnology",
+    "confidence": 0.96,
+    "alternate_topics": [
+      "O-BIO-02.2"
+    ],
+    "evidence": [
+      "Yoghurt is produced by bacterial fermentation of milk (lactic‑acid bacteria).",
+      "The question asks which product is manufactured with the involvement of bacteria, a typical example of a biotechnological application.",
+      "Mark scheme lists option C (yoghurt) as correct."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The answer requires simple recall of a well‑known bacterial application.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Standard recall question with clear mark‑scheme answer; no ambiguity or special review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Assuming yeast, not bacteria, makes yoghurt",
+      "Thinking penicillin is a bacterial product"
+    ],
+    "keywords": [
+      "bacteria",
+      "yoghurt",
+      "fermentation",
+      "biotechnology"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Yoghurt is produced by bacterial fermentation of milk by lactic‑acid bacteria.",
+    "solution_steps": [
+      "Identify which listed products are made using bacteria.",
+      "Recall that yoghurt is produced by bacterial (lactic‑acid) fermentation of milk.",
+      "Eliminate alcohol (produced by yeast), bread (mainly yeast), and penicillin (produced by fungi).",
+      "Select the remaining option, yoghurt."
+    ],
+    "option_explanations": {
+      "A": "Alcohol is produced by yeast (a fungus), not bacteria.",
+      "B": "Bread is primarily produced by yeast; bacteria play only a minor role.",
+      "C": "Correct – yoghurt is made by bacterial fermentation of milk.",
+      "D": "Penicillin is a fungal antibiotic, not a bacterial product."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.1",
+          "subtopic_name": "Enzyme action",
+          "score": 1.5,
+          "matched_terms": [
+            "involved",
+            "not",
+            "product"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.1",
+          "subtopic_name": "Biotechnology",
+          "score": 1.5,
+          "matched_terms": [
+            "alcohol",
+            "bacteria",
+            "bread"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 1.0,
+          "matched_terms": [
+            "alcohol",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 1.0,
+          "matched_terms": [
+            "bacteria",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.1",
+          "subtopic_name": "Nuclear division",
+          "score": 1.0,
+          "matched_terms": [
+            "involved",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.1",
+      "confidence": 0.97,
+      "second_choice_subtopic_id": "O-BIO-18.2",
+      "second_choice_confidence": 0.08,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-02",
+      "subtopic_id": "O-BIO-02.2",
+      "confidence": 0.95,
+      "correct_option": "C",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

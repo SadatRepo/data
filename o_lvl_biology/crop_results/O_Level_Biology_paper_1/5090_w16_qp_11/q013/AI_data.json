@@ -1,0 +1,184 @@
+{
+  "question_id": "o_level.biology.5090.2016.w.11.q013",
+  "status": "ok",
+  "question_explanation": "Tests knowledge of the normal sequence of atrial and ventricular contractions that constitute one cardiac cycle.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.2",
+    "subtopic_name": "Heart",
+    "confidence": 0.99,
+    "evidence": [
+      "sequence of atrial contraction before ventricular contraction, atria contract together then ventricles together"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Recall of the standard order of heart muscle contraction",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "No anomaly detected, mark scheme confirms correctness",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Assuming consecutive contractions per chamber rather than atria and ventricles together"
+    ],
+    "keywords": [
+      "heart beat",
+      "atrial contraction",
+      "ventricular contraction",
+      "cardiac cycle"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "In one cardiac cycle, both atria contract together, then both ventricles contract together, followed by a pause.",
+    "solution_steps": [
+      "Identify the normal cardiac cycle where atrial contraction precedes ventricular contraction.",
+      "Apply this sequence to the answer options.",
+      "Select the option that matches atria together, pause, ventricles together.",
+      "Ignore options that incorrectly pair atria and ventricles together or that list sequential contractions per chamber."
+    ],
+    "option_explanations": {
+      "A": "Pairs left atrium with left ventricle, incorrectly mixing chambers; also misses right chambers.",
+      "B": "Lists atrium and ventricle sequentially per chamber, not simultaneous contraction.",
+      "C": "Correctly lists right and left atria together, pause, then right and left ventricles together.",
+      "D": "Suggests a sequential contraction of each chamber, which does not reflect the actual cardiac cycle."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 3.15,
+          "matched_terms": [
+            "heart",
+            "left",
+            "right"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 1.5,
+          "matched_terms": [
+            "heart",
+            "not",
+            "sequence"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.2",
+          "subtopic_name": "DNA",
+          "score": 1.5,
+          "matched_terms": [
+            "not",
+            "sequence",
+            "together"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 1.0,
+          "matched_terms": [
+            "heart",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.3",
+          "subtopic_name": "Inheritance",
+          "score": 1.0,
+          "matched_terms": [
+            "sequence",
+            "together"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.2",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": "O-BIO-11.1",
+      "second_choice_confidence": 0.7,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.2",
+      "confidence": 0.99,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

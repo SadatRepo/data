@@ -1,0 +1,195 @@
+{
+  "question_id": "o_level.biology.5090.2022.s.12.q014",
+  "status": "ok",
+  "question_explanation": "Recall which major blood vessels directly connected to the heart carry deoxygenated blood.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.3",
+    "subtopic_name": "Blood vessels",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks which vessels directly linked to the heart transport deoxygenated blood, which matches the syllabus requirement to name main blood vessels and know their oxygen content.",
+      "Syllabus O-BIO-11.3 specifically covers naming vessels such as vena cava and pulmonary artery and their function."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires simple factual recall of vessel names and the type of blood they carry.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Straightforward factual question with low risk of mis‑interpretation; standard review priority.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing pulmonary artery with vein"
+    ],
+    "keywords": [
+      "deoxygenated blood",
+      "vena cava",
+      "pulmonary artery",
+      "blood vessels",
+      "heart"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The vena cava returns deoxygenated blood to the right atrium and the pulmonary artery carries deoxygenated blood from the right ventricle to the lungs.",
+    "solution_steps": [],
+    "option_explanations": {
+      "A": "Aorta carries oxygenated blood; pulmonary artery is correct for deoxygenated but aorta is wrong.",
+      "B": "Both aorta and pulmonary vein carry oxygenated blood, so incorrect.",
+      "C": "Correct: vena cava brings deoxygenated blood to the heart and pulmonary artery carries it away from the heart.",
+      "D": "Vena cava is correct but pulmonary vein carries oxygenated blood."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 10.5486,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 14.1986,
+          "matched_terms": [
+            "Blood vessels",
+            "aorta",
+            "artery",
+            "blood",
+            "cava",
+            "heart",
+            "pulmonary",
+            "transport",
+            "vein",
+            "vena"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 3.65,
+          "matched_terms": [
+            "blood",
+            "heart",
+            "transport",
+            "vessels"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 3.45,
+          "matched_terms": [
+            "blood",
+            "heart",
+            "transport"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 3.3,
+          "matched_terms": [
+            "blood",
+            "transport"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.1",
+          "subtopic_name": "Circulatory system",
+          "score": 2.3,
+          "matched_terms": [
+            "blood",
+            "heart",
+            "transport",
+            "vessels"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.3",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": "O-BIO-11.2",
+      "second_choice_confidence": 0.2,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 1.0,
+      "correct_option": "C",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

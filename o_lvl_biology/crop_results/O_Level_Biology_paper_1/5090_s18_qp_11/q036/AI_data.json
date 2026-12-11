@@ -1,0 +1,191 @@
+{
+  "question_id": "o_level.biology.5090.2018.s.11.q036",
+  "status": "ok",
+  "question_explanation": "Tests knowledge of the best preventative measure against HIV transmission.",
+  "classified_topics": {
+    "topic_id": "O-BIO-12",
+    "topic_name": "Disease and immunity",
+    "subtopic_id": "O-BIO-12.1",
+    "subtopic_name": "Disease",
+    "confidence": 0.9885,
+    "evidence": [
+      "HIV is a disease transmitted by sexual contact; condoms prevent transmission"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Recall of a single factual statement",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "No errors detected; straightforward answer",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "exercise prevents infection",
+      "sharing cups is at risk",
+      "testing alone prevents spread"
+    ],
+    "keywords": [
+      "HIV",
+      "condoms",
+      "sexual transmission",
+      "prevention"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Condons physically block the virus from reaching mucous membranes during sex, the primary route of HIV transmission.",
+    "solution_steps": [
+      "Identify transmission routes of HIV",
+      "Assess which listed action blocks those routes"
+    ],
+    "option_explanations": {
+      "A": "Exercise has no direct effect on HIV transmission.",
+      "B": "Bloodborne viruses can be transmitted via shared cups, but this is not the main HIV spread route.  Prevention is more effectively achieved by condom use.",
+      "C": "Regular testing identifies infection but does not prevent transmission to others.",
+      "D": "Use of condoms during sexual intercourse is the most effective single method of prevention of HIV spread."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "Use condoms during sexual intercourse."
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 3.65,
+          "matched_terms": [
+            "present",
+            "tests",
+            "use",
+            "used"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 3.15,
+          "matched_terms": [
+            "during",
+            "not",
+            "sexual"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 3.0,
+          "matched_terms": [
+            "hiv",
+            "human",
+            "immunodeficiency",
+            "infection",
+            "prevent",
+            "virus"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.2",
+          "subtopic_name": "Asexual and sexual reproduction",
+          "score": 2.65,
+          "matched_terms": [
+            "not",
+            "sexual"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.3",
+          "subtopic_name": "Immunity",
+          "score": 2.5,
+          "matched_terms": [
+            "fit",
+            "hiv",
+            "infection",
+            "not",
+            "spread"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-12.3",
+      "second_choice_confidence": 0.4,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 0.99,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

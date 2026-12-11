@@ -1,0 +1,236 @@
+{
+  "question_id": "o_level.biology.5090.2014.w.12.q022",
+  "status": "ok",
+  "question_explanation": "Identify which labelled brain region controls breathing and which labelled region secretes the hormone that causes ovulation.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.1",
+    "subtopic_name": "Mammalian nervous system",
+    "confidence": 0.92,
+    "alternate_topics": [
+      "O-BIO-14.3"
+    ],
+    "evidence": [
+      "Breathing movements are coordinated by the brainstem (medulla) – part of the nervous system.",
+      "The hormone that triggers ovulation (LH/FSH) is released from the pituitary under hypothalamic control – an endocrine function linked to a brain region."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must recognise brain structures from a diagram and match them to their physiological roles, using a table to select the correct pairing.",
+    "drivers": [
+      "recall",
+      "diagram_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "A standard factual question testing core curriculum knowledge; no special review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identify brain regions",
+      "link brain areas to physiological functions"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing the medulla (brainstem) with the hypothalamus",
+      "mistaking the cerebellum for the brainstem"
+    ],
+    "keywords": [
+      "brainstem",
+      "medulla",
+      "hypothalamus",
+      "breathing",
+      "ovulation",
+      "hormone"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Label 3 (brainstem) coordinates breathing, and label 4 (hypothalamus/pituitary region) secretes the hormone that triggers ovulation.",
+    "solution_steps": [
+      "Identify the labelled region that controls breathing – the brainstem (medulla), which is label 3 in the diagram.",
+      "Identify the labelled region that secretes a hormone causing ovulation – the hypothalamus/pituitary area, which is label 4.",
+      "Select the option that pairs 3 with breathing and 4 with hormone secretion – option D."
+    ],
+    "option_explanations": {
+      "A": "Suggests label 1 controls breathing and label 2 secretes the hormone – both are incorrect.",
+      "B": "Pairs label 1 with breathing (incorrect) and label 4 with hormone secretion (correct for hormone only).",
+      "C": "Pairs label 3 with breathing (correct) but label 2 with hormone secretion (incorrect).",
+      "D": "Correctly pairs label 3 with breathing and label 4 with hormone secretion."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete diagram and table visible"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.2,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.0,
+          "matched_terms": [
+            "breathing",
+            "causing",
+            "structures",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.2",
+          "subtopic_name": "Breathing and ventilation",
+          "score": 1.8,
+          "matched_terms": [
+            "breathing"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 1.5,
+          "matched_terms": [
+            "associated",
+            "breathing",
+            "causing"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.2",
+          "subtopic_name": "Mammalian sense organs",
+          "score": 1.5,
+          "matched_terms": [
+            "brain",
+            "diagram",
+            "structures"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 1.0,
+          "matched_terms": [
+            "region",
+            "through"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram shows brain section with labels 1 (cerebellum), 2 (brainstem/medulla), 3 (spinal cord), 4 (hypothalamus). Table lists options A-D linking regions to functions.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete diagram and table visible"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.1",
+      "confidence": 0.7,
+      "second_choice_subtopic_id": "O-BIO-14.3",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": "question involves both nervous system and hormone functions"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.1",
+      "confidence": 1.0,
+      "correct_option": "D",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

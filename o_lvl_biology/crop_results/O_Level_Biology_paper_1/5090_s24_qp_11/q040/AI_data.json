@@ -1,0 +1,192 @@
+{
+  "question_id": "o_level.biology.5090.2024.s.11.q040",
+  "status": "ok",
+  "question_explanation": "Interpret a graph of dissolved oxygen in a river to identify the stations where organic matter concentration is lowest, using the inverse relationship between oxygen and organic matter, in the context of sewage pollution.",
+  "classified_topics": {
+    "topic_id": "O-BIO-19",
+    "topic_name": "Relationships of organisms with one another and with the environment",
+    "subtopic_id": "O-BIO-19.4",
+    "subtopic_name": "Effects of humans on ecosystems",
+    "confidence": 0.94,
+    "alternate_topics": [],
+    "evidence": [
+      "graph of dissolved oxygen concentration along river stations",
+      "sewage outflow after station 1 affecting oxygen levels",
+      "question asks for stations where organic matter concentration is lowest, requiring understanding that higher dissolved O₂ indicates lower organic matter"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires interpretation of a graph and application of the concept that organic matter decomposition consumes dissolved oxygen.",
+    "drivers": [
+      "graph_interpretation",
+      "data_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard curriculum question with clear answer; no ambiguity or unusual context.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "interpret data from a graph",
+      "apply understanding of water pollution effects on dissolved oxygen"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [],
+    "keywords": [
+      "oxygen concentration",
+      "organic matter",
+      "river",
+      "sewage outflow",
+      "water pollution"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Organic matter is lowest where dissolved oxygen is highest; the graph shows the highest O₂ at stations 1 and 5.",
+    "solution_steps": [
+      "Recognise that decomposition of organic matter consumes dissolved oxygen, so low O₂ indicates high organic matter and vice‑versa.",
+      "From the graph, identify the stations with the highest dissolved oxygen values.",
+      "These stations (1 and 5) therefore have the lowest organic matter concentration."
+    ],
+    "option_explanations": {
+      "A": "Highest O₂ at stations 1 and 5 → lowest organic matter.",
+      "B": "Stations 2 and 3 have lower O₂, indicating higher organic matter.",
+      "C": "Stations 3 and 4 have intermediate O₂ values; not the highest.",
+      "D": "Station 5 has high O₂ but station 4 does not; not both highest."
+    },
+    "answer_confidence": 0.88,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.1",
+          "subtopic_name": "Energy flow",
+          "score": 2.15,
+          "matched_terms": [
+            "flow"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.0,
+          "matched_terms": [
+            "after",
+            "each",
+            "flow",
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.1",
+          "subtopic_name": "Nuclear division",
+          "score": 2.0,
+          "matched_terms": [
+            "each",
+            "not",
+            "number",
+            "there"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.4",
+          "subtopic_name": "Effects of humans on ecosystems",
+          "score": 2.0,
+          "matched_terms": [
+            "after",
+            "concentration",
+            "oxygen",
+            "sewage"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.5,
+          "matched_terms": [
+            "graph",
+            "number",
+            "present"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.4",
+      "confidence": 0.8,
+      "second_choice_subtopic_id": "O-BIO-19.1",
+      "second_choice_confidence": 0.2,
+      "uncertainty_reason": "could also be interpreted as part of energy flow"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.1",
+      "confidence": 0.95,
+      "correct_option": "A",
+      "answer_confidence": 0.85
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

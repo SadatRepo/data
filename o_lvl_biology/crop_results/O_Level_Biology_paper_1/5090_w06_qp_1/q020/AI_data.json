@@ -1,0 +1,263 @@
+{
+  "question_id": "o_level.biology.5090.2006.w.1.q020",
+  "status": "ok",
+  "question_explanation": "Interpret a dialysis machine diagram to identify which substance is lowest in concentration in the blood after dialysis (point X) and highest in the outgoing dialysis fluid (point Y).",
+  "classified_topics": {
+    "topic_id": "O-BIO-13",
+    "topic_name": "Excretion",
+    "subtopic_id": "O-BIO-13.1",
+    "subtopic_name": "Excretion",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Diagram shows blood and dialysis fluid flow through a kidney machine.",
+      "Question asks which substances have lowest concentration at point X (blood) and highest at point Y (dialysis fluid).",
+      "Requires understanding that dialysis removes waste (urea) from blood, moving it into the dialysis fluid."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must interpret a flow diagram, understand diffusion principles in dialysis, and match them to the table options.",
+    "drivers": [
+      "diagram_interpretation",
+      "table_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is clear, visual information is adequate, and the answer is known from the mark scheme.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "data interpretation",
+      "conceptual understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing the direction of diffusion of waste products between blood and dialysis fluid.",
+      "Assuming glucose or salts are the primary substances removed by dialysis."
+    ],
+    "keywords": [
+      "dialysis",
+      "urea",
+      "blood",
+      "kidney machine",
+      "excretion",
+      "diffusion"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Urea, the main waste product removed by dialysis, is lowest in the blood after passing the machine (point X) and highest in the outgoing dialysis fluid (point Y). Water is abundant in the dialysis fluid, giving it the highest water concentration at Y.",
+    "solution_steps": [
+      "Identify point X as the blood after it has passed through the dialyser.",
+      "Identify point Y as the dialysis fluid after it has passed the dialyser.",
+      "Recognise that dialysis removes urea from the blood, so urea concentration falls in the blood (lowest at X).",
+      "The dialysis fluid picks up the urea, so its concentration of urea rises, but the fluid is primarily water, making water the highest concentration component at Y.",
+      "Match these observations to the option list; option C (urea | water) fits."
+    ],
+    "option_explanations": {
+      "A": "Glucose is not removed by dialysis; salts are not the main waste removed, so this pairing is incorrect.",
+      "B": "Salts are not the primary waste removed, and glucose concentration does not increase in the dialysis fluid.",
+      "C": "Correct: urea is removed from blood (lowest at X) and water is the dominant component of the dialysis fluid (highest at Y).",
+      "D": "Water concentration is not lowest in the blood after dialysis, and urea is not highest in the dialysis fluid according to the wording of the option."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full question text and table visible.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Diagram clearly shows blood flow and dialysis fluid flow with labels X and Y.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 5.3,
+          "matched_terms": [
+            "blood",
+            "concentration",
+            "glucose",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 4.65,
+          "matched_terms": [
+            "blood",
+            "fluid",
+            "glucose",
+            "substances",
+            "through",
+            "urea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 3.0,
+          "matched_terms": [
+            "blood",
+            "glucose",
+            "kidney",
+            "salts",
+            "urea",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.1",
+          "subtopic_name": "Energy flow",
+          "score": 2.65,
+          "matched_terms": [
+            "flow",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of kidney machine with blood flow (artery/vein) and dialysis fluid flow (in/out) labeled X and Y, plus a multiple choice table with options A-D.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full question text and table visible.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Diagram clearly shows blood flow and dialysis fluid flow with labels X and Y.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.2",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-13.1",
+      "second_choice_confidence": 0.7,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.1",
+      "confidence": 0.99,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

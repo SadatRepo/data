@@ -1,0 +1,195 @@
+{
+  "question_id": "o_level.biology.5090.2025.w.12.q005",
+  "status": "ok",
+  "question_explanation": "Calculates the number of glucose molecules that make up a cellulose chain using unit conversion and division.",
+  "classified_topics": {
+    "topic_id": "O-BIO-04",
+    "topic_name": "Biological molecules",
+    "subtopic_id": "O-BIO-04.1",
+    "subtopic_name": "Carbohydrates, proteins and lipids",
+    "confidence": 0.99,
+    "evidence": [
+      "Cellulose and glucose are carbohydrates; length comparison used to deduce number of glucose units"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Straightforward unit conversion (mm to µm) and division; no multi‑step reasoning beyond that.",
+    "drivers": [
+      "recall",
+      "calculation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Answer is clear and straightforward; no ambiguity; review unlikely needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "unit conversion",
+      "calculation",
+      "conceptual understanding of polymer size"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing mm with µm; misreading glucose length as 0.001 mm instead of µm",
+      "assuming 10,000 directly from numbers without conversion"
+    ],
+    "keywords": [
+      "cellulose",
+      "glucose",
+      "carbohydrate",
+      "mm",
+      "µm",
+      "polymer",
+      "division"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "10 µm ÷ 0.001 µm = 10,000, i.e. 1×10⁴",
+    "solution_steps": [
+      "Convert 0.01 mm to µm: 0.01 mm = 10 µm.",
+      "Divide total length by length of one glucose unit: 10 µm / 0.001 µm = 10,000.",
+      "Express result as 1×10⁴."
+    ],
+    "option_explanations": {
+      "A": "Incorrect: 1×10² gives only 100 glucose molecules.",
+      "B": "Incorrect: 1×10³ gives 1,000 molecules.",
+      "C": "Correct: 1×10⁴ equals 10,000 molecules.",
+      "D": "Incorrect: 1×10¹ gives only 10 molecules."
+    },
+    "answer_confidence": 0.98,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.05,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.65,
+          "matched_terms": [
+            "glucose",
+            "made"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.1",
+          "subtopic_name": "Carbohydrates, proteins and lipids",
+          "score": 2.6,
+          "matched_terms": [
+            "carbohydrates",
+            "molecules"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 2.5,
+          "matched_terms": [
+            "carbohydrates",
+            "cellulose",
+            "found",
+            "glucose",
+            "made"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.2",
+          "subtopic_name": "DNA",
+          "score": 2.5,
+          "matched_terms": [
+            "chain",
+            "made",
+            "molecule",
+            "molecules",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 2.0,
+          "matched_terms": [
+            "carbohydrates",
+            "large",
+            "molecules",
+            "smaller"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.1",
+      "confidence": 1,
+      "correct_option": "C",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

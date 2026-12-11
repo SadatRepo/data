@@ -1,0 +1,193 @@
+{
+  "question_id": "o_level.biology.5090.2022.s.11.q016",
+  "status": "ok",
+  "question_explanation": "The item tests knowledge of lifestyle risk factors (high‑fat diet and smoking) and the disease they predispose to.",
+  "classified_topics": {
+    "topic_id": "O-BIO-12",
+    "topic_name": "Disease and immunity",
+    "subtopic_id": "O-BIO-12.1",
+    "subtopic_name": "Disease",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks which disease is associated with a high‑fat diet and smoking.",
+      "Coronary heart disease is listed in the syllabus under Disease (O-BIO-12.1) as a condition linked to lifestyle risk factors.",
+      "The Heart subtopic (O-BIO-11) covers structure and function, not disease risk factors."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The candidate only needs to recall the association between the given risk factors and the disease.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard multiple‑choice question with a clear mark‑scheme answer; no ambiguity.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall disease risk factors"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [],
+    "keywords": [
+      "high‑fat diet",
+      "smoking",
+      "coronary heart disease",
+      "risk factor",
+      "atherosclerosis"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Both a high‑fat diet and smoking are major risk factors for coronary heart disease.",
+    "solution_steps": [
+      "Identify the two risk factors mentioned in the stem (high‑fat diet, smoking).",
+      "Recall which disease is strongly linked to both of these risk factors.",
+      "Select the option that names that disease – coronary heart disease."
+    ],
+    "option_explanations": {
+      "A": "Anaemia is caused by iron deficiency or blood loss, not by a high‑fat diet or smoking.",
+      "B": "Coronary heart disease is promoted by atherosclerosis, which is accelerated by high‑fat diets and smoking.",
+      "C": "Smoking can cause emphysema, but a high‑fat diet is not a risk factor for this lung disease.",
+      "D": "Scurvy results from vitamin C deficiency, unrelated to diet high in fat or smoking."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 4.8,
+          "matched_terms": [
+            "disease",
+            "emphysema",
+            "heart",
+            "not",
+            "smoke"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 4.65,
+          "matched_terms": [
+            "coronary",
+            "diet",
+            "disease",
+            "factors",
+            "heart",
+            "risk"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 3.15,
+          "matched_terms": [
+            "anaemia",
+            "diet",
+            "scurvy"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 1.5,
+          "matched_terms": [
+            "factors",
+            "heart",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 1.3,
+          "matched_terms": [
+            "disease",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.2",
+      "confidence": 0.75,
+      "second_choice_subtopic_id": "O-BIO-11.1",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": "Risk factors for coronary heart disease are not explicitly listed in the syllabus but are commonly associated with the heart subtopic"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 0.98,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

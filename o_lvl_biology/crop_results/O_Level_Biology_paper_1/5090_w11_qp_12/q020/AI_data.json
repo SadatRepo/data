@@ -1,0 +1,246 @@
+{
+  "question_id": "o_level.biology.5090.2011.w.12.q020",
+  "status": "ok",
+  "question_explanation": "Calculate the percentages of carbon dioxide (X) and nitrogen/inert gases (Y) in expired air given the known composition of inspired air and the oxygen percentage in expired air.",
+  "classified_topics": {
+    "topic_id": "O-BIO-09",
+    "topic_name": "Human gas exchange",
+    "subtopic_id": "O-BIO-09.1",
+    "subtopic_name": "Gas exchange surfaces",
+    "confidence": 0.97,
+    "alternate_topics": [],
+    "evidence": [
+      "table of inspired vs expired air composition",
+      "need to calculate percentages of CO2 (X) and nitrogen (Y) in expired air"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Students must recall standard atmospheric gas percentages, understand that oxygen is consumed and carbon dioxide produced during respiration, and perform a simple percentage calculation.",
+    "drivers": [
+      "recall",
+      "calculation",
+      "data_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Mark‑scheme answer is clear, but there was disagreement among earlier model outputs; after verification the answer is confirmed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "application",
+      "calculation"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "calculation",
+    "common_misconceptions": [
+      "Assuming nitrogen percentage changes in expired air",
+      "Incorrectly adding percentages without accounting for conservation of mass"
+    ],
+    "keywords": [
+      "CO2",
+      "O2",
+      "nitrogen",
+      "inspired air",
+      "expired air",
+      "percentages",
+      "respiration"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Oxygen falls from 20% to 16% (a 4% drop) and carbon dioxide rises by the same amount while nitrogen remains unchanged, giving X = 4.04% and Y = 79.96%.",
+    "solution_steps": [
+      "Sum the inspired‑air percentages: 0.04 + 20 + 79.96 = 100%.",
+      "For expired air: X + 16 + Y = 100 → X + Y = 84.",
+      "During respiration, the amount of nitrogen does not change, so Y = 79.96%.",
+      "Therefore X = 84 – 79.96 = 4.04%.",
+      "Match these values to the options: X = 4.04%, Y = 79.96% corresponds to option B."
+    ],
+    "option_explanations": {
+      "A": "Would keep nitrogen unchanged but leaves CO2 at 0.04%, which does not reflect the increase from respiration.",
+      "B": "Correct: CO2 increases to 4.04% and nitrogen stays at 79.96% after O2 drops to 16%.",
+      "C": "Implausibly high CO2 (20.04%) and too low nitrogen; does not satisfy physiological changes.",
+      "D": "CO2 far too high and nitrogen far too low; inconsistent with respiration."
+    },
+    "answer_confidence": 0.98,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text, main table with X and Y, and option table are all clearly visible and readable.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.4",
+          "subtopic_name": "Effects of humans on ecosystems",
+          "score": 3.5,
+          "matched_terms": [
+            "air",
+            "carbon",
+            "dioxide",
+            "gases",
+            "likely",
+            "nitrogen",
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 2.5,
+          "matched_terms": [
+            "air",
+            "expired",
+            "gases",
+            "inspired",
+            "percentages"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.0,
+          "matched_terms": [
+            "air",
+            "carbon",
+            "dioxide",
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 1.0,
+          "matched_terms": [
+            "carbon",
+            "dioxide"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 1.0,
+          "matched_terms": [
+            "16",
+            "carbon"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "A table showing the composition of inspired and expired air with unknown values X and Y, followed by multiple choice options A-D listing potential values for X and Y.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text, main table with X and Y, and option table are all clearly visible and readable.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-09.2",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.1",
+      "confidence": 0.9,
+      "correct_option": "B",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

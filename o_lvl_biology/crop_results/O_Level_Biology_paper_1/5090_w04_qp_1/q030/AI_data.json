@@ -1,0 +1,257 @@
+{
+  "question_id": "o_level.biology.5090.2004.w.1.q030",
+  "status": "ok",
+  "question_explanation": "The candidate must match each numbered circle in a carbon‑cycle diagram with the correct reservoir (animals, decomposers, plants, atmosphere).",
+  "classified_topics": {
+    "topic_id": "O-BIO-19",
+    "topic_name": "Relationships of organisms with one another and with the environment",
+    "subtopic_id": "O-BIO-19.2",
+    "subtopic_name": "Nutrient cycles",
+    "confidence": 1.0,
+    "evidence": [
+      "The question asks for the identity of each circle in a carbon‑cycle diagram containing the four reservoirs: animals, decomposers, plants and the atmosphere.",
+      "Carbon cycling is explicitly listed under the O‑BIO‑19.2 syllabus sub‑topic (Nutrient cycles)."
+    ],
+    "alternate_topics": []
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The task requires interpreting a diagram and selecting the correct ordering from a table; it does not involve calculations but does need correct understanding of the carbon cycle.",
+    "drivers": [
+      "diagram_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The correct answer is supplied in the official mark‑scheme; no conflict exists between sources.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "diagram interpretation",
+      "table interpretation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing the roles of animals and decomposers in the carbon cycle",
+      "Assuming plants are the source of carbon for every arrow in the cycle"
+    ],
+    "keywords": [
+      "carbon cycle",
+      "animals",
+      "decomposers",
+      "plants",
+      "atmosphere"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Option C arranges the four circles in the order shown by the arrows in the carbon‑cycle diagram.",
+    "solution_steps": [
+      "Observe the direction of the arrows in the diagram.",
+      "Circle 1 is the starting point that receives carbon from decomposers.",
+      "The arrow from circle 1 leads to circle 2, which therefore represents animals that obtain carbon from the decomposers.",
+      "The next arrow leads to circle 3, indicating the return of carbon to the atmosphere.",
+      "Finally, the arrow from the atmosphere (circle 3) goes to circle 4, which must be the plant reservoir that takes up atmospheric CO₂.",
+      "Match these observations to the table: 1 = decomposers, 2 = animals, 3 = atmosphere, 4 = plants – which is option C."
+    ],
+    "option_explanations": {
+      "A": "Animals → decomposers → plants → atmosphere – does not follow the arrow sequence.",
+      "B": "Atmosphere → plants → decomposers → animals – order is incorrect.",
+      "C": "Decomposers → animals → atmosphere → plants – matches the diagram’s flow.",
+      "D": "Plants → atmosphere → animals → decomposers – does not correspond to the arrows."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and diagram visible",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete diagram visible",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.8,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.3",
+          "subtopic_name": "Sexual reproduction in plants",
+          "score": 2.3,
+          "matched_terms": [
+            "animals",
+            "plants"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 1.5,
+          "matched_terms": [
+            "animals",
+            "carbon",
+            "cycle"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.2",
+          "subtopic_name": "Nutrient cycles",
+          "score": 1.5,
+          "matched_terms": [
+            "carbon",
+            "cycle",
+            "plants"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.4",
+          "subtopic_name": "Effects of humans on ecosystems",
+          "score": 1.5,
+          "matched_terms": [
+            "atmosphere",
+            "carbon",
+            "decomposers"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 1.15,
+          "matched_terms": [
+            "plants"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram shows a carbon cycle with 4 circles (1, 2, 3, 4) connected by arrows. Table lists options A-D mapping circles to categories (animals, decomposers, plants, atmosphere).",
+      "missing_or_ambiguous": [
+        "none",
+        "all required visuals present"
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and diagram visible",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete diagram visible",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-19.1",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.2",
+      "confidence": 1,
+      "correct_option": "C",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

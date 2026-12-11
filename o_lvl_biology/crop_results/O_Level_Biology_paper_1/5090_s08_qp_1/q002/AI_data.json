@@ -1,0 +1,292 @@
+{
+  "question_id": "o_level.biology.5090.2008.s.1.q002",
+  "status": "warning",
+  "question_explanation": "The question tests whether the candidate knows that glucose is taken up from the intestinal lumen into villi cells by active transport against its concentration gradient.",
+  "classified_topics": {
+    "topic_id": "O-BIO-03",
+    "topic_name": "Movement into and out of cells",
+    "subtopic_id": "O-BIO-03.3",
+    "subtopic_name": "Active transport",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Glucose concentration is low in the intestinal lumen and higher inside the villi cells.",
+      "Transport against a concentration gradient requires active transport.",
+      "The syllabus subtopic O-BIO-03.3 specifically covers active transport."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "The candidate must recall the definition of active transport versus diffusion and apply it to the given concentration situation.",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The answer is clear from the syllabus and mark scheme; no ambiguity or visual issues affect the solution.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall transport mechanisms",
+      "Apply concentration gradient concepts"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming glucose diffuses passively into the cells",
+      "Confusing the direction of movement with the direction of the concentration gradient"
+    ],
+    "keywords": [
+      "glucose",
+      "small intestine",
+      "villi cells",
+      "active transport",
+      "concentration gradient"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Glucose moves from a region of low concentration (lumen) to a region of higher concentration (inside villi cells), which requires active transport against the concentration gradient.",
+    "solution_steps": [
+      "Identify that the glucose concentration in the lumen is lower than inside the villi cells.",
+      "Recognise that movement against a concentration gradient cannot occur by diffusion.",
+      "Recall that active transport is the mechanism that moves substances against their gradient.",
+      "Select the option that describes active transport against the concentration gradient."
+    ],
+    "option_explanations": {
+      "A": "Correct – active transport moves glucose against its concentration gradient.",
+      "B": "Incorrect – active transport does not move with the gradient; it moves against it.",
+      "C": "Incorrect – diffusion cannot move against a concentration gradient.",
+      "D": "Incorrect – diffusion moves with, not against, the concentration gradient."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": true,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "rejected",
+    "question_complete": true,
+    "all_required_visuals_present": false,
+    "issues": [
+      "figure_01 is blank or missing content",
+      "REQUIRED_CROP_CONTENT_MISSING"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question text and options are clearly visible and complete."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "rejected",
+        "complete": false,
+        "contains_required_content": false,
+        "missing_edges": [
+          "top",
+          "bottom",
+          "left",
+          "right"
+        ],
+        "missing_content": [
+          "entire diagram content"
+        ],
+        "notes": "Image appears blank or cropped out, providing no visual evidence."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 5.1986,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 11.9986,
+          "matched_terms": [
+            "Active transport",
+            "active",
+            "cells",
+            "glucose",
+            "low",
+            "small",
+            "transport",
+            "up"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 6.8,
+          "matched_terms": [
+            "active",
+            "against",
+            "cell",
+            "cells",
+            "concentration",
+            "diffusion",
+            "digestion",
+            "gradient",
+            "transport"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 3.8,
+          "matched_terms": [
+            "cell",
+            "cells",
+            "up"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 3.15,
+          "matched_terms": [
+            "cell",
+            "concentration",
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 2.65,
+          "matched_terms": [
+            "cells",
+            "taken",
+            "transport",
+            "up"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Text question about glucose movement in small intestine with four multiple choice options A-D",
+      "missing_or_ambiguous": [
+        "missing diagram content (figure_01 is blank/cropped)"
+      ],
+      "crop_review": {
+        "overall_status": "rejected",
+        "question_complete": true,
+        "all_required_visuals_present": false,
+        "issues": [
+          "figure_01 is blank or missing content",
+          "REQUIRED_CROP_CONTENT_MISSING"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question text and options are clearly visible and complete."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "rejected",
+            "complete": false,
+            "contains_required_content": false,
+            "missing_edges": [
+              "top",
+              "bottom",
+              "left",
+              "right"
+            ],
+            "missing_content": [
+              "entire diagram content"
+            ],
+            "notes": "Image appears blank or cropped out, providing no visual evidence."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.3",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": "O-BIO-03.1",
+      "second_choice_confidence": 0.01,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.3",
+      "confidence": 0.98,
+      "correct_option": "A",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "AI_CROP_REVIEW_REJECTED"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REJECTED"
+    ]
+  }
+}

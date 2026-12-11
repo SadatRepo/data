@@ -1,0 +1,192 @@
+{
+  "question_id": "o_level.biology.5090.2009.s.1.q024",
+  "status": "ok",
+  "question_explanation": "The question asks which statement correctly describes an effect of the hormone insulin.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.6",
+    "subtopic_name": "Blood glucose control",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Insulin increases glycogen synthesis",
+      "Insulin promotes glucose uptake and storage as glycogen as part of blood glucose regulation"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The question requires recall of a single factual effect of insulin on metabolism.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard recall question with low risk of misinterpretation; no further review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Insulin decreases glucose absorption",
+      "Insulin increases glucose excretion"
+    ],
+    "keywords": [
+      "insulin",
+      "glycogen synthesis",
+      "blood glucose",
+      "hormone"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Insulin stimulates glycogen synthase, leading to increased synthesis of glycogen.",
+    "solution_steps": [
+      "Recognise that insulin is a hormone that lowers blood glucose by promoting its uptake and storage.",
+      "Recall that one of its actions is to activate glycogen synthase, increasing glycogen synthesis.",
+      "Match this effect to option D."
+    ],
+    "option_explanations": {
+      "A": "Insulin does not decrease cell respiration; respiration is not directly affected.",
+      "B": "Insulin actually increases, not decreases, the absorption of glucose by cells.",
+      "C": "Insulin reduces glucose excretion by promoting its uptake, so this is incorrect.",
+      "D": "Correct – insulin increases the synthesis of glycogen."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D – increased synthesis of glycogen"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.1",
+          "subtopic_name": "Respiration",
+          "score": 5.3,
+          "matched_terms": [
+            "cell",
+            "cells",
+            "effect",
+            "glucose",
+            "respiration",
+            "synthesis"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 3.65,
+          "matched_terms": [
+            "cell",
+            "glucose",
+            "increased",
+            "insulin"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 3.3,
+          "matched_terms": [
+            "cell",
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.2",
+          "subtopic_name": "Aerobic respiration",
+          "score": 3.3,
+          "matched_terms": [
+            "glucose",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 3.3,
+          "matched_terms": [
+            "glucose",
+            "respiration"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.6",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.3",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "question_id": "o_level.biology.5090.2016.w.11.q008",
+  "status": "warning",
+  "question_explanation": "The question tests knowledge of the metabolic functions performed by the liver and identifies which listed function is not carried out by it.",
+  "classified_topics": {
+    "topic_id": "O-BIO-04",
+    "topic_name": "Biological molecules",
+    "subtopic_id": "O-BIO-04.1",
+    "subtopic_name": "Carbohydrates, proteins and lipids",
+    "confidence": 0.95,
+    "evidence": [
+      "The liver metabolises alcohol (protein/lipid related metabolism).",
+      "The liver stores glycogen and converts it to glucose (carbohydrate metabolism).",
+      "The liver converts ammonia to urea in the urea cycle (protein metabolism).",
+      "Digestive enzymes are secreted by the pancreas, not the liver."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires simple recall of factual information about liver functions.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward, answer is unambiguous and matches the mark scheme.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Assuming the pancreas and liver both secrete digestive enzymes",
+      "Confusing liver’s metabolic roles with digestive enzyme secretion"
+    ],
+    "keywords": [
+      "liver",
+      "metabolism",
+      "glycogen",
+      "urea",
+      "alcohol",
+      "digestive enzymes"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The liver does not secrete digestive enzymes; those are produced by the pancreas.",
+    "solution_steps": [
+      "Identify each listed function and recall whether it is a known liver activity.",
+      "Recognise that the liver breaks down alcohol, converts glycogen to glucose, and forms urea.",
+      "Recall that digestive enzymes are secreted by the pancreas, not the liver.",
+      "Select the option that does not describe a liver function."
+    ],
+    "option_explanations": {
+      "A": "The liver metabolises alcohol to acetaldehyde and then to acetate.",
+      "B": "The liver stores glycogen and releases glucose by glycogenolysis.",
+      "C": "The liver converts ammonia into urea via the urea cycle.",
+      "D": "Digestive enzymes are secreted by the pancreas, not the liver."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 3.0,
+          "matched_terms": [
+            "formation",
+            "function",
+            "glucose",
+            "liver",
+            "not",
+            "urea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.65,
+          "matched_terms": [
+            "glucose",
+            "liver"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 2.5,
+          "matched_terms": [
+            "breakdown",
+            "digestive",
+            "enzymes",
+            "liver",
+            "secretion"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.3,
+          "matched_terms": [
+            "breakdown",
+            "glucose",
+            "liver",
+            "out"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.1",
+          "subtopic_name": "Enzyme action",
+          "score": 2.15,
+          "matched_terms": [
+            "enzymes",
+            "function",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "retrieval_fallback",
+      "failed": true,
+      "error": "fast_classifier failed after 2 attempts: NVIDIA response did not contain choices[0].message.content",
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.2",
+      "confidence": 0.0,
+      "second_choice_subtopic_id": "O-BIO-14.6",
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": "hosted fast classifier failed"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.1",
+      "confidence": 0.98,
+      "correct_option": "D",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "LOW_FAST_CLASSIFIER_CONFIDENCE"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "FAST_CLASSIFIER_FAILED"
+    ]
+  }
+}

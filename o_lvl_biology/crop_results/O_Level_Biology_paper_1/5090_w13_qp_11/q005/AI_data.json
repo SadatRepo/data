@@ -1,0 +1,193 @@
+{
+  "question_id": "o_level.biology.5090.2013.w.11.q005",
+  "status": "ok",
+  "question_explanation": "The question asks which symptoms occur when a plant grows in soil low in magnesium ions.",
+  "classified_topics": {
+    "topic_id": "O-BIO-06",
+    "topic_name": "Plant nutrition",
+    "subtopic_id": "O-BIO-06.3",
+    "subtopic_name": "Mineral nutrition",
+    "confidence": 0.987,
+    "evidence": [
+      "Plant magnesium deficiency causes mosses of interveinal chlorosis which presents as yellowing of older leaves and stems"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Recalling the specific effects of magnesium deficiency",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard knowledge question",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Assuming all nutrient deficiencies produce the same symptoms"
+    ],
+    "keywords": [
+      "magnesium deficiency",
+      "chlorosis",
+      "plant nutrition",
+      "mineral nutrition"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Magnesium is a central atom in chlorophyll; its deficiency causes interveinal chlorosis, yellowing of older leaves and stems.",
+    "solution_steps": [
+      "1. Recall the role of Mg2+ in chlorophyll.\n2. Understand that a lack of magnesium produces chlorosis of older leaves.\n3. Match this symptom to option D (yellow stem and yellow leaves)."
+    ],
+    "option_explanations": {
+      "A": "Absence of flowers may occur but not specific to Mg deficiency and root growth is not a primary sign.",
+      "B": "Small leaves are a consequence of many nutrient deficiencies; more roots are typical of nitrogen deficiency.",
+      "C": "White upper leaves with no flowers is more characteristic of potassium deficiency, not magnesium.",
+      "D": "Yellow stem and yellow leaves precisely match the interveinal chlorosis seen in Mg deficiency."
+    },
+    "answer_confidence": 0.98,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.3,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 3.3,
+          "matched_terms": [
+            "ions",
+            "leaves",
+            "magnesium",
+            "plant",
+            "root",
+            "stem"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 3.0,
+          "matched_terms": [
+            "ions",
+            "leaves",
+            "magnesium",
+            "root",
+            "stem",
+            "upper"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 2.5,
+          "matched_terms": [
+            "flowers",
+            "growth",
+            "ions",
+            "not",
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.3",
+          "subtopic_name": "Translocation",
+          "score": 2.0,
+          "matched_terms": [
+            "ions",
+            "no",
+            "not",
+            "roots"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.0,
+          "matched_terms": [
+            "growth",
+            "plant",
+            "roots",
+            "signs"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.3",
+      "confidence": 0.97,
+      "second_choice_subtopic_id": "O-BIO-06.2",
+      "second_choice_confidence": 0.35,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.3",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

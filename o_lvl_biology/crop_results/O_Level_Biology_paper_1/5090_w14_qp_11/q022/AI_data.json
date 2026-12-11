@@ -1,0 +1,194 @@
+{
+  "question_id": "o_level.biology.5090.2014.w.11.q022",
+  "status": "ok",
+  "question_explanation": "The item tests recall of which hormone among the given options raises blood glucose concentration.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.3",
+    "subtopic_name": "Mammalian hormones",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Adrenaline is listed in the syllabus under O-BIO-14.3 as a hormone that increases blood glucose concentration.",
+      "The question asks which hormone raises blood glucose, directly testing knowledge of hormone function rather than the broader glucose‑control mechanisms covered in O-BIO-14.6."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires simple factual recall of hormone action.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question is straightforward with no ambiguity; the mark‑scheme answer matches the syllabus.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall of hormone function"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing insulin (which lowers glucose) with hormones that raise glucose such as adrenaline or glucagon."
+    ],
+    "keywords": [
+      "adrenaline",
+      "blood glucose",
+      "hormone"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Adrenaline stimulates glycogenolysis and gluconeogenesis, causing blood glucose to rise.",
+    "solution_steps": [
+      "Identify the hormones listed in the options.",
+      "Recall that adrenaline (produced by the adrenal glands) is released during stress and signals the liver to release glucose.",
+      "Recognise that insulin lowers blood glucose and the other hormones (FSH, oestrogen) are unrelated to glucose regulation.",
+      "Select option A."
+    ],
+    "option_explanations": {
+      "A": "Adrenaline increases blood glucose by stimulating glycogen breakdown and glucose production.",
+      "B": "FSH regulates follicle development; it does not affect blood glucose.",
+      "C": "Insulin lowers blood glucose by promoting cellular uptake.",
+      "D": "Oestrogen influences reproductive tissues and does not raise blood glucose."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.3,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 5.3,
+          "matched_terms": [
+            "blood",
+            "concentration",
+            "glucose",
+            "insulin"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.3",
+          "subtopic_name": "Mammalian hormones",
+          "score": 4.0,
+          "matched_terms": [
+            "adrenaline",
+            "blood",
+            "concentration",
+            "fsh",
+            "glucose",
+            "hormone",
+            "insulin",
+            "oestrogen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 2.5,
+          "matched_terms": [
+            "blood",
+            "fsh",
+            "hormone",
+            "not",
+            "oestrogen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.3",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": "O-BIO-14.6",
+      "second_choice_confidence": 0.85,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.6",
+      "confidence": 1,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

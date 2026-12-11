@@ -1,0 +1,213 @@
+{
+  "question_id": "o_level.biology.5090.2025.w.11.q014",
+  "status": "ok",
+  "question_explanation": "Identify which physiological or cellular processes rely on ATP derived from respiration.",
+  "classified_topics": {
+    "topic_id": "O-BIO-10",
+    "topic_name": "Respiration",
+    "subtopic_id": "O-BIO-10.1",
+    "subtopic_name": "Respiration",
+    "confidence": 0.9625,
+    "evidence": [
+      "Processes that consume ATP are powered by cellular respiration."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires recall of active transport and contractile energy.",
+    "drivers": [
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard question with clear mark scheme.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identify processes that demand ATP"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing passive diffusion with active transport",
+      "forgetting that muscle contraction uses ATP"
+    ],
+    "keywords": [
+      "respiration",
+      "ATP",
+      "active transport",
+      "muscle contraction",
+      "protein synthesis"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Only the listed processes (contraction, nitrate uptake, antibody synthesis) require ATP from respiration.",
+    "solution_steps": [
+      "1. Muscle contraction uses ATP produced in mitochondria.",
+      "2. Active transport of nitrate ions requires ATP.",
+      "3. Passive oxygen diffusion does not require ATP.",
+      "4. Antibody synthesis uses ATP for protein synthesis.",
+      "5. Osmotic water uptake is passive."
+    ],
+    "option_explanations": {
+      "A": "Wrong – oxygen diffusion (3) is not ATP dependent.",
+      "B": "Correct – 1, 2 and 4 all need ATP.",
+      "C": "Wrong – oxygen diffusion (3) does not need ATP and nitrate uptake (2) does require ATP but (3) is not.",
+      "D": "Wrong – water osmosis (5) is passive, also (3) is passive."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 6.15,
+          "matched_terms": [
+            "against",
+            "cell",
+            "concentration",
+            "during",
+            "energy",
+            "gradient",
+            "into",
+            "ions",
+            "osmosis",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 5.8,
+          "matched_terms": [
+            "blood",
+            "breathing",
+            "during",
+            "energy",
+            "muscles",
+            "oxygen",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 5.1,
+          "matched_terms": [
+            "breathing",
+            "into",
+            "ions",
+            "not",
+            "osmosis",
+            "respiration",
+            "use"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 4.8,
+          "matched_terms": [
+            "blood",
+            "breathing",
+            "during",
+            "energy",
+            "into",
+            "lungs",
+            "muscles",
+            "oxygen",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 4.65,
+          "matched_terms": [
+            "blood",
+            "capillaries",
+            "ions",
+            "lymphocytes",
+            "oxygen",
+            "production"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.1",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-10.2",
+      "second_choice_confidence": 0.4,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.1",
+      "confidence": 0.95,
+      "correct_option": "B",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

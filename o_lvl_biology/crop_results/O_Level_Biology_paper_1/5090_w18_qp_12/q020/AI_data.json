@@ -1,0 +1,207 @@
+{
+  "question_id": "o_level.biology.5090.2018.w.12.q020",
+  "status": "ok",
+  "question_explanation": "The item asks candidates to identify which set of structures are all involved in human thermoregulation.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.5",
+    "subtopic_name": "Temperature control",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "The hypothalamus acts as the body's thermostat.",
+      "Blood vessels near the skin surface regulate heat loss or retention via vasodilation and vasoconstriction.",
+      "Skeletal muscles generate heat through shivering.",
+      "Sweat glands are involved in cooling but the question asks for structures that *all* are involved; the cerebellum and kidneys are not part of temperature regulation."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires recall of the main physiological components that control body temperature and understanding of their roles.",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard recall question; low urgency for further review.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "conceptual understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "The cerebellum controls body temperature",
+      "Kidneys are the primary regulators of body temperature"
+    ],
+    "keywords": [
+      "body temperature",
+      "hypothalamus",
+      "skin blood vessels",
+      "skeletal muscle shivering",
+      "sweat glands"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The hypothalamus, blood vessels near the skin surface, and skeletal muscles are all key structures in human thermoregulation.",
+    "solution_steps": [
+      "Recall the central regulator of temperature: the hypothalamus.",
+      "Identify peripheral structures that modify heat loss: blood vessels near the skin surface.",
+      "Identify structures that generate heat: skeletal muscles (shivering).",
+      "Confirm that all three are listed together in option B."
+    ],
+    "option_explanations": {
+      "A": "The cerebellum does not regulate temperature; sweat glands are involved but the cerebellum is not.",
+      "B": "All three structures (skin blood vessels, hypothalamus, skeletal muscles) are directly involved in temperature control.",
+      "C": "Kidneys are not primary temperature regulators and the cerebellum is unrelated.",
+      "D": "Kidneys are not involved; although hypothalamus and skeletal muscles are, the set is incomplete."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.3986,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 10.0486,
+          "matched_terms": [
+            "Blood vessels",
+            "blood",
+            "kidneys",
+            "vessels"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.5",
+          "subtopic_name": "Temperature control",
+          "score": 6.65,
+          "matched_terms": [
+            "blood",
+            "body",
+            "glands",
+            "hypothalamus",
+            "muscles",
+            "skin",
+            "surface",
+            "sweat",
+            "temperature",
+            "vessels"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 3.65,
+          "matched_terms": [
+            "blood",
+            "body",
+            "human",
+            "skin"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 3.0,
+          "matched_terms": [
+            "blood",
+            "body",
+            "muscles",
+            "structures",
+            "temperature",
+            "vessels"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "controlling"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.5",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-14.4",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.5",
+      "confidence": 0.99,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

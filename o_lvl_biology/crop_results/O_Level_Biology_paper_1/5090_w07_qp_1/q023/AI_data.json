@@ -1,0 +1,204 @@
+{
+  "question_id": "o_level.biology.5090.2007.w.1.q023",
+  "status": "ok",
+  "question_explanation": "The question asks which physiological action is performed by the hormone adrenaline (epinephrine).",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.3",
+    "subtopic_name": "Mammalian hormones",
+    "confidence": 0.96,
+    "alternate_topics": [],
+    "evidence": [
+      "Adrenaline (epinephrine) is a mammalian hormone released by the adrenal medulla.",
+      "One of its primary actions is to stimulate glycogenolysis in liver and muscle, converting glycogen to glucose.",
+      "The syllabus lists hormones under O-BIO-14.3; blood‑glucose control (O-BIO-14.6) specifically mentions insulin and glucagon, not adrenaline."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The item requires simple recall of a well‑known function of adrenaline.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard recall question with clear mark‑scheme answer; low risk of mis‑classification.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Adrenaline promotes glucose uptake by liver cells",
+      "Adrenaline decreases breathing rate",
+      "Adrenaline increases gastrointestinal peristalsis"
+    ],
+    "keywords": [
+      "adrenaline",
+      "epinephrine",
+      "glycogenolysis",
+      "glucose",
+      "hormone",
+      "liver"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Adrenaline stimulates glycogenolysis, converting glycogen into glucose.",
+    "solution_steps": [
+      "Adrenaline binds to β‑adrenergic receptors on liver cells.",
+      "Activates adenylate cyclase → raises cAMP levels.",
+      "cAMP activates protein kinase A, which phosphorylates glycogen phosphorylase kinase.",
+      "Activated glycogen phosphorylase breaks down glycogen to glucose‑1‑phosphate, ultimately yielding glucose."
+    ],
+    "option_explanations": {
+      "A": "Correct – adrenaline increases conversion of glycogen to glucose.",
+      "B": "Incorrect – adrenaline actually increases breathing rate to meet higher metabolic demand.",
+      "C": "Incorrect – adrenaline reduces gastrointestinal motility, not increases peristalsis.",
+      "D": "Incorrect – adrenaline promotes release of glucose from the liver, not uptake."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 4.1,
+          "matched_terms": [
+            "breathing",
+            "cells",
+            "glucose",
+            "into",
+            "liver",
+            "rate",
+            "up"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 3.95,
+          "matched_terms": [
+            "cells",
+            "function",
+            "into",
+            "up"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 3.1,
+          "matched_terms": [
+            "breathing",
+            "cells",
+            "into",
+            "not",
+            "rate"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.65,
+          "matched_terms": [
+            "glucose",
+            "liver"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 2.5,
+          "matched_terms": [
+            "cells",
+            "function",
+            "into",
+            "rate",
+            "up"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.6",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": "O-BIO-14.3",
+      "second_choice_confidence": 0.85,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14.3",
+      "subtopic_id": "O-BIO-14.3",
+      "confidence": 0.95,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "EXPERT_CLASSIFIER_TAXONOMY_INVALID",
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

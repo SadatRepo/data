@@ -1,0 +1,207 @@
+{
+  "question_id": "o_level.biology.5090.2021.w.11.q016",
+  "status": "ok",
+  "question_explanation": "The question asks which bodily process listed does not require an input of metabolic energy, testing knowledge of passive diffusion versus active processes.",
+  "classified_topics": {
+    "topic_id": "O-BIO-09",
+    "topic_name": "Human gas exchange",
+    "subtopic_id": "O-BIO-09.1",
+    "subtopic_name": "Gas exchange surfaces",
+    "confidence": 0.99,
+    "alternate_topics": [
+      "O-BIO-03.1"
+    ],
+    "evidence": [
+      "The movement of oxygen from the alveoli into the blood occurs by passive diffusion across the alveolar membrane, which does not require cellular energy (ATP).",
+      "The question explicitly references the alveoli, linking it to the gas exchange surface subtopic in the syllabus."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The candidate only needs to recall that diffusion of gases across alveolar membranes is a passive process and does not need ATP, while the other options are clearly active processes.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The mark‑scheme answer matches the logical reasoning; no ambiguity or missing information.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Believing that oxygen uptake into the blood requires ATP or active transport."
+    ],
+    "keywords": [
+      "diffusion",
+      "alveoli",
+      "gas exchange",
+      "energy",
+      "passive transport"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Oxygen moves from the alveoli into the blood by passive diffusion, which does not require metabolic energy.",
+    "solution_steps": [
+      "Identify which listed processes are known to be active (muscle contraction, nerve impulse generation, protein synthesis).",
+      "Recognise that movement of oxygen across the alveolar membrane is driven by a concentration gradient and occurs by diffusion, a passive process.",
+      "Select the option that matches the passive process."
+    ],
+    "option_explanations": {
+      "A": "Muscle contraction in the intestines requires ATP for actin‑myosin interactions.",
+      "B": "Oxygen diffuses across the alveolar membrane down its concentration gradient; no ATP is used.",
+      "C": "Generation of nerve impulses involves ion pumps (Na⁺/K⁺‑ATPase) to restore ion gradients, which require ATP.",
+      "D": "Protein synthesis in cells consumes ATP and GTP for peptide bond formation and ribosomal activity."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.45,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 5.4,
+          "matched_terms": [
+            "blood",
+            "body",
+            "cells",
+            "energy",
+            "impulses",
+            "into",
+            "movement",
+            "muscles",
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 3.95,
+          "matched_terms": [
+            "cells",
+            "energy",
+            "into",
+            "movement"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 3.65,
+          "matched_terms": [
+            "blood",
+            "body",
+            "cells",
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.1",
+          "subtopic_name": "Respiration",
+          "score": 3.5,
+          "matched_terms": [
+            "body",
+            "cells",
+            "contraction",
+            "energy",
+            "impulses",
+            "protein",
+            "synthesis"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 3.4,
+          "matched_terms": [
+            "cells",
+            "into",
+            "movement",
+            "not",
+            "use"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-10.1",
+      "second_choice_confidence": 0.4,
+      "uncertainty_reason": "Could be seen as part of respiration process"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.1",
+      "confidence": 0.99,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "question_id": "o_level.biology.5090.2009.s.1.q037",
+  "status": "warning",
+  "question_explanation": "The question tests knowledge of the type of genetic mutation responsible for Down’s syndrome and sickle cell anaemia.",
+  "classified_topics": {
+    "topic_id": "O-BIO-17",
+    "topic_name": "Inheritance",
+    "subtopic_id": "O-BIO-17.3",
+    "subtopic_name": "Inheritance",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks which type of mutation (chromosomal or gene) causes each of two genetic diseases.",
+      "Down's syndrome is caused by a chromosomal mutation (trisomy 21).",
+      "Sickle cell anaemia is caused by a gene (point) mutation in the beta‑globin gene.",
+      "These concepts are covered under the Inheritance subtopic of the syllabus."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The answer requires simple recall of factual information about the genetic basis of two diseases and matching them to the table.",
+    "drivers": [
+      "recall",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward, requiring only factual recall; no complex reasoning or calculation is needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing gene mutation with chromosomal mutation as the cause of genetic diseases"
+    ],
+    "keywords": [
+      "Down's syndrome",
+      "sickle cell anaemia",
+      "chromosomal mutation",
+      "gene mutation",
+      "trisomy 21",
+      "beta‑globin mutation"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Down’s syndrome is caused by a chromosomal mutation (trisomy 21) whereas sickle cell anaemia is caused by a point gene mutation in the beta‑globin gene.",
+    "solution_steps": [
+      "Recall that Down’s syndrome results from an extra copy of chromosome 21 (a chromosomal mutation).",
+      "Recall that sickle cell anaemia results from a single base substitution in the beta‑globin gene (a gene mutation).",
+      "Match these facts to the options table – only option B lists chromosomal mutation for Down’s syndrome and gene mutation for sickle cell anaemia."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – lists chromosomal mutation for both diseases; sickle cell anaemia is not caused by a chromosomal mutation.",
+      "B": "Correct – Down’s syndrome is a chromosomal mutation; sickle cell anaemia is a gene mutation.",
+      "C": "Incorrect – reverses the correct causes; Down’s syndrome is not a gene mutation and sickle cell is not a chromosomal mutation.",
+      "D": "Incorrect – lists gene mutation for both; Down’s syndrome is not caused by a gene mutation."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "review",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [
+      "ASSET_REVIEW_REQUIRED"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Table with all options and headers is fully visible and readable"
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "review",
+        "complete": false,
+        "contains_required_content": false,
+        "missing_edges": [
+          "left",
+          "right",
+          "bottom",
+          "top"
+        ],
+        "missing_content": [
+          "diagram content"
+        ],
+        "notes": "Blank figure with no visible content, but question's table provides required evidence"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.7,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.3",
+          "subtopic_name": "Inheritance",
+          "score": 4.0,
+          "matched_terms": [
+            "anaemia",
+            "cell",
+            "down",
+            "gene",
+            "genetic",
+            "mutation",
+            "sickle",
+            "syndrome"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.2",
+          "subtopic_name": "Genetic modification",
+          "score": 3.3,
+          "matched_terms": [
+            "gene",
+            "genetic"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 2.65,
+          "matched_terms": [
+            "cell",
+            "they"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.3",
+          "subtopic_name": "DNA as genetic material",
+          "score": 1.8,
+          "matched_terms": [
+            "genetic"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 1.5,
+          "matched_terms": [
+            "anaemia",
+            "diseases",
+            "they"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table with options A-D comparing causes of Down's syndrome and sickle cell anaemia",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "review",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [
+          "ASSET_REVIEW_REQUIRED"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Table with all options and headers is fully visible and readable"
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "review",
+            "complete": false,
+            "contains_required_content": false,
+            "missing_edges": [
+              "left",
+              "right",
+              "bottom",
+              "top"
+            ],
+            "missing_content": [
+              "diagram content"
+            ],
+            "notes": "Blank figure with no visible content, but question's table provides required evidence"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-17",
+      "subtopic_id": "O-BIO-17.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-17",
+      "subtopic_id": "O-BIO-17.1",
+      "confidence": 0.99,
+      "correct_option": "B",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "AI_CROP_REVIEW_REVIEW"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REVIEW"
+    ]
+  }
+}

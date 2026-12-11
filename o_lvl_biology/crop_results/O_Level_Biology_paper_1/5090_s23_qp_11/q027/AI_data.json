@@ -1,0 +1,198 @@
+{
+  "question_id": "o_level.biology.5090.2023.s.11.q027",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of the physiological effect of excess insulin secretion on blood glucose levels.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.6",
+    "subtopic_name": "Blood glucose control",
+    "confidence": 0.97,
+    "alternate_topics": [
+      "O-BIO-14.3"
+    ],
+    "evidence": [
+      "Insulin is a hormone produced by the pancreas that lowers blood glucose concentration.",
+      "Syllabus O-BIO-14.6 requires description of the control of blood glucose by insulin and glucagon.",
+      "The question asks for the effect of excess insulin, directly testing blood glucose regulation."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Recall of the basic function of insulin in lowering blood glucose.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The concept is straightforward and well‑covered in the syllabus; low risk of misinterpretation.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Insulin increases blood glucose concentration"
+    ],
+    "keywords": [
+      "insulin",
+      "blood glucose",
+      "hormone",
+      "glucose regulation"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Excess insulin promotes uptake of glucose into cells, causing blood glucose concentration to fall.",
+    "solution_steps": [
+      "Insulin is released from the pancreas into the bloodstream.",
+      "It binds to insulin receptors on target cells (muscle, adipose, liver).",
+      "Binding triggers translocation of GLUT4 transporters to the cell membrane, allowing glucose to enter cells.",
+      "Resulting glucose uptake lowers the concentration of glucose in the blood."
+    ],
+    "option_explanations": {
+      "A": "Correct – insulin lowers blood glucose concentration.",
+      "B": "Incorrect – glucose appears in urine only when blood glucose is high enough to exceed the renal threshold; excess insulin lowers blood glucose.",
+      "C": "Incorrect – insulin stimulates glycogen synthesis, so liver glycogen would be high, not low.",
+      "D": "Incorrect – insulin increases conversion of glucose to glycogen, not decreases it."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 6.3,
+          "matched_terms": [
+            "blood",
+            "concentration",
+            "glucose",
+            "insulin",
+            "liver",
+            "urine"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.2",
+          "subtopic_name": "Genetic modification",
+          "score": 3.3,
+          "matched_terms": [
+            "genetic",
+            "insulin"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 3.15,
+          "matched_terms": [
+            "blood",
+            "can",
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 3.0,
+          "matched_terms": [
+            "blood",
+            "causes",
+            "effect",
+            "liver",
+            "not",
+            "secretion"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "liver"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.6",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-14.3",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.3",
+      "confidence": 1.0,
+      "correct_option": "A",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

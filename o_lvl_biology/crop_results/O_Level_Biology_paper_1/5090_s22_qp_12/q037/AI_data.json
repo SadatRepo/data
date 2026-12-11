@@ -1,0 +1,240 @@
+{
+  "question_id": "o_level.biology.5090.2022.s.12.q037",
+  "status": "ok",
+  "question_explanation": "Select the row that correctly pairs a human trait showing continuous variation with one showing discontinuous variation.",
+  "classified_topics": {
+    "topic_id": "O-BIO-17",
+    "topic_name": "Inheritance",
+    "subtopic_id": "O-BIO-17.1",
+    "subtopic_name": "Variation",
+    "confidence": 0.98,
+    "alternate_topics": [
+      "O-BIO-02.2"
+    ],
+    "evidence": [
+      "The question asks for examples of continuous and discontinuous variation in humans.",
+      "Syllabus O-BIO-17.1 explicitly covers continuous and discontinuous variation.",
+      "Traits listed (height, blood group, hair colour, body mass) are classic examples used to illustrate variation types."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The task requires recalling the definitions of continuous and discontinuous variation and matching them to common human traits.",
+    "drivers": [
+      "recall",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question is straightforward, with clear visual information and no ambiguity.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall of variation types"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing blood group as a continuously varying trait.",
+      "Assuming hair colour varies continuously."
+    ],
+    "keywords": [
+      "continuous variation",
+      "discontinuous variation",
+      "height",
+      "blood group",
+      "hair colour",
+      "body mass"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Height varies continuously across a range, whereas blood group is a discrete (discontinuous) trait.",
+    "solution_steps": [
+      "Identify which human trait is an example of continuous variation – height (or body mass) varies along a spectrum.",
+      "Identify which human trait is an example of discontinuous variation – blood group is categorical with distinct types.",
+      "Match the correct pair to the table columns: continuous variation → height, discontinuous variation → blood group.",
+      "Select the row that contains this pairing, which is option A."
+    ],
+    "option_explanations": {
+      "A": "Correct: height is a continuous trait; blood group is a discontinuous (categorical) trait.",
+      "B": "Incorrect: blood group is discontinuous and hair colour is also categorical, not continuous.",
+      "C": "Incorrect: hair colour is categorical (discontinuous) and body mass is continuous, but they are placed in the wrong columns.",
+      "D": "Incorrect: the traits are reversed; blood group belongs under discontinuous, height under continuous."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full table and question text are visible and readable",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.2,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.1",
+          "subtopic_name": "Variation",
+          "score": 5.65,
+          "matched_terms": [
+            "blood",
+            "body",
+            "colour",
+            "continuous",
+            "discontinuous",
+            "examples",
+            "mass",
+            "variation"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 3.45,
+          "matched_terms": [
+            "blood",
+            "body",
+            "humans"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.95,
+          "matched_terms": [
+            "blood",
+            "humans"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 2.3,
+          "matched_terms": [
+            "blood",
+            "humans"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table with columns 'continuous variation' and 'discontinuous variation' and rows A-D listing examples like height, blood group, hair colour, etc.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full table and question text are visible and readable",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-17",
+      "subtopic_id": "O-BIO-17.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-17.3",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-02",
+      "subtopic_id": "O-BIO-02.2",
+      "confidence": 0.95,
+      "correct_option": "A",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

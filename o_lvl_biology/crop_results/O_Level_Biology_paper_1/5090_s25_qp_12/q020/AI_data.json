@@ -1,0 +1,272 @@
+{
+  "question_id": "o_level.biology.5090.2025.s.12.q020",
+  "status": "ok",
+  "question_explanation": "Students must calculate the heart rate in beats per minute from a diagram showing two heartbeats occurring over 1.5 seconds.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.2",
+    "subtopic_name": "Heart",
+    "confidence": 0.98,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks for the heartbeat rate, which relates to the functioning of the heart as a pump.",
+      "Syllabus O-BIO-11.2 includes describing the functioning of the heart in terms of atrial and ventricular contraction, which is directly tested by the diagram.",
+      "Heart rate is a quantitative measure of heart function, making the heart subtopic the narrowest appropriate classification."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The task requires a simple conversion from time per beat to beats per minute, using a diagram.",
+    "drivers": [
+      "calculation",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is clear, data are provided, and the calculation is straightforward; low risk of misinterpretation.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "calculation of physiological rates",
+      "diagram interpretation"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "calculation",
+    "common_misconceptions": [
+      "miscounting beats or confusing beats with cycles",
+      "ignoring the total duration shown in the diagram"
+    ],
+    "keywords": [
+      "heart rate",
+      "beats per minute",
+      "diagram",
+      "time"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Two beats occur in 1.5 s, so one beat takes 0.75 s; 60 s / 0.75 s = 80 beats min⁻¹.",
+    "solution_steps": [
+      "Determine the time for two beats from the diagram: 1.5 seconds.",
+      "Calculate time per beat: 1.5 s ÷ 2 = 0.75 s per beat.",
+      "Convert to beats per minute: 60 s ÷ 0.75 s = 80 beats per minute."
+    ],
+    "option_explanations": {
+      "A": "60 bpm would require 1.0 s per beat (60 s ÷ 60 bpm), which does not match the diagram.",
+      "B": "Correct calculation yields 80 bpm.",
+      "C": "100 bpm would require 0.6 s per beat, inconsistent with the diagram.",
+      "D": "120 bpm would require 0.5 s per beat, also inconsistent."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": false,
+    "uses_tabular_layout": true,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and diagram visible"
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete diagram visible with axes and legend"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 5.8986,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.1",
+          "subtopic_name": "Circulatory system",
+          "score": 11.0486,
+          "matched_terms": [
+            "Circulatory system",
+            "blood",
+            "circulatory",
+            "heart",
+            "system",
+            "twice"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 5.15,
+          "matched_terms": [
+            "atria",
+            "blood",
+            "heart",
+            "heartbeat",
+            "muscles",
+            "rate",
+            "ventricles"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 5.1,
+          "matched_terms": [
+            "blood",
+            "circulatory",
+            "heart",
+            "into",
+            "muscles",
+            "out",
+            "rate",
+            "system",
+            "twice"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.1",
+          "subtopic_name": "Mammalian nervous system",
+          "score": 3.15,
+          "matched_terms": [
+            "into",
+            "muscles",
+            "system"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 3.0,
+          "matched_terms": [
+            "blood",
+            "into",
+            "muscles",
+            "out",
+            "rate",
+            "system"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram showing heart beat cycle duration over 1.5 seconds with key for atria contract, ventricles contract, and relax phases. Options list heartbeat rates from 60 to 120 bpm.",
+      "missing_or_ambiguous": [
+        "none"
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and diagram visible"
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete diagram visible with axes and legend"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.2",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-11.1",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 0.99,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

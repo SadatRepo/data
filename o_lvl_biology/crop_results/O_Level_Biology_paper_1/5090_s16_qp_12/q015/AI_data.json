@@ -1,0 +1,267 @@
+{
+  "question_id": "o_level.biology.5090.2016.s.12.q015",
+  "status": "ok",
+  "question_explanation": "Interpret a pressure‑time graph of the left atrium and left ventricle to decide which heart valves are open or closed at the marked instant.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.2",
+    "subtopic_name": "Heart",
+    "confidence": 0.98,
+    "alternate_topics": [
+      "O-BIO-11.1"
+    ],
+    "evidence": [
+      "The question asks for the state of the atrio‑ventricular (bicuspid) valve and the aortic semilunar valve at a specific point in the cardiac cycle.",
+      "Syllabus O‑BIO‑11.2 requires describing the functioning of the heart in terms of atrial and ventricular contraction and the action of the valves during a heartbeat.",
+      "Interpreting the pressure graph to determine which phase of the cardiac cycle is occurring (ventricular systole) directly tests knowledge covered in O‑BIO‑11.2."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must read a graph, compare atrial and ventricular pressures and apply knowledge of valve behaviour during the cardiac cycle.",
+    "drivers": [
+      "graph_interpretation",
+      "table_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The correct answer is provided in the mark scheme and the question is straightforward for a prepared candidate.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "graph interpretation",
+      "understanding of heart valve function",
+      "data interpretation"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Thinking a valve opens whenever its associated chamber pressure rises, without considering the relative pressures of the adjoining chambers.",
+      "Assuming the atrio‑ventricular and semilunar valves can be open at the same time."
+    ],
+    "keywords": [
+      "heart valves",
+      "atrioventricular valve",
+      "bicuspid valve",
+      "aortic valve",
+      "ventricular systole",
+      "pressure graph"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "At time X the atrial pressure is lower than ventricular pressure, indicating ventricular systole; the AV valve is closed and the aortic semilunar valve is open.",
+    "solution_steps": [
+      "Read the graph: at point X the left atrium pressure is low while the left ventricle pressure is at its maximum.",
+      "Low atrial pressure relative to ventricular pressure means the atrio‑ventricular (bicuspid) valve must be closed to prevent backflow.",
+      "High ventricular pressure forces the semilunar (aortic) valve open to allow blood to be ejected into the aorta.",
+      "Select the option that matches AV closed / aortic open, which is option B."
+    ],
+    "option_explanations": {
+      "A": "Both valves closed – incorrect because the aortic valve must be open during ventricular systole.",
+      "B": "Correct – AV valve closed, aortic valve open during ventricular systole.",
+      "C": "Both valves open – impossible; the AV valve cannot be open while ventricular pressure exceeds atrial pressure.",
+      "D": "Both valves open – also impossible for the same reason."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question with graph and table",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Duplicate of graph in question image, complete content",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 4.15,
+          "matched_terms": [
+            "heart",
+            "heartbeat",
+            "left",
+            "state",
+            "valves"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.5,
+          "matched_terms": [
+            "during",
+            "heart",
+            "pressure",
+            "state",
+            "valves"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.0,
+          "matched_terms": [
+            "aorta",
+            "heart",
+            "pressure",
+            "valves"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 1.5,
+          "matched_terms": [
+            "changes",
+            "pressure",
+            "state"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 1.5,
+          "matched_terms": [
+            "during",
+            "heart",
+            "state"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing pressure changes in left atrium (dotted) and left ventricle (solid) over time, with time X marked; table with options A-D for valve states",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question with graph and table",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Duplicate of graph in question image, complete content",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-11.1",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 1.0,
+      "correct_option": "B",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

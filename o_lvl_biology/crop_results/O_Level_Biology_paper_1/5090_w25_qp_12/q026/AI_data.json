@@ -1,0 +1,212 @@
+{
+  "question_id": "o_level.biology.5090.2025.w.12.q026",
+  "status": "ok",
+  "question_explanation": "The item tests knowledge of which physiological processes are regulated by negative‑feedback homeostasis.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.4",
+    "subtopic_name": "Homeostasis",
+    "confidence": 0.98,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks which option is NOT an example of homeostasis involving a negative feedback mechanism.",
+      "Options A, C and D describe classic negative‑feedback loops that maintain internal variables (temperature, blood glucose).",
+      "Option B describes adrenaline release in a stress response, which is not a negative‑feedback homeostatic process."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires recall of the definition of negative feedback and ability to distinguish it from other regulatory responses.",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question is clear, no visual or extraction issues, and the answer is unambiguous.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Thinking that adrenaline release is a negative‑feedback homeostatic response",
+      "Confusing glucose release from liver as a positive feedback"
+    ],
+    "keywords": [
+      "homeostasis",
+      "negative feedback",
+      "core temperature",
+      "adrenaline",
+      "glucose",
+      "insulin"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Adrenaline release during fright is a stress response, not a negative‑feedback homeostatic mechanism.",
+    "solution_steps": [
+      "Identify the regulatory nature of each option.",
+      "A – Core temperature is maintained by a negative‑feedback loop involving the hypothalamus.",
+      "B – Adrenaline release is part of the fight‑or‑flight response; it amplifies the reaction rather than correcting a deviation, so it is not negative feedback.",
+      "C – Liver releases glucose when blood glucose falls; this restores glucose levels via negative feedback.",
+      "D – Insulin secretion after a meal lowers blood glucose; high glucose stimulates insulin, a classic negative‑feedback loop."
+    ],
+    "option_explanations": {
+      "A": "Maintaining core body temperature at ~36.5 °C is controlled by a negative‑feedback system (hypothalamus, vasodilation/constriction, sweating).",
+      "B": "Adrenaline release when frightened is a rapid stress response that increases heart rate and glucose availability; it does not act to restore a variable to a set point, so it is not a negative‑feedback homeostatic process.",
+      "C": "When blood glucose falls after a missed meal, the liver releases glucose (glycogenolysis) to raise the level – a negative‑feedback loop.",
+      "D": "After a meal, high blood glucose triggers insulin release, which lowers glucose; the system returns glucose to its set point via negative feedback."
+    },
+    "answer_confidence": 0.96,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.2,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 5.8,
+          "matched_terms": [
+            "blood",
+            "glucose",
+            "insulin",
+            "liver",
+            "pancreas"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 4.6,
+          "matched_terms": [
+            "after",
+            "blood",
+            "body",
+            "cells",
+            "glucose",
+            "into",
+            "liver",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 4.15,
+          "matched_terms": [
+            "blood",
+            "body",
+            "cells",
+            "example",
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.5",
+          "subtopic_name": "Temperature control",
+          "score": 4.15,
+          "matched_terms": [
+            "blood",
+            "body",
+            "glands",
+            "maintaining",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.3",
+          "subtopic_name": "Mammalian hormones",
+          "score": 3.5,
+          "matched_terms": [
+            "adrenal",
+            "adrenaline",
+            "blood",
+            "glands",
+            "glucose",
+            "insulin",
+            "pancreas"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.4",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.4",
+      "confidence": 0.95,
+      "correct_option": "B",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "question_id": "o_level.biology.5090.2015.s.11.q005",
+  "status": "ok",
+  "question_explanation": "The question asks which option correctly describes the relative concentrations of oxygen and magnesium inside the chloroplast (structure P) during the daytime.",
+  "classified_topics": {
+    "topic_id": "O-BIO-06",
+    "topic_name": "Plant nutrition",
+    "subtopic_id": "O-BIO-06.1",
+    "subtopic_name": "Photosynthesis",
+    "confidence": 0.98,
+    "evidence": [
+      "Structure P is identified as chloroplasts in the plant cell diagram.",
+      "During daylight chloroplasts carry out photosynthesis, producing oxygen and containing magnesium as part of chlorophyll.",
+      "The question asks for relative concentrations of oxygen and magnesium inside the chloroplast compared with the rest of the cell."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "The candidate must recognise the labelled structure as a chloroplast, recall that photosynthesis generates oxygen and that chlorophyll (which is abundant in chloroplasts) contains magnesium, then select the matching option.",
+    "drivers": [
+      "diagram_interpretation",
+      "table_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question is straightforward, with clear visual and textual information; no ambiguity or extraction issues.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "conceptual understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming chloroplasts consume the oxygen they produce during daylight.",
+      "Thinking magnesium concentration would be low because it is used up in photosynthesis."
+    ],
+    "keywords": [
+      "photosynthesis",
+      "chloroplast",
+      "oxygen",
+      "magnesium",
+      "chlorophyll"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "During daylight, chloroplasts generate high levels of oxygen and contain high magnesium as part of chlorophyll.",
+    "solution_steps": [
+      "Identify structure P as chloroplasts from the diagram.",
+      "Recall that photosynthesis in chloroplasts produces oxygen, raising its concentration relative to the rest of the cell.",
+      "Recall that chlorophyll, abundant in chloroplasts, contains magnesium, so magnesium concentration is also high.",
+      "Select the option that states both oxygen and magnesium are high (option A)."
+    ],
+    "option_explanations": {
+      "A": "Both oxygen and magnesium concentrations are high inside chloroplasts during daylight due to photosynthetic O₂ production and the presence of Mg in chlorophyll.",
+      "B": "Oxygen is high but magnesium is low – incorrect because magnesium remains abundant in chloroplasts.",
+      "C": "Oxygen is low but magnesium is high – incorrect because photosynthesis raises O₂ levels.",
+      "D": "Both oxygen and magnesium are low – contradicts the known functions of chloroplasts in daylight."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and diagram visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Diagram crop is complete and matches the main image."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.2,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 4.8,
+          "matched_terms": [
+            "cell",
+            "plant",
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.2",
+          "subtopic_name": "Leaf structure",
+          "score": 2.6,
+          "matched_terms": [
+            "plant",
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 2.5,
+          "matched_terms": [
+            "cell",
+            "concentrations",
+            "during",
+            "inside",
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.0,
+          "matched_terms": [
+            "during",
+            "high",
+            "low",
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 1.8,
+          "matched_terms": [
+            "magnesium",
+            "plant",
+            "structure"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Plant cell diagram showing structure P (chloroplasts) and a table with options for oxygen and magnesium concentrations.",
+      "missing_or_ambiguous": [
+        "none"
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and diagram visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Diagram crop is complete and matches the main image."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.1",
+      "confidence": 0.85,
+      "second_choice_subtopic_id": "O-BIO-01.1",
+      "second_choice_confidence": 0.15,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.1",
+      "confidence": 0.95,
+      "correct_option": "A",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

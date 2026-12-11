@@ -1,0 +1,217 @@
+{
+  "question_id": "o_level.biology.5090.2024.s.12.q028",
+  "status": "ok",
+  "question_explanation": "Determine which two of the five given statements about human chromosomes are correct.",
+  "classified_topics": {
+    "topic_id": "O-BIO-17",
+    "topic_name": "Inheritance",
+    "subtopic_id": "O-BIO-17.3",
+    "subtopic_name": "Inheritance",
+    "confidence": 1,
+    "evidence": [
+      "Chromosome number and diploid/haploid distinction",
+      "Sex chromosomes in male somatic cells",
+      "Genes as sections of DNA on chromosomes",
+      "Common misconceptions about chromosome pairs in body cells and gametes"
+    ],
+    "alternate_topics": []
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires recall of basic facts about chromosome number, haploid/diploid cells, sex chromosomes and the relationship between DNA and genes.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard factual recall question; no special review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "understanding"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Assuming there are 46 pairs of chromosomes in a body cell (actually 23 pairs).",
+      "Thinking gametes contain chromosome pairs (they are haploid).",
+      "Confusing genes with DNA molecules."
+    ],
+    "keywords": [
+      "chromosome",
+      "diploid",
+      "haploid",
+      "sex chromosomes",
+      "genes",
+      "DNA"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Only statements 3 and 4 are true; the others are false.",
+    "solution_steps": [
+      "Check each statement against the factual information about human chromosomes.",
+      "1. A human somatic (body) cell has 46 chromosomes total, i.e., 23 pairs – the statement says 46 pairs, which is false.",
+      "2. Gametes are haploid; they contain a single set of chromosomes, not pairs – false.",
+      "3. Male somatic cells contain one X and one Y chromosome – true.",
+      "4. Chromosomes are long DNA molecules that are divided into sections called genes – true.",
+      "5. Genes are sections of DNA; they are not divided into DNA molecules – false."
+    ],
+    "option_explanations": {
+      "A": "Both statements 1 and 2 are false.",
+      "B": "Statement 1 is false and statement 3 is true – not both correct.",
+      "C": "Statement 2 is false and statement 5 is false – not both correct.",
+      "D": "Both statements 3 and 4 are true. (Correct answer)"
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.85,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.1",
+          "subtopic_name": "Nuclear division",
+          "score": 6.5,
+          "matched_terms": [
+            "cell",
+            "chromosome",
+            "chromosomes",
+            "contain",
+            "dna",
+            "each",
+            "gametes",
+            "genes",
+            "human",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.2",
+          "subtopic_name": "DNA",
+          "score": 5.65,
+          "matched_terms": [
+            "cell",
+            "dna",
+            "each",
+            "made",
+            "molecule",
+            "molecules",
+            "not",
+            "pairs"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.3",
+          "subtopic_name": "Inheritance",
+          "score": 4.0,
+          "matched_terms": [
+            "46",
+            "cell",
+            "chromosome",
+            "chromosomes",
+            "dna",
+            "number",
+            "some",
+            "there"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 3.65,
+          "matched_terms": [
+            "cell",
+            "dna",
+            "into",
+            "made"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.3",
+          "subtopic_name": "DNA as genetic material",
+          "score": 2.6,
+          "matched_terms": [
+            "dna",
+            "molecules"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-16",
+      "subtopic_id": "O-BIO-16.1",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-17.2",
+      "second_choice_confidence": 0.4,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-17",
+      "subtopic_id": "O-BIO-17.3",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

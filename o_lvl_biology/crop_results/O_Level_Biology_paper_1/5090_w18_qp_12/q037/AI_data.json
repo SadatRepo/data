@@ -1,0 +1,196 @@
+{
+  "question_id": "o_level.biology.5090.2018.w.12.q037",
+  "status": "ok",
+  "question_explanation": "The question asks for the primary function of DNA, testing recall of its role in directing protein synthesis.",
+  "classified_topics": {
+    "topic_id": "O-BIO-04",
+    "topic_name": "Biological molecules",
+    "subtopic_id": "O-BIO-04.3",
+    "subtopic_name": "DNA as genetic material",
+    "confidence": 0.96,
+    "evidence": [
+      "DNA stores genetic information that encodes proteins",
+      "DNA controls the production of proteins, including enzymes"
+    ],
+    "alternate_topics": [
+      "O-BIO-17.2"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The item requires simple recall of a basic fact about DNA.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Typical straightforward recall question; no urgent review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "definition",
+    "common_misconceptions": [
+      "DNA controls nutrient absorption",
+      "DNA controls the rate of reproduction"
+    ],
+    "keywords": [
+      "DNA",
+      "primary function",
+      "protein production",
+      "genetic material"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "DNA carries the genetic blueprint that directs the synthesis of proteins.",
+    "solution_steps": [
+      "DNA contains genes that encode the sequence of amino acids for specific proteins.",
+      "These genes are transcribed into mRNA and then translated into proteins."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – nutrient absorption is regulated by transport proteins, not directly by DNA.",
+      "B": "Correct – DNA’s main role is to store genetic information that controls protein production.",
+      "C": "Incorrect – mutation rate is a consequence of DNA damage/repair, not its primary function.",
+      "D": "Incorrect – reproduction rate is governed by hormonal and environmental factors, not DNA."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.2",
+          "subtopic_name": "DNA",
+          "score": 4.65,
+          "matched_terms": [
+            "controls",
+            "dna",
+            "function",
+            "not",
+            "production",
+            "protein"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 3.3,
+          "matched_terms": [
+            "function",
+            "not",
+            "nutrients",
+            "reproduction"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.2",
+          "subtopic_name": "Asexual and sexual reproduction",
+          "score": 3.15,
+          "matched_terms": [
+            "not",
+            "production",
+            "reproduction"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 2.3,
+          "matched_terms": [
+            "dna",
+            "function"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.1",
+          "subtopic_name": "Nuclear division",
+          "score": 2.0,
+          "matched_terms": [
+            "dna",
+            "not",
+            "production",
+            "reproduction"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-17",
+      "subtopic_id": "O-BIO-17.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.3",
+      "confidence": 0.93,
+      "correct_option": "B",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

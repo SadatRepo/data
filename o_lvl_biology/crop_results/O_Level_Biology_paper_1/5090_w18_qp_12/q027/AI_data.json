@@ -1,0 +1,196 @@
+{
+  "question_id": "o_level.biology.5090.2018.w.12.q027",
+  "status": "ok",
+  "question_explanation": "The candidate must recall the correct order of steps (pasteurisation, inoculation, incubation, rapid cooling) used to produce yoghurt.",
+  "classified_topics": {
+    "topic_id": "O-BIO-04",
+    "topic_name": "Biological molecules",
+    "subtopic_id": "O-BIO-04.1",
+    "subtopic_name": "Carbohydrates, proteins and lipids",
+    "confidence": 0.85,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks for the correct sequence of steps in yoghurt production, a process that involves the conversion of milk lactose (a carbohydrate) by bacteria.",
+      "Yoghurt production is a food‑processing procedure that falls under the broader theme of biological molecules, specifically carbohydrates."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The answer requires simple recall of a standard laboratory/industrial procedure; no calculation or deep reasoning is needed.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is a straightforward multiple‑choice item with a clear, unambiguous answer; low risk of mis‑classification.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "procedure",
+    "common_misconceptions": [
+      "Thinking that cooling occurs before inoculation",
+      "Confusing pasteurisation with the incubation step"
+    ],
+    "keywords": [
+      "pasteurisation",
+      "culture",
+      "incubation",
+      "cooling",
+      "yoghurt"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Yoghurt is made by first pasteurising the milk, then adding the bacterial culture, incubating at 40‑45 °C for about 3 h, and finally cooling rapidly to stop fermentation.",
+    "solution_steps": [
+      "4 – liquid pasteurised",
+      "3 – culture of bacteria added to liquid",
+      "2 – liquid kept at 40 – 45 °C for 3 hours",
+      "1 – liquid cooled rapidly"
+    ],
+    "option_explanations": {
+      "A": "Lists cooling first; the milk must be pasteurised and inoculated before cooling.",
+      "B": "Keeps the milk at 40‑45 °C before any pasteurisation or inoculation, which is incorrect.",
+      "C": "Starts with adding culture before pasteurisation; the high temperature would kill the bacteria.",
+      "D": "Correct sequence: pasteurise → add culture → incubate → rapid cooling."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.5",
+          "subtopic_name": "Conservation",
+          "score": 2.5,
+          "matched_terms": [
+            "40",
+            "45",
+            "do",
+            "not",
+            "rapidly"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 1.5,
+          "matched_terms": [
+            "bacteria",
+            "do",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.1",
+          "subtopic_name": "Nuclear division",
+          "score": 1.5,
+          "matched_terms": [
+            "not",
+            "production",
+            "stages"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.2",
+          "subtopic_name": "Asexual and sexual reproduction",
+          "score": 1.5,
+          "matched_terms": [
+            "listed",
+            "not",
+            "production"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.2",
+          "subtopic_name": "Nutrient cycles",
+          "score": 1.5,
+          "matched_terms": [
+            "bacteria",
+            "not",
+            "production"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.2",
+      "confidence": 0.35,
+      "second_choice_subtopic_id": "O-BIO-06",
+      "second_choice_confidence": 0.15,
+      "uncertainty_reason": "no explicit subtopic on food production in the syllabus"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.1",
+      "confidence": 0.92,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "LOW_FAST_CLASSIFIER_CONFIDENCE",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

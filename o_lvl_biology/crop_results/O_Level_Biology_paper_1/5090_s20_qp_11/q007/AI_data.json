@@ -1,0 +1,269 @@
+{
+  "question_id": "o_level.biology.5090.2020.s.11.q007",
+  "status": "ok",
+  "question_explanation": "Represents how the rate of photosynthesis changes with CO2 concentration at two different temperatures, asking which factor limits it at normal atmospheric CO2 levels.",
+  "classified_topics": {
+    "topic_id": "O-BIO-06",
+    "topic_name": "Plant nutrition",
+    "subtopic_id": "O-BIO-06.1",
+    "subtopic_name": "Photosynthesis",
+    "confidence": 0.99,
+    "evidence": [
+      "illustrated rate of photosynthesis versus CO2 concentration with plateau at high CO2 indicating saturation"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires interpreting a graph and applying knowledge that CO2 limits photosynthesis when not saturated",
+    "drivers": [
+      "graph_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Question and data clear, no extraction errors",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "interpret_graphs",
+      "apply_photosynthesis_knowledge"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "thinking light always limits photosynthesis",
+      "confusing temperature as the limiting factor"
+    ],
+    "keywords": [
+      "photosynthesis",
+      "CO2 concentration",
+      "light intensity",
+      "temperature",
+      "water availability",
+      "limiting factors"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "At normal atmospheric CO2 the rate is still increasing with CO2, so CO2 concentration limits the rate.",
+    "solution_steps": [
+      "Identify plateau at high CO2 showing saturation",
+      "Locate linear region at low CO2 corresponding to normal atmospheric levels",
+      "Conclude that CO2 is the limiting factor here"
+    ],
+    "option_explanations": {
+      "A": "Correct – CO2 is not yet limiting at atmospheric concentrations.",
+      "B": "Incorrect – light is already at full intensity, not the limiting factor.",
+      "C": "Incorrect – temperature affects the overall rate but does not limit it at normal CO2.",
+      "D": "Incorrect – water availability is not limiting under full sunlight in the experiment."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question and graph visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Graph clearly shows saturation curves."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 4.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 7.3,
+          "matched_terms": [
+            "carbon",
+            "concentration",
+            "different",
+            "dioxide",
+            "intensity",
+            "light",
+            "photosynthesis",
+            "plant",
+            "rate",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 3.3,
+          "matched_terms": [
+            "intensity",
+            "light",
+            "plant",
+            "rate",
+            "temperature",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.2",
+          "subtopic_name": "Effects of temperature and pH",
+          "score": 3.15,
+          "matched_terms": [
+            "concentrations",
+            "plant",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 3.0,
+          "matched_terms": [
+            "concentration",
+            "concentrations",
+            "different",
+            "plant",
+            "temperature",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.4",
+          "subtopic_name": "Effects of humans on ecosystems",
+          "score": 3.0,
+          "matched_terms": [
+            "availability",
+            "carbon",
+            "concentration",
+            "dioxide",
+            "plant",
+            "water"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing rate of photosynthesis vs percentage concentration of carbon dioxide at 20°C and 30°C. Options A-D listed below.",
+      "missing_or_ambiguous": [
+        "The specific value for 'normal atmospheric carbon dioxide concentrations' is not explicitly marked on the x-axis, though 0.05 is close to typical values."
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question and graph visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Graph clearly shows saturation curves."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.1",
+      "confidence": 0.99,
+      "correct_option": "A",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

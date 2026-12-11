@@ -1,0 +1,254 @@
+{
+  "question_id": "o_level.biology.5090.2023.w.12.q035",
+  "status": "ok",
+  "question_explanation": "Determine the genotypes of two parents (M and N) from a pedigree showing a dominant polydactyly trait.",
+  "classified_topics": {
+    "topic_id": "O-BIO-17",
+    "topic_name": "Inheritance",
+    "subtopic_id": "O-BIO-17.3",
+    "subtopic_name": "Inheritance",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Pedigree diagram requiring deduction of parental genotypes from phenotypes of a dominant trait (polydactyly).",
+      "Question asks for genotypes of two individuals based on inheritance pattern."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The task requires applying the concept of dominant/recessive inheritance to a simple pedigree; no complex calculations are needed.",
+    "drivers": [
+      "conceptual",
+      "diagram_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward and the answer is unambiguous; no further review is required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "genotype inference from phenotype",
+      "understanding dominant vs recessive inheritance"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming a dominant phenotype must be homozygous dominant (EE)."
+    ],
+    "keywords": [
+      "inheritance",
+      "dominant",
+      "recessive",
+      "polydactyly",
+      "genotype",
+      "pedigree"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "M shows the dominant trait but can produce a child without the trait, so M must be heterozygous (Ee). N shows no dominant trait and also produces a child without the trait, so N must be homozygous recessive (ee).",
+    "solution_steps": [
+      "Identify phenotypes: M has extra fingers (dominant phenotype), N has no extra fingers (recessive phenotype).",
+      "Observe that a child of M and N lacks the dominant trait, meaning the child is ee.",
+      "If M were EE, all children would inherit the dominant allele; therefore M must be Ee.",
+      "Since N shows the recessive phenotype, N must be ee (cannot be heterozygous because that would give a dominant phenotype).",
+      "Thus the genotype pair is M = Ee, N = ee, corresponding to option C."
+    ],
+    "option_explanations": {
+      "A": "EE / ee – impossible because EE would give all children the dominant trait.",
+      "B": "Ee / Ee – would produce some affected children, contrary to the diagram showing only unaffected children.",
+      "C": "Ee / ee – matches the pedigree: M heterozygous, N homozygous recessive.",
+      "D": "ee / ee – impossible as M displays the dominant phenotype."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and diagram visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete pedigree chart visible."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.3",
+          "subtopic_name": "Inheritance",
+          "score": 3.8,
+          "matched_terms": [
+            "allele",
+            "dominant",
+            "inheritance"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.1",
+          "subtopic_name": "Variation",
+          "score": 1.3,
+          "matched_terms": [
+            "inheritance",
+            "no"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.4",
+          "subtopic_name": "Selection",
+          "score": 1.3,
+          "matched_terms": [
+            "inheritance",
+            "over"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.1",
+          "subtopic_name": "Biotechnology",
+          "score": 1.0,
+          "matched_terms": [
+            "no",
+            "over"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.2",
+          "subtopic_name": "DNA",
+          "score": 0.8,
+          "matched_terms": [
+            "inheritance"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Genetic diagram showing inheritance of allele E (dominant for extra fingers) and e (recessive for no extra fingers). Person M is a male with extra fingers (shaded square). Person N is a female without extra fingers (unshaded circle). The table lists genotypes for M and N.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and diagram visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete pedigree chart visible."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-17",
+      "subtopic_id": "O-BIO-17.3",
+      "confidence": 0.98,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-02.2",
+      "subtopic_id": "O-BIO-02.2",
+      "confidence": 0.98,
+      "correct_option": "C",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "EXPERT_CLASSIFIER_TAXONOMY_INVALID",
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

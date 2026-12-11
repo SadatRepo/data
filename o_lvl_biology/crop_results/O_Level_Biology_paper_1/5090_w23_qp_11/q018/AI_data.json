@@ -1,0 +1,195 @@
+{
+  "question_id": "o_level.biology.5090.2023.w.11.q018",
+  "status": "ok",
+  "question_explanation": "Tests a student’s recall of which blood vessels carry deoxygenated blood in the human circulatory system.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.3",
+    "subtopic_name": "Blood vessels",
+    "confidence": 0.99,
+    "evidence": [
+      "Deoxygenated blood is carried by specific veins and arteries",
+      "Pulmonary artery transports deoxygenated blood to the lungs",
+      "Hepatic vein drains deoxygenated blood from the liver",
+      "Aorta carries oxygenated blood; pulmonary vein carries oxygenated blood"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Simple recall of basic blood vessel function",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Low impact if any error; straightforward content",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing pulmonary artery with pulmonary vein",
+      "Thinking aorta carries deoxygenated blood",
+      "Mistaking vein function for artery"
+    ],
+    "keywords": [
+      "deoxygenated blood",
+      "veins",
+      "pulmonary artery",
+      "hepatic vein",
+      "circulatory system"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Pulmonary artery and hepatic vein both carry deoxygenated blood",
+    "solution_steps": [
+      "Identify that blood vessels can be arteries or veins",
+      "Recall that arteries generally carry oxygenated blood except pulmonary artery",
+      "Recall that veins generally carry deoxygenated blood",
+      "Confirm pulmonary artery and hepatic vein are the correct vessels",
+      "Eliminate other options"
+    ],
+    "option_explanations": {
+      "A": "Aorta carries oxygenated blood; vena cava is venous but paired incorrectly",
+      "B": "Pulmonary artery transports deoxygenated blood from the right ventricle to lungs; hepatic vein drains deoxygenated blood from liver to heart",
+      "C": "Renal vein is venous but pulmonary vein carries oxygenated blood",
+      "D": "Vena cava is venous but pulmonary vein carries oxygenated blood"
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 11.8986,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 14.0486,
+          "matched_terms": [
+            "Blood vessels",
+            "aorta",
+            "artery",
+            "blood",
+            "carry",
+            "cava",
+            "hepatic",
+            "pulmonary",
+            "renal",
+            "vein"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 1.5,
+          "matched_terms": [
+            "blood",
+            "not",
+            "vessels"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.0,
+          "matched_terms": [
+            "blood",
+            "vessels"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-11.4",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.3",
+      "confidence": 1.0,
+      "correct_option": "B",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "question_id": "o_level.biology.5090.2021.s.12.q035",
+  "status": "ok",
+  "question_explanation": "Interpret the placenta diagram to determine which substances are at higher concentration in the maternal blood (point X) than in the fetal blood (point Y).",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.4",
+    "subtopic_name": "Blood",
+    "confidence": 0.95,
+    "alternate_topics": [
+      "O-BIO-11.3",
+      "O-BIO-11.1"
+    ],
+    "evidence": [
+      "Question asks about relative concentrations of CO₂, glucose, oxygen and urea in fetal vs maternal blood in the placenta.",
+      "Syllabus O-BIO-11.4 lists substances transported in plasma (glucose, CO₂, urea, etc.) and requires understanding of their concentrations in different parts of the circulatory system.",
+      "The diagram shows points X (maternal blood) and Y (fetal blood) requiring interpretation of blood composition."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 4,
+    "reasoning": "Requires recall of placental exchange principles and interpretation of a diagram to compare concentrations of multiple substances.",
+    "drivers": [
+      "recall",
+      "conceptual",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard curriculum question with clear answer; no ambiguity or unusual context.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "interpret_diagram",
+      "compare_concentrations"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing which side of the placenta has higher oxygen versus carbon dioxide.",
+      "Assuming all waste products are higher in fetal blood."
+    ],
+    "keywords": [
+      "placenta",
+      "maternal blood",
+      "fetal blood",
+      "carbon dioxide",
+      "urea",
+      "glucose",
+      "oxygen",
+      "concentration"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Maternal blood (point X) contains higher concentrations of carbon dioxide and urea than fetal blood (point Y).",
+    "solution_steps": [
+      "Identify from the diagram that point X lies in the maternal blood vessel and point Y in the fetal blood vessel.",
+      "Recall that the fetus receives oxygen and glucose from the mother, so these are higher in fetal blood.",
+      "Recall that waste products (CO₂ and urea) are removed from the fetal circulation into the maternal blood, so they are higher in maternal blood.",
+      "Select the option that lists the two substances that are higher at X than at Y: carbon dioxide and urea."
+    ],
+    "option_explanations": {
+      "A": "CO₂ is higher in maternal blood but glucose is higher in fetal blood, so both are not higher at X.",
+      "B": "Both CO₂ and urea are waste products that are higher in maternal blood than in fetal blood.",
+      "C": "Glucose is higher in fetal blood and oxygen is higher in maternal blood; they are not both higher at X.",
+      "D": "Urea is higher in maternal blood but glucose is higher in fetal blood; both are not higher at X."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question with diagram and options"
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete diagram showing blood flow and labels X, Y"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 5.65,
+          "matched_terms": [
+            "blood",
+            "carbon",
+            "dioxide",
+            "glucose",
+            "human",
+            "oxygen",
+            "substances",
+            "urea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 4.3,
+          "matched_terms": [
+            "blood",
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 2.0,
+          "matched_terms": [
+            "blood",
+            "fetus",
+            "mother",
+            "placenta"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.5,
+          "matched_terms": [
+            "blood",
+            "glucose",
+            "oxygen"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of placenta blood flow with labels mother's blood, blood of fetus, X, Y; question asks which substances are higher at X than Y",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question with diagram and options"
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete diagram showing blood flow and labels X, Y"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.4",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-11.3",
+      "second_choice_confidence": 0.2,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 1.0,
+      "correct_option": "B",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

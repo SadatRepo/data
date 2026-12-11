@@ -1,0 +1,275 @@
+{
+  "question_id": "o_level.biology.5090.2024.w.12.q012",
+  "status": "ok",
+  "question_explanation": "The item asks for the main role of the labelled vessel in a villus diagram, testing knowledge of the lacteal’s function in nutrient absorption.",
+  "classified_topics": {
+    "topic_id": "O-BIO-08",
+    "topic_name": "Human nutrition",
+    "subtopic_id": "O-BIO-08.3",
+    "subtopic_name": "Digestion and absorption",
+    "confidence": 1,
+    "alternate_topics": [],
+    "evidence": [
+      "Vessel X is a lacteal (lymphatic capillary) in the centre of a small‑intestinal villus.",
+      "Lacteals absorb dietary fatty acids and glycerol and transport them to the lymphatic system.",
+      "Option D matches this function, and the other options describe arterial, venous or portal functions not relevant to a villus."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires simple recall of the function of a specific structure (lacteal) shown in a diagram.",
+    "drivers": [
+      "recall",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard MCQ with clear wording and a single correct answer; no special review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing the lacteal with a blood vessel (artery or vein).",
+      "Assuming all vessels in a villus supply oxygen rather than transport lipids."
+    ],
+    "keywords": [
+      "villus",
+      "lacteal",
+      "lymphatic vessel",
+      "fat absorption",
+      "digestion",
+      "absorption"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Vessel X is a lacteal, a lymphatic capillary that carries absorbed fatty acids and glycerol to the lymph system.",
+    "solution_steps": [
+      "Identify the labelled vessel X in the villus diagram – it is the thin, central capillary characteristic of a lacteal.",
+      "Recall that lacteals are part of the lymphatic system and transport dietary lipids (fatty acids and glycerol) from the intestinal mucosa.",
+      "Match this function to the answer choices; only option D describes transport of fatty acids and glycerol to the lymph system.",
+      "Confirm that the other options describe functions of blood vessels or hepatic portal transport, which are not applicable to a lacteal."
+    ],
+    "option_explanations": {
+      "A": "Amino acids are absorbed into blood capillaries and transported to the liver via the hepatic portal vein, not via a lacteal.",
+      "B": "Deoxygenated blood is returned to the heart through systemic veins, not through the lacteal in a villus.",
+      "C": "Oxygen is supplied to villus cells by the surrounding blood capillaries, not by the lacteal.",
+      "D": "Correct – the lacteal transports absorbed fatty acids and glycerol into the lymphatic system."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question with diagram and options"
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete diagram of the villus with vessel X labeled"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.85,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 5.65,
+          "matched_terms": [
+            "acids",
+            "amino",
+            "blood",
+            "cells",
+            "oxygen",
+            "role",
+            "through",
+            "transfer"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 4.8,
+          "matched_terms": [
+            "acids",
+            "amino",
+            "blood",
+            "formation",
+            "liver",
+            "role",
+            "system"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 4.3,
+          "matched_terms": [
+            "blood",
+            "cells",
+            "heart",
+            "liver",
+            "oxygen",
+            "supply",
+            "system",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 4.15,
+          "matched_terms": [
+            "blood",
+            "carry",
+            "heart",
+            "liver",
+            "main"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 4.15,
+          "matched_terms": [
+            "blood",
+            "cell",
+            "liver",
+            "role",
+            "through"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of a villus with vessel X labeled; options A-D provided",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question with diagram and options"
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete diagram of the villus with vessel X labeled"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-08.2",
+      "second_choice_confidence": 0.35,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.3",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "question_id": "o_level.biology.5090.2018.w.12.q014",
+  "status": "ok",
+  "question_explanation": "The question tests the ability to identify the anatomical feature in the heart that shows systemic and pulmonary circulations operate at different pressures.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.2",
+    "subtopic_name": "Heart",
+    "confidence": 0.98,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks which feature indicates different pressures for blood leaving the heart to the lungs vs the body.",
+      "Option D refers to the muscular thickness of the left (systemic) versus right (pulmonary) ventricle walls.",
+      "Syllabus O-BIO-11.2 specifically covers the relative thickness of the muscle walls of the left and right ventricles and their functional significance."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires understanding that the left ventricle has a thicker muscular wall to generate higher pressure for systemic circulation, and interpreting the diagram.",
+    "drivers": [
+      "diagram_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard O‑Level question with clear answer and no ambiguity.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Interpret anatomical differences to infer functional pressure differences",
+      "Identify heart structures related to systemic and pulmonary circulation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming atrial wall thickness indicates pressure differences",
+      "Thinking valve strength is the primary factor determining pressure of blood leaving the heart"
+    ],
+    "keywords": [
+      "ventricular wall thickness",
+      "systemic circulation",
+      "pulmonary circulation",
+      "heart anatomy",
+      "pressure differences"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The left ventricle (wall T) is more muscular than the right ventricle (wall U), allowing it to generate the higher pressure needed for systemic circulation, whereas the right ventricle pumps to the low‑pressure pulmonary circuit.",
+    "solution_steps": [
+      "Identify the labels on the diagram: T marks the left ventricle wall, U marks the right ventricle wall.",
+      "Recall that blood is pumped to the body (systemic) at a higher pressure than to the lungs (pulmonary).",
+      "Remember that the left ventricle must generate higher pressure, so its wall is thicker and more muscular.",
+      "Select the option that describes this difference."
+    ],
+    "option_explanations": {
+      "A": "Different chamber volumes do not directly explain pressure differences between the pulmonary and systemic circuits.",
+      "B": "While atrial walls are thinner than ventricular walls, this does not indicate the pressure difference of blood leaving the heart.",
+      "C": "Valve strength is not the main factor that determines the pressure of blood exiting the heart.",
+      "D": "Correct – the thicker muscular wall of the left ventricle (wall T) shows it generates higher pressure for systemic circulation, whereas the thinner right ventricle wall (wall U) supplies the low‑pressure pulmonary circuit."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and diagram visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete heart diagram visible with all labels."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 5.15,
+          "matched_terms": [
+            "atria",
+            "blood",
+            "heart",
+            "muscular",
+            "ventricles",
+            "wall",
+            "walls"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 3.65,
+          "matched_terms": [
+            "blood",
+            "heart",
+            "lungs",
+            "wall"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 3.65,
+          "matched_terms": [
+            "blood",
+            "body",
+            "human",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "through"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.5,
+          "matched_terms": [
+            "blood",
+            "body",
+            "heart",
+            "lungs",
+            "through"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of a human heart section with labels P, Q, R, S, T, U indicating chambers and valves.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and diagram visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete heart diagram visible with all labels."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-11.1",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 0.99,
+      "correct_option": "D",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

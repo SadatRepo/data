@@ -1,0 +1,256 @@
+{
+  "question_id": "o_level.biology.5090.2012.w.12.q003",
+  "status": "ok",
+  "question_explanation": "The candidate must interpret a diagram of root cells and determine how the water potential of cell 2 compares with cells 1 and 3.",
+  "classified_topics": {
+    "topic_id": "O-BIO-03",
+    "topic_name": "Movement into and out of cells",
+    "subtopic_id": "O-BIO-03.2",
+    "subtopic_name": "Osmosis",
+    "confidence": 0.95,
+    "alternate_topics": [
+      "O-BIO-07.2"
+    ],
+    "evidence": [
+      "The question asks for comparison of water potential between root cells, a core concept of osmosis.",
+      "Water moves from regions of higher water potential to lower water potential; the diagram depicts a gradient across cells 1‑2‑3.",
+      "Osmosis sub‑topic explicitly covers water potential and its role in water movement into plant roots."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires understanding of water potential gradients and how they drive water movement (osmosis) in roots; no calculations needed.",
+    "drivers": [
+      "conceptual",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard O‑Level MCQ testing a core concept; no special review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "interpret water potential gradients",
+      "apply osmosis concept to plant root water uptake"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Believing water moves from lower to higher water potential",
+      "Confusing water potential with concentration alone"
+    ],
+    "keywords": [
+      "water potential",
+      "osmosis",
+      "root cells",
+      "water uptake",
+      "gradient"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Cell 2 has a lower water potential than cell 1 (so water enters from 1) and a higher water potential than cell 3 (so water leaves towards 3).",
+    "solution_steps": [
+      "Recall that water moves from higher to lower water potential.",
+      "From the diagram, cell 1 is closest to the soil and therefore has the highest water potential.",
+      "Cell 3 is furthest from the soil (e.g., xylem) and therefore has the lowest water potential.",
+      "Cell 2 must therefore be intermediate: lower than cell 1 and higher than cell 3.",
+      "Select the option that states this relationship – option C."
+    ],
+    "option_explanations": {
+      "A": "Implies cell 2 has higher potential than both 1 and 3, contradicting the direction of water movement.",
+      "B": "States cell 2 is higher than 1 and lower than 3 – the opposite of the actual gradient.",
+      "C": "Correct – cell 2 is lower than cell 1 and higher than cell 3.",
+      "D": "Suggests cell 2 is lower than both 1 and 3, which would stop water flow to cell 3."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question and options visible"
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Diagram with cells 1,2,3 fully visible"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 4.15,
+          "matched_terms": [
+            "cell",
+            "cells",
+            "higher",
+            "lower",
+            "plant",
+            "potential",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 3.8,
+          "matched_terms": [
+            "cell",
+            "cells",
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.2",
+          "subtopic_name": "Organisation of cells",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.3",
+          "subtopic_name": "Specialised cells and microscopy",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 2.3,
+          "matched_terms": [
+            "cells",
+            "plant",
+            "root",
+            "water"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of plant root cells (1,2,3) with question about water potential differences",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question and options visible"
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Diagram with cells 1,2,3 fully visible"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.2",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-03.1",
+      "second_choice_confidence": 0.4,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-07",
+      "subtopic_id": "O-BIO-07.2",
+      "confidence": 1,
+      "correct_option": "C",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

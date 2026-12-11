@@ -1,0 +1,235 @@
+{
+  "question_id": "o_level.biology.5090.2021.s.11.q025",
+  "status": "ok",
+  "question_explanation": "The item requires selecting the correct description of alcohol’s action as a depressant, its effect on reaction time, and the organ it primarily damages.",
+  "classified_topics": {
+    "topic_id": "O-BIO-08",
+    "topic_name": "Human nutrition",
+    "subtopic_id": "O-BIO-08.1",
+    "subtopic_name": "Diet",
+    "confidence": 0.92,
+    "alternate_topics": [
+      "O-BIO-12"
+    ],
+    "evidence": [
+      "The question asks for the physiological effects of excessive alcohol consumption (reaction time, organ damage).",
+      "Syllabus O-BIO-08.1 explicitly lists \"Describe the effects of excessive consumption of alcohol: reduced self‑control, depressant, effect on reaction times, damage to liver and social implications\".",
+      "Although O-BIO-12.1 also mentions alcohol effects, the primary focus is on dietary intake and its impact, making O-BIO-08.1 the narrowest appropriate subtopic."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must interpret a table and recall factual information about alcohol’s CNS depressant effect and liver damage.",
+    "drivers": [
+      "recall",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is standard, well‑formatted and the answer is unambiguous.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Alcohol decreases reaction time (it actually increases the time taken to react).",
+      "Alcohol primarily damages the kidney rather than the liver."
+    ],
+    "keywords": [
+      "alcohol",
+      "depressant",
+      "reaction time",
+      "liver damage",
+      "diet"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Alcohol is a central‑nervous‑system depressant that slows reaction time (increases reaction time) and mainly damages the liver.",
+    "solution_steps": [
+      "Identify from the table that alcohol acts as a depressant.",
+      "Recall that a depressant increases reaction time (slows responses).",
+      "Recall that the liver is the organ most affected by chronic alcohol consumption.",
+      "Match these facts to the option that states: depressant, increases reaction time, damages the liver."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – although alcohol is a depressant, it does not decrease reaction time and it does not primarily damage the kidney.",
+      "B": "Correct – aligns with the known effects: depressant, increases reaction time, liver damage.",
+      "C": "Incorrect – alcohol is not a stimulant and the kidney is not the main organ damaged.",
+      "D": "Incorrect – alcohol is a depressant, not a stimulant, and it damages the liver, not the kidney."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question and table are clearly visible and complete."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.05,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 2.65,
+          "matched_terms": [
+            "human",
+            "increases",
+            "large",
+            "liver"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.3",
+          "subtopic_name": "Effects of smoking",
+          "score": 2.6,
+          "matched_terms": [
+            "effects",
+            "human"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 2.5,
+          "matched_terms": [
+            "alcohol",
+            "depressant",
+            "effects",
+            "liver",
+            "reaction"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.2",
+          "subtopic_name": "Effects of temperature and pH",
+          "score": 2.15,
+          "matched_terms": [
+            "effects"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.4",
+          "subtopic_name": "Effects of humans on ecosystems",
+          "score": 2.15,
+          "matched_terms": [
+            "effects"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "A table showing four options (A-D) describing the effects of alcohol on the body, categorized by 'acts as a', 'reaction time', and 'damages the'.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question and table are clearly visible and complete."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.1",
+      "confidence": 0.9,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

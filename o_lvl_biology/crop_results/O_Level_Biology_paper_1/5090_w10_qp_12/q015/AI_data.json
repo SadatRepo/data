@@ -1,0 +1,256 @@
+{
+  "question_id": "o_level.biology.5090.2010.w.12.q015",
+  "status": "ok",
+  "question_explanation": "The item tests the candidate’s understanding of how urea concentration varies between the glomerular filtrate, the peritubular capillary blood and the urine as shown in a labelled kidney diagram.",
+  "classified_topics": {
+    "topic_id": "O-BIO-13",
+    "topic_name": "Excretion",
+    "subtopic_id": "O-BIO-13.2",
+    "subtopic_name": "Urinary system",
+    "confidence": 0.96,
+    "alternate_topics": [],
+    "evidence": [
+      "Diagram of a human kidney with labels X, Y, Z attached to the aorta, vena cava and ureter.",
+      "Question asks for relative concentrations of urea in the three labelled structures."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires knowledge of kidney filtration and re‑absorption processes and the ability to interpret a labelled organ diagram.",
+    "drivers": [
+      "conceptual",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard O‑Level question with clear visual information; no extraction or ambiguity issues detected.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "knowledge of kidney structure and function",
+      "understanding of urea transport during filtration and re‑absorption"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Thinking that the concentration of urea in the glomerular filtrate is higher than in the blood after filtration.",
+      "Confusing the peritubular capillary (blood) concentration with that of the urine."
+    ],
+    "keywords": [
+      "kidney",
+      "urea",
+      "glomerulus",
+      "peritubular capillary",
+      "ureter",
+      "filtration",
+      "reabsorption"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Urea concentration is lowest in the glomerular filtrate (X) and highest in the urine/ureter (Z); the peritubular capillary blood (Y) always has a lower concentration than the urine.",
+    "solution_steps": [
+      "Identify X as the glomerular filtrate (or afferent arteriole), Y as the peritubular capillary blood, and Z as the ureter containing urine.",
+      "Recall that filtration is non‑selective, so urea concentration in X is similar to plasma.",
+      "During re‑absorption water is removed, concentrating urea in the tubular fluid that becomes urine (Z).",
+      "Some urea diffuses back into the peritubular capillaries, but the concentration in Y never exceeds that in the final urine (Z).",
+      "Therefore Y is always lower than Z, matching statement C."
+    ],
+    "option_explanations": {
+      "A": "X (glomerular filtrate) never has a higher urea concentration than Y (peritubular blood); water re‑absorption makes Y at least equal or higher.",
+      "B": "Y is not always higher than Z; urine (Z) contains the highest urea concentration because it is the waste product being excreted.",
+      "C": "Correct – the peritubular capillary blood (Y) always has a lower urea concentration than the urine in the ureter (Z).",
+      "D": "Z (urine) is never lower than X (filtrate); urine retains the waste urea that was filtered out."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and diagram visible"
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete diagram visible with all labels X, Y, Z, aorta, vena cava present"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 1.5,
+          "matched_terms": [
+            "concentrations",
+            "higher",
+            "lower"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 1.5,
+          "matched_terms": [
+            "associated",
+            "kidney",
+            "urea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 1.3,
+          "matched_terms": [
+            "associated",
+            "human"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 1.15,
+          "matched_terms": [
+            "human"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 1.0,
+          "matched_terms": [
+            "organ",
+            "structures"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of human kidney showing structures X, Y, Z connected to aorta, vena cava, and ureter. Text asks about relative urea concentrations in X, Y, Z.",
+      "missing_or_ambiguous": [
+        "none"
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and diagram visible"
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete diagram visible with all labels X, Y, Z, aorta, vena cava present"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-13.1",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.1",
+      "confidence": 1,
+      "correct_option": "C",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

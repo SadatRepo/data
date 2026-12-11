@@ -1,0 +1,267 @@
+{
+  "question_id": "o_level.biology.5090.2008.w.1.q028",
+  "status": "ok",
+  "question_explanation": "Students must judge whether a statement linking the lag in animal plankton population to feeding on plant plankton is a reasonable interpretation of the provided population graph.",
+  "classified_topics": {
+    "topic_id": "O-BIO-19",
+    "topic_name": "Relationships of organisms with one another and with the environment",
+    "subtopic_id": "O-BIO-19.1",
+    "subtopic_name": "Energy flow",
+    "confidence": 0.92,
+    "alternate_topics": [],
+    "evidence": [
+      "Graph shows plant plankton population rising first, followed by animal plankton population, indicating a predator‑prey (consumer‑producer) lag.",
+      "The statement links the lag to animals feeding on plants, which is an interpretation of the energy flow relationship between producers and consumers."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires reading a line graph, recognising the delayed response of consumers to producers, and applying the concept of energy flow in ecosystems.",
+    "drivers": [
+      "data_interpretation",
+      "graph_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 3,
+    "reasoning": "The question is clear, the correct answer is unambiguous, and classification is straightforward.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "graph interpretation",
+      "data interpretation",
+      "understanding of predator‑prey (energy flow) relationships"
+    ],
+    "cognitive_level": "analysis",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming a correlation automatically proves causation without considering other factors.",
+      "Believing that the lag must be explained by feeding alone without recognizing it as a typical predator‑prey cycle."
+    ],
+    "keywords": [
+      "plankton",
+      "population",
+      "lag",
+      "predator‑prey",
+      "energy flow"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The graph clearly shows animal plankton peaks after plant plankton, a classic predator‑prey lag, making the statement a reasonable interpretation.",
+    "solution_steps": [
+      "Observe that plant plankton population rises first (around March).",
+      "Note that animal plankton population rises later (around April/May) following the plant trend.",
+      "Recognise this delayed response as typical of a consumer (animal) feeding on a producer (plant).",
+      "Conclude that the statement correctly interprets the observed lag."
+    ],
+    "option_explanations": {
+      "A": "The statement reasonably interprets the data by linking the observed lag to the feeding relationship.",
+      "B": "The statement goes beyond merely restating the graph; it provides a causal explanation.",
+      "C": "The graph does not contradict the statement; it supports it.",
+      "D": "The graph provides sufficient information to make the interpretation."
+    },
+    "answer_confidence": 0.96,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and graph visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete graph visible with labels and axes.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 3.3,
+          "matched_terms": [
+            "into",
+            "made",
+            "may",
+            "not",
+            "plant",
+            "required"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 3.15,
+          "matched_terms": [
+            "animal",
+            "into",
+            "plant",
+            "plants",
+            "supported"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.2",
+          "subtopic_name": "Asexual and sexual reproduction",
+          "score": 3.0,
+          "matched_terms": [
+            "changes",
+            "into",
+            "not",
+            "plants",
+            "population",
+            "required"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.3",
+          "subtopic_name": "Sexual reproduction in plants",
+          "score": 2.8,
+          "matched_terms": [
+            "animal",
+            "animals",
+            "plants"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 2.65,
+          "matched_terms": [
+            "into",
+            "made",
+            "plant",
+            "plants"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing population size vs time (months) for plant plankton (dashed line) and animal plankton (solid line).",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and graph visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete graph visible with labels and axes.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19",
+      "subtopic_id": "O-BIO-19.1",
+      "confidence": 0.8,
+      "second_choice_subtopic_id": "O-BIO-19.2",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-19.3",
+      "subtopic_id": "O-BIO-19.3",
+      "confidence": 0.9,
+      "correct_option": "A",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "EXPERT_CLASSIFIER_TAXONOMY_INVALID",
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "question_id": "o_level.biology.5090.2023.w.12.q008",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of which plant biosynthetic processes (cellulose, chlorophyll, proteins) require nitrate ions and/or magnesium ions.",
+  "classified_topics": {
+    "topic_id": "O-BIO-06",
+    "topic_name": "Plant nutrition",
+    "subtopic_id": "O-BIO-06.3",
+    "subtopic_name": "Mineral nutrition",
+    "confidence": 0.97,
+    "alternate_topics": [
+      "O-BIO-04.1"
+    ],
+    "evidence": [
+      "The question asks which plant processes require nitrate ions (source of nitrogen) or magnesium ions (central atom of chlorophyll).",
+      "Syllabus O-BIO-06.3 explicitly covers the importance of nitrate for amino acid/protein synthesis and magnesium for chlorophyll synthesis.",
+      "Cellulose synthesis does not require either nitrate or magnesium, protein synthesis needs nitrate only, chlorophyll synthesis needs both nitrate (for the nitrogen in the porphyrin ring) and magnesium (central ion)."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires recall of the roles of nitrate and magnesium in plant nutrition and interpretation of a small table.",
+    "drivers": [
+      "recall",
+      "conceptual",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 3,
+    "reasoning": "Standard conceptual question with clear answer; no special review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "conceptual understanding",
+      "table interpretation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "All proteins need magnesium",
+      "Cellulose synthesis requires nitrogen",
+      "Chlorophyll synthesis does not involve nitrate"
+    ],
+    "keywords": [
+      "nitrate ions",
+      "magnesium ions",
+      "chlorophyll synthesis",
+      "protein synthesis",
+      "cellulose synthesis",
+      "mineral nutrition"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Only chlorophyll synthesis needs both nitrate and magnesium; protein synthesis needs nitrate only; cellulose synthesis needs neither.",
+    "solution_steps": [
+      "Recall that nitrate provides nitrogen for amino acids, which are the building blocks of proteins.",
+      "Recall that magnesium is the central ion in the chlorophyll molecule; chlorophyll also contains nitrogen, so nitrate is also required.",
+      "Cellulose is a carbohydrate made from glucose and does not require nitrogen or magnesium.",
+      "Match these facts to the table: X for cellulose, ✓ (nitrate) for proteins, ✓ (both) for chlorophyll."
+    ],
+    "option_explanations": {
+      "A": "Shows nitrate/magnesium needed for cellulose – incorrect because cellulose synthesis does not need either.",
+      "B": "Shows nitrate/magnesium needed for proteins only – incomplete because magnesium is not required for protein synthesis.",
+      "C": "Shows nitrate/magnesium needed for chlorophyll only – incomplete because proteins also need nitrate.",
+      "D": "Shows nitrate/magnesium needed for chlorophyll, nitrate needed for proteins, and neither needed for cellulose – matches the correct requirements."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete table and text visible"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 3.65,
+          "matched_terms": [
+            "chlorophyll",
+            "ions",
+            "magnesium",
+            "nitrate",
+            "plants",
+            "proteins"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 3.0,
+          "matched_terms": [
+            "chlorophyll",
+            "ions",
+            "magnesium",
+            "nitrate",
+            "plants",
+            "proteins"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 2.5,
+          "matched_terms": [
+            "ions",
+            "need",
+            "not",
+            "processes",
+            "proteins"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.2",
+          "subtopic_name": "Nutrient cycles",
+          "score": 2.5,
+          "matched_terms": [
+            "ions",
+            "nitrate",
+            "not",
+            "plants",
+            "proteins"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.3",
+          "subtopic_name": "Translocation",
+          "score": 2.15,
+          "matched_terms": [
+            "ions",
+            "not",
+            "plants"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table showing options A-D with checkmarks (✓) and crosses (x) indicating if nitrate/magnesium ions are needed for synthesis of cellulose, chlorophyll, and proteins.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete table and text visible"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-07.1",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.1",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

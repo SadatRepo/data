@@ -1,0 +1,186 @@
+{
+  "question_id": "o_level.biology.5090.2018.w.12.q016",
+  "status": "ok",
+  "question_explanation": "Tests the candidate’s knowledge of the stoichiometry of the carbon‐decarboxylation step in aerobic respiration.",
+  "classified_topics": {
+    "topic_id": "O-BIO-10",
+    "topic_name": "Respiration",
+    "subtopic_id": "O-BIO-10.2",
+    "subtopic_name": "Aerobic respiration",
+    "confidence": 0.99,
+    "evidence": [
+      "CO2 yield in aerobic respiration for one glucose"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Straight recall of a textbook equation.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Answer is unambiguous and source verified.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "application"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Assuming only 2 CO2 per glucose",
+      "Confusing glycolysis output with full cellular respiration"
+    ],
+    "keywords": [
+      "aerobic respiration",
+      "stoichiometry",
+      "CO2"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Each glucose yields 6 CO2 during aerobic respiration; 2 glucose give 12 CO2.",
+    "solution_steps": [
+      "C6H12O6 + 6 O2 → 6 CO2 + 6 H2O",
+      "Repeat for second glucose → +6 CO2"
+    ],
+    "option_explanations": {
+      "A": "2 CO2 per glucose is the amount from glycosylation only, not full oxidation.",
+      "B": "4 CO2 would be from 2 glucose if only two CO2 per glucose; incorrect for aerobic respiration.",
+      "C": "6 CO2 is the total from one glucose, not two.",
+      "D": "Correct: 6 CO2 per glucose × 2 = 12."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 7.3986,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.2",
+          "subtopic_name": "Aerobic respiration",
+          "score": 11.1986,
+          "matched_terms": [
+            "Aerobic respiration",
+            "aerobic",
+            "breakdown",
+            "glucose",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 3.8,
+          "matched_terms": [
+            "breakdown",
+            "glucose",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.1",
+          "subtopic_name": "Respiration",
+          "score": 3.3,
+          "matched_terms": [
+            "glucose",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.1",
+          "subtopic_name": "Excretion",
+          "score": 2.5,
+          "matched_terms": [
+            "breakdown",
+            "carbon",
+            "dioxide",
+            "produced",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.15,
+          "matched_terms": [
+            "glucose"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.2",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": "O-BIO-10.1",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.2",
+      "confidence": 0.99,
+      "correct_option": "D",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

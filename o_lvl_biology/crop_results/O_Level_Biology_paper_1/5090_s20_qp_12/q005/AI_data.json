@@ -1,0 +1,194 @@
+{
+  "question_id": "o_level.biology.5090.2020.s.12.q005",
+  "status": "ok",
+  "question_explanation": "The question tests recall of the role of magnesium in plant physiology, specifically its effect on chlorophyll synthesis.",
+  "classified_topics": {
+    "topic_id": "O-BIO-06",
+    "topic_name": "Plant nutrition",
+    "subtopic_id": "O-BIO-06.3",
+    "subtopic_name": "Mineral nutrition",
+    "confidence": 0.99,
+    "evidence": [
+      "Effect of magnesium on chlorophyll production",
+      "Magnesium is central atom in chlorophyll molecule"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Recall of a fact about mineral nutrition",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "No ambiguity in the question or answer",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall of plant mineral nutrition"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Leaves turn dark green in magnesium deficiency",
+      "Starch increases during magnesium deficiency"
+    ],
+    "keywords": [
+      "magnesium",
+      "chlorophyll",
+      "deficiency",
+      "plant nutrition"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Magnesium is the central atom in chlorophyll, so a lack of Mg reduces chlorophyll synthesis.",
+    "solution_steps": [
+      "Recall role of Mg in chlorophyll; link to yield reduction; eliminate other options based on chemical knowledge"
+    ],
+    "option_explanations": {
+      "A": "Correct – magnesium is required for chlorophyll production",
+      "B": "Incorrect – magnesium deficiency causes interveinal chlorosis not dark green colour",
+      "C": "Incorrect – starch production does not increase with Mg deficiency",
+      "D": "Incorrect – wilted young leaves are more associated with water stress, not Mg deficiency"
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 3.65,
+          "matched_terms": [
+            "chlorophyll",
+            "ions",
+            "leaves",
+            "magnesium",
+            "plants",
+            "production"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 3.0,
+          "matched_terms": [
+            "chlorophyll",
+            "ions",
+            "leaves",
+            "magnesium",
+            "plants",
+            "production"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 2.5,
+          "matched_terms": [
+            "chlorophyll",
+            "effect",
+            "green",
+            "plants",
+            "starch"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.3",
+          "subtopic_name": "Translocation",
+          "score": 2.15,
+          "matched_terms": [
+            "ions",
+            "not",
+            "plants"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 2.0,
+          "matched_terms": [
+            "effect",
+            "ions",
+            "not",
+            "reduced"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.3",
+      "confidence": 0.98,
+      "second_choice_subtopic_id": "O-BIO-06.1",
+      "second_choice_confidence": 0.35,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.3",
+      "confidence": 1,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

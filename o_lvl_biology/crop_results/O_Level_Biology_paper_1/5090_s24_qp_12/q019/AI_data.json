@@ -1,0 +1,189 @@
+{
+  "question_id": "o_level.biology.5090.2024.s.12.q019",
+  "status": "ok",
+  "question_explanation": "The question asks the candidate to identify which disease listed is strongly associated with cigarette smoking.",
+  "classified_topics": {
+    "topic_id": "O-BIO-09",
+    "topic_name": "Human gas exchange",
+    "subtopic_id": "O-BIO-09.3",
+    "subtopic_name": "Effects of smoking",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "Stem explicitly mentions cigarette smoking",
+      "Smoking is repeatedly documented to cause chronic bronchitis",
+      "Mark scheme lists bronchitis as the correct answer"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The item requires simple recall of a well‑known health effect of smoking; no calculation or interpretation is needed.",
+    "drivers": [
+      "recall",
+      "trick_distractor"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Straightforward factual recall; low risk of mis‑grading but still worth confirming.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall health effects of smoking"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Belief that smoking causes anaemia",
+      "Confusing smoking with vitamin‑deficiency diseases such as rickets or scurvy"
+    ],
+    "keywords": [
+      "cigarette smoking",
+      "bronchitis",
+      "chronic bronchitis",
+      "smoking health effects"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Cigarette smoking irritates the airways and is a major cause of chronic bronchitis.",
+    "solution_steps": [
+      "Identify which of the listed diseases is known to be linked to smoking.",
+      "Recognise that bronchitis is a respiratory disease strongly associated with long‑term smoking.",
+      "Select option B."
+    ],
+    "option_explanations": {
+      "A": "Anaemia is not a typical direct consequence of smoking.",
+      "B": "Bronchitis, especially chronic bronchitis, is strongly linked to cigarette smoking.",
+      "C": "Rickets results from vitamin D deficiency, unrelated to smoking.",
+      "D": "Scurvy results from vitamin C deficiency, unrelated to smoking."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B bronchitis"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 4.3,
+          "matched_terms": [
+            "bronchitis",
+            "disease",
+            "not",
+            "smoking"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.3",
+          "subtopic_name": "Effects of smoking",
+          "score": 1.8,
+          "matched_terms": [
+            "smoking"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 1.5,
+          "matched_terms": [
+            "anaemia",
+            "rickets",
+            "scurvy"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 1.3,
+          "matched_terms": [
+            "disease",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.3",
+          "subtopic_name": "Immunity",
+          "score": 1.3,
+          "matched_terms": [
+            "disease",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.3",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.3",
+      "confidence": 1.0,
+      "correct_option": "B",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

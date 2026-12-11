@@ -1,0 +1,264 @@
+{
+  "question_id": "o_level.biology.5090.2009.w.1.q027",
+  "status": "warning",
+  "question_explanation": "Candidates must interpret a graph of Penicillium growth rate and penicillin production to decide the optimal time to harvest the penicillin for maximum yield in the shortest time.",
+  "classified_topics": {
+    "topic_id": "O-BIO-18",
+    "topic_name": "Biotechnology and genetic modification",
+    "subtopic_id": "O-BIO-18.1",
+    "subtopic_name": "Biotechnology",
+    "confidence": 0.96,
+    "alternate_topics": [],
+    "evidence": [
+      "Graph shows growth of Penicillium in a fermenter and penicillin production, which is a classic example of a biotechnological fermentation process."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The question requires interpreting two curves on a graph and applying knowledge of microbial growth phases to choose the most efficient harvest point.",
+    "drivers": [
+      "graph_interpretation",
+      "data_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The answer is clearly provided by the mark‑scheme and there are no extraction or visual issues that affect scoring.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "data_interpretation",
+      "graph_interpretation"
+    ],
+    "cognitive_level": "analysis",
+    "knowledge_type": "data_handling",
+    "common_misconceptions": [
+      "Assuming the highest penicillin amount on the graph is always the best harvest point without considering growth phase.",
+      "Thinking that penicillin production continues to increase indefinitely after the fungus stops growing."
+    ],
+    "keywords": [
+      "fermentation",
+      "Penicillium",
+      "growth rate",
+      "penicillin",
+      "optimal harvest time"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Penicillin production peaks when the growth rate of Penicillium plateaus (≈96 h); harvesting then gives the greatest yield in the least time.",
+    "solution_steps": [
+      "Identify the solid line as the growth‑rate curve of Penicillium.",
+      "Locate the point where this curve levels off – around 96 hours.",
+      "At this time the fungus has stopped increasing its growth rate, so further waiting adds little extra penicillin but wastes time.",
+      "Select the answer that matches this time."
+    ],
+    "option_explanations": {
+      "A": "Too early – the fungus is still in the exponential growth phase and penicillin production is still increasing.",
+      "B": "Still within the growth phase – higher yield can be obtained later.",
+      "C": "Correct – corresponds to the point where growth rate plateaus, giving maximum efficient yield.",
+      "D": "Too late – no significant increase in penicillin after this point and time is wasted."
+    },
+    "answer_confidence": 0.96,
+    "final_answer_text": "C 96 hours"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": true,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "rejected",
+    "question_complete": "true",
+    "all_required_visuals_present": "true",
+    "issues": [
+      "REQUIRED_CROP_CONTENT_MISSING"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question and graph visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full graph visible with both axes and curves."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.5,
+          "matched_terms": [
+            "after",
+            "amount",
+            "growth",
+            "rate",
+            "removed"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 2.0,
+          "matched_terms": [
+            "data",
+            "graph",
+            "most",
+            "should"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 2.0,
+          "matched_terms": [
+            "after",
+            "amount",
+            "rate",
+            "removed"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 1.5,
+          "matched_terms": [
+            "growth",
+            "most",
+            "rate"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.3",
+          "subtopic_name": "Immunity",
+          "score": 1.5,
+          "matched_terms": [
+            "after",
+            "long",
+            "produced"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing rate of growth of Penicillium (solid line, left axis) and units of penicillin produced (dashed line, right axis) over time (hours).",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "rejected",
+        "question_complete": "true",
+        "all_required_visuals_present": "true",
+        "issues": [
+          "REQUIRED_CROP_CONTENT_MISSING"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question and graph visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full graph visible with both axes and curves."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.1",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.1",
+      "confidence": 0.95,
+      "correct_option": "C",
+      "answer_confidence": 0.96
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "AI_CROP_REVIEW_REJECTED"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REJECTED"
+    ]
+  }
+}

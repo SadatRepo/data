@@ -1,0 +1,263 @@
+{
+  "question_id": "o_level.biology.5090.2021.s.11.q009",
+  "status": "ok",
+  "question_explanation": "Tests recognition of organ functions in the human alimentary canal.",
+  "classified_topics": {
+    "topic_id": "O-BIO-08",
+    "topic_name": "Human nutrition",
+    "subtopic_id": "O-BIO-08.2",
+    "subtopic_name": "Alimentary canal",
+    "confidence": 0.99,
+    "evidence": [
+      "Diagram identifies stomach (1) digests protein, duodenum/small intestine (2) emulsifies fats, large intestine (3) absorbs products, gallbladder (5) stores bile, pancreas (4) produces digestive enzymes",
+      "Option A pairs structure 1 with protein digestion and structure 3 with absorption of digestion products, matching the diagram"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires interpretation of diagram and matching to list of functions.",
+    "drivers": [
+      "diagram_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Answer directly available in source and trivial to verify.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "comprehension"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing functions of pancreas and gallbladder",
+      "Mistaking stomach for small intestine"
+    ],
+    "keywords": [
+      "stomach",
+      "pancreas",
+      "gallbladder",
+      "small intestine",
+      "large intestine",
+      "protein digestion",
+      "fat emulsification",
+      "bile"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Structure 1 (stomach) digests protein and structure 3 (large intestine) absorbs products of digestion, matching option A.",
+    "solution_steps": [
+      "Identify labels on diagram: 1=stomach, 2=duodenum, 3=large intestine, 4=pancreas, 5=gallbladder.",
+      "Recall functions of each organ.",
+      "Match functions to table rows and choose the row that correctly pairs each structure with its function.",
+      "Option A is the only pair that aligns: 1→digestion of protein and 3→absorption of the products of digestion."
+    ],
+    "option_explanations": {
+      "A": "Correct pairing of stomach and large intestine functions.",
+      "B": "Pairing pancreas with fat emulsification is wrong; pancreas produces enzymes, not emulsifying fats.",
+      "C": "Pairing gallbladder and pancreas incorrectly; gallbladder stores bile, pancreas makes enzymes – these are not paired in option C.",
+      "D": "Pairing gallbladder with storing enzymes and pancreas with making enzymes is reverse of correct functions."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Contains full diagram and answer table.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Contains clear diagram labels 1-5.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.2",
+          "subtopic_name": "Alimentary canal",
+          "score": 9.6486,
+          "matched_terms": [
+            "Alimentary canal",
+            "alimentary",
+            "canal",
+            "human"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.3",
+          "subtopic_name": "Digestion and absorption",
+          "score": 9.6486,
+          "matched_terms": [
+            "Digestion and absorption",
+            "absorption",
+            "digestion",
+            "human"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 4.95,
+          "matched_terms": [
+            "function",
+            "functions",
+            "organs",
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 4.15,
+          "matched_terms": [
+            "digestion",
+            "digestive",
+            "enzymes",
+            "functions",
+            "human",
+            "protein",
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.2",
+          "subtopic_name": "Mammalian sense organs",
+          "score": 3.65,
+          "matched_terms": [
+            "diagram",
+            "function",
+            "organs",
+            "part"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of human alimentary canal with labels 1-5 and a table of options A-D describing structures and functions.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Contains full diagram and answer table.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Contains clear diagram labels 1-5.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-08.3",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.2",
+      "confidence": 1,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

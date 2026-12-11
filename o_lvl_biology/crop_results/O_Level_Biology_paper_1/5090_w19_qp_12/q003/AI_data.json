@@ -1,0 +1,268 @@
+{
+  "question_id": "o_level.biology.5090.2019.w.12.q003",
+  "status": "ok",
+  "question_explanation": "The candidate must read a graph of potato disc mass change versus sucrose concentration and identify the concentration where the mass ratio equals 1, indicating isotonic conditions (equal water potential).",
+  "classified_topics": {
+    "topic_id": "O-BIO-03",
+    "topic_name": "Movement into and out of cells",
+    "subtopic_id": "O-BIO-03.2",
+    "subtopic_name": "Osmosis",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks for the sucrose concentration at which the potato cells have the same water potential as the surrounding solution (isotonic condition).",
+      "This requires understanding of water movement across a semi‑permeable membrane driven by water potential, i.e., osmosis.",
+      "The graph provides the ratio of initial to final mass; a ratio of 1.0 indicates no net water movement, the isotonic point."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "The task involves interpreting a simple graph and applying the concept of isotonic solutions; no complex calculations are required.",
+    "drivers": [
+      "graph_interpretation",
+      "data_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is straightforward and the answer is unambiguous; no further review is needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "interpreting experimental data",
+      "conceptual understanding of osmosis"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing mass gain at low solute concentration with higher water potential",
+      "Assuming higher solute concentration always leads to a higher mass ratio"
+    ],
+    "keywords": [
+      "isotonic",
+      "water potential",
+      "osmosis",
+      "sucrose concentration",
+      "mass ratio"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The graph shows the initial : final mass ratio equals 1.0 at 0.3 mol dm⁻³, meaning the potato cells are isotonic with the solution.",
+    "solution_steps": [
+      "Locate the point on the graph where the ratio = 1.0 (no net gain or loss of mass).",
+      "Read the corresponding sucrose concentration on the x‑axis.",
+      "The concentration at this isotonic point is 0.3 mol dm⁻³."
+    ],
+    "option_explanations": {
+      "A": "At 0.1 mol dm⁻³ the ratio is >1 (mass gain), indicating the solution is hypotonic to the cells.",
+      "B": "At 0.3 mol dm⁻³ the ratio is exactly 1.0, showing equal water potential (isotonic).",
+      "C": "At 0.4 mol dm⁻³ the ratio is <1 (mass loss), the solution is hypertonic.",
+      "D": "At 0.5 mol dm⁻³ the ratio is well below 1, indicating a strongly hypertonic solution."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": false,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and graph visible",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete graph visible",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 4.65,
+          "matched_terms": [
+            "cells",
+            "concentration",
+            "concentrations",
+            "different",
+            "potential",
+            "solutions",
+            "their",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 3.15,
+          "matched_terms": [
+            "cells",
+            "solution",
+            "their",
+            "they",
+            "tissue"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 2.5,
+          "matched_terms": [
+            "concentration",
+            "different",
+            "raw",
+            "solution",
+            "sucrose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.2",
+          "subtopic_name": "Asexual and sexual reproduction",
+          "score": 2.5,
+          "matched_terms": [
+            "after",
+            "changes",
+            "different",
+            "potential",
+            "their"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.2",
+          "subtopic_name": "Organisation of cells",
+          "score": 2.45,
+          "matched_terms": [
+            "cells"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing ratio of initial mass to final mass vs concentration of sucrose solution. Options A-D list concentrations. Question asks for concentration with same water potential as cells.",
+      "missing_or_ambiguous": [
+        "none",
+        "all required visuals present"
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and graph visible",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete graph visible",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-03.1",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-03",
+      "subtopic_id": "O-BIO-03.2",
+      "confidence": 1.0,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

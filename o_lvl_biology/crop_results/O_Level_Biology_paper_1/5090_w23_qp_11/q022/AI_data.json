@@ -1,0 +1,270 @@
+{
+  "question_id": "o_level.biology.5090.2023.w.11.q022",
+  "status": "ok",
+  "question_explanation": "Interpret a graph of lymphocyte counts after HIV infection and determine after how many years the count falls below the AIDS diagnostic threshold of 200 cells/mm³.",
+  "classified_topics": {
+    "topic_id": "O-BIO-12",
+    "topic_name": "Disease and immunity",
+    "subtopic_id": "O-BIO-12.1",
+    "subtopic_name": "Disease",
+    "confidence": 0.9,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks for the time when lymphocyte count falls below the diagnostic threshold for AIDS, which is a clinical feature of the disease HIV/AIDS.",
+      "Syllabus subtopic O-BIO-12.1 Disease covers description, causes, symptoms and diagnostic criteria of diseases, which matches the content of the question."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The task requires simple reading of a graph and identifying the point where the curve crosses a given value.",
+    "drivers": [
+      "graph_interpretation",
+      "data_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question is clear, the visual is legible and the answer is unambiguous.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "graph interpretation",
+      "data interpretation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Misreading the AIDS diagnostic threshold as 2000 cells/mm³.",
+      "Assuming the graph point at 200 cells/mm³ corresponds to a different year."
+    ],
+    "keywords": [
+      "HIV",
+      "AIDS",
+      "lymphocyte",
+      "diagnosis",
+      "graph"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The lymphocyte count drops below 200 cells/mm³ at 9 years after infection, meeting the AIDS diagnostic criterion.",
+    "solution_steps": [
+      "Locate the 200 cells/mm³ line on the Y‑axis.",
+      "Follow the graph to find the X‑value where the curve first falls below this line.",
+      "Read the corresponding year on the X‑axis; it is 9 years."
+    ],
+    "option_explanations": {
+      "A": "0 years – the initial lymphocyte count is well above 200 cells/mm³.",
+      "B": "3 years – the count is still above 200 cells/mm³.",
+      "C": "7 years – the count remains above 200 cells/mm³.",
+      "D": "9 years – the first point where the count is below 200 cells/mm³, satisfying the AIDS definition."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": false,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and full graph visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full graph visible, no cropping issues.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 6.65,
+          "matched_terms": [
+            "aids",
+            "blood",
+            "can",
+            "cells",
+            "hiv",
+            "human",
+            "immune",
+            "immunodeficiency",
+            "infection",
+            "virus"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.3",
+          "subtopic_name": "Immunity",
+          "score": 5.0,
+          "matched_terms": [
+            "affects",
+            "after",
+            "cells",
+            "decreased",
+            "hiv",
+            "immune",
+            "infection",
+            "lymphocyte",
+            "numbers",
+            "system"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 2.8,
+          "matched_terms": [
+            "blood",
+            "resulting",
+            "system"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 2.65,
+          "matched_terms": [
+            "can",
+            "cells",
+            "made",
+            "system"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 2.65,
+          "matched_terms": [
+            "can",
+            "human",
+            "resulting",
+            "system"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing lymphocyte count decreasing over years after HIV infection. Y-axis: lymphocyte count (cells/mm3), X-axis: years after infection. Diagnosis threshold for AIDS is <200 cells/mm3. Options A-D list years: 0, 3, 7, 9.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and full graph visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full graph visible, no cropping issues.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.3",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "question_id": "o_level.biology.5090.2013.w.11.q017",
+  "status": "ok",
+  "question_explanation": "Tests understanding of which biological process stores energy rather than losing it, distinguishing photosynthesis from other life‑supporting processes.",
+  "classified_topics": {
+    "topic_id": "O-BIO-06",
+    "topic_name": "Plant nutrition",
+    "subtopic_id": "O-BIO-06.1",
+    "subtopic_name": "Photosynthesis",
+    "confidence": 0.99,
+    "evidence": [
+      "photosynthesis stores light energy as chemical energy, no net loss"
+    ],
+    "alternate_topics": []
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Single concept recall/definition with direct reasoning.",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard curriculum question, no conflict with mark scheme.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "understanding"
+    ],
+    "cognitive_level": "conceptual",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "photosynthesis is a wasteful process that loses energy",
+      "all metabolic processes lead to energy loss"
+    ],
+    "keywords": [
+      "energy",
+      "photosynthesis",
+      "respiration",
+      "running",
+      "germination"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Photosynthesis converts light energy into stored chemical energy, resulting in a net gain for the plant, not a loss.",
+    "solution_steps": [
+      "Identify energy change in each process\n- Running: kinetic energy produced but ultimately dissipated as heat\n- Respiratory: chemical energy released as heat and converted to ATP, but energy leaves organism through exhalation\n- Germination: energy from stored reserves is released but not retained\n- Photosynthesis: light energy absorbed and stored in sugar bonds—net gain. \nSelect B"
+    ],
+    "option_explanations": {
+      "A": "Running produces kinetic energy that is eventually dissipated as heat; the organism loses net energy.\nB\":\"Photosynthesis captures light energy and stores it in glucose; no net loss of energy.\nC\":\"Respiration breaks down glucose to release energy, which is largely lost as heat; net loss.\nD\":\"During germination, stored energy is used to support growth; overall energy is used, not retained."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 5.3,
+          "matched_terms": [
+            "energy",
+            "green",
+            "photosynthesis",
+            "plant",
+            "process",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.1",
+          "subtopic_name": "Respiration",
+          "score": 3.3,
+          "matched_terms": [
+            "energy",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.2",
+          "subtopic_name": "Aerobic respiration",
+          "score": 3.3,
+          "matched_terms": [
+            "energy",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 3.3,
+          "matched_terms": [
+            "energy",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 3.0,
+          "matched_terms": [
+            "animal",
+            "energy",
+            "loss",
+            "plant",
+            "respiration",
+            "result"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.1",
+      "confidence": 0.97,
+      "second_choice_subtopic_id": "O-BIO-19.1",
+      "second_choice_confidence": 0.65,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-06",
+      "subtopic_id": "O-BIO-06.1",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

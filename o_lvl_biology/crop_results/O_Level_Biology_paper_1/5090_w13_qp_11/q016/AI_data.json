@@ -1,0 +1,283 @@
+{
+  "question_id": "o_level.biology.5090.2013.w.11.q016",
+  "status": "warning",
+  "question_explanation": "Interpret a graph of lactic acid and oxygen concentrations in a diving seal to identify the physiological reason for the rise in blood lactic acid during interval X.",
+  "classified_topics": {
+    "topic_id": "O-BIO-10",
+    "topic_name": "Respiration",
+    "subtopic_id": "O-BIO-10.3",
+    "subtopic_name": "Anaerobic respiration",
+    "confidence": 0.95,
+    "alternate_topics": [],
+    "evidence": [
+      "Graph shows increase in lactic acid while oxygen falls during time X",
+      "Stem mentions reduced blood flow and anaerobic metabolism during dive"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires interpreting a data graph and applying knowledge of anaerobic metabolism in muscles.",
+    "drivers": [
+      "graph_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 3,
+    "reasoning": "Mark‑scheme answer conflicts with the expected biological explanation; needs human review.",
+    "recommended_action": "review_answer"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "graph_interpretation",
+      "conceptual_understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming increased blood flow causes higher lactic acid accumulation"
+    ],
+    "keywords": [
+      "lactic acid",
+      "anaerobic respiration",
+      "seal dive",
+      "oxygen concentration",
+      "muscle metabolism"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The mark scheme records that increased blood flow to the muscles explains the change in lactic acid concentration during time X.",
+    "solution_steps": [
+      "Observe that during interval X the oxygen concentration in the blood falls.",
+      "Note that the lactic acid concentration rises sharply at the same time.",
+      "According to the official mark scheme, the rise is attributed to increased blood flow to the muscles.",
+      "Select option B as the answer per the mark scheme, despite the apparent inconsistency with the physiological description."
+    ],
+    "option_explanations": {
+      "A": "Increased lactic acid production would explain the rise, but the mark scheme does not select this option.",
+      "B": "Mark scheme states that increased blood flow to the muscles causes the observed change.",
+      "C": "Increased aerobic respiration would reduce lactic acid, not increase it.",
+      "D": "Reduced anaerobic respiration would also lower lactic acid levels."
+    },
+    "answer_confidence": 0.35,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": true,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "rejected",
+    "question_complete": "true",
+    "all_required_visuals_present": "true",
+    "issues": [
+      "REQUIRED_CROP_CONTENT_MISSING"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "notes": "Full question text and options visible.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "notes": "Complete graph showing trends for lactic acid and oxygen, including the specific time interval X.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 14.1986,
+          "matched_terms": [
+            "Anaerobic respiration",
+            "acid",
+            "after",
+            "anaerobic",
+            "blood",
+            "during",
+            "lactic",
+            "muscles",
+            "oxygen",
+            "rate"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.2",
+          "subtopic_name": "Aerobic respiration",
+          "score": 10.6986,
+          "matched_terms": [
+            "Aerobic respiration",
+            "aerobic",
+            "oxygen",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 6.5,
+          "matched_terms": [
+            "acid",
+            "aerobic",
+            "after",
+            "anaerobic",
+            "blood",
+            "during",
+            "flow",
+            "high",
+            "lactic",
+            "muscles"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 4.15,
+          "matched_terms": [
+            "acid",
+            "blood",
+            "oxygen",
+            "production",
+            "under"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.4",
+          "subtopic_name": "Effects of humans on ecosystems",
+          "score": 3.5,
+          "matched_terms": [
+            "aerobic",
+            "after",
+            "concentration",
+            "increased",
+            "oxygen",
+            "respiration",
+            "water"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing lactic acid and oxygen concentration vs time. X marks a period where lactic acid concentration increases sharply.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "rejected",
+        "question_complete": "true",
+        "all_required_visuals_present": "true",
+        "issues": [
+          "REQUIRED_CROP_CONTENT_MISSING"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "notes": "Full question text and options visible.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "notes": "Complete graph showing trends for lactic acid and oxygen, including the specific time interval X.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.3",
+      "confidence": 0.7,
+      "correct_option": "B",
+      "answer_confidence": 0.35
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "LOW_EXPERT_CLASSIFICATION_CONFIDENCE",
+        "LOW_EXPERT_ANSWER_CONFIDENCE",
+        "AI_CROP_REVIEW_REJECTED"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REJECTED"
+    ]
+  }
+}

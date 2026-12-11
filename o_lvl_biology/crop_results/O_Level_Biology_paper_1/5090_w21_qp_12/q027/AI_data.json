@@ -1,0 +1,202 @@
+{
+  "question_id": "o_level.biology.5090.2021.w.12.q027",
+  "status": "ok",
+  "question_explanation": "The question tests recall of the primary function of yeast in alcoholic beverage production.",
+  "classified_topics": {
+    "topic_id": "O-BIO-18",
+    "topic_name": "Biotechnology and genetic modification",
+    "subtopic_id": "O-BIO-18.1",
+    "subtopic_name": "Biotechnology",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Syllabus O-BIO-18.1 explicitly states: Explain the role of yeast in the production of bread and ethanol.",
+      "The question asks for the main role of yeast in beer and wine production, which is ethanol production by fermentation."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The answer requires simple factual recall of the role of yeast.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard MCQ with clear wording and no ambiguity.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Thinking yeast's main role is to produce CO₂ rather than ethanol",
+      "Confusing aerobic respiration with fermentation"
+    ],
+    "keywords": [
+      "yeast",
+      "fermentation",
+      "ethanol",
+      "beer",
+      "wine",
+      "biotechnology"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Yeast ferments sugars anaerobically to produce ethanol, the key alcohol in beers and wines.",
+    "solution_steps": [
+      "Identify that yeast is used to convert sugars into ethanol via fermentation.",
+      "Match this process to option B (produce ethanol by fermentation).",
+      "Reject other options as they describe secondary or incorrect processes."
+    ],
+    "option_explanations": {
+      "A": "Yeast can carry out aerobic respiration, but this is not its main role in alcoholic beverage production.",
+      "B": "Correct: yeast ferments sugars to produce ethanol, the desired product in beer and wine.",
+      "C": "Yeast does release CO₂ during fermentation, but CO₂ production is a secondary effect, not the main role.",
+      "D": "Yeast reduces sugar concentration as a consequence of fermentation, but the primary purpose is ethanol production."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 6.8986,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.2",
+          "subtopic_name": "Aerobic respiration",
+          "score": 11.1986,
+          "matched_terms": [
+            "Aerobic respiration",
+            "aerobic",
+            "amount",
+            "release",
+            "respiration"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 4.3,
+          "matched_terms": [
+            "amount",
+            "release",
+            "respiration",
+            "yeast"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.1",
+          "subtopic_name": "Respiration",
+          "score": 3.8,
+          "matched_terms": [
+            "release",
+            "respiration",
+            "yeast"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 3.3,
+          "matched_terms": [
+            "aerobic",
+            "amount",
+            "out",
+            "release",
+            "respiration",
+            "yeast"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-18",
+          "topic_name": "Biotechnology and genetic modification",
+          "subtopic_id": "O-BIO-18.1",
+          "subtopic_name": "Biotechnology",
+          "score": 3.0,
+          "matched_terms": [
+            "alcohol",
+            "alcohols",
+            "ethanol",
+            "production",
+            "role",
+            "yeast"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-18",
+      "subtopic_id": "O-BIO-18.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-10.3",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.3",
+      "confidence": 0.98,
+      "correct_option": "B",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

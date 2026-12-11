@@ -1,0 +1,277 @@
+{
+  "question_id": "o_level.biology.5090.2010.w.12.q023",
+  "status": "ok",
+  "question_explanation": "Identify the nutrient present in plasma and tissue fluid and the mechanism by which it moves across the capillary wall.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.1",
+    "subtopic_name": "Circulatory system",
+    "confidence": 0.97,
+    "alternate_topics": [
+      "O-BIO-11.3",
+      "O-BIO-11.4"
+    ],
+    "evidence": [
+      "Question asks about exchange of nutrients between plasma (blood component) and tissue fluid across capillary walls.",
+      "Syllabus O-BIO-11.1 (Circulatory system) covers transport of nutrients, gases and waste in the blood.",
+      "Capillary exchange is part of the circulatory system rather than the specific description of blood components (O-BIO-11.4)."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The question requires recalling that small molecules such as amino acids are present in both plasma and tissue fluid and that they move by simple diffusion.",
+    "drivers": [
+      "recall",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard factual recall question; low risk of misinterpretation.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "table_interpretation"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing osmosis (movement of water) with diffusion of solutes.",
+      "Assuming proteins can diffuse freely across capillary walls."
+    ],
+    "keywords": [
+      "capillary",
+      "plasma",
+      "tissue fluid",
+      "amino acid",
+      "diffusion",
+      "nutrient exchange"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Amino acids are small enough to be present in both plasma and tissue fluid and move by diffusion across the capillary wall.",
+    "solution_steps": [
+      "Identify which nutrient is listed for both plasma and tissue fluid in each option.",
+      "Recall that small, non‑charged molecules such as amino acids cross capillary walls by simple diffusion.",
+      "Eliminate options that involve osmosis (water movement) or active uptake (requires transport proteins) and those that list proteins, which are too large to diffuse."
+    ],
+    "option_explanations": {
+      "A": "Correct – amino acids are present in plasma and tissue fluid and diffuse across the capillary wall.",
+      "B": "Incorrect – osmosis refers to water movement, not the transfer of proteins.",
+      "C": "Incorrect – proteins are too large to diffuse into tissue fluid; digestion is not the mechanism here.",
+      "D": "Incorrect – proteins do not normally appear in tissue fluid in this context and active uptake is not required for amino acids."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question text and table are visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Diagram labels are clear and complete.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.85,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 6.15,
+          "matched_terms": [
+            "acid",
+            "amino",
+            "between",
+            "blood",
+            "cells",
+            "fluid",
+            "plasma",
+            "tissue",
+            "transfer"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 5.3,
+          "matched_terms": [
+            "active",
+            "cells",
+            "diffusion",
+            "digestion",
+            "osmosis",
+            "uptake"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 4.3,
+          "matched_terms": [
+            "between",
+            "blood",
+            "cells",
+            "exchange"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 3.6,
+          "matched_terms": [
+            "acid",
+            "active",
+            "blood",
+            "cells"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 3.5,
+          "matched_terms": [
+            "between",
+            "blood",
+            "cells",
+            "exchange",
+            "fluid",
+            "nutrients",
+            "some"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of a blood capillary with tissue cells and tissue fluid, plus a multiple choice table showing options for nutrient types and transfer methods.",
+      "missing_or_ambiguous": [
+        "The diagram in Image 2 is a crop of the full diagram in Image 1, but the full context including the table is in Image 1. The question asks about the relationship between plasma and tissue fluid nutrients, which requires the table data."
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question text and table are visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Diagram labels are clear and complete.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.4",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 1,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

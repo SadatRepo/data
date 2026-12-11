@@ -1,0 +1,196 @@
+{
+  "question_id": "o_level.biology.5090.2013.s.12.q015",
+  "status": "ok",
+  "question_explanation": "Identify the blood vessel that has the highest glucose concentration two hours after a meal.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.3",
+    "subtopic_name": "Blood vessels",
+    "confidence": 0.98,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks which vessel contains the highest glucose concentration after a meal.",
+      "Syllabus O-BIO-11.3 requires naming the main blood vessels that carry blood to and from the heart, lungs, liver and kidneys.",
+      "Understanding that absorbed glucose enters the hepatic portal vein before reaching the systemic circulation is required."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The answer relies on recall of the portal circulation pathway and the fact that glucose absorbed from the gut first enters the hepatic portal vein.",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question and answer are clear; no ambiguity or missing information.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Assuming the aorta has the highest glucose because it is the main artery.",
+      "Not recognising the role of the hepatic portal vein in transporting absorbed nutrients."
+    ],
+    "keywords": [
+      "glucose",
+      "hepatic portal vein",
+      "blood vessels",
+      "postprandial"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Glucose absorbed from the intestines enters the hepatic portal vein first, giving it the highest concentration before the liver extracts some of it.",
+    "solution_steps": [
+      "Carbohydrates are digested and glucose is absorbed into the capillaries of the intestinal villi.",
+      "Absorbed glucose is collected into the hepatic portal vein, which carries blood directly to the liver.",
+      "The hepatic portal vein therefore contains blood with the highest glucose concentration shortly after a meal.",
+      "In the liver, some glucose is taken up for storage or metabolism, reducing glucose levels in the systemic circulation (aorta, renal vein, pulmonary vein)."
+    ],
+    "option_explanations": {
+      "A": "The aorta carries systemic arterial blood after the liver has removed part of the glucose, so its concentration is lower.",
+      "B": "Correct – the hepatic portal vein receives freshly absorbed glucose from the gut before hepatic uptake.",
+      "C": "The pulmonary vein carries oxygenated blood from the lungs; glucose concentration reflects systemic levels, not the post‑absorptive peak.",
+      "D": "The renal vein returns blood from the kidneys after it has passed through the systemic circulation, so glucose is lower than in the portal vein."
+    },
+    "answer_confidence": 0.96,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 5.15,
+          "matched_terms": [
+            "aorta",
+            "blood",
+            "hepatic",
+            "portal",
+            "pulmonary",
+            "renal",
+            "vein"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 4.8,
+          "matched_terms": [
+            "blood",
+            "concentration",
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.5,
+          "matched_terms": [
+            "after",
+            "blood",
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 1.5,
+          "matched_terms": [
+            "after",
+            "blood",
+            "glucose"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.6",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-11.3",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 1.0,
+      "correct_option": "B",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

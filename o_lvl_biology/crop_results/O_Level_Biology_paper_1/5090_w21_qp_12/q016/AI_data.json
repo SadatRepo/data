@@ -1,0 +1,243 @@
+{
+  "question_id": "o_level.biology.5090.2021.w.12.q016",
+  "status": "ok",
+  "question_explanation": "Select the combination of processes that use energy derived from respiration (ATP) among active transport, diffusion, cell division and osmosis.",
+  "classified_topics": {
+    "topic_id": "O-BIO-10",
+    "topic_name": "Respiration",
+    "subtopic_id": "O-BIO-10.1",
+    "subtopic_name": "Respiration",
+    "confidence": 0.98,
+    "evidence": [
+      "The question asks for uses of energy from respiration and presents a table of active transport, diffusion, cell division and osmosis.",
+      "Syllabus O-BIO-10.1 states that respiration provides energy for active transport, cell division, muscle contraction, etc., while diffusion and osmosis are passive processes.",
+      "Mark scheme indicates option B is correct."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires recall of which cellular processes are ATP‑dependent and interpretation of a simple table.",
+    "drivers": [
+      "recall",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The answer is clearly provided in the mark scheme and there are no extraction or formatting issues.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identify energy‑dependent cellular processes"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Diffusion and osmosis require ATP"
+    ],
+    "keywords": [
+      "respiration",
+      "ATP",
+      "active transport",
+      "diffusion",
+      "cell division",
+      "osmosis"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Respiration supplies ATP that powers active transport and cell division; diffusion and osmosis are passive and do not require energy.",
+    "solution_steps": [
+      "Recall that respiration produces ATP.",
+      "Identify which listed processes need ATP (active transport, cell division).",
+      "Recognise diffusion and osmosis are passive processes.",
+      "Match this pattern to the table options; option B shows yes for active transport and cell division, no for diffusion and osmosis."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – suggests diffusion and osmosis also use energy, which they do not.",
+      "B": "Correct – only active transport and cell division require energy from respiration.",
+      "C": "Incorrect – includes diffusion and osmosis as energy‑using processes.",
+      "D": "Incorrect – mis‑matches the energy usage pattern."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Complete table and key visible.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 4.3986,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 10.1986,
+          "matched_terms": [
+            "Active transport",
+            "active",
+            "energy",
+            "respiration",
+            "transport"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.1",
+          "subtopic_name": "Respiration",
+          "score": 5.8,
+          "matched_terms": [
+            "active",
+            "cell",
+            "division",
+            "energy",
+            "respiration",
+            "transport",
+            "uses"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.1",
+          "subtopic_name": "Diffusion",
+          "score": 5.15,
+          "matched_terms": [
+            "active",
+            "cell",
+            "diffusion",
+            "energy",
+            "osmosis",
+            "respiration",
+            "transport"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 3.8,
+          "matched_terms": [
+            "energy",
+            "respiration",
+            "transport"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.2",
+          "subtopic_name": "Aerobic respiration",
+          "score": 3.3,
+          "matched_terms": [
+            "energy",
+            "respiration"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "A table showing uses of energy from respiration for active transport, diffusion, cell division, and osmosis with options A, B, C, D containing checkmarks and crosses.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Complete table and key visible.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.1",
+      "confidence": 0.95,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

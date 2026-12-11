@@ -1,0 +1,196 @@
+{
+  "question_id": "o_level.biology.5090.2017.w.11.q010",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of why the pH in the mouth falls after a meal, focusing on the role of oral bacteria in producing acids.",
+  "classified_topics": {
+    "topic_id": "O-BIO-08",
+    "topic_name": "Human nutrition",
+    "subtopic_id": "O-BIO-08.3",
+    "subtopic_name": "Digestion and absorption",
+    "confidence": 0.95,
+    "alternate_topics": [],
+    "evidence": [
+      "Mark scheme lists option A as correct.",
+      "After eating, oral bacteria ferment carbohydrates in the mouth producing acids, which lowers the pH.",
+      "The question asks for the explanation of the pH decrease, which is a digestive process occurring in the mouth."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The answer is a straightforward factual recall about the cause of pH change in the mouth.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The item is a simple recall question with no ambiguity; no further review is required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall of the role of oral bacteria in producing acids after eating",
+      "Understanding of a digestive process occurring in the mouth"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Enzymes in saliva produce acids",
+      "Salivary glands directly secrete acids",
+      "Sensory neurones release acids"
+    ],
+    "keywords": [
+      "mouth",
+      "pH",
+      "acid",
+      "bacteria",
+      "saliva",
+      "digestion"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Oral bacteria ferment food residues, producing acids that lower the pH in the mouth.",
+    "solution_steps": [
+      "Recognise that a drop in mouth pH after a meal is due to acid formation.",
+      "Recall that oral bacteria metabolise sugars from food into acids (e.g., lactic acid).",
+      "Eliminate options that incorrectly attribute acid production to enzymes, salivary glands, or sensory neurons."
+    ],
+    "option_explanations": {
+      "A": "Correct: Oral bacteria produce acids during fermentation of food sugars, lowering pH.",
+      "B": "Incorrect: Salivary enzymes (e.g., amylase) aid carbohydrate digestion but do not generate acids.",
+      "C": "Incorrect: Salivary glands secrete saliva containing water, electrolytes and enzymes, not acids.",
+      "D": "Incorrect: Sensory neurones transmit signals; they do not release acids."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.45,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.2",
+          "subtopic_name": "Effects of temperature and pH",
+          "score": 2.95,
+          "matched_terms": [
+            "enzymes",
+            "ph"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 2.5,
+          "matched_terms": [
+            "enzymes",
+            "glands",
+            "mouth",
+            "saliva",
+            "salivary"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.1",
+          "subtopic_name": "Mammalian nervous system",
+          "score": 2.0,
+          "matched_terms": [
+            "glands",
+            "neurones",
+            "release",
+            "sensory"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-05",
+          "topic_name": "Enzymes",
+          "subtopic_id": "O-BIO-05.1",
+          "subtopic_name": "Enzyme action",
+          "score": 1.65,
+          "matched_terms": [
+            "enzymes",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.5,
+          "matched_terms": [
+            "after",
+            "neurones",
+            "release"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.2",
+      "confidence": 0.75,
+      "second_choice_subtopic_id": "O-BIO-08.1",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": "Bacteria activity not explicitly listed in syllabus"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.3",
+      "confidence": 0.99,
+      "correct_option": "A",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

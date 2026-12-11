@@ -1,0 +1,197 @@
+{
+  "question_id": "o_level.biology.5090.2010.w.11.q010",
+  "status": "ok",
+  "question_explanation": "Identify the disease from its clinical signs and choose the food that supplies the nutrient needed to cure it.",
+  "classified_topics": {
+    "topic_id": "O-BIO-08",
+    "topic_name": "Human nutrition",
+    "subtopic_id": "O-BIO-08.1",
+    "subtopic_name": "Diet",
+    "confidence": 0.96,
+    "alternate_topics": [
+      "O-BIO-12.1"
+    ],
+    "evidence": [
+      "Symptoms (weakness, fatigue, swollen joints, bruising around hair follicles, swollen soft gums) match scurvy, a vitamin C deficiency disease.",
+      "The question asks which food is used to treat the disease, requiring knowledge of vitamin C sources.",
+      "Syllabus O-BIO-08.1 explicitly requires naming diseases caused by vitamin deficiencies (including scurvy) and identifying foods that supply the missing vitamin."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Recall of scurvy symptoms and the food source of vitamin C.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Straight‑forward recall question; no ambiguity or complex reasoning required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identifying disease symptoms",
+      "linking nutrient deficiency to disease",
+      "selecting appropriate food source for treatment"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [],
+    "keywords": [
+      "scurvy",
+      "vitamin C",
+      "deficiency",
+      "oranges",
+      "symptoms"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The described symptoms are characteristic of scurvy, which is caused by vitamin C deficiency; oranges provide vitamin C.",
+    "solution_steps": [
+      "Recognise the symptom pattern as scurvy (weakness, fatigue, swollen joints, bruising, swollen gums).",
+      "Recall that scurvy results from a lack of vitamin C.",
+      "Identify a food rich in vitamin C; oranges are a common source.",
+      "Select the option that mentions oranges as a source of vitamin C."
+    ],
+    "option_explanations": {
+      "A": "Liver is a good source of iron; iron deficiency causes anaemia, not the given symptoms.",
+      "B": "Milk supplies calcium; calcium deficiency leads to bone problems, not scurvy.",
+      "C": "Oily fish provides vitamin D; vitamin D deficiency causes rickets, not the described signs.",
+      "D": "Oranges are rich in vitamin C, the nutrient lacking in scurvy."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "Oranges as a source of vitamin C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 4.3,
+          "matched_terms": [
+            "disease",
+            "food",
+            "liver",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 3.15,
+          "matched_terms": [
+            "food",
+            "present",
+            "used"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-08",
+          "topic_name": "Human nutrition",
+          "subtopic_id": "O-BIO-08.1",
+          "subtopic_name": "Diet",
+          "score": 3.0,
+          "matched_terms": [
+            "calcium",
+            "food",
+            "iron",
+            "liver",
+            "symptoms",
+            "vitamin"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.3",
+          "subtopic_name": "Immunity",
+          "score": 1.8,
+          "matched_terms": [
+            "disease",
+            "milk",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 1.3,
+          "matched_terms": [
+            "disease",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-08",
+      "subtopic_id": "O-BIO-08.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

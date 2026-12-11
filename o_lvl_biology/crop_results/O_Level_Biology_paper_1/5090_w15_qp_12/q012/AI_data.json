@@ -1,0 +1,277 @@
+{
+  "question_id": "o_level.biology.5090.2015.w.12.q012",
+  "status": "warning",
+  "question_explanation": "The question asks candidates to identify the process that explains the observed decrease in mass of a plant in a water‑filled flask after six hours in light.",
+  "classified_topics": {
+    "topic_id": "O-BIO-07",
+    "topic_name": "Transport in flowering plants",
+    "subtopic_id": "O-BIO-07.2",
+    "subtopic_name": "Water uptake and transpiration",
+    "confidence": 0.98,
+    "alternate_topics": [],
+    "evidence": [
+      "Mass of the plant‑flask system decreases after 6 h in light.",
+      "Water level in the flask remains unchanged, indicating water is not lost from the flask itself.",
+      "Absorption of water (option A) would increase mass, not decrease it.",
+      "Photosynthesis (option C) adds mass (produces carbohydrates).",
+      "Transpiration removes water from the leaves as water vapour, reducing the total mass of the system."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "Candidates must interpret the mass change, eliminate implausible processes, and apply knowledge of transpiration as a water‑loss mechanism.",
+    "drivers": [
+      "conceptual",
+      "data_interpretation",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is a typical O‑Level item with clear wording and no ambiguity; no further review is required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "understanding",
+      "conceptual"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Water loss is due to evaporation from the flask rather than transpiration from the plant.",
+      "Mass increase is expected because of photosynthesis."
+    ],
+    "keywords": [
+      "transpiration",
+      "mass change",
+      "water loss",
+      "plant",
+      "light"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Transpiration from the leaves releases water vapour to the air, decreasing the total mass of the plant‑flask system.",
+    "solution_steps": [
+      "Observe that the total mass falls from 326.75 g to 321.75 g.",
+      "Note that the water level in the flask does not fall, so water is not evaporating from the flask (eliminate B).",
+      "Absorption of water into roots would increase mass, not decrease it (eliminate A).",
+      "Photosynthesis adds carbohydrate mass, also increasing mass (eliminate C).",
+      "The only process that reduces mass while the water level stays the same is transpiration from the leaves (choose D)."
+    ],
+    "option_explanations": {
+      "A": "Water absorption would increase the plant’s mass; the observed decrease contradicts this.",
+      "B": "If water evaporated from the flask, the water level would fall, which is not shown.",
+      "C": "Photosynthesis produces sugars, increasing mass; the plant’s mass actually fell.",
+      "D": "Transpiration releases water vapour from the leaves, reducing the total mass of the system."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": true,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "rejected",
+    "question_complete": "true",
+    "all_required_visuals_present": "true",
+    "issues": [
+      "REQUIRED_CROP_CONTENT_MISSING"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and options visible"
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete diagram showing mass change"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 4.3,
+          "matched_terms": [
+            "into",
+            "light",
+            "photosynthesis",
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 3.8,
+          "matched_terms": [
+            "into",
+            "leaves",
+            "light",
+            "plant",
+            "root",
+            "transpiration",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.2",
+          "subtopic_name": "Water uptake and transpiration",
+          "score": 3.6,
+          "matched_terms": [
+            "transpiration",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 3.0,
+          "matched_terms": [
+            "into",
+            "leaves",
+            "light",
+            "root",
+            "transpiration",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 2.8,
+          "matched_terms": [
+            "diagrams",
+            "into",
+            "photosynthesis",
+            "plant",
+            "transpiration"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram shows a plant in a flask with water, cotton wool, and oil layer. Initial mass is 326.75 g, final mass is 321.75 g after 6 hours. Options A-D are text-based explanations.",
+      "missing_or_ambiguous": [
+        "none"
+      ],
+      "crop_review": {
+        "overall_status": "rejected",
+        "question_complete": "true",
+        "all_required_visuals_present": "true",
+        "issues": [
+          "REQUIRED_CROP_CONTENT_MISSING"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and options visible"
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete diagram showing mass change"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-07",
+      "subtopic_id": "O-BIO-07.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-07.1",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-07",
+      "subtopic_id": "O-BIO-07.2",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "AI_CROP_REVIEW_REJECTED"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REJECTED"
+    ]
+  }
+}

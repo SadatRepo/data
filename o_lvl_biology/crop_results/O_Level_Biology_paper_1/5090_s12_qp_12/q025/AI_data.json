@@ -1,0 +1,195 @@
+{
+  "question_id": "o_level.biology.5090.2012.s.12.q025",
+  "status": "ok",
+  "question_explanation": "Identify which listed substances are all broken down (metabolised) by the liver.",
+  "classified_topics": {
+    "topic_id": "O-BIO-13",
+    "topic_name": "Excretion",
+    "subtopic_id": "O-BIO-13.1",
+    "subtopic_name": "Excretion",
+    "confidence": 0.95,
+    "evidence": [
+      "The question asks which substances are broken down (metabolised) by the liver, which is part of the excretory function of removing toxic substances.",
+      "Syllabus O-BIO-13.1 covers the removal of toxic materials and waste products of metabolism, including liver metabolism of substances such as alcohol, drugs and hormones."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires simple recall of which substances are metabolised by the liver.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The answer is straightforward and unambiguous; no further review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Urea is broken down by the liver (it is actually produced by the liver).",
+      "Adrenaline is primarily broken down by the liver (it is mainly metabolised by the kidneys)."
+    ],
+    "keywords": [
+      "liver",
+      "metabolism",
+      "alcohol",
+      "drugs",
+      "progesterone",
+      "adrenaline",
+      "urea",
+      "oestrogen",
+      "water"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "All three substances in option A (alcohol, drugs and progesterone) are metabolised by the liver.",
+    "solution_steps": [
+      "Recall that the liver contains enzymes (e.g., alcohol dehydrogenase) that oxidise alcohol.",
+      "Know that most pharmaceutical drugs are metabolised in the liver to more water‑soluble forms for excretion.",
+      "Recognise that steroid hormones such as progesterone are converted by the liver into conjugated forms before excretion."
+    ],
+    "option_explanations": {
+      "A": "Alcohol, drugs and progesterone are all substrates of liver enzymes and are broken down (metabolised) there.",
+      "B": "Urea is produced by the liver, not broken down; adrenaline is mainly metabolised by the kidneys.",
+      "C": "Oestrogen is metabolised by the liver, but water is not broken down by the liver.",
+      "D": "Urea is produced by the liver, not broken down; only alcohol and drugs are liver‑metabolised."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 2.5,
+          "matched_terms": [
+            "all",
+            "liver",
+            "not",
+            "urea",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 2.0,
+          "matched_terms": [
+            "alcohol",
+            "liver",
+            "not",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.2",
+          "subtopic_name": "Water uptake and transpiration",
+          "score": 1.8,
+          "matched_terms": [
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.3",
+          "subtopic_name": "Mammalian hormones",
+          "score": 1.5,
+          "matched_terms": [
+            "adrenaline",
+            "oestrogen",
+            "progesterone"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 1.5,
+          "matched_terms": [
+            "not",
+            "oestrogen",
+            "progesterone"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.1",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-13.2",
+      "second_choice_confidence": 0.2,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.1",
+      "confidence": 0.8,
+      "correct_option": "A",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

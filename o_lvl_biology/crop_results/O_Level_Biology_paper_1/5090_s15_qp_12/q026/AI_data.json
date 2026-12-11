@@ -1,0 +1,265 @@
+{
+  "question_id": "o_level.biology.5090.2015.s.12.q026",
+  "status": "ok",
+  "question_explanation": "Using a flow‑chart of nucleus, chloroplast and cytoplasm presence, the candidate must assign the correct type of microorganism (bacterium, virus, fungus, plant) to organisms Q, R and S.",
+  "classified_topics": {
+    "topic_id": "O-BIO-02",
+    "topic_name": "Classification",
+    "subtopic_id": "O-BIO-02.2",
+    "subtopic_name": "Features of organisms",
+    "confidence": 0.95,
+    "evidence": [
+      "The question asks the student to identify microorganisms based on the presence or absence of nucleus, chloroplasts and cytoplasm.",
+      "These cellular features are the key characteristics used in the syllabus to place organisms into the five kingdoms (Animal, Plant, Fungus, Prokaryote, Protoctist).",
+      "The answer requires matching each set of features to the appropriate kingdom (plant, fungus, bacterium, virus)."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The task is a direct recall of the defining cellular features of the major groups of microorganisms and a simple table interpretation.",
+    "drivers": [
+      "recall",
+      "conceptual",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question is clear, well‑structured and the answer is unambiguous.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Viruses have cytoplasm or chloroplasts"
+    ],
+    "keywords": [
+      "nucleus",
+      "chloroplast",
+      "cytoplasm",
+      "bacterium",
+      "virus",
+      "fungus",
+      "plant"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The combination of cellular components matches fungus, bacterium and virus respectively.",
+    "solution_steps": [
+      "P has nucleus, chloroplasts and cytoplasm → plant.",
+      "Q has nucleus, no chloroplasts, cytoplasm → fungus.",
+      "R has no nucleus, no chloroplasts, cytoplasm → bacterium.",
+      "S has no nucleus, no chloroplasts, no cytoplasm → virus."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – assigns virus to Q (which has a nucleus) and fungus to R (which lacks cytoplasm).",
+      "B": "Incorrect – places plant at S (which lacks cytoplasm) and virus at Q (which has a nucleus).",
+      "C": "Correct – Q is fungus, R is bacterium, S is virus.",
+      "D": "Incorrect – assigns plant to S (no cytoplasm) and virus to Q (requires a nucleus)."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Complete question text and diagram visible.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Complete flowchart diagram visible.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.85,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 4.0,
+          "matched_terms": [
+            "chloroplasts",
+            "cytoplasm",
+            "examined",
+            "identify",
+            "nucleus",
+            "organism",
+            "organisms",
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-02",
+          "topic_name": "Classification",
+          "subtopic_id": "O-BIO-02.2",
+          "subtopic_name": "Features of organisms",
+          "score": 3.15,
+          "matched_terms": [
+            "fungus",
+            "organisms",
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.1",
+          "subtopic_name": "Photosynthesis",
+          "score": 2.65,
+          "matched_terms": [
+            "chloroplasts",
+            "different",
+            "identify",
+            "plant"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-19",
+          "topic_name": "Relationships of organisms with one another and with the environment",
+          "subtopic_id": "O-BIO-19.3",
+          "subtopic_name": "Ecosystems and biodiversity",
+          "score": 2.65,
+          "matched_terms": [
+            "different",
+            "identify",
+            "organism",
+            "organisms"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.1",
+          "subtopic_name": "Nuclear division",
+          "score": 2.3,
+          "matched_terms": [
+            "different",
+            "not",
+            "nucleus",
+            "organisms"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Flowchart classifying microorganisms by nucleus, chloroplasts, and cytoplasm presence, identifying organisms P, Q, R, and S; table with options A-D for Q, R, S identities.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Complete question text and diagram visible.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Complete flowchart diagram visible.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-02.2",
+      "second_choice_confidence": 0.4,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-02",
+      "subtopic_id": "O-BIO-02.1",
+      "confidence": 1.0,
+      "correct_option": "C",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "question_id": "o_level.biology.5090.2023.w.11.q026",
+  "status": "warning",
+  "question_explanation": "Interpret a blood‑sugar time‑course graph after breakfast and select the statement that correctly explains the post‑meal decline in glucose level.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.6",
+    "subtopic_name": "Blood glucose control",
+    "confidence": 0.94,
+    "alternate_topics": [
+      "O-BIO-14.3"
+    ],
+    "evidence": [
+      "The question asks which physiological process explains the decline in blood glucose after a meal.",
+      "The syllabus sub‑topic O‑BIO‑14.6 specifically covers the need to control blood glucose concentration and the roles of insulin and glucagon.",
+      "Option C correctly identifies pancreatic insulin stimulating glycogen synthesis, which matches the blood‑glucose control concept."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must read the graph, recall the hormonal regulation of blood glucose, and match the correct hormone‑action statement.",
+    "drivers": [
+      "graph_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard multiple‑choice question; no extraction or visual issues identified.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "data_interpretation",
+      "graph_interpretation"
+    ],
+    "cognitive_level": "analysis",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing insulin with glucagon",
+      "Thinking the liver produces insulin",
+      "Thinking glycogen is produced by the pancreas"
+    ],
+    "keywords": [
+      "insulin",
+      "glucagon",
+      "pancreas",
+      "liver",
+      "glycogen",
+      "blood glucose"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "After breakfast the pancreas releases insulin, which stimulates conversion of excess glucose into glycogen, causing the blood‑sugar level to fall between points X and Y.",
+    "solution_steps": [
+      "Identify that the graph rises after breakfast (point X) and then falls to point Y.",
+      "Recall that the pancreas secretes insulin in response to high blood glucose.",
+      "Insulin promotes glycogen synthesis in the liver and muscles, lowering blood glucose.",
+      "Select the option that matches this mechanism."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – glucagon raises blood glucose rather than converting it to glycogen.",
+      "B": "Incorrect – the liver does not produce insulin.",
+      "C": "Correct – pancreatic insulin drives glycogen formation, reducing blood glucose.",
+      "D": "Incorrect – the liver does not produce glucagon; glucagon is a hormone that raises blood glucose."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": true,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "rejected",
+    "question_complete": "boolean",
+    "all_required_visuals_present": "boolean",
+    "issues": [
+      "REQUIRED_CROP_CONTENT_MISSING"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": "boolean",
+        "contains_required_content": "boolean",
+        "missing_edges": [],
+        "notes": "Complete question text and options",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": "boolean",
+        "contains_required_content": "boolean",
+        "missing_edges": [],
+        "notes": "Complete graph with all labels and axes visible",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 4.15,
+          "matched_terms": [
+            "blood",
+            "glucagon",
+            "insulin",
+            "liver",
+            "pancreas"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 3.5,
+          "matched_terms": [
+            "between",
+            "blood",
+            "causes",
+            "during",
+            "liver",
+            "not",
+            "produces"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 3.15,
+          "matched_terms": [
+            "blood",
+            "liver",
+            "they"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.3",
+          "subtopic_name": "Mammalian hormones",
+          "score": 3.0,
+          "matched_terms": [
+            "blood",
+            "glucagon",
+            "insulin",
+            "pancreas",
+            "produces",
+            "they"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.65,
+          "matched_terms": [
+            "between",
+            "blood"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing blood sugar level over time with X (peak) and Y (declining) points, normal line, breakfast eaten at 08:00, time axis 06:00-14:00, options A-D listed",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "rejected",
+        "question_complete": "boolean",
+        "all_required_visuals_present": "boolean",
+        "issues": [
+          "REQUIRED_CROP_CONTENT_MISSING"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": "boolean",
+            "contains_required_content": "boolean",
+            "missing_edges": [],
+            "notes": "Complete question text and options",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": "boolean",
+            "contains_required_content": "boolean",
+            "missing_edges": [],
+            "notes": "Complete graph with all labels and axes visible",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.6",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-BIO-14.3",
+      "second_choice_confidence": 0.4,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.3",
+      "confidence": 0.9,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "AI_CROP_REVIEW_REJECTED"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REJECTED"
+    ]
+  }
+}

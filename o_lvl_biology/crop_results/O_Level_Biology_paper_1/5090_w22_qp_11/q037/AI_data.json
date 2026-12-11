@@ -1,0 +1,184 @@
+{
+  "question_id": "o_level.biology.5090.2022.w.11.q037",
+  "status": "ok",
+  "question_explanation": "Calculates the probability that a surviving offspring from two heterozygous snails is heterozygous, based on Mendelian inheritance and a lethal condition for the homozygous recessive genotype.",
+  "classified_topics": {
+    "topic_id": "O-BIO-17",
+    "topic_name": "Inheritance",
+    "subtopic_id": "O-BIO-17.3",
+    "subtopic_name": "Inheritance",
+    "confidence": 0.9535,
+    "evidence": [
+      "Mendelian genotype probabilities",
+      "Survival condition for SnSn"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Simple Mendelian cross and conditional survival",
+    "drivers": [
+      "calculation",
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Straightforward problem, no extraction issues",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "genotypic ratios",
+      "probability calculation"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "calculation",
+    "common_misconceptions": [
+      "Assuming all offspring survive",
+      "Ignoring lethal genotype"
+    ],
+    "keywords": [
+      "heterozygous",
+      "genotype",
+      "Mendelian inheritance",
+      "survival"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Crossing two heterozygotes gives 3/4 surviving, of which 2/3 are heterozygous",
+    "solution_steps": [
+      "Cross Punnett square: St/​St, St/​Sn (×2), Sn/​Sn"
+    ],
+    "option_explanations": {
+      "A": "Wrong, requires 0% heterozygotes survive.",
+      "B": "Wrong, 0.25 is probability of heterozygote in all offsprings.",
+      "C": "Wrong, 0.50 would be 1/2 of all offsprings.",
+      "D": "Correct, (1/2)/(3/4)=2/3"
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "The probability that a surviving snail is heterozygous is 0.67 (2/3)."
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.2",
+          "subtopic_name": "Antibiotics",
+          "score": 1.5,
+          "matched_terms": [
+            "affects",
+            "do",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.4",
+          "subtopic_name": "Selection",
+          "score": 1.5,
+          "matched_terms": [
+            "generation",
+            "inherited",
+            "next"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.2",
+          "subtopic_name": "Osmosis",
+          "score": 1.0,
+          "matched_terms": [
+            "do",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.3",
+          "subtopic_name": "Translocation",
+          "score": 1.0,
+          "matched_terms": [
+            "not",
+            "thick"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.3",
+          "subtopic_name": "Immunity",
+          "score": 1.0,
+          "matched_terms": [
+            "affects",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-17",
+      "subtopic_id": "O-BIO-17.3",
+      "confidence": 0.8,
+      "second_choice_subtopic_id": "O-BIO-17.4",
+      "second_choice_confidence": 0.2,
+      "uncertainty_reason": "selection aspect"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-17",
+      "subtopic_id": "O-BIO-17.3",
+      "confidence": 0.99,
+      "correct_option": "D",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

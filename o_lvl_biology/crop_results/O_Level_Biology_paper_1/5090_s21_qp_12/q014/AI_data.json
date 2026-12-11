@@ -1,0 +1,271 @@
+{
+  "question_id": "o_level.biology.5090.2021.s.12.q014",
+  "status": "warning",
+  "question_explanation": "Interpret a volume‑time graph of the left ventricle to identify the phase during which the ventricle is contracting.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.1",
+    "subtopic_name": "Circulatory system",
+    "confidence": 0.98,
+    "alternate_topics": [],
+    "evidence": [
+      "Diagram of left ventricular volume over a cardiac cycle",
+      "Question asks when the left ventricle is contracting (systole)",
+      "Syllabus O-BIO-11.1 covers the functioning of the heart and the cardiac cycle"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires linking the decreasing portion of the volume graph to ventricular systole.",
+    "drivers": [
+      "graph_interpretation",
+      "diagram_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Mark‑scheme answer is clear; no ambiguity or visual quality issues affect the answer.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "graph interpretation",
+      "diagram interpretation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming the ventricle contracts at its maximum volume (diastole) rather than during the falling phase (systole)."
+    ],
+    "keywords": [
+      "left ventricle",
+      "systole",
+      "ventricular contraction",
+      "cardiac cycle",
+      "volume‑time graph"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The left ventricle contracts during systole, which corresponds to the portion of the graph where the volume is decreasing after the peak.",
+    "solution_steps": [
+      "Identify the peak of the volume curve – this is the end of ventricular filling (diastole).",
+      "Observe the segment where the volume falls from the peak toward the minimum; this represents ventricular ejection (systole).",
+      "Select the option that points to this decreasing‑volume segment."
+    ],
+    "option_explanations": {
+      "A": "Shows the peak volume (end‑diastole), not the contraction phase.",
+      "B": "Shows the falling part of the curve – the ventricular contraction (systole).",
+      "C": "Shows the rising part before the peak – ventricular filling, not contraction.",
+      "D": "Shows the lowest point – end of systole, after the contraction has finished."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": true,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "rejected",
+    "question_complete": false,
+    "all_required_visuals_present": false,
+    "issues": [
+      "vision specialist failed"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "rejected",
+        "complete": false,
+        "contains_required_content": false,
+        "missing_edges": [],
+        "missing_content": [
+          "vision specialist failed"
+        ],
+        "notes": "vision specialist failed"
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "rejected",
+        "complete": false,
+        "contains_required_content": false,
+        "missing_edges": [],
+        "missing_content": [
+          "vision specialist failed"
+        ],
+        "notes": "vision specialist failed"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 3.15,
+          "matched_terms": [
+            "blood",
+            "heart",
+            "left"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "heart"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "human"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 2.3,
+          "matched_terms": [
+            "blood",
+            "changes",
+            "human",
+            "volume"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 2.15,
+          "matched_terms": [
+            "blood"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "unreadable",
+      "visual_summary": "Vision specialist unavailable; use extracted text and visual metadata only.",
+      "missing_or_ambiguous": [
+        "vision specialist failed"
+      ],
+      "crop_review": {
+        "overall_status": "rejected",
+        "question_complete": false,
+        "all_required_visuals_present": false,
+        "issues": [
+          "vision specialist failed"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "rejected",
+            "complete": false,
+            "contains_required_content": false,
+            "missing_edges": [],
+            "missing_content": [
+              "vision specialist failed"
+            ],
+            "notes": "vision specialist failed"
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "rejected",
+            "complete": false,
+            "contains_required_content": false,
+            "missing_edges": [],
+            "missing_content": [
+              "vision specialist failed"
+            ],
+            "notes": "vision specialist failed"
+          }
+        ]
+      },
+      "failed": true,
+      "error": "vision_specialist failed after 4 attempts: NVIDIA request failed (503): {\"error\":{\"message\":\"ResourceExhausted: Worker local total request limit reached (16/16)\",\"type\":\"Service Unavailable\",\"code\":503}}"
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-11.1",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 1.0,
+      "correct_option": "B",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "VISUAL_QUALITY_RISK",
+        "AI_CROP_REVIEW_REJECTED"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REJECTED",
+      "VISION_SPECIALIST_FAILED"
+    ]
+  }
+}

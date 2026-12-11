@@ -1,0 +1,270 @@
+{
+  "question_id": "o_level.biology.5090.2012.s.12.q013",
+  "status": "warning",
+  "question_explanation": "Interpret a pressure‑time graph of the left atrium and left ventricle to determine which heart valves are open or closed at the indicated instant.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.2",
+    "subtopic_name": "Heart",
+    "confidence": 0.97,
+    "evidence": [
+      "Graph showing pressure changes in left atrium and left ventricle during one heartbeat",
+      "Question asks for state of atrio‑ventricular (bicuspid) and semi‑lunar (aortic) valves at a marked time point",
+      "Requires knowledge of valve opening/closing sequence in the cardiac cycle"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must read a graph, relate pressure changes to phases of the cardiac cycle, and apply the concept of valve timing.",
+    "drivers": [
+      "graph_interpretation",
+      "conceptual",
+      "data_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 3,
+    "reasoning": "Typical curriculum question; no ambiguity or missing visual content.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "graph interpretation",
+      "understanding valve timing"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming the atrio‑ventricular valve is open when ventricular pressure is rising",
+      "Thinking both valves can be open simultaneously"
+    ],
+    "keywords": [
+      "atrioventricular valve",
+      "bicuspid valve",
+      "semi‑lunar valve",
+      "aortic valve",
+      "ventricular pressure",
+      "atrial pressure",
+      "cardiac cycle"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "At time X the atrial pressure is low while ventricular pressure is rising sharply, indicating the atrio‑ventricular (bicuspid) valve is closed and the aortic semi‑lunar valve has opened.",
+    "solution_steps": [
+      "Read the graph at point X: atrial pressure is near its minimum, ventricular pressure is increasing rapidly.",
+      "When ventricular pressure exceeds atrial pressure, the atrio‑ventricular (bicuspid) valve closes to prevent back‑flow into the atrium.",
+      "During the same phase, once ventricular pressure exceeds aortic pressure, the semi‑lunar (aortic) valve opens to allow blood ejection.",
+      "Thus the valve states are: AV valve – closed; semi‑lunar valve – open.",
+      "Match this combination with option B."
+    ],
+    "option_explanations": {
+      "A": "Both valves closed – this occurs during isovolumetric relaxation, not when ventricular pressure is rising.",
+      "B": "Correct – AV valve closed, semi‑lunar valve open matches the pressure pattern at X.",
+      "C": "AV valve open would allow back‑flow while ventricular pressure is still low; inconsistent with the graph.",
+      "D": "Both valves open cannot happen simultaneously in a normal cardiac cycle."
+    },
+    "answer_confidence": 0.98,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": true,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "rejected",
+    "question_complete": "true",
+    "all_required_visuals_present": "true",
+    "issues": [
+      "REQUIRED_CROP_CONTENT_MISSING"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "missing_edges": [],
+        "notes": "Complete question text and graph visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "missing_edges": [],
+        "notes": "Complete graph with axes, legend, and curves visible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.2",
+          "subtopic_name": "Heart",
+          "score": 4.15,
+          "matched_terms": [
+            "heart",
+            "heartbeat",
+            "left",
+            "state",
+            "valves"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 2.5,
+          "matched_terms": [
+            "during",
+            "heart",
+            "pressure",
+            "state",
+            "valves"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.0,
+          "matched_terms": [
+            "aorta",
+            "heart",
+            "pressure",
+            "valves"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 1.5,
+          "matched_terms": [
+            "changes",
+            "pressure",
+            "state"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 1.5,
+          "matched_terms": [
+            "during",
+            "heart",
+            "state"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing pressure changes in left atrium (dotted) and left ventricle (solid) over time, with an arrow X marking a specific time point. Below is a table with options A-D describing valve states (atrio-ventricular and semi-lunar).",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "rejected",
+        "question_complete": "true",
+        "all_required_visuals_present": "true",
+        "issues": [
+          "REQUIRED_CROP_CONTENT_MISSING"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "missing_edges": [],
+            "notes": "Complete question text and graph visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "missing_edges": [],
+            "notes": "Complete graph with axes, legend, and curves visible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.2",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.2",
+      "confidence": 0.95,
+      "correct_option": "B",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "AI_CROP_REVIEW_REJECTED"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REJECTED"
+    ]
+  }
+}

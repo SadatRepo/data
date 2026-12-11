@@ -1,0 +1,274 @@
+{
+  "question_id": "o_level.biology.5090.2018.w.12.q015",
+  "status": "ok",
+  "question_explanation": "Students must identify which chemicals are taken up by cells from the blood and which are released into the blood based on a capillary exchange diagram.",
+  "classified_topics": {
+    "topic_id": "O-BIO-11",
+    "topic_name": "Transport in humans",
+    "subtopic_id": "O-BIO-11.3",
+    "subtopic_name": "Blood vessels",
+    "confidence": 0.99,
+    "evidence": [
+      "Diagram shows a blood capillary exchanging substances with surrounding cells",
+      "Question asks to identify the substances moving between cells and the capillary",
+      "Capillary exchange is covered under the structure and function of blood vessels"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must interpret the diagram, understand the direction of exchange (nutrient uptake vs waste removal), and match appropriate substances.",
+    "drivers": [
+      "diagram_interpretation",
+      "table_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Answer is confirmed by the mark scheme; no ambiguity or extraction issues detected.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "interpretation of capillary exchange diagram",
+      "matching nutrients and waste products to direction of transport"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing the direction of exchange (assuming cells only release CO₂ and not take up O₂)",
+      "thinking maltose or alcohol are normal metabolic waste/nutrients in capillary exchange"
+    ],
+    "keywords": [
+      "capillary",
+      "oxygen",
+      "carbon dioxide",
+      "glucose",
+      "water",
+      "nutrient uptake",
+      "waste removal"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Glucose and oxygen are taken up by cells from the blood (P), while carbon dioxide and water are released into the blood (Q).",
+    "solution_steps": [
+      "Identify from the diagram which arrow (P) shows movement from blood to cell and which (Q) shows movement from cell to blood.",
+      "Recall that cells receive nutrients (glucose, oxygen) from the blood and release waste products (CO₂, water).",
+      "Match the direction of each arrow with the appropriate pair of substances.",
+      "Select the option that lists glucose and oxygen for the inflow and carbon dioxide and water for the outflow."
+    ],
+    "option_explanations": {
+      "A": "Amino acids are not a primary nutrient taken up by most cells in this context, and maltose is not a typical waste product released into blood.",
+      "B": "Cells do not release glucose into the blood; alcohol is not a normal metabolic product in capillary exchange.",
+      "C": "Urea is a waste product excreted by kidneys, not directly released by most body cells into capillaries; proteins are not taken up as a primary nutrient via capillaries.",
+      "D": "Correct: cells absorb glucose and oxygen from the blood, and expel carbon dioxide and water into the blood."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D glucose and oxygen | carbon dioxide and water"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Complete question text and diagram visible",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Diagram clearly shows cells and capillary with arrows P and Q pointing in opposite directions, indicating exchange of substances",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 6.65,
+          "matched_terms": [
+            "acids",
+            "amino",
+            "between",
+            "blood",
+            "carbon",
+            "cells",
+            "dioxide",
+            "glucose",
+            "oxygen",
+            "urea"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 4.3,
+          "matched_terms": [
+            "blood",
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 3.5,
+          "matched_terms": [
+            "acids",
+            "amino",
+            "blood",
+            "glucose",
+            "some",
+            "urea",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 2.5,
+          "matched_terms": [
+            "acids",
+            "amino",
+            "between",
+            "cells",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 2.5,
+          "matched_terms": [
+            "acids",
+            "amino",
+            "between",
+            "cells",
+            "water"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram shows cells exchanging chemicals with a blood capillary. Arrow P points from cell to capillary. Arrow Q points from capillary to cell. Table lists options for P and Q.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Complete question text and diagram visible",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Diagram clearly shows cells and capillary with arrows P and Q pointing in opposite directions, indicating exchange of substances",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.4",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11.3",
+      "subtopic_id": "O-BIO-11.3",
+      "confidence": 0.99,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "EXPERT_CLASSIFIER_TAXONOMY_INVALID",
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "question_id": "o_level.biology.5090.2007.s.1.q015",
+  "status": "ok",
+  "question_explanation": "The question asks which labelled structure in the kidney diagram contains the highest and lowest urea concentrations.",
+  "classified_topics": {
+    "topic_id": "O-BIO-13",
+    "topic_name": "Excretion",
+    "subtopic_id": "O-BIO-13.2",
+    "subtopic_name": "Urinary system",
+    "confidence": 0.97,
+    "evidence": [
+      "The diagram labels kidney structures (renal artery, renal vein, ureter) and asks for urea concentration levels.",
+      "Syllabus scope for O-BIO-13.2 requires identification of kidney structures and their function in excretion, specifically urea removal.",
+      "The correct answer (option D) refers to the ureter (structure 5) having the highest urea concentration and the renal artery branch (structure 3) the lowest."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "Requires understanding of how the kidney processes blood and produces urine, plus interpretation of the diagram and table.",
+    "drivers": [
+      "diagram_interpretation",
+      "conceptual",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question is clear, answer is provided in the mark scheme, and no ambiguities were found.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "understanding of urinary system function",
+      "interpretation of anatomical diagrams",
+      "conceptual knowledge of urea handling"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing the renal vein with the structure that has the highest urea concentration",
+      "Assuming arterial blood has higher urea than urine"
+    ],
+    "keywords": [
+      "kidney",
+      "urea",
+      "renal artery",
+      "renal vein",
+      "ureter",
+      "urinary system",
+      "excretion"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Urea is removed from the blood in the kidney; the urine in the ureter (structure 5) has the highest concentration, while the fresh arterial blood entering the kidney (structure 3) has the lowest.",
+    "solution_steps": [
+      "Identify the labelled structures: 3 = renal artery (blood entering kidney), 4 = renal vein (blood leaving kidney), 5 = ureter (urine leaving kidney).",
+      "Recognise that blood entering the kidney via the renal artery contains the lowest urea because it has not yet been filtered.",
+      "During filtration, urea is retained in the filtrate, which becomes urine; the ureter therefore carries urine with the highest urea concentration.",
+      "Select the option that pairs the ureter (5) as ‘most’ and the renal artery (3) as ‘least’ – option D."
+    ],
+    "option_explanations": {
+      "A": "Structures 1 and 2 are systemic vessels; they are not the extremes for urea concentration.",
+      "B": "Structure 4 is the renal vein, which does not contain the highest urea concentration.",
+      "C": "Structure 4 (renal vein) is not the highest; the highest is in the urine (ureter).",
+      "D": "Correct – the ureter (5) carries urine with the most urea, and the renal artery (3) carries blood with the least."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Contains full diagram with flow arrows and answer table",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Shows the anatomical diagram with labels 1-5 clearly visible",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.85,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 3.0,
+          "matched_terms": [
+            "associated",
+            "its",
+            "kidney",
+            "most",
+            "urea",
+            "vessels"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 2.15,
+          "matched_terms": [
+            "vessels"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 1.0,
+          "matched_terms": [
+            "structures",
+            "vessels"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-04",
+          "topic_name": "Biological molecules",
+          "subtopic_id": "O-BIO-04.2",
+          "subtopic_name": "Food tests",
+          "score": 1.0,
+          "matched_terms": [
+            "most",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.2",
+          "subtopic_name": "Leaf structure",
+          "score": 1.0,
+          "matched_terms": [
+            "most",
+            "structures"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of kidney and vessels with labels 1-5 and a table of options A-D asking for most/least urea concentration structures.",
+      "missing_or_ambiguous": [
+        "The arrows indicating blood flow direction are missing in the second image crop, but present in the first image which contains the full context including the table"
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Contains full diagram with flow arrows and answer table",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Shows the anatomical diagram with labels 1-5 clearly visible",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-13",
+      "subtopic_id": "O-BIO-13.1",
+      "confidence": 0.99,
+      "correct_option": "D",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

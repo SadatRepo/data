@@ -1,0 +1,202 @@
+{
+  "question_id": "o_level.biology.5090.2017.s.12.q010",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of how glucose concentration differs among major blood vessels, focusing on the hepatic portal vein’s role in transporting glucose‑rich blood from the gut to the liver.",
+  "classified_topics": {
+    "topic_id": "O-BIO-14",
+    "topic_name": "Coordination and control",
+    "subtopic_id": "O-BIO-14.6",
+    "subtopic_name": "Blood glucose control",
+    "confidence": 0.92,
+    "alternate_topics": [
+      "O-BIO-11.3"
+    ],
+    "evidence": [
+      "The question asks which blood vessel shows the greatest change in glucose concentration, requiring knowledge of the hepatic portal vein’s role in delivering nutrient‑rich blood from the intestine to the liver where glucose is taken up.",
+      "Understanding of glucose concentration variation is part of the syllabus on blood glucose control (O-BIO-14.6), which covers how the liver regulates blood glucose levels."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "Requires recall of the circulatory route of absorbed nutrients and the functional significance of the hepatic portal vein; no calculations or complex reasoning.",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard recall question; no ambiguity or visual data required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "conceptual"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing the hepatic artery (oxygenated blood) with the hepatic portal vein (nutrient‑rich blood).",
+      "Assuming all arteries have the same glucose concentration."
+    ],
+    "keywords": [
+      "glucose concentration",
+      "blood vessel",
+      "hepatic portal vein",
+      "circulation",
+      "blood glucose control"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The hepatic portal vein carries blood rich in glucose from the intestines to the liver, producing the greatest variation in glucose concentration among the listed vessels.",
+    "solution_steps": [
+      "Recall that after a meal, glucose is absorbed into the mesenteric veins.",
+      "These veins merge to form the hepatic portal vein, which delivers the glucose‑rich blood directly to the liver.",
+      "In the liver, glucose is taken up for storage or metabolism, lowering its concentration in the blood leaving the liver.",
+      "Compare this large change with the relatively stable glucose levels in the aorta (systemic arterial blood), hepatic artery (arterial blood to liver), and vena cava (systemic venous blood)."
+    ],
+    "option_explanations": {
+      "A": "The aorta carries systemic arterial blood; glucose levels are relatively constant and not the highest variation.",
+      "B": "The hepatic artery supplies oxygenated blood to the liver; its glucose concentration is similar to other arterial blood.",
+      "C": "The hepatic portal vein transports nutrient‑rich blood from the gut to the liver, where glucose is rapidly taken up, giving the greatest concentration change.",
+      "D": "The vena cava returns systemic venous blood; glucose concentration is lower than arterial blood but varies less than in the portal system."
+    },
+    "answer_confidence": 0.96,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.85,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.3",
+          "subtopic_name": "Blood vessels",
+          "score": 5.65,
+          "matched_terms": [
+            "aorta",
+            "artery",
+            "blood",
+            "cava",
+            "hepatic",
+            "portal",
+            "vein",
+            "vena"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.6",
+          "subtopic_name": "Blood glucose control",
+          "score": 4.8,
+          "matched_terms": [
+            "blood",
+            "concentration",
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-11",
+          "topic_name": "Transport in humans",
+          "subtopic_id": "O-BIO-11.4",
+          "subtopic_name": "Blood",
+          "score": 2.65,
+          "matched_terms": [
+            "blood",
+            "glucose"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 2.0,
+          "matched_terms": [
+            "blood",
+            "glucose",
+            "most",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.3",
+          "subtopic_name": "Mammalian hormones",
+          "score": 1.5,
+          "matched_terms": [
+            "blood",
+            "concentration",
+            "glucose"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-14",
+      "subtopic_id": "O-BIO-14.6",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-11.3",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-11",
+      "subtopic_id": "O-BIO-11.1",
+      "confidence": 0.95,
+      "correct_option": "C",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "question_id": "o_level.biology.5090.2023.s.11.q020",
+  "status": "ok",
+  "question_explanation": "Interpret a table of lung‑cancer death rates by average cigarettes smoked per day and choose the conclusion supported by the data.",
+  "classified_topics": {
+    "topic_id": "O-BIO-12",
+    "topic_name": "Disease and immunity",
+    "subtopic_id": "O-BIO-12.1",
+    "subtopic_name": "Disease",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks students to interpret a table that shows lung cancer death rates for different levels of cigarette consumption.",
+      "The conclusion required is that smoking increases the chance of getting lung cancer, which is a statement about a disease risk factor.",
+      "This aligns with the syllabus sub‑topic O‑BIO‑12.1 which covers disease causes and risk factors."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "The candidate must read the tabular data, recognise the positive trend, and select the statement that correctly reflects the relationship without over‑generalising.",
+    "drivers": [
+      "table_interpretation",
+      "data_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question and answer are clear; no inconsistencies or extraction issues were found.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "data interpretation",
+      "cause and effect reasoning"
+    ],
+    "cognitive_level": "analysis",
+    "knowledge_type": "data_handling",
+    "common_misconceptions": [
+      "Smoking is the only cause of lung cancer",
+      "People who do not smoke will never get lung cancer"
+    ],
+    "keywords": [
+      "smoking",
+      "lung cancer",
+      "death rate",
+      "risk factor",
+      "correlation"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The table shows a clear increase in lung‑cancer death rates as the number of cigarettes smoked per day rises, indicating that smokers have a higher chance of dying from lung cancer.",
+    "solution_steps": [
+      "Read the death‑rate values for each smoking category: 10 (non‑smokers), 78 (1‑14), 127 (15‑25), 251 (26+).",
+      "Observe the steady increase in the rates with higher cigarette consumption.",
+      "Select the statement that reflects this trend without making absolute or exclusive claims."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – the data does not show that all lung‑cancer cases occur in heavy smokers; many cases are in lighter smokers and non‑smokers.",
+      "B": "Incorrect – non‑smokers still have a death rate of 10 per 100 000, so they can get lung cancer.",
+      "C": "Correct – the increasing rates demonstrate that smoking raises the risk of lung cancer.",
+      "D": "Incorrect – the table only shows an association, not that smoking is the sole cause."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question text and options are visible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.1,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 6.6,
+          "matched_terms": [
+            "10",
+            "exchange",
+            "gas",
+            "system"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-12",
+          "topic_name": "Disease and immunity",
+          "subtopic_id": "O-BIO-12.1",
+          "subtopic_name": "Disease",
+          "score": 3.5,
+          "matched_terms": [
+            "14",
+            "15",
+            "cancer",
+            "lung",
+            "not",
+            "smoke",
+            "smoking"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.3",
+          "subtopic_name": "Effects of smoking",
+          "score": 3.4,
+          "matched_terms": [
+            "exchange",
+            "gas",
+            "smoking"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-14",
+          "topic_name": "Coordination and control",
+          "subtopic_id": "O-BIO-14.1",
+          "subtopic_name": "Mammalian nervous system",
+          "score": 3.15,
+          "matched_terms": [
+            "10",
+            "only",
+            "system"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-13",
+          "topic_name": "Excretion",
+          "subtopic_id": "O-BIO-13.2",
+          "subtopic_name": "Urinary system",
+          "score": 2.8,
+          "matched_terms": [
+            "14",
+            "not",
+            "system"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table showing death rates from lung cancer per year per 100,000 people based on average number of cigarettes smoked per day (0, 1-14, 15-25, 26 or more) with corresponding values (10, 78, 127, 251). Options A, B, C, D are listed below.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question text and options are visible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 0.92,
+      "second_choice_subtopic_id": "O-BIO-09.3",
+      "second_choice_confidence": 0.35,
+      "uncertainty_reason": "None"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-12",
+      "subtopic_id": "O-BIO-12.1",
+      "confidence": 1.0,
+      "correct_option": "C",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

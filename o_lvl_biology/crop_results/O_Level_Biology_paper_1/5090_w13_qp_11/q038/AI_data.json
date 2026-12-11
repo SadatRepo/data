@@ -1,0 +1,197 @@
+{
+  "question_id": "o_level.biology.5090.2013.w.11.q038",
+  "status": "ok",
+  "question_explanation": "Tests knowledge of the relative sizes of cellular components, requiring the candidate to identify that a gene is smaller than chromosomes and the nucleus.",
+  "classified_topics": {
+    "topic_id": "O-BIO-04",
+    "topic_name": "Biological molecules",
+    "subtopic_id": "O-BIO-04.3",
+    "subtopic_name": "DNA as genetic material",
+    "confidence": 0.95,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks which of a gene, nucleus, X‑chromosome and Y‑chromosome is smallest.",
+      "A gene is a single segment of DNA, whereas chromosomes are long DNA molecules containing many genes, and the nucleus is an organelle that houses the chromosomes.",
+      "Thus the gene is the smallest structure among the options."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question only requires recall of the size hierarchy of gene, chromosome and nucleus; no calculation or reasoning beyond factual knowledge.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question is straightforward, answer is unambiguous and matches the mark scheme; no further review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Thinking a gene is the same size as a chromosome",
+      "Believing the nucleus is the smallest structure",
+      "Confusing the relative sizes of X and Y chromosomes"
+    ],
+    "keywords": [
+      "gene",
+      "nucleus",
+      "X‑chromosome",
+      "Y‑chromosome",
+      "size"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "A gene is a single DNA segment, much smaller than a chromosome or the nucleus.",
+    "solution_steps": [
+      "Recall that a nucleus contains many chromosomes and genes, making it the largest of the listed structures.",
+      "Recognise that chromosomes are long DNA molecules composed of many genes; the X chromosome is larger than the Y chromosome.",
+      "Understand that a gene is a short segment of DNA, the smallest unit among the options.",
+      "Therefore the gene is the smallest in size."
+    ],
+    "option_explanations": {
+      "A": "A gene is a single segment of DNA, the smallest unit in this context.",
+      "B": "The nucleus is a large organelle that houses chromosomes and many genes; it is far larger than a single gene.",
+      "C": "The X chromosome is a long DNA molecule containing many genes; it is larger than a single gene.",
+      "D": "The Y chromosome, although smaller than the X chromosome, still consists of many genes and is much larger than a single gene."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "A gene"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-01",
+          "topic_name": "Cells",
+          "subtopic_id": "O-BIO-01.1",
+          "subtopic_name": "Cell structure and function",
+          "score": 3.15,
+          "matched_terms": [
+            "cell",
+            "nucleus",
+            "size"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.1",
+          "subtopic_name": "Nuclear division",
+          "score": 2.5,
+          "matched_terms": [
+            "cell",
+            "chromosome",
+            "human",
+            "not",
+            "nucleus"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-17",
+          "topic_name": "Inheritance",
+          "subtopic_id": "O-BIO-17.2",
+          "subtopic_name": "DNA",
+          "score": 2.0,
+          "matched_terms": [
+            "cell",
+            "contains",
+            "gene",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.3",
+          "subtopic_name": "Translocation",
+          "score": 1.5,
+          "matched_terms": [
+            "cell",
+            "human",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-16",
+          "topic_name": "Development of organisms and continuity of life",
+          "subtopic_id": "O-BIO-16.4",
+          "subtopic_name": "Sexual reproduction in humans",
+          "score": 1.5,
+          "matched_terms": [
+            "cell",
+            "not",
+            "size"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-01",
+      "subtopic_id": "O-BIO-01.1",
+      "confidence": 0.8,
+      "second_choice_subtopic_id": "O-BIO-04.3",
+      "second_choice_confidence": 0.2,
+      "uncertainty_reason": "subtopic could also be DNA as genetic material"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-04",
+      "subtopic_id": "O-BIO-04.3",
+      "confidence": 0.95,
+      "correct_option": "A",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

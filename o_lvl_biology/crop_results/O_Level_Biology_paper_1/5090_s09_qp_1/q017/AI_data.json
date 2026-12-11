@@ -1,0 +1,270 @@
+{
+  "question_id": "o_level.biology.5090.2009.s.1.q017",
+  "status": "ok",
+  "question_explanation": "Using the post‑exercise breathing graph, calculate the total volume of air the student inhales in a 12‑second interval.",
+  "classified_topics": {
+    "topic_id": "O-BIO-09",
+    "topic_name": "Human gas exchange",
+    "subtopic_id": "O-BIO-09.2",
+    "subtopic_name": "Breathing and ventilation",
+    "confidence": 0.96,
+    "alternate_topics": [
+      "O-BIO-10.1"
+    ],
+    "evidence": [
+      "question asks for total volume of air inhaled in 12 s after exercise",
+      "graph shows depth (volume per breath) and rate (breaths per second) of breathing",
+      "topic of breathing rate and depth is covered under Breathing and ventilation"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The candidate only needs to read the graph, estimate the number of breaths in 12 s and the average volume per breath, then multiply – a single‑step calculation.",
+    "drivers": [
+      "data_interpretation",
+      "graph_interpretation",
+      "calculation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is straightforward and the answer is clearly indicated in the mark scheme; no further review is required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "graph interpretation",
+      "data interpretation",
+      "simple calculation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "calculation",
+    "common_misconceptions": [
+      "confusing the volume shown per breath with the total volume over the whole period",
+      "misreading the breathing frequency (number of breaths) on the time axis"
+    ],
+    "keywords": [
+      "breathing rate",
+      "breathing depth",
+      "exercise",
+      "volume of air inhaled",
+      "graph"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The post‑exercise graph shows about six breaths in 12 s, each with an average volume of roughly 1.3–1.4 dm³, giving a total of ≈8 dm³.",
+    "solution_steps": [
+      "Read the after‑exercise graph: the time between successive peaks is about 2 s, so ≈6 breaths occur in 12 s.",
+      "Estimate the peak volume of each breath from the y‑axis (≈1.3–1.4 dm³).",
+      "Multiply: 6 breaths × 1.3–1.4 dm³ ≈ 8 dm³.",
+      "Select the answer option that matches this total volume."
+    ],
+    "option_explanations": {
+      "A": "0.5 dm³ would correspond to a single very shallow breath, not the total for 12 s.",
+      "B": "1 dm³ is far too low for the combined volume of several breaths after exercise.",
+      "C": "1.5 dm³ still represents only one or two shallow breaths.",
+      "D": "8 dm³ matches the calculated total volume from the graph."
+    },
+    "answer_confidence": 0.97,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Contains full question text and all options.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Contains both 'before exercise' and 'after exercise' graphs with clear axes and data trends.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.3,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-BIO-03",
+          "topic_name": "Movement into and out of cells",
+          "subtopic_id": "O-BIO-03.3",
+          "subtopic_name": "Active transport",
+          "score": 3.3,
+          "matched_terms": [
+            "after",
+            "breathing",
+            "during",
+            "exercise",
+            "out",
+            "rate"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-09",
+          "topic_name": "Human gas exchange",
+          "subtopic_id": "O-BIO-09.1",
+          "subtopic_name": "Gas exchange surfaces",
+          "score": 3.0,
+          "matched_terms": [
+            "air",
+            "breathing",
+            "depth",
+            "out",
+            "rate",
+            "volume"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-10",
+          "topic_name": "Respiration",
+          "subtopic_id": "O-BIO-10.3",
+          "subtopic_name": "Anaerobic respiration",
+          "score": 2.5,
+          "matched_terms": [
+            "after",
+            "breathing",
+            "during",
+            "exercise",
+            "rate"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-06",
+          "topic_name": "Plant nutrition",
+          "subtopic_id": "O-BIO-06.3",
+          "subtopic_name": "Mineral nutrition",
+          "score": 2.0,
+          "matched_terms": [
+            "air",
+            "out",
+            "rate",
+            "then"
+          ]
+        },
+        {
+          "topic_id": "O-BIO-07",
+          "topic_name": "Transport in flowering plants",
+          "subtopic_id": "O-BIO-07.1",
+          "subtopic_name": "Xylem and phloem",
+          "score": 2.0,
+          "matched_terms": [
+            "air",
+            "out",
+            "rate",
+            "then"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Two line graphs showing volume of air (dm³) vs time (seconds) for 'before exercise' and 'after exercise'. The 'after exercise' graph shows rapid, deep breathing with higher volume per breath compared to the 'before exercise' graph.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Contains full question text and all options.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Contains both 'before exercise' and 'after exercise' graphs with clear axes and data trends.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-09",
+      "subtopic_id": "O-BIO-09.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-BIO-09.1",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-BIO-10",
+      "subtopic_id": "O-BIO-10.1",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 0.97
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}
