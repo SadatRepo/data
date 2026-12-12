@@ -1,0 +1,204 @@
+{
+  "question_id": "o_level.chemistry.5070.2015.s.12.q010",
+  "status": "ok",
+  "question_explanation": "Which option has the greatest mass when compared using relative atomic masses and the given amounts of material?",
+  "classified_topics": {
+    "topic_id": "O-CHEM-03",
+    "topic_name": "Stoichiometry",
+    "subtopic_id": "O-CHEM-03.2",
+    "subtopic_name": "Relative masses of atoms and molecules",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "moles",
+      "relative atomic masses",
+      "molar mass"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Requires a simple calculation of molar mass and comparison of a small set of options",
+    "drivers": [
+      "recall",
+      "calculation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "No ambiguity or complex reasoning required",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "stoichiometry",
+      "applied calculation"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "calculation",
+    "common_misconceptions": [
+      "confusing moles with mass"
+    ],
+    "keywords": [
+      "molar mass",
+      "relative atomic mass",
+      "moles",
+      "iodine",
+      "carbon dioxide",
+      "beryllium oxide",
+      "sodium"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Iodine has the highest molar mass, and the 0.1 mole of I₂ still outweighs the other amounts when converted to mass",
+    "solution_steps": [
+      "Find molar mass of each compound/element using periodic table values",
+      "Multiply by the number of moles given",
+      "Compare masses to identify the largest"
+    ],
+    "option_explanations": {
+      "A": "0.1 mol I₂ × 254 g/mol = 25.4 g (greatest)",
+      "B": "0.5 mol CO₂ × 44 g/mol = 22 g",
+      "C": "1.0 mol BeO × 25 g/mol = 25 g",
+      "D": "1.0 mol Na × 23 g/mol = 23 g"
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 7.25,
+          "matched_terms": [
+            "atomic",
+            "mass",
+            "masses",
+            "periodic",
+            "relative",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.2",
+          "subtopic_name": "Relative masses of atoms and molecules",
+          "score": 7.1,
+          "matched_terms": [
+            "atomic",
+            "mass",
+            "masses",
+            "molecules",
+            "relative"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 5.15,
+          "matched_terms": [
+            "atomic",
+            "mass",
+            "masses",
+            "mole",
+            "molecules",
+            "relative",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.1",
+          "subtopic_name": "Arrangement of elements",
+          "score": 4.95,
+          "matched_terms": [
+            "The Periodic Table",
+            "atomic",
+            "periodic",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.2",
+          "subtopic_name": "Group I properties",
+          "score": 4.25,
+          "matched_terms": [
+            "The Periodic Table",
+            "periodic",
+            "sodium",
+            "table"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.2",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-CHEM-03.3",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.2",
+      "confidence": 1.0,
+      "correct_option": "A",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

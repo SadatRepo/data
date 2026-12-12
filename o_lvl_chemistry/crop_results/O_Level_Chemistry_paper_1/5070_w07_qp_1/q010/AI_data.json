@@ -1,0 +1,290 @@
+{
+  "question_id": "o_level.chemistry.5070.2007.w.1.q010",
+  "status": "warning",
+  "question_explanation": "The question tests knowledge of the direction of electron flow in a copper wire of a closed circuit and the fact that metal ions remain fixed in the lattice.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-02",
+    "topic_name": "Atoms, elements and compounds",
+    "subtopic_id": "O-CHEM-02.7",
+    "subtopic_name": "Metallic bonding",
+    "confidence": 0.95,
+    "alternate_topics": [
+      "O-CHEM-04.1"
+    ],
+    "evidence": [
+      "The question asks about the movement of electrons in a copper wire when a circuit is completed.",
+      "Copper is a metal; its ability to conduct electricity is explained by metallic bonding – a lattice of positive metal ions in a sea of delocalised electrons.",
+      "The correct answer (C) states that electrons move towards the positive terminal while the positive metal ions remain stationary, which directly reflects the concept of electrical conductivity in metallic bonding."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The candidate only needs to recall the basic fact that electrons travel from the negative to the positive terminal in a metal conductor and that the metal ions do not move.",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward, requires no calculation or diagram interpretation, and the answer is unambiguous.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Understanding electron flow in metallic conductors",
+      "Linking metallic bonding to electrical conductivity"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Electrons flow towards the negative terminal rather than the positive terminal."
+    ],
+    "keywords": [
+      "electron flow",
+      "copper wire",
+      "metallic bonding",
+      "electrical conductivity",
+      "positive ions",
+      "negative terminal"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "In a metal conductor electrons are driven by the battery from the negative terminal to the positive terminal; the metal ions remain fixed in the lattice.",
+    "solution_steps": [
+      "Identify that a battery creates a potential difference: the negative terminal has excess electrons.",
+      "Electrons move through the external circuit from the negative terminal toward the positive terminal.",
+      "In a solid metal the positive metal ions are part of the lattice and are not mobile; only electrons move.",
+      "Therefore the description that electrons move to the positive terminal while positive ions stay in position is correct."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – electrons move away from the negative terminal, not toward it.",
+      "B": "Incorrect – positive metal ions do not migrate through the solid metal lattice.",
+      "C": "Correct – electrons travel to the positive terminal and the metal ions remain stationary.",
+      "D": "Incorrect – there are no mobile negative ions in a metallic conductor; only electrons move."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "review",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [
+      "cropped figure image missing parts of the circuit diagram"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and full circuit diagram visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "review",
+        "complete": false,
+        "contains_required_content": false,
+        "missing_edges": [
+          "left",
+          "top"
+        ],
+        "missing_content": [
+          "left vertical wire",
+          "top horizontal wire segment",
+          "left part of battery"
+        ],
+        "notes": "Cropped figure image is incomplete, missing left and top parts of the circuit diagram."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 3.0,
+          "matched_terms": [
+            "circuit",
+            "electrons",
+            "ions",
+            "negative",
+            "positive",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 2.5,
+          "matched_terms": [
+            "electrical",
+            "electrons",
+            "ions",
+            "negative",
+            "positive"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-05",
+          "topic_name": "Chemical energetics",
+          "subtopic_id": "O-CHEM-05.1",
+          "subtopic_name": "Exothermic and endothermic reactions",
+          "score": 2.5,
+          "matched_terms": [
+            "negative",
+            "positive",
+            "process",
+            "takes",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.4",
+          "subtopic_name": "Reactivity series",
+          "score": 2.5,
+          "matched_terms": [
+            "copper",
+            "ions",
+            "position",
+            "positive",
+            "set"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.5",
+          "subtopic_name": "Identification of ions and gases",
+          "score": 2.3,
+          "matched_terms": [
+            "copper",
+            "ions"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Circuit diagram showing a battery, lamp, and copper wire in a closed loop. Text asks which process occurs in the copper wire. Options A-D describe electron and ion movement.",
+      "missing_or_ambiguous": [
+        "The left side of the circuit diagram in the main question image is partially cut off in the cropped figure image (figure_01.png), but the main question image (question.png) contains the complete diagram.",
+        "The cropped figure image (figure_01.png) is missing the left vertical wire and part of the top wire, making it an incomplete crop of the full diagram."
+      ],
+      "crop_review": {
+        "overall_status": "review",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [
+          "cropped figure image missing parts of the circuit diagram"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and full circuit diagram visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "review",
+            "complete": false,
+            "contains_required_content": false,
+            "missing_edges": [
+              "left",
+              "top"
+            ],
+            "missing_content": [
+              "left vertical wire",
+              "top horizontal wire segment",
+              "left part of battery"
+            ],
+            "notes": "Cropped figure image is incomplete, missing left and top parts of the circuit diagram."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-04",
+      "subtopic_id": "O-CHEM-04.1",
+      "confidence": 0.6,
+      "second_choice_subtopic_id": "O-CHEM-02.7",
+      "second_choice_confidence": 0.4,
+      "uncertainty_reason": "question not explicitly covered by listed subtopics"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-04",
+      "subtopic_id": "O-CHEM-04.1",
+      "confidence": 1,
+      "correct_option": "C",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "LOW_FAST_CLASSIFIER_CONFIDENCE",
+        "AI_CROP_REVIEW_REVIEW"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REVIEW"
+    ]
+  }
+}

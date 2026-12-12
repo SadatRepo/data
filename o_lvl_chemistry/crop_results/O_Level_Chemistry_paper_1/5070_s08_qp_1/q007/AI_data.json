@@ -1,0 +1,327 @@
+{
+  "question_id": "o_level.chemistry.5070.2008.s.1.q007",
+  "status": "ok",
+  "question_explanation": "Tests calculation of the Rf value from a chromatogram diagram using measured distances.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-12",
+    "topic_name": "Experimental techniques and chemical analysis",
+    "subtopic_id": "O-CHEM-12.3",
+    "subtopic_name": "Chromatography",
+    "confidence": 0.99,
+    "evidence": [
+      "Rf value definition: distance traveled by substance divided by distance traveled by solvent",
+      "Chromatogram diagram provides distances x (solvent front to dye?), y (dye front to original spot), z (original solvent level to spot) which are needed for Rf calculation"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "requires only recognition of definition and simple ratio calculation",
+    "drivers": [
+      "diagram_interpretation",
+      "calculation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "answer supplied in mark scheme with no evidence of ambiguity",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "conceptual",
+      "calculation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "procedure",
+    "common_misconceptions": [
+      "Confusing numerator as solvent distance or denominator as dye distance",
+      "Including the original solvent level distance in the calculation"
+    ],
+    "keywords": [
+      "chromatography",
+      "Rf value",
+      "solvent front",
+      "dye",
+      "distance travelled"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Rf is the ratio of the distance travelled by the dye to the distance travelled by the solvent front; distances are measured from the original spot.",
+    "solution_steps": [
+      "Identify distance travelled by dye = y (from original spot to dye front)",
+      "Identify distance travelled by solvent = x + y (from original spot to solvent front)",
+      "Calculate Rf = y /(x + y)"
+    ],
+    "option_explanations": {
+      "A": "x /(x + y) – numerator is solvent distance, not correct",
+      "B": "y /(x + y) – correct definition of Rf",
+      "C": "x /(x + y + z) – includes original solvent level incorrectly",
+      "D": "y /(x + y + z) – includes original solvent level incorrectly"
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "Option B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and diagram visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete chromatogram diagram visible with all labels."
+      },
+      {
+        "label": "Option A",
+        "filename": "option_A.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete option A visible."
+      },
+      {
+        "label": "Option B",
+        "filename": "option_B.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete option B visible."
+      },
+      {
+        "label": "Option C",
+        "filename": "option_C.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete option C visible."
+      },
+      {
+        "label": "Option D",
+        "filename": "option_D.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete option D visible."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.3",
+          "subtopic_name": "Chromatography",
+          "score": 1.8,
+          "matched_terms": [
+            "analysis",
+            "rf",
+            "solvent"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.1",
+          "subtopic_name": "Experimental design",
+          "score": 1.3,
+          "matched_terms": [
+            "analysis",
+            "solvent"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 1.3,
+          "matched_terms": [
+            "analysis",
+            "solvent"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.5",
+          "subtopic_name": "Identification of ions and gases",
+          "score": 1.15,
+          "matched_terms": [
+            "analysis"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 1.0,
+          "matched_terms": [
+            "position",
+            "shown"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Chromatogram diagram showing distances x, y, and z. x is distance from original spot to solvent front. y is distance from original spot to dye front. z is distance from original solvent level to original spot. Options A, B, C, D show formulas for Rf value.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and diagram visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete chromatogram diagram visible with all labels."
+          },
+          {
+            "label": "Option A",
+            "filename": "option_A.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete option A visible."
+          },
+          {
+            "label": "Option B",
+            "filename": "option_B.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete option B visible."
+          },
+          {
+            "label": "Option C",
+            "filename": "option_C.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete option C visible."
+          },
+          {
+            "label": "Option D",
+            "filename": "option_D.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete option D visible."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-12",
+      "subtopic_id": "O-CHEM-12.3",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": "O-CHEM-12.4",
+      "second_choice_confidence": 0.2,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-12",
+      "subtopic_id": "O-CHEM-12.3",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

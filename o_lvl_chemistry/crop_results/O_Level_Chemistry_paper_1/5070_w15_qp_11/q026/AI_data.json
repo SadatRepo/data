@@ -1,0 +1,190 @@
+{
+  "question_id": "o_level.chemistry.5070.2015.w.11.q026",
+  "status": "ok",
+  "question_explanation": "The item tests the ability to recognise which of the given reactions is not a neutralisation (acid‑base) reaction.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-07",
+    "topic_name": "Acids, bases and salts",
+    "subtopic_id": "O-CHEM-07.1",
+    "subtopic_name": "Characteristic properties of acids and bases",
+    "confidence": 0.98,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks which reaction does not involve neutralisation (acid‑base reaction).",
+      "Neutralisation is defined in O‑CHEM‑07.1 as the reaction between an acid and a base producing a salt (and usually water).",
+      "Option B involves an acid reacting with a salt, not a base, therefore it is not a neutralisation."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The student only needs to recall the definition of a neutralisation reaction and identify the base in each equation.",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward, low risk of mis‑interpretation and the answer is unambiguous.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identify reaction type",
+      "apply concept of neutralisation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming all double‑displacement reactions are neutralisations"
+    ],
+    "keywords": [
+      "neutralisation",
+      "acid‑base reaction",
+      "double displacement"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The reaction mixes an acid with a salt (BaCl₂); no base is present, so it is not a neutralisation reaction.",
+    "solution_steps": [
+      "Identify the base in each equation: NH₃ (A), CuO (C), NaOH (D).",
+      "Recognise that a neutralisation reaction requires an acid and a base, producing a salt (and usually water).",
+      "Option B contains H₂SO₄ (acid) and BaCl₂ (salt); the products are BaSO₄ (insoluble salt) and HCl (acid), indicating a double‑displacement, not neutralisation.",
+      "Therefore, option B is the only reaction that does not involve neutralisation."
+    ],
+    "option_explanations": {
+      "A": "Acid (H₂SO₄) reacts with base (NH₃) to give ammonium sulfate – a neutralisation.",
+      "B": "Acid reacts with a salt; no base is involved, so it is not a neutralisation.",
+      "C": "Acid reacts with basic oxide CuO, producing copper sulfate and water – a neutralisation.",
+      "D": "Classic acid‑base neutralisation producing sodium sulfate and water."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 2.65,
+          "matched_terms": [
+            "2nh3",
+            "reaction"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.1",
+          "subtopic_name": "Characteristic properties of acids and bases",
+          "score": 2.0,
+          "matched_terms": [
+            "aq",
+            "h2o",
+            "neutralisation",
+            "reaction"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.3",
+          "subtopic_name": "Preparation of salts",
+          "score": 1.5,
+          "matched_terms": [
+            "cuso4",
+            "present",
+            "reaction"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 1.0,
+          "matched_terms": [
+            "h2o",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.1",
+          "subtopic_name": "Formulae",
+          "score": 1.0,
+          "matched_terms": [
+            "present",
+            "reaction"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-07",
+      "subtopic_id": "O-CHEM-07.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-07.3",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.1",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

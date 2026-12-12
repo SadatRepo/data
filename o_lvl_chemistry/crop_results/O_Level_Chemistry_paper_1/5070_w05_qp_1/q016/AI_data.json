@@ -1,0 +1,241 @@
+{
+  "question_id": "o_level.chemistry.5070.2005.w.1.q016",
+  "status": "ok",
+  "question_explanation": "Tests recognition of colour changes expected when hydrogen peroxide oxidises iodide to iodine and reduces dichromate to chromium(III).",
+  "classified_topics": {
+    "topic_id": "O-CHEM-06",
+    "topic_name": "Chemical reactions",
+    "subtopic_id": "O-CHEM-06.4",
+    "subtopic_name": "Redox",
+    "confidence": 0.99,
+    "evidence": [
+      "Iodide oxidised to iodine gives orange‑brown colour; iodine in excess KI reverts to colourless.",
+      "Dichromate(VI) orange reduces to green chromium(III)."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires recall of specific redox colour changes and interpretation of a small comparison table.",
+    "drivers": [
+      "recall",
+      "conceptual",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard factual question; no ambiguity or calculation.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "conceptual understanding of redox equilibria",
+      "table interpretation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing iodide oxidation colour with iodine/nitrate; confusing dichromate reduction colour"
+    ],
+    "keywords": [
+      "hydrogen peroxide",
+      "iodide",
+      "dichromate",
+      "oxidation",
+      "reduction",
+      "colour change"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Iodide oxidises to iodine (brown) and dichromate(VI) reduces to chromium(III) green.",
+    "solution_steps": [
+      "Identify oxidation of iodide -> brown iodine; reduction of dichromate -> green solution.",
+      "Match colour change sequence to table options. The only row consistent with both processes is option C."
+    ],
+    "option_explanations": {
+      "A": "Colour changes wrong for KI (should brown, not colourless).",
+      "B": "KI colour sequence incorrect.",
+      "C": "Correct colour change for both reactions.",
+      "D": "Incorrect for KI (brown to colourless not happen)."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question text and table are clearly visible and complete."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.4",
+          "subtopic_name": "Redox",
+          "score": 4.0,
+          "matched_terms": [
+            "acidified",
+            "aqueous",
+            "changes",
+            "colour",
+            "iodide",
+            "oxidised",
+            "potassium",
+            "reduced"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 3.0,
+          "matched_terms": [
+            "acidified",
+            "aqueous",
+            "hydrogen",
+            "iodide",
+            "ions",
+            "potassium"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.1",
+          "subtopic_name": "Characteristic properties of acids and bases",
+          "score": 2.5,
+          "matched_terms": [
+            "aqueous",
+            "colour",
+            "hydrogen",
+            "ions",
+            "orange"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.3",
+          "subtopic_name": "Group VII properties",
+          "score": 2.3,
+          "matched_terms": [
+            "brown",
+            "green",
+            "ions",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 2.3,
+          "matched_terms": [
+            "ions",
+            "table"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table showing colour changes for potassium iodide and acidified potassium dichromate(VI) in rows A, B, C, D.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question text and table are clearly visible and complete."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.4",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-06.1",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.4",
+      "confidence": 1,
+      "correct_option": "C",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

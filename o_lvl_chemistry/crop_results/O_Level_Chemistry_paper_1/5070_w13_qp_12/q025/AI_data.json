@@ -1,0 +1,187 @@
+{
+  "question_id": "o_level.chemistry.5070.2013.w.12.q025",
+  "status": "ok",
+  "question_explanation": "Tests ability to recognise a redox reaction among a set of chemical equations.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-06",
+    "topic_name": "Chemical reactions",
+    "subtopic_id": "O-CHEM-06.4",
+    "subtopic_name": "Redox",
+    "confidence": 0.99,
+    "evidence": [
+      "Identification of oxidation state changes between reactants and products in option A"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Requires recognising changes in oxidation states",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard question, no immediate review required",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identify redox reaction",
+      "determine oxidation states"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing acid‑base with redox reactions",
+      "assuming all metal reactions are redox"
+    ],
+    "keywords": [
+      "redox",
+      "oxidation state",
+      "CuO",
+      "CH4",
+      "chemical reactions"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "CuO is reduced to Cu (Cu +2 → 0) and CH4 is oxidised to CO2 (C –4 → +4), so both oxidation numbers change.",
+    "solution_steps": [
+      "Assign oxidation states: 4CuO (Cu +2), CH4 (C –4).",
+      "In products: 4Cu (Cu 0), 2H2O (H +1 each, O –2), CO2 (C +4).",
+      "Both Cu and C change oxidation states, indicating redox."
+    ],
+    "option_explanations": {
+      "A": "Both Cu and C change oxidation states – true redox.",
+      "B": "Cu remains +2 in reactants and products; no change in oxidation states – acid–base reaction.",
+      "C": "Cu oxidation state unchanged; decomposition of carbonate is not a typical redox reaction between different species.",
+      "D": "All oxidation states remain the same; exchange of ions only."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 2.65,
+          "matched_terms": [
+            "equation",
+            "reaction"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.4",
+          "subtopic_name": "Redox",
+          "score": 2.15,
+          "matched_terms": [
+            "redox"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 2.0,
+          "matched_terms": [
+            "ch4",
+            "co2",
+            "h2o",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.1",
+          "subtopic_name": "Formulae",
+          "score": 1.5,
+          "matched_terms": [
+            "equation",
+            "present",
+            "reaction"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.1",
+          "subtopic_name": "Characteristic properties of acids and bases",
+          "score": 1.5,
+          "matched_terms": [
+            "h2o",
+            "oh",
+            "reaction"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.4",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.4",
+      "confidence": 0.99,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "question_id": "o_level.chemistry.5070.2013.w.11.q006",
+  "status": "ok",
+  "question_explanation": "The item tests knowledge of which common substances are electrical conductors under standard conditions.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-04",
+    "topic_name": "Electrochemistry",
+    "subtopic_id": "O-CHEM-04.1",
+    "subtopic_name": "Electrolysis",
+    "confidence": 0.96,
+    "evidence": [
+      "Solid sodium chloride is an ionic compound whose ions are fixed in a crystal lattice and cannot move, so it does not conduct electricity at room temperature and pressure.",
+      "Dilute nitric acid (aqueous) contains mobile ions, graphite conducts via delocalised electrons, and mercury is a liquid metal that conducts; these are all conductors."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Recall of basic facts about electrical conductivity of acids, metals, graphite and ionic solids.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard multiple‑choice question with a single clear factual answer.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identifying conductors and non‑conductors"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "believing solid sodium chloride conducts because it is ionic",
+      "thinking graphite is an insulator"
+    ],
+    "keywords": [
+      "conductivity",
+      "electrolyte",
+      "ionic solid",
+      "metallic conductor",
+      "graphite"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Solid sodium chloride does not conduct electricity at room temperature and pressure because its ions are locked in a crystal lattice and cannot move freely.",
+    "solution_steps": [
+      "Recognise that electrical conductivity requires mobile charge carriers.",
+      "Dilute nitric acid is an aqueous electrolyte → conducts.",
+      "Graphite has delocalised π‑electrons → conducts.",
+      "Mercury is a liquid metal with free electrons → conducts.",
+      "Solid sodium chloride is an ionic solid with fixed ions → does not conduct."
+    ],
+    "option_explanations": {
+      "A": "Dilute nitric acid contains H⁺ and NO₃⁻ ions and therefore conducts electricity.",
+      "B": "Graphite conducts electricity through its delocalised electrons.",
+      "C": "Mercury, as a liquid metal, conducts via free electrons.",
+      "D": "Solid sodium chloride’s ions are immobilised in the crystal lattice, so it does not conduct electricity."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 2.5,
+          "matched_terms": [
+            "acid",
+            "chloride",
+            "dilute",
+            "nitric",
+            "sodium"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 2.0,
+          "matched_terms": [
+            "pressure",
+            "room",
+            "substance",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.3",
+          "subtopic_name": "Preparation of salts",
+          "score": 2.0,
+          "matched_terms": [
+            "acid",
+            "present",
+            "sodium",
+            "substance"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.2",
+          "subtopic_name": "Acid-base titrations",
+          "score": 1.8,
+          "matched_terms": [
+            "acid"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 1.5,
+          "matched_terms": [
+            "chloride",
+            "pressure",
+            "temperature"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-07",
+      "subtopic_id": "O-CHEM-07.1",
+      "confidence": 0.7,
+      "second_choice_subtopic_id": "O-CHEM-07.3",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": "conductivity not explicitly listed in the syllabus"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-04",
+      "subtopic_id": "O-CHEM-04.1",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "question_id": "o_level.chemistry.5070.2024.s.11.q004",
+  "status": "ok",
+  "question_explanation": "Tests the ability to identify isotopes of the same element from a table of particle numbers.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-02",
+    "topic_name": "Atoms, elements and compounds",
+    "subtopic_id": "O-CHEM-02.3",
+    "subtopic_name": "Isotopes",
+    "confidence": 0.98,
+    "evidence": [
+      "Particles with the same number of protons but different numbers of neutrons are isotopes.",
+      "W and X both have 25 protons and 28 neutrons – identical atoms; Y and Z both have 26 protons but 30 and 28 neutrons respectively – different isotopes of the same element."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Requires recalling isotopes definition and simple reading of a small table",
+    "drivers": [
+      "recall",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Correct answer appears straightforward",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identifying isotopes from data"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "definition",
+    "common_misconceptions": [
+      "Confusing identical atoms with isotopes",
+      "Believing same proton number and same neutron number means different elements"
+    ],
+    "keywords": [
+      "isotopes",
+      "protons",
+      "neutrons",
+      "element"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Y and Z have the same number of protons (26) but different neutrons (30 vs 28), so they are isotopes of the same element.",
+    "solution_steps": [
+      "Identify proton numbers for each particle.",
+      "Recognise that isotopes have same protons but different neutrons.",
+      "Only Y and Z satisfy this condition."
+    ],
+    "option_explanations": {
+      "A": "W and X have identical protons and neutrons – identical atoms, not isotopes.",
+      "B": "W and Z have different proton numbers (25 vs 26); can't be isotopes.",
+      "C": "X and Z have different proton numbers (25 vs 26); not isotopes.",
+      "D": "Y and Z both have 26 protons but 30 and 28 neutrons – true isotopes."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "missing_edges": [],
+        "notes": "Complete table and options visible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 4.65,
+          "matched_terms": [
+            "electrons",
+            "element",
+            "isotopes",
+            "neutrons",
+            "protons",
+            "same"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 3.3,
+          "matched_terms": [
+            "electrons",
+            "neutrons",
+            "protons",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.1",
+          "subtopic_name": "Arrangement of elements",
+          "score": 2.15,
+          "matched_terms": [
+            "element",
+            "same",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.4",
+          "subtopic_name": "Redox",
+          "score": 1.5,
+          "matched_terms": [
+            "electrons",
+            "element",
+            "same"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.2",
+          "subtopic_name": "Relative masses of atoms and molecules",
+          "score": 1.0,
+          "matched_terms": [
+            "element",
+            "isotopes"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table showing particle properties (electrons, neutrons, protons) for W, X, Y, Z. Isotopes are defined by having the same number of protons.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "missing_edges": [],
+            "notes": "Complete table and options visible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.3",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

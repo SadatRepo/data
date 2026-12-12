@@ -1,0 +1,186 @@
+{
+  "question_id": "o_level.chemistry.5070.2024.w.12.q008",
+  "status": "ok",
+  "question_explanation": "Tests knowledge of how to calculate the relative molecular mass of a small molecule from atomic masses.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-03",
+    "topic_name": "Stoichiometry",
+    "subtopic_id": "O-CHEM-03.2",
+    "subtopic_name": "Relative masses of atoms and molecules",
+    "confidence": 0.99,
+    "evidence": [
+      "Use of atomic masses of N and O"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "simple addition of known atomic masses",
+    "drivers": [
+      "calculation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Straightforward calculation suitable for automated grading, but still verified for accuracy",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "calculation"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing atomic mass with isotopic masses"
+    ],
+    "keywords": [
+      "N2O",
+      "relative molecular mass",
+      "atomic mass"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Mr(N2O)=2×14+16=44",
+    "solution_steps": [
+      "Identify atomic masses: N≈14, O≈16",
+      "Calculate 2×14=28",
+      "Add 28+16=44",
+      "Select option C"
+    ],
+    "option_explanations": {
+      "A": "22 would be 2×12+2, incorrect for N2O",
+      "B": "30 would correspond to 2×12+6, not matching atomic masses",
+      "C": "44 is the correct sum of 2 N and 1 O",
+      "D": "46 would be 2×14+10, includes wrong mass for oxygen"
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.2",
+          "subtopic_name": "Relative masses of atoms and molecules",
+          "score": 3.65,
+          "matched_terms": [
+            "mass",
+            "molecular",
+            "mr",
+            "relative"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-01",
+          "topic_name": "States of matter",
+          "subtopic_id": "O-CHEM-01.2",
+          "subtopic_name": "Diffusion",
+          "score": 1.5,
+          "matched_terms": [
+            "mass",
+            "molecular",
+            "relative"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.1",
+          "subtopic_name": "Formulae",
+          "score": 1.5,
+          "matched_terms": [
+            "molecular",
+            "present",
+            "relative"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 1.5,
+          "matched_terms": [
+            "mass",
+            "molecular",
+            "relative"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 1.0,
+          "matched_terms": [
+            "mass",
+            "relative"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.2",
+      "confidence": 0.97,
+      "second_choice_subtopic_id": "O-CHEM-03.3",
+      "second_choice_confidence": 0.35,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.2",
+      "confidence": 1.0,
+      "correct_option": "C",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

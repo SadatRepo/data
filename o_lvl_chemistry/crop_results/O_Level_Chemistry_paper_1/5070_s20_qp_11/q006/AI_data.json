@@ -1,0 +1,191 @@
+{
+  "question_id": "o_level.chemistry.5070.2020.s.11.q006",
+  "status": "ok",
+  "question_explanation": "Tests understanding of the relationship between pressure, temperature and the volume of a fixed mass of gas according to the ideal gas law.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-01",
+    "topic_name": "States of matter",
+    "subtopic_id": "O-CHEM-01.1",
+    "subtopic_name": "Solids, liquids and gases",
+    "confidence": 0.99,
+    "evidence": [
+      "Ideal gas law PV=nRT explains that an increase in pressure or a decrease in temperature reduces volume for a fixed amount of gas."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "conceptual recall of gas law relationships",
+    "drivers": [
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Standard question with straightforward correct answer",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "conceptual understanding of gas behaviour"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing increase in temperature with decrease in volume"
+    ],
+    "keywords": [
+      "gas law",
+      "pressure",
+      "temperature",
+      "volume",
+      "ideal gas"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Volume decreases if pressure rises or temperature falls, keeping moles constant.",
+    "solution_steps": [
+      "Use PV=nRT, n constant.",
+      "Rearrange: V = nRT/P.",
+      "Increase P → V decreases.\nDecrease T → V decreases."
+    ],
+    "option_explanations": {
+      "A": "Both decrease pressure and temperature → increase V (wrong).",
+      "B": "Decreasing pressure increases V, raising temperature also increases V (wrong).",
+      "C": "Increasing pressure reduces V, decreasing temperature reduces V – both give decrease (correct).",
+      "D": "Both increase pressure and temperature → increase V (wrong)."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-01",
+          "topic_name": "States of matter",
+          "subtopic_id": "O-CHEM-01.1",
+          "subtopic_name": "Solids, liquids and gases",
+          "score": 2.5,
+          "matched_terms": [
+            "changes",
+            "gas",
+            "pressure",
+            "temperature",
+            "volume"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 2.5,
+          "matched_terms": [
+            "gas",
+            "mass",
+            "pressure",
+            "temperature",
+            "volume"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 2.5,
+          "matched_terms": [
+            "gas",
+            "mass",
+            "pressure",
+            "temperature",
+            "volume"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.1",
+          "subtopic_name": "Physical and chemical changes",
+          "score": 2.15,
+          "matched_terms": [
+            "changes"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.1",
+          "subtopic_name": "Experimental design",
+          "score": 2.0,
+          "matched_terms": [
+            "gas",
+            "mass",
+            "temperature",
+            "volume"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-01",
+      "subtopic_id": "O-CHEM-01.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-01",
+      "subtopic_id": "O-CHEM-01.1",
+      "confidence": 1.0,
+      "correct_option": "C",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

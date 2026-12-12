@@ -1,0 +1,238 @@
+{
+  "question_id": "o_level.chemistry.5070.2022.w.12.q027",
+  "status": "ok",
+  "question_explanation": "Tests interpretation of pH values to determine acidity/alkalinity and relate to physiological effects.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-07",
+    "topic_name": "Acids, bases and salts",
+    "subtopic_id": "O-CHEM-07.1",
+    "subtopic_name": "Characteristic properties of acids and bases",
+    "confidence": 0.9625,
+    "evidence": [
+      "pH values of substances",
+      "Alkaline or acidic nature indicated by pH"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Single-step interpretation of a small data table with no calculations required",
+    "drivers": [
+      "table_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "No extraction or formatting issues",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "conceptual understanding of pH"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing pH and concentration of H+",
+      "assuming high pH substance is always safe"
+    ],
+    "keywords": [
+      "pH",
+      "acid",
+      "base",
+      "alkaline",
+      "neutral",
+      "stomach acid"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "R has a pH of 10.4, making it alkaline; this can neutralise stomach acid (pH ≈1‑2).",
+    "solution_steps": [
+      "Identify pH of each substance",
+      "Determine which are acidic (pH<7) or alkaline (pH>7)",
+      "Explain capability of alkaline substance to neutralise acid"
+    ],
+    "option_explanations": {
+      "A": "Incorrect; pH 6.6 is slightly acidic, not alkaline.",
+      "B": "Incorrect; Q at pH 3.1 has a higher concentration of H+ than R or P, but lowest among the set? Actually R has lowest concentration of H+ because pH 10.4.",
+      "C": "Correct; alkaline substance can neutralise acid.",
+      "D": "Incorrect; pH 7.8 is closest to neutral but S is not the most relevant statement."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text, table, and options visible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.1",
+          "subtopic_name": "Characteristic properties of acids and bases",
+          "score": 3.0,
+          "matched_terms": [
+            "10",
+            "acid",
+            "concentration",
+            "hydrogen",
+            "ions",
+            "ph"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.1",
+          "subtopic_name": "Arrangement of elements",
+          "score": 2.65,
+          "matched_terms": [
+            "about",
+            "can",
+            "ions",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 2.5,
+          "matched_terms": [
+            "can",
+            "concentration",
+            "ions",
+            "substance",
+            "value"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 2.5,
+          "matched_terms": [
+            "about",
+            "acid",
+            "hydrogen",
+            "ions",
+            "substances"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 2.3,
+          "matched_terms": [
+            "ions",
+            "table"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table with substances P, Q, R, S and their pH values 6.6, 3.1, 10.4, 7.8 respectively. Options A, B, C, D listed below.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text, table, and options visible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-07",
+      "subtopic_id": "O-CHEM-07.1",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-CHEM-07.3",
+      "second_choice_confidence": 0.2,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-07",
+      "subtopic_id": "O-CHEM-07.1",
+      "confidence": 0.95,
+      "correct_option": "C",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

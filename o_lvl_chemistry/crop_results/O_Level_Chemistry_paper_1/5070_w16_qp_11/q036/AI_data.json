@@ -1,0 +1,255 @@
+{
+  "question_id": "o_level.chemistry.5070.2016.w.11.q036",
+  "status": "ok",
+  "question_explanation": "Identify whether the two shown hydrocarbons are isomers and determine which is saturated or unsaturated.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-11",
+    "topic_name": "Organic chemistry",
+    "subtopic_id": "O-CHEM-11.5",
+    "subtopic_name": "Alkenes",
+    "confidence": 0.9,
+    "alternate_topics": [],
+    "evidence": [
+      "Question asks about unsaturation (alkene vs alkane) and whether two hydrocarbons are isomers.",
+      "Requires identification of a double bond and comparison of molecular formulas."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The task is straightforward identification of structural features from a diagram and recall of definitions of isomers, saturated and unsaturated hydrocarbons.",
+    "drivers": [
+      "recall",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The answer matches the official mark scheme with no ambiguity; no further review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identifying structural isomers",
+      "recognising saturation",
+      "interpreting molecular formulas"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing isomeric identity with saturation",
+      "thinking compounds with the same number of carbon atoms are automatically isomers"
+    ],
+    "keywords": [
+      "isomer",
+      "saturated",
+      "unsaturated",
+      "alkane",
+      "alkene",
+      "molecular formula"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "X is a saturated alkane (C5H12) and Y is an unsaturated alkene (C5H10); they do not have the same molecular formula, so they are not isomers and the statements about saturation are reversed.",
+    "solution_steps": [
+      "Identify the number of carbon atoms in each structure (both have 5).",
+      "Count the hydrogen atoms: X has only single bonds, giving C5H12; Y contains one C=C double bond, giving C5H10.",
+      "Since the molecular formulas differ, X and Y are not isomers – Student 1 is incorrect.",
+      "X is saturated (alkane) and Y is unsaturated (alkene); Student 2's claim is the opposite, so it is also incorrect.",
+      "Therefore, neither statement is correct, corresponding to option D."
+    ],
+    "option_explanations": {
+      "A": "Both statements are false; they cannot both be correct.",
+      "B": "Student 1 is false because the compounds are not isomers.",
+      "C": "Student 2 is false because the saturation labels are swapped.",
+      "D": "Both statements are false, which matches the correct answer."
+    },
+    "answer_confidence": 0.96,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question text and diagram visible"
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Diagram of X and Y clearly visible"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 2.15,
+          "matched_terms": [
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.6",
+          "subtopic_name": "Giant covalent structures",
+          "score": 2.15,
+          "matched_terms": [
+            "structures"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.1",
+          "subtopic_name": "Formulae, functional groups and terminology",
+          "score": 2.0,
+          "matched_terms": [
+            "but",
+            "molecular",
+            "saturated",
+            "unsaturated"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.5",
+          "subtopic_name": "Alkenes",
+          "score": 2.0,
+          "matched_terms": [
+            "hydrocarbons",
+            "only",
+            "saturated",
+            "unsaturated"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 1.0,
+          "matched_terms": [
+            "but",
+            "structure"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram showing structures of hydrocarbons X and Y with text statements and multiple choice options A-D below.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question text and diagram visible"
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Diagram of X and Y clearly visible"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-11",
+      "subtopic_id": "O-CHEM-11.5",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-CHEM-11.1",
+      "second_choice_confidence": 0.4,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.5",
+      "confidence": 0.9,
+      "correct_option": "D",
+      "answer_confidence": 0.96
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,325 @@
+{
+  "question_id": "o_level.chemistry.5070.2020.s.12.q037",
+  "status": "ok",
+  "question_explanation": "Identify which of the given structures is the carboxylic acid with the lowest relative molecular mass.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-11",
+    "topic_name": "Organic chemistry",
+    "subtopic_id": "O-CHEM-11.7",
+    "subtopic_name": "Carboxylic acids",
+    "confidence": 0.99,
+    "evidence": [
+      "identification of carboxylic acid structures",
+      "comparison of atomic composition"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Requires simple comparison of molecular masses of two acids",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Straightforward recall task",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identifying chemical structures",
+      "calculating relative molecular mass"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing formaldehyde with a carboxylic acid",
+      "overlooking that methanol is not an acid"
+    ],
+    "keywords": [
+      "carboxylic acid",
+      "formic acid",
+      "acetic acid",
+      "lowest molecular mass"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Formic acid contains the smallest number of atoms of the acids shown, giving it the lowest mass.",
+    "solution_steps": [
+      "Count atoms in each structure.\nA: 1C, 2O, 2H → lowest mass.\nB: 2C, 4H, 2O → higher mass.\nC & D are not carboxylic acids."
+    ],
+    "option_explanations": {
+      "A": "Lowest molecular mass carboxylic acid.",
+      "B": "Higher mass carboxylic acid.",
+      "C": "Not a carboxylic acid.",
+      "D": "Not a carboxylic acid."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question and all options visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full diagram containing options A, B, C, D visible.",
+        "missing_content": []
+      },
+      {
+        "label": "Option A",
+        "filename": "option_A.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full structure of Formic Acid visible.",
+        "missing_content": []
+      },
+      {
+        "label": "Option B",
+        "filename": "option_B.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full structure of Acetic Acid visible.",
+        "missing_content": []
+      },
+      {
+        "label": "Option C",
+        "filename": "option_C.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full structure of Formaldehyde visible.",
+        "missing_content": []
+      },
+      {
+        "label": "Option D",
+        "filename": "option_D.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full structure of Methanol visible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 3.15,
+          "matched_terms": [
+            "mass",
+            "relative",
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.2",
+          "subtopic_name": "Relative masses of atoms and molecules",
+          "score": 3.15,
+          "matched_terms": [
+            "mass",
+            "molecular",
+            "relative"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.7",
+          "subtopic_name": "Carboxylic acids",
+          "score": 2.65,
+          "matched_terms": [
+            "acid",
+            "carboxylic"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.2",
+          "subtopic_name": "Acid-base titrations",
+          "score": 1.8,
+          "matched_terms": [
+            "acid"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-01",
+          "topic_name": "States of matter",
+          "subtopic_id": "O-CHEM-01.2",
+          "subtopic_name": "Diffusion",
+          "score": 1.5,
+          "matched_terms": [
+            "mass",
+            "molecular",
+            "relative"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Question asks for the carboxylic acid with the lowest relative molecular mass. Options A, B, C, D show molecular structures.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question and all options visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full diagram containing options A, B, C, D visible.",
+            "missing_content": []
+          },
+          {
+            "label": "Option A",
+            "filename": "option_A.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full structure of Formic Acid visible.",
+            "missing_content": []
+          },
+          {
+            "label": "Option B",
+            "filename": "option_B.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full structure of Acetic Acid visible.",
+            "missing_content": []
+          },
+          {
+            "label": "Option C",
+            "filename": "option_C.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full structure of Formaldehyde visible.",
+            "missing_content": []
+          },
+          {
+            "label": "Option D",
+            "filename": "option_D.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full structure of Methanol visible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-11",
+      "subtopic_id": "O-CHEM-11.7",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-11.2",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-11",
+      "subtopic_id": "O-CHEM-11.7",
+      "confidence": 1,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

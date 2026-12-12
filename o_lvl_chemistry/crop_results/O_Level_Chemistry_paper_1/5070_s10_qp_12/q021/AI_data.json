@@ -1,0 +1,236 @@
+{
+  "question_id": "o_level.chemistry.5070.2010.s.12.q021",
+  "status": "ok",
+  "question_explanation": "Identify which of the four sets of physical data corresponds to the element sodium.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-08",
+    "topic_name": "The Periodic Table",
+    "subtopic_id": "O-CHEM-08.2",
+    "subtopic_name": "Group I properties",
+    "confidence": 0.96,
+    "alternate_topics": [],
+    "evidence": [
+      "Sodium (Na) melts at 97.8 °C, is a good electrical conductor and has a density of 0.97 g cm⁻³.",
+      "Option D lists 98 °C, good conductivity and 0.97 g cm⁻³, matching the known properties of sodium."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires recalling sodium's characteristic physical properties and matching them to a table.",
+    "drivers": [
+      "recall",
+      "data_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward, with clear visual data and an unambiguous answer.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "data_interpretation",
+      "table_interpretation"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing sodium with potassium or lithium"
+    ],
+    "keywords": [
+      "sodium",
+      "melting point",
+      "density",
+      "electrical conductivity",
+      "Group I"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Option D matches sodium’s known melting point (~98 °C), good electrical conductivity and low density (0.97 g cm⁻³).",
+    "solution_steps": [
+      "Recall sodium’s physical properties: melting point ≈ 98 °C, good conductor, density ≈ 0.97 g cm⁻³.",
+      "Compare each option’s data with these values.",
+      "Only option D matches all three properties."
+    ],
+    "option_explanations": {
+      "A": "Melting point and density are far higher than sodium’s; not a match.",
+      "B": "Melting point and density correspond to a heavier metal (e.g., iron), not sodium.",
+      "C": "Poor conductivity and melting point of 113 °C do not describe sodium.",
+      "D": "All three values correspond to sodium’s known properties; correct."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full table and question text are visible and readable.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.3,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.2",
+          "subtopic_name": "Group I properties",
+          "score": 2.8,
+          "matched_terms": [
+            "density",
+            "melting",
+            "point",
+            "sodium",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 2.5,
+          "matched_terms": [
+            "electrical",
+            "element",
+            "good",
+            "melting",
+            "poor"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 1.8,
+          "matched_terms": [
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.1",
+          "subtopic_name": "Arrangement of elements",
+          "score": 1.65,
+          "matched_terms": [
+            "element",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 1.5,
+          "matched_terms": [
+            "electrical",
+            "melting",
+            "poor"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "A table listing four options (A, B, C, D) with columns for melting point in °C, electrical conduction, and density in g/cm³.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full table and question text are visible and readable.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-08",
+      "subtopic_id": "O-CHEM-08.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-08.1",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.1",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "question_id": "o_level.chemistry.5070.2011.w.12.q027",
+  "status": "ok",
+  "question_explanation": "Tests knowledge of iron extraction via blast furnace and which statement is incorrect.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-09",
+    "topic_name": "Metals",
+    "subtopic_id": "O-CHEM-09.6",
+    "subtopic_name": "Extraction of metals",
+    "confidence": 0.99,
+    "evidence": [
+      "Extraction of iron in blast furnace is an industrial process of metal extraction",
+      "Blast furnace produces pig iron not pure iron",
+      "Reducing agent used is carbon monoxide which is cheap"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Recall of blast furnace details",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Straightforward application of known facts",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [],
+    "keywords": [
+      "blast furnace",
+      "pig iron",
+      "iron ore",
+      "continuous process",
+      "reducing agent"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "A blast furnace produces pig iron with a high carbon content, not pure iron.",
+    "solution_steps": [
+      "Identify that iron is produced in a blast furnace",
+      "Recall that blast furnace process results in pig iron (≈4% C)",
+      "Infer that pure iron is not produced"
+    ],
+    "option_explanations": {
+      "A": "Iron ore is readily abundant – true.",
+      "B": "Blast furnace operation is continuous – true.",
+      "C": "Pig iron is not pure iron – false statement, so this is the answer.",
+      "D": "Reducing agent (CO from coke) is cheap – true."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.6",
+          "subtopic_name": "Extraction of metals",
+          "score": 2.0,
+          "matched_terms": [
+            "blast",
+            "furnace",
+            "iron",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.3",
+          "subtopic_name": "Alloys and their properties",
+          "score": 1.5,
+          "matched_terms": [
+            "iron",
+            "its",
+            "pure"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.3",
+          "subtopic_name": "Chromatography",
+          "score": 1.5,
+          "matched_terms": [
+            "not",
+            "pure",
+            "unknown"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.3",
+          "subtopic_name": "Reversible reactions and equilibrium",
+          "score": 1.0,
+          "matched_terms": [
+            "iron",
+            "process"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.4",
+          "subtopic_name": "Redox",
+          "score": 1.0,
+          "matched_terms": [
+            "agent",
+            "reducing"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-09",
+      "subtopic_id": "O-CHEM-09.6",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-09.4",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-09",
+      "subtopic_id": "O-CHEM-09.6",
+      "confidence": 1,
+      "correct_option": "C",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

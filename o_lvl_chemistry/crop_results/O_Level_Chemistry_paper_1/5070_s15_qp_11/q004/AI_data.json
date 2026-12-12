@@ -1,0 +1,191 @@
+{
+  "question_id": "o_level.chemistry.5070.2015.s.11.q004",
+  "status": "ok",
+  "question_explanation": "Tests the ability to identify the correct chemical symbol for a specific isotope and its charge given the numbers of protons, neutrons and electrons.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-02",
+    "topic_name": "Atoms, elements and compounds",
+    "subtopic_id": "O-CHEM-02.3",
+    "subtopic_name": "Isotopes",
+    "confidence": 0.98,
+    "evidence": [
+      "protons count determines element (34 -> Se)",
+      "mass number from protons + neutrons (34+45=79)",
+      "electrons 36 -> 2 extra -> charge -2"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "pure recall of isotope notation and charge calculation",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "no ambiguity, mark‑scheme available",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identifying isotope symbol",
+      "determining net charge"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing electron count with neutral atom",
+      "mixing up charge sign",
+      "forgetting mass number in isotope symbol"
+    ],
+    "keywords": [
+      "protons",
+      "neutrons",
+      "electrons",
+      "isotope",
+      "atomic mass",
+      "charge"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The atom has 34 protons → selenium; 34+45=79 gives the mass number. With 36 electrons it has two more electrons than protons, giving a 2‑ charge.",
+    "solution_steps": [
+      "Identify element from proton number → Se",
+      "Add protons + neutrons → 79 mass number",
+      "Count electrons → 36 → 2 more → charge -2",
+      "Write isotope notation → 79 ₃₄Se²‑",
+      "Select option C"
+    ],
+    "option_explanations": {
+      "A": "79 Se (neutral atom, no charge)",
+      "B": "79 Se‑ (missing mass number, wrong notation)",
+      "C": "79 ₃₄Se²‑ correct isotope with -2 charge",
+      "D": "79 ₃₄Se²+ incorrect charge sign (should be negative)"
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 1.5,
+          "matched_terms": [
+            "electrons",
+            "neutrons",
+            "protons"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 1.5,
+          "matched_terms": [
+            "electrons",
+            "neutrons",
+            "protons"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 1.0,
+          "matched_terms": [
+            "electrons",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.1",
+          "subtopic_name": "Formulae",
+          "score": 1.0,
+          "matched_terms": [
+            "present",
+            "symbol"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 1.0,
+          "matched_terms": [
+            "contains",
+            "electrons"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-02.4",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.3",
+      "confidence": 0.95,
+      "correct_option": "C",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

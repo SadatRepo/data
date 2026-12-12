@@ -1,0 +1,232 @@
+{
+  "question_id": "o_level.chemistry.5070.2023.w.12.q039",
+  "status": "ok",
+  "question_explanation": "Tests the ability to apply the definition of Rf to interpret a chromatogram diagram.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-12",
+    "topic_name": "Experimental techniques and chemical analysis",
+    "subtopic_id": "O-CHEM-12.3",
+    "subtopic_name": "Chromatography",
+    "confidence": 0.99,
+    "evidence": [
+      "Baseline at 1 cm, solvent front at 9 cm, spot positions: A≈2 cm, B≈3 cm, C≈7 cm, D≈7.5 cm; Rf=distance travelled/solvent front",
+      "Rf required is 0.75→0.75×9=6.75 cm; closest to 6.75 cm is spot C"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Requires straightforward calculation and visual matching of spot position.",
+    "drivers": [
+      "calculation",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "No evidence of errors or ambiguity.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Calculation of Rf",
+      "Interpretation of chromatographic data"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "calculation",
+    "common_misconceptions": [],
+    "keywords": [
+      "Rf value",
+      "chromatogram",
+      "baseline",
+      "solvent front"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "0.75 of 9 cm is 6.75 cm, matching spot C's position (~7 cm).",
+    "solution_steps": [
+      "Identify baseline (1 cm) and solvent front (9 cm).",
+      "Compute required distance: 0.75×9 = 6.75 cm.",
+      "Locate spot closest to 6.75 cm; spot C is ~7 cm.",
+      "Select option C."
+    ],
+    "option_explanations": {
+      "A": "At ~2 cm; Rf≈0.22.",
+      "B": "At ~3 cm; Rf≈0.33.",
+      "C": "At ~7 cm; Rf≈0.78 (≈0.75).",
+      "D": "At ~7.5 cm; Rf≈0.83."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Complete diagram showing baseline, solvent front, and spots A, B, C, D with cm scale.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 0.5,
+          "matched_terms": [
+            "value"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.3",
+          "subtopic_name": "Chromatography",
+          "score": 0.5,
+          "matched_terms": [
+            "rf"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-01",
+          "topic_name": "States of matter",
+          "subtopic_id": "O-CHEM-01.1",
+          "subtopic_name": "Solids, liquids and gases",
+          "score": 0.0,
+          "matched_terms": []
+        },
+        {
+          "topic_id": "O-CHEM-01",
+          "topic_name": "States of matter",
+          "subtopic_id": "O-CHEM-01.2",
+          "subtopic_name": "Diffusion",
+          "score": 0.0,
+          "matched_terms": []
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.1",
+          "subtopic_name": "Elements, compounds and mixtures",
+          "score": 0.0,
+          "matched_terms": []
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Chromatogram with y-axis in cm from 0 to 10. Baseline at 1, solvent front at 9. Spots A (~2), B (~3), C (~7), D (~7.5).",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Complete diagram showing baseline, solvent front, and spots A, B, C, D with cm scale.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-12",
+      "subtopic_id": "O-CHEM-12.3",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-12",
+      "subtopic_id": "O-CHEM-12.3",
+      "confidence": 1,
+      "correct_option": "C",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

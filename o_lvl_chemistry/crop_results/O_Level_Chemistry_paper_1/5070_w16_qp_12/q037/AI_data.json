@@ -1,0 +1,191 @@
+{
+  "question_id": "o_level.chemistry.5070.2016.w.12.q037",
+  "status": "ok",
+  "question_explanation": "Identify which reagent reacts with ethene to give more than one product.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-06",
+    "topic_name": "Chemical reactions",
+    "subtopic_id": "O-CHEM-06.4",
+    "subtopic_name": "Redox",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "Ethene combusts with oxygen to give carbon dioxide and water, a redox (combustion) reaction producing two products.",
+      "The question asks which reagent leads to more than one product; only oxygen yields the two combustion products."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires recall of common reactions of ethene with different reagents and recognition that combustion with oxygen yields two products.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard multiple‑choice question with a clear, unambiguous answer.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [],
+    "keywords": [
+      "ethene",
+      "combustion",
+      "redox",
+      "oxygen",
+      "product count"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Ethene reacts with oxygen in a combustion (redox) reaction, producing carbon dioxide and water – two products.",
+    "solution_steps": [
+      "Write the combustion equation: C2H4 + 3O2 → 2CO2 + 2H2O.",
+      "Recognise that two distinct products are formed."
+    ],
+    "option_explanations": {
+      "A": "Argon is inert; no reaction occurs.",
+      "B": "Hydrogen adds to ethene (hydrogenation) to give ethane only – one product.",
+      "C": "Combustion of ethene with oxygen yields CO2 and H2O, two products.",
+      "D": "Steam (water) adds to ethene to give ethanol (hydration) – one product."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.05,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.5",
+          "subtopic_name": "Alkenes",
+          "score": 3.65,
+          "matched_terms": [
+            "alkenes",
+            "hydrogen",
+            "product",
+            "steam"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-04",
+          "topic_name": "Electrochemistry",
+          "subtopic_id": "O-CHEM-04.2",
+          "subtopic_name": "Hydrogen-oxygen fuel cells",
+          "score": 3.6,
+          "matched_terms": [
+            "hydrogen",
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.6",
+          "subtopic_name": "Alcohols",
+          "score": 2.5,
+          "matched_terms": [
+            "alkene",
+            "alkenes",
+            "ethene",
+            "oxygen",
+            "steam"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-04",
+          "topic_name": "Electrochemistry",
+          "subtopic_id": "O-CHEM-04.1",
+          "subtopic_name": "Electrolysis",
+          "score": 2.0,
+          "matched_terms": [
+            "hydrogen",
+            "oxygen",
+            "product",
+            "than"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.4",
+          "subtopic_name": "Reactivity series",
+          "score": 1.5,
+          "matched_terms": [
+            "form",
+            "hydrogen",
+            "steam"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-11",
+      "subtopic_id": "O-CHEM-11.5",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.4",
+      "confidence": 1.0,
+      "correct_option": "C",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

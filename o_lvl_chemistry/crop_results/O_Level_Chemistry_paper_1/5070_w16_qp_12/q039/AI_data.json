@@ -1,0 +1,254 @@
+{
+  "question_id": "o_level.chemistry.5070.2016.w.12.q039",
+  "status": "ok",
+  "question_explanation": "Count how many of the four given molecular structures are unsaturated hydrocarbons (alkenes).",
+  "classified_topics": {
+    "topic_id": "O-CHEM-11",
+    "topic_name": "Organic chemistry",
+    "subtopic_id": "O-CHEM-11.5",
+    "subtopic_name": "Alkenes",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "Unsaturated hydrocarbon must contain only C and H atoms with at least one double or triple bond.",
+      "Only the third structure (CH3‑CH=CH2) satisfies this condition; the others contain O or have only single bonds."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The candidate only needs to recognise a double bond and verify that the molecule contains only carbon and hydrogen.",
+    "drivers": [
+      "conceptual",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question and visual are clear; no ambiguity or extraction issues.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "conceptual understanding",
+      "visualization of molecular structure"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming any molecule with a double bond is an unsaturated hydrocarbon even if it contains heteroatoms such as O or N.",
+      "Confusing unsaturated hydrocarbons with unsaturated molecules that are not hydrocarbons (e.g., alcohols, acids)."
+    ],
+    "keywords": [
+      "unsaturated hydrocarbon",
+      "alkene",
+      "double bond",
+      "hydrocarbon",
+      "functional group"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Only one of the four structures (CH3‑CH=CH2) is a hydrocarbon containing a C=C double bond, i.e., an unsaturated hydrocarbon.",
+    "solution_steps": [
+      "Examine each structure to see whether it contains only carbon and hydrogen atoms.",
+      "Identify the presence of any double or triple bonds.",
+      "Count the structures that satisfy both conditions."
+    ],
+    "option_explanations": {
+      "A": "Structure 3 (CH3‑CH=CH2) is a hydrocarbon with a C=C double bond, so exactly one structure is an unsaturated hydrocarbon.",
+      "B": "Only one structure meets the criteria; therefore the count is not two.",
+      "C": "Only one structure meets the criteria; therefore the count is not three.",
+      "D": "Only one structure meets the criteria; therefore the count is not four."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question text and all 4 structures and options are visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full view of the 4 chemical structures is visible."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.85,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.1",
+          "subtopic_name": "Formulae, functional groups and terminology",
+          "score": 3.0,
+          "matched_terms": [
+            "ch2",
+            "ch3",
+            "molecular",
+            "molecule",
+            "show",
+            "unsaturated"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 2.15,
+          "matched_terms": [
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.6",
+          "subtopic_name": "Giant covalent structures",
+          "score": 2.15,
+          "matched_terms": [
+            "structures"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 1.5,
+          "matched_terms": [
+            "molecular",
+            "show",
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.1",
+          "subtopic_name": "Formulae",
+          "score": 1.5,
+          "matched_terms": [
+            "molecular",
+            "molecule",
+            "show"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Question asks to count structures that are unsaturated hydrocarbons. Four chemical structures are presented. Options A, B, C, D are numeric values 1, 2, 3, 4.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question text and all 4 structures and options are visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full view of the 4 chemical structures is visible."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-11",
+      "subtopic_id": "O-CHEM-11.1",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-CHEM-11.5",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-11",
+      "subtopic_id": "O-CHEM-11.5",
+      "confidence": 1,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "question_id": "o_level.chemistry.5070.2023.s.12.q010",
+  "status": "ok",
+  "question_explanation": "Determine the elemental identities from atomic diagrams and calculate the molar mass of the binary compound they form.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-02",
+    "topic_name": "Atoms, elements and compounds",
+    "subtopic_id": "O-CHEM-02.2",
+    "subtopic_name": "Atomic structure and the Periodic Table",
+    "confidence": 0.99,
+    "evidence": [
+      "Element X has 3 protons and 3 electrons → Li (atomic mass ≈7)",
+      "Element Z has 8 protons and 8 electrons → O (atomic mass 16)"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "requires identification of elements from proton/electron counts and calculation of the molar mass of the resulting binary compound",
+    "drivers": [
+      "recall",
+      "conceptual",
+      "calculation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard textbook question, low likelihood of error in extraction",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "calculation"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing number of protons with atomic mass",
+      "Assuming wrong stoichiometry",
+      "Choosing wrong element based on electron configuration"
+    ],
+    "keywords": [
+      "atomic structure",
+      "protons",
+      "neutrons",
+      "electrons",
+      "molar mass",
+      "compound formation"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Li (7 g/mol) + O (16 g/mol) → Li₂O molar mass 30 g/mol",
+    "solution_steps": [
+      "Identify X as Li (3p,3e) with mass 7",
+      "Identify Z as O (8p,8e) with mass 16",
+      "Determine likely compound Li₂O (2 Li per O)",
+      "Calculate 2×7+16 = 30 g/mol"
+    ],
+    "option_explanations": {
+      "A": "11 g would be Li₂O₂ (incorrect stoichiometry)",
+      "B": "12 g would be Li₂O₃ (incorrect stoichiometry)",
+      "C": "23 g would be LiO₂ (incorrect stoichiometry)",
+      "D": "30 g matches Li₂O molar mass"
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "30 g"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and diagram visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete atomic structure diagram visible."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.95,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 6.75,
+          "matched_terms": [
+            "atomic",
+            "atoms",
+            "elements",
+            "mass",
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 4.8,
+          "matched_terms": [
+            "12",
+            "atomic",
+            "atoms",
+            "elements",
+            "mass",
+            "structure",
+            "symbols"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 4.65,
+          "matched_terms": [
+            "atomic",
+            "atoms",
+            "compound",
+            "mass",
+            "mole",
+            "molecular"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.6",
+          "subtopic_name": "Giant covalent structures",
+          "score": 3.75,
+          "matched_terms": [
+            "atoms",
+            "elements",
+            "structures"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.1",
+          "subtopic_name": "Elements, compounds and mixtures",
+          "score": 3.6,
+          "matched_terms": [
+            "atoms",
+            "elements"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram showing atomic structures of elements X and Z with nucleus details (protons/neutrons) and electron counts. Options A-D listed below.",
+      "missing_or_ambiguous": [
+        "None",
+        "All required visual information (diagram labels, text, options) is present and readable."
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and diagram visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete atomic structure diagram visible."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.2",
+      "confidence": 0.92,
+      "second_choice_subtopic_id": "O-CHEM-03.3",
+      "second_choice_confidence": 0.65,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.2",
+      "confidence": 0.99,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

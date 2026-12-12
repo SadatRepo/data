@@ -1,0 +1,183 @@
+{
+  "question_id": "o_level.chemistry.5070.2019.s.11.q008",
+  "status": "ok",
+  "question_explanation": "Tests knowledge of the number of shared electron pairs in a simple covalent molecule, ammonia.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-02",
+    "topic_name": "Atoms, elements and compounds",
+    "subtopic_id": "O-CHEM-02.5",
+    "subtopic_name": "Simple molecules and covalent bonds",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "NH3 has 3 N-H covalent bonds, each bond shares one pair of electrons"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Requires recall of NH3 structure and basic covalent bonding concepts",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Low complexity and no ambiguity",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "conceptual understanding of covalent bonds"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Counting lone pair as shared electron pair",
+      "Confusing number of atoms with number of bonds"
+    ],
+    "keywords": [
+      "ammonia",
+      "covalent bond",
+      "shared electron pair"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "NH3 has three N–H covalent bonds, each sharing one electron pair.",
+    "solution_steps": [
+      "Draw structure of NH3",
+      "Count number of N–H bonds = 3",
+      "Each N–H bond is one shared pair"
+    ],
+    "option_explanations": {
+      "A": "Correct: NH3 has 3 shared pairs",
+      "B": "Incorrect: 4 bonds would imply 4 H atoms.",
+      "C": "Incorrect: 5 pairs would be too many for NH3.",
+      "D": "Incorrect: 6 pairs would be incorrect for a small molecule."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "Option A: 3"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 1.5,
+          "matched_terms": [
+            "electrons",
+            "not",
+            "shared"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.1",
+          "subtopic_name": "Formulae",
+          "score": 1.5,
+          "matched_terms": [
+            "molecule",
+            "number",
+            "present"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 1.0,
+          "matched_terms": [
+            "electrons",
+            "number"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 1.0,
+          "matched_terms": [
+            "electrons",
+            "number"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 1.0,
+          "matched_terms": [
+            "electrons",
+            "number"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.5",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-02.1",
+      "second_choice_confidence": 0.15,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.5",
+      "confidence": 1,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

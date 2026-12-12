@@ -1,0 +1,186 @@
+{
+  "question_id": "o_level.chemistry.5070.2023.w.12.q008",
+  "status": "ok",
+  "question_explanation": "Tests the candidate’s ability to use gas‑volume stoichiometry to deduce the empirical formula of a gaseous hydride.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-03",
+    "topic_name": "Stoichiometry",
+    "subtopic_id": "O-CHEM-03.3",
+    "subtopic_name": "The mole and the Avogadro constant",
+    "confidence": 0.99,
+    "evidence": [
+      "volume of gas proportional to moles",
+      "stoichiometry of diatomic X2 + H2 → 2 HX"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Recall of volume–mole relationship and simple stoichiometric reasoning",
+    "drivers": [
+      "recall",
+      "calculation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "No special risk, standard question",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "stoichiometry"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming volumes directly reflect product molecules without considering stoichiometry",
+      "Treating X2 as monatomic"
+    ],
+    "keywords": [
+      "volume",
+      "gas",
+      "hydride",
+      "X2",
+      "H2"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "1 mol X₂ + 1 mol H₂ gives 2 mol of product; thus the product formula is HX.",
+    "solution_steps": [
+      "Use the ideal gas law: equal volumes of gases at the same conditions contain equal moles.",
+      "Combine 1 mol X₂ + 1 mol H₂ = 2 mol total of reactants.",
+      "Resulting product is 2 mol of hydride gas.",
+      "The only formula consistent with 2 mol of product is HX (reaction: X₂ + H₂ → 2 HX)."
+    ],
+    "option_explanations": {
+      "A": "H₂X would require 2 moles of X for one mole of H₂, not matching the volumes.",
+      "B": "Correct – reaction X₂ + H₂ → 2 HX matches the volume ratio.",
+      "C": "HX₂ would give each molecule 2 H atoms, inconsistent with the 1 :1 H₂ reactant stoichiometry.",
+      "D": "H₂X₂ would require 2 moles of X per mole of H₂, not matching the observed 2 volumes of product."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.3,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-04",
+          "topic_name": "Electrochemistry",
+          "subtopic_id": "O-CHEM-04.2",
+          "subtopic_name": "Hydrogen-oxygen fuel cells",
+          "score": 1.8,
+          "matched_terms": [
+            "hydrogen"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.1",
+          "subtopic_name": "Formulae",
+          "score": 1.5,
+          "matched_terms": [
+            "form",
+            "formula",
+            "present"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 1.5,
+          "matched_terms": [
+            "formula",
+            "volume",
+            "volumes"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.2",
+          "subtopic_name": "Relative masses of atoms and molecules",
+          "score": 1.0,
+          "matched_terms": [
+            "element",
+            "formula"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 1.0,
+          "matched_terms": [
+            "equal",
+            "volume"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-03.1",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.3",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

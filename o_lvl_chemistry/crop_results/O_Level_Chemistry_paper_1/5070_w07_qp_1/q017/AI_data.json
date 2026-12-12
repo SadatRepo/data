@@ -1,0 +1,262 @@
+{
+  "question_id": "o_level.chemistry.5070.2007.w.1.q017",
+  "status": "ok",
+  "question_explanation": "The question asks students to determine from an energy‑profile diagram whether the hydrogen–chlorine reaction is exothermic or endothermic and to state the sign of ΔH.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-05",
+    "topic_name": "Chemical energetics",
+    "subtopic_id": "O-CHEM-05.1",
+    "subtopic_name": "Exothermic and endothermic reactions",
+    "confidence": 0.99,
+    "evidence": [
+      "Energy profile diagram shows reactants higher than products",
+      "ΔH is negative for exothermic"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "Requires interpreting a simple energy diagram and connecting it to the concept of exothermic reactions.",
+    "drivers": [
+      "conceptual",
+      "diagram_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Clear question; no immediate red flags; standard review level.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "diagram_interpretation",
+      "concept_application"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [],
+    "keywords": [
+      "exothermic",
+      "endothermic",
+      "ΔH",
+      "energy profile"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Final state lower than initial → exothermic; ΔH negative.",
+    "solution_steps": [
+      "Identify reactants and products positions on the diagram",
+      "See products at lower energy than reactants",
+      "Conclude ΔH < 0 and the reaction releases energy"
+    ],
+    "option_explanations": {
+      "A": "Wrong: endothermic reactions raise energy",
+      "B": "Wrong: endothermic reactions raise energy and ΔH positive",
+      "C": "Correct: exothermic reaction releases heat, ΔH negative",
+      "D": "Wrong: exothermic reactions release heat, ΔH negative"
+    },
+    "answer_confidence": 0.98,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and diagram visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete energy profile diagram visible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-05",
+          "topic_name": "Chemical energetics",
+          "subtopic_id": "O-CHEM-05.1",
+          "subtopic_name": "Exothermic and endothermic reactions",
+          "score": 7.8,
+          "matched_terms": [
+            "change",
+            "endothermic",
+            "energy",
+            "enthalpy",
+            "exothermic",
+            "information",
+            "negative",
+            "positive",
+            "reaction"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 4.65,
+          "matched_terms": [
+            "between",
+            "change",
+            "energy",
+            "information",
+            "reaction",
+            "shown"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.1",
+          "subtopic_name": "Arrangement of elements",
+          "score": 3.15,
+          "matched_terms": [
+            "about",
+            "between",
+            "change",
+            "information",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 2.5,
+          "matched_terms": [
+            "about",
+            "chlorine",
+            "hydrogen",
+            "information",
+            "reaction"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.3",
+          "subtopic_name": "Group VII properties",
+          "score": 2.3,
+          "matched_terms": [
+            "about",
+            "chlorine",
+            "information",
+            "table"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Energy profile diagram showing reactants (H2 + Cl2) at higher energy than products (2HCl), indicating an exothermic reaction with a negative enthalpy change (ΔH). Table lists options A-D relating reaction type and ΔH sign.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and diagram visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete energy profile diagram visible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-05",
+      "subtopic_id": "O-CHEM-05.1",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-05",
+      "subtopic_id": "O-CHEM-05.1",
+      "confidence": 0.95,
+      "correct_option": "C",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

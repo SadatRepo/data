@@ -1,0 +1,256 @@
+{
+  "question_id": "o_level.chemistry.5070.2006.s.1.q039",
+  "status": "warning",
+  "question_explanation": "Identify which of the four shown organic compounds will decolourise bromine water by recognising the presence of C=C double bonds.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-11",
+    "topic_name": "Organic chemistry",
+    "subtopic_id": "O-CHEM-11.5",
+    "subtopic_name": "Alkenes",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "Compounds 2 and 4 contain C=C double bonds (alkenes)",
+      "Bromine water decolourises in the presence of alkenes"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires understanding that bromine water reacts with unsaturated (alkene) compounds and interpreting structural drawings to spot C=C bonds.",
+    "drivers": [
+      "conceptual",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Correct answer is provided by the mark scheme and there are no extraction or visual issues.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identifying functional groups",
+      "applying knowledge of bromine test"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "believing all organic compounds react with bromine water",
+      "confusing alkenes with alkynes"
+    ],
+    "keywords": [
+      "bromine water",
+      "alkene",
+      "C=C",
+      "decolourisation",
+      "unsaturated"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Bromine water reacts with alkenes (C=C double bonds); only compounds 2 and 4 contain such bonds.",
+    "solution_steps": [
+      "Examine each structure for the presence of a C=C double bond.",
+      "Identify that compounds 2 and 4 are alkenes.",
+      "Select the answer option that lists compounds 2 and 4."
+    ],
+    "option_explanations": {
+      "A": "Compound 1 has no C=C bond; only 2 reacts, so A is incorrect.",
+      "B": "Both 2 and 4 contain C=C double bonds and will decolourise bromine water.",
+      "C": "Compound 3 is an alkane with only single bonds; it will not react.",
+      "D": "Compound 3 does not contain a C=C bond; only 4 reacts, so D is incorrect."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "2 and 4"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": true,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "rejected",
+    "question_complete": "true",
+    "all_required_visuals_present": "true",
+    "issues": [
+      "REQUIRED_CROP_CONTENT_MISSING"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "missing_edges": [],
+        "notes": "Complete question text and options visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "missing_edges": [],
+        "notes": "Complete chemical structures visible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.8,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.2",
+          "subtopic_name": "Naming organic compounds",
+          "score": 4.75,
+          "matched_terms": [
+            "compounds",
+            "molecular",
+            "organic"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 2.95,
+          "matched_terms": [
+            "compounds",
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.6",
+          "subtopic_name": "Giant covalent structures",
+          "score": 2.95,
+          "matched_terms": [
+            "compounds",
+            "structures"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.1",
+          "subtopic_name": "Elements, compounds and mixtures",
+          "score": 2.8,
+          "matched_terms": [
+            "compounds"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.1",
+          "subtopic_name": "Water",
+          "score": 2.65,
+          "matched_terms": [
+            "compounds",
+            "water"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Four chemical structures labeled 1, 2, 3, and 4 are displayed. Structure 1 is a carboxylic acid. Structure 2 is an alkene (ethene). Structure 3 is an alkane (propane). Structure 4 is an alkene (2-butene). The question asks which compounds decolourise bromine water.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "rejected",
+        "question_complete": "true",
+        "all_required_visuals_present": "true",
+        "issues": [
+          "REQUIRED_CROP_CONTENT_MISSING"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "missing_edges": [],
+            "notes": "Complete question text and options visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "missing_edges": [],
+            "notes": "Complete chemical structures visible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-11",
+      "subtopic_id": "O-CHEM-11.5",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-11.1",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-11",
+      "subtopic_id": "O-CHEM-11.5",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "AI_CROP_REVIEW_REJECTED",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REJECTED"
+    ]
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "question_id": "o_level.chemistry.5070.2014.w.12.q028",
+  "status": "warning",
+  "question_explanation": "Identify the metal (P) that reacts with dilute HCl to give a gas which then reduces a metal oxide (Q).",
+  "classified_topics": {
+    "topic_id": "O-CHEM-06",
+    "topic_name": "Chemical reactions",
+    "subtopic_id": "O-CHEM-06.4",
+    "subtopic_name": "Redox",
+    "confidence": 0.92,
+    "alternate_topics": [
+      "O-CHEM-09.4"
+    ],
+    "evidence": [
+      "Metal reacts with dilute hydrochloric acid to produce hydrogen gas (oxidation of metal, reduction of H+).",
+      "The hydrogen gas produced reduces a metal oxide (hydrogen is oxidised to water, metal oxide is reduced to metal).",
+      "Option D (zinc, copper(II) oxide) matches these redox processes."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The question requires recall of which metals evolve H₂ with dilute HCl and which metal oxides are reduced by H₂, plus matching to the given options.",
+    "drivers": [
+      "recall",
+      "conceptual",
+      "table_interpretation",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Straight‑forward recall question; no ambiguity or complex calculation.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "conceptual"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming all metals react with dilute HCl to give H₂.",
+      "Thinking that any metal oxide can be reduced by hydrogen under these conditions."
+    ],
+    "keywords": [
+      "hydrogen gas",
+      "dilute hydrochloric acid",
+      "metal oxide reduction",
+      "zinc",
+      "copper(II) oxide",
+      "redox"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Zinc reacts with dilute HCl to produce H₂, and the hydrogen reduces copper(II) oxide to copper.",
+    "solution_steps": [
+      "Zn + 2HCl → ZnCl₂ + H₂ (hydrogen gas is evolved).",
+      "H₂ + CuO → Cu + H₂O (hydrogen reduces copper(II) oxide)."
+    ],
+    "option_explanations": {
+      "A": "Copper does not react with dilute HCl to give hydrogen gas, and copper(II) oxide is not reduced by the gas produced.",
+      "B": "Lead reacts only very slowly with dilute HCl, and lead(II) oxide is not reduced by the gas under these conditions.",
+      "C": "Magnesium does react with dilute HCl, but the gas (hydrogen) would reduce copper(II) oxide, not zinc oxide as listed.",
+      "D": "Correct: Zinc reacts with dilute HCl to give hydrogen, which reduces copper(II) oxide to copper."
+    },
+    "answer_confidence": 0.98,
+    "final_answer_text": "Option D – Substance P is zinc; substance Q is copper(II) oxide."
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "review",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [
+      "ASSET_REVIEW_REQUIRED"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Contains full question text, diagram, and answer table."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "review",
+        "complete": false,
+        "contains_required_content": false,
+        "missing_edges": [
+          "left",
+          "bottom",
+          "right",
+          "top"
+        ],
+        "missing_content": [
+          "question text",
+          "answer table",
+          "labels P and Q (partially)",
+          "labels dilute hydrochloric acid"
+        ],
+        "notes": "This is a partial crop of the main diagram; missing context from the main question image."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.4",
+          "subtopic_name": "Reactivity series",
+          "score": 3.5,
+          "matched_terms": [
+            "acid",
+            "copper",
+            "dilute",
+            "hydrochloric",
+            "magnesium",
+            "oxide",
+            "zinc"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 3.5,
+          "matched_terms": [
+            "acid",
+            "copper",
+            "dilute",
+            "gas",
+            "ii",
+            "substances",
+            "zinc"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.3",
+          "subtopic_name": "Preparation of salts",
+          "score": 2.0,
+          "matched_terms": [
+            "acid",
+            "lead",
+            "substance",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.1",
+          "subtopic_name": "Water",
+          "score": 2.0,
+          "matched_terms": [
+            "copper",
+            "ii",
+            "lead",
+            "substances"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 1.8,
+          "matched_terms": [
+            "table"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram showing substance P reacting with dilute hydrochloric acid in a flask to produce a gas, which travels via a tube to a heated horizontal tube containing substance Q. Below is a table with options A-D listing possible substances for P and Q.",
+      "missing_or_ambiguous": [
+        "The diagram in the second image is a crop of the first image and lacks the question text and answer table, making it insufficient alone to solve the problem without the first image."
+      ],
+      "crop_review": {
+        "overall_status": "review",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [
+          "ASSET_REVIEW_REQUIRED"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Contains full question text, diagram, and answer table."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "review",
+            "complete": false,
+            "contains_required_content": false,
+            "missing_edges": [
+              "left",
+              "bottom",
+              "right",
+              "top"
+            ],
+            "missing_content": [
+              "question text",
+              "answer table",
+              "labels P and Q (partially)",
+              "labels dilute hydrochloric acid"
+            ],
+            "notes": "This is a partial crop of the main diagram; missing context from the main question image."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-09",
+      "subtopic_id": "O-CHEM-09.4",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-07.1",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.4",
+      "confidence": 0.9,
+      "correct_option": "D",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "AI_CROP_REVIEW_REVIEW"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REVIEW"
+    ]
+  }
+}

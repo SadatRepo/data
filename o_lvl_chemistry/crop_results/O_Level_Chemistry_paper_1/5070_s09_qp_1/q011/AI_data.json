@@ -1,0 +1,252 @@
+{
+  "question_id": "o_level.chemistry.5070.2009.s.1.q011",
+  "status": "ok",
+  "question_explanation": "The question asks which set of whole‑number coefficients (v, w, x, y, z) correctly balances the redox equation Cu + HNO₃ → Cu(NO₃)₂ + NO + H₂O.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-06",
+    "topic_name": "Chemical reactions",
+    "subtopic_id": "O-CHEM-06.4",
+    "subtopic_name": "Redox",
+    "confidence": 1,
+    "alternate_topics": [],
+    "evidence": [
+      "Balancing a redox reaction between copper and nitric acid",
+      "Requires algebraic balancing of Cu, H, N, O atoms"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must set up and solve a small system of linear equations to satisfy atomic balances; this is a standard stoichiometry calculation.",
+    "drivers": [
+      "calculation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The correct answer is unambiguous and the required information is fully present; no review is needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "balancing redox equations",
+      "using algebraic method for stoichiometry",
+      "interpreting tabular answer options"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "procedure",
+    "common_misconceptions": [
+      "Assuming Cu coefficient must be twice that of Cu(NO₃)₂",
+      "Forgetting to balance oxygen atoms",
+      "Treating the reaction as non‑redox and ignoring electron transfer"
+    ],
+    "keywords": [
+      "copper",
+      "nitric acid",
+      "Cu(NO₃)₂",
+      "NO",
+      "H₂O",
+      "balancing",
+      "redox"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Option D (v=3, w=8, x=3, y=2, z=4) satisfies the atom balances for Cu, H, N and O.",
+    "solution_steps": [
+      "Write atom balance equations:",
+      "Cu: v = x",
+      "H: w = 2z",
+      "N: w = 2x + y",
+      "O: 3w = 6x + y + z",
+      "From Cu: v = x.",
+      "From H: z = w/2 (w must be even).",
+      "Substitute y = w – 2x into the O‑balance:",
+      "3w = 6x + (w – 2x) + w/2 → 3w = 4x + 3w/2 → 6w = 8x + 3w → 3w = 8x → w = (8/3)x.",
+      "To keep w integer, let x = 3k, giving w = 8k.",
+      "Then v = x = 3k, z = w/2 = 4k, y = w – 2x = 2k.",
+      "Choose the smallest integer k = 1 → (v,w,x,y,z) = (3,8,3,2,4).",
+      "These values correspond to option D."
+    ],
+    "option_explanations": {
+      "A": "Cu: 1 ≠ 1 (needs 1 Cu on both sides) – unbalanced; N and O also do not balance.",
+      "B": "Cu: 1 ≠ 1 (needs 1 Cu on both sides) – unbalanced; other atoms also fail.",
+      "C": "Cu: 3 ≠ 3 (balanced) but H: 4 ≠ 2·2 = 4 (OK) yet N: 4 ≠ 2·3 + 2 = 8 (unbalanced).",
+      "D": "All atoms balance: Cu 3 = 3, H 8 = 2·4, N 8 = 2·3 + 2, O 24 = 6·3 + 2 + 4."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question text and table are clearly visible and complete.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 4.15,
+          "matched_terms": [
+            "between",
+            "copper",
+            "equation",
+            "reaction",
+            "shown"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 2.5,
+          "matched_terms": [
+            "acid",
+            "copper",
+            "nitric",
+            "no3",
+            "reaction"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.1",
+          "subtopic_name": "Formulae",
+          "score": 2.0,
+          "matched_terms": [
+            "equation",
+            "numbers",
+            "reaction",
+            "whole"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.1",
+          "subtopic_name": "Characteristic properties of acids and bases",
+          "score": 2.0,
+          "matched_terms": [
+            "acid",
+            "between",
+            "nitric",
+            "reaction"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 1.8,
+          "matched_terms": [
+            "table"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Chemistry MCQ asking to balance a chemical equation with variables v, w, x, y, z. Includes a table of multiple choice options (A-D) with corresponding integer values.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question text and table are clearly visible and complete.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.4",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-CHEM-06.1",
+      "second_choice_confidence": 0.2,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.4",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

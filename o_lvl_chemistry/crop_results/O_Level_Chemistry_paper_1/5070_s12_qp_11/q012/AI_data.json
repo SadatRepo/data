@@ -1,0 +1,245 @@
+{
+  "question_id": "o_level.chemistry.5070.2012.s.11.q012",
+  "status": "ok",
+  "question_explanation": "The question asks which position on a diffusion apparatus a white deposit of ammonium chloride forms, testing understanding of relative diffusion rates of gases.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-01",
+    "topic_name": "States of matter",
+    "subtopic_id": "O-CHEM-01.2",
+    "subtopic_name": "Diffusion",
+    "confidence": 0.98,
+    "evidence": [
+      "Diagram shows two gas sources diffusing through tube",
+      "Position of white deposit indicates where gases meet"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "Requires interpreting a diagram and applying the principle that gases with lower molar mass diffuse faster, leading to deposition nearer the source of the slower‑diffusing gas.",
+    "drivers": [
+      "conceptual",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard conceptual question with minimal risk of extraction errors.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "conceptual understanding of diffusion",
+      "gas kinetics"
+    ],
+    "cognitive_level": "analysis",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Deposit forms at the source of the faster gas",
+      "Diffusion rates are equal for all gases"
+    ],
+    "keywords": [
+      "diffusion",
+      "ammonia",
+      "hydrogen chloride",
+      "ammonium chloride",
+      "rate"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "NH₃ (lower molar mass) diffuses faster than HCl, so the reaction occurs closer to the HCl source – at position D.",
+    "solution_steps": [
+      "Identify gas sources: NH₃ on left, HCl on right.\nUse Dalton's law of diffusion: rate ∝ 1/√M.\nNH₃ (17 g/mol) diffuses faster than HCl (36.5 g/mol).\nThus NH₃ reaches the right side before reacting – deposit occurs nearer HCl source.\nPosition D lies on the HCl side, so deposit forms there."
+    ],
+    "option_explanations": {
+      "A": "Near the NH₃ source – incorrect, deposit occurs further away.",
+      "B": "Midway – not where faster gas meets slower gas.",
+      "C": "Closer to NH₃ – wrong because NH₃ reaches further but reaction occurs when HCl meets it.",
+      "D": "Position adjacent to HCl source – correct as described."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete diagram with labels and sources",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete apparatus diagram with positions A-D and gas sources",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-01",
+          "topic_name": "States of matter",
+          "subtopic_id": "O-CHEM-01.2",
+          "subtopic_name": "Diffusion",
+          "score": 2.15,
+          "matched_terms": [
+            "diffusion"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.1",
+          "subtopic_name": "Characteristic properties of acids and bases",
+          "score": 1.5,
+          "matched_terms": [
+            "12",
+            "ammonium",
+            "compare"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 1.5,
+          "matched_terms": [
+            "12",
+            "ammonium",
+            "chloride"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 1.0,
+          "matched_terms": [
+            "chloride",
+            "position"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.3",
+          "subtopic_name": "Reversible reactions and equilibrium",
+          "score": 1.0,
+          "matched_terms": [
+            "position",
+            "used"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram shows tube with positions A (near ammonia source), B, C, D (near hydrogen chloride source); white deposit forms where gases meet, closer to hydrogen chloride due to faster diffusion of ammonia",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete diagram with labels and sources",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete apparatus diagram with positions A-D and gas sources",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-01",
+      "subtopic_id": "O-CHEM-01.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-01",
+      "subtopic_id": "O-CHEM-01.2",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

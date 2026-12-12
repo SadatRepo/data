@@ -1,0 +1,241 @@
+{
+  "question_id": "o_level.chemistry.5070.2011.w.11.q038",
+  "status": "ok",
+  "question_explanation": "The question asks which two macromolecules include the same covalent linkage shown in a schematic (an amide bond).",
+  "classified_topics": {
+    "topic_id": "O-CHEM-11",
+    "topic_name": "Organic chemistry",
+    "subtopic_id": "O-CHEM-11.8",
+    "subtopic_name": "Polymers",
+    "confidence": 0.99,
+    "evidence": [
+      "The figure shows an amide linkage present in proteins and nylon"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Recognising an amide linkage in the figure and matching it to the macromolecule names is a straightforward recall task for a prepared candidate.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "All information is present and clear; no human review is required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing amide bonds with ester or glycosidic bonds"
+    ],
+    "keywords": [
+      "amide linkage",
+      "nylon",
+      "proteins",
+      "polymer"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Both nylon and proteins contain amide bonds (C=O–NH) as their repeating linkage.",
+    "solution_steps": [
+      "Identify the linkage in the figure as an amide.",
+      "Recall that proteins are polypeptides linked by peptide bonds (amide).",
+      "Recall that nylon is a polyamide, also linked by amide bonds.",
+      "Confirm that the other options do not contain amide linkages."
+    ],
+    "option_explanations": {
+      "A": "Fats are triglycerides linked by ester bonds, not amide; proteins are correct but fats are not.",
+      "B": "Nylon (polyamide) and proteins (polypeptide) both have amide bonds.",
+      "C": "Starch and sugars are carbohydrates linked by glycosidic bonds, not amide.",
+      "D": "Terylene (PET) is a polyester linked by ester bonds; sugars are carbohydrates linked by glycoside bonds."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and options",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete molecular structure diagram",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 2.15,
+          "matched_terms": [
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 1.5,
+          "matched_terms": [
+            "molecular",
+            "pair",
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.8",
+          "subtopic_name": "Polymers",
+          "score": 1.5,
+          "matched_terms": [
+            "nylon",
+            "proteins",
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-01",
+          "topic_name": "States of matter",
+          "subtopic_id": "O-CHEM-01.2",
+          "subtopic_name": "Diffusion",
+          "score": 0.5,
+          "matched_terms": [
+            "molecular"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 0.5,
+          "matched_terms": [
+            "structure"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Molecular structure of amide linkage (C=O and N-H) with multiple choice options A-D",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and options",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete molecular structure diagram",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-11",
+      "subtopic_id": "O-CHEM-11.8",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-02.5",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-11",
+      "subtopic_id": "O-CHEM-11.8",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "question_id": "o_level.chemistry.5070.2016.w.11.q040",
+  "status": "ok",
+  "question_explanation": "The question tests recall of the macromolecule that yields amino acids upon hydrolysis.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-11",
+    "topic_name": "Organic chemistry",
+    "subtopic_id": "O-CHEM-11.8",
+    "subtopic_name": "Polymers",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Protein hydrolysis yields a mixture of amino acids"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Basic recall of hydrolysis products.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Standard factual question with no ambiguity.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "fat hydrolysis yields fatty acids, not amino acids"
+    ],
+    "keywords": [
+      "hydrolysis",
+      "macromolecule",
+      "amino acids",
+      "protein"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Proteins, when hydrolysed, give a mixture of amino acids.",
+    "solution_steps": [
+      "Identify that hydrolysis of the macromolecule breaks covalent bonds between amino acids.",
+      "Recognise that only proteins are composed of amino acids; other macromolecules give different products."
+    ],
+    "option_explanations": {
+      "A": "Fats hydrolyze to fatty acids and glycerol, not amino acids.",
+      "B": "Nylon hydrolyzes to nylon monomers, not amino acids.",
+      "C": "Polyester hydrolyses to monomeric acids and alcohols, not amino acids.",
+      "D": "Proteins are polymers of amino acids; hydrolysis releases the constituent amino acids."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.1",
+          "subtopic_name": "Characteristic properties of acids and bases",
+          "score": 2.8,
+          "matched_terms": [
+            "acids"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.7",
+          "subtopic_name": "Carboxylic acids",
+          "score": 2.15,
+          "matched_terms": [
+            "acids"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.8",
+          "subtopic_name": "Polymers",
+          "score": 2.0,
+          "matched_terms": [
+            "amino",
+            "not",
+            "nylon",
+            "polyester"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.3",
+          "subtopic_name": "Preparation of salts",
+          "score": 1.3,
+          "matched_terms": [
+            "acids",
+            "present"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.2",
+          "subtopic_name": "Oxides",
+          "score": 1.15,
+          "matched_terms": [
+            "acids"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-11",
+      "subtopic_id": "O-CHEM-11.8",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-11",
+      "subtopic_id": "O-CHEM-11.8",
+      "confidence": 1.0,
+      "correct_option": "D",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

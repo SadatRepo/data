@@ -1,0 +1,256 @@
+{
+  "question_id": "o_level.chemistry.5070.2021.w.12.q027",
+  "status": "ok",
+  "question_explanation": "The question requires a candidate to identify which pair of elements in a Periodic Table diagram are likely to form covalent compounds, testing knowledge of element groups/periods and bonding type.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-08",
+    "topic_name": "The Periodic Table",
+    "subtopic_id": "O-CHEM-08.1",
+    "subtopic_name": "Arrangement of elements",
+    "confidence": 0.9625,
+    "evidence": [
+      "elements W, X, Y, Z arranged in Periodic Table diagram",
+      "non‑metallic elements Y and Z located on right side",
+      "covalent bonds form between non‑metals"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires interpretation of diagram and recall of covalent bonding trends.",
+    "drivers": [
+      "diagram_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Clear question with no ambiguity; low review effort needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Identify elements prone to covalent bonding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming all metals form covalent bonds"
+    ],
+    "keywords": [
+      "covalent",
+      "Periodic Table",
+      "non-metal",
+      "metal",
+      "elemental bonding"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Covalent compounds are typically formed between non‑metallic elements; Y and Z are non‑metals on the diagram.",
+    "solution_steps": [
+      "Locate Y and Z on the diagram – both non‑metals"
+    ],
+    "option_explanations": {
+      "A": "W is a metal and X is likely a metalloid/metal – covalent bond unlikely",
+      "B": "W is a metal – covalent bond with Y unlikely",
+      "C": "X is likely a metalloid/metal – covalent bond with Y unlikely",
+      "D": "Both Y and Z are non‑metals, so they can form a covalent bond"
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question with diagram and options",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete periodic table diagram with all labels visible",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.6,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 7.7,
+          "matched_terms": [
+            "compounds",
+            "elements",
+            "periodic",
+            "structure",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.1",
+          "subtopic_name": "Arrangement of elements",
+          "score": 7.1,
+          "matched_terms": [
+            "The Periodic Table",
+            "can",
+            "elements",
+            "periodic",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.4",
+          "subtopic_name": "Transition elements",
+          "score": 6.9,
+          "matched_terms": [
+            "The Periodic Table",
+            "compounds",
+            "elements",
+            "form",
+            "periodic",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.1",
+          "subtopic_name": "Elements, compounds and mixtures",
+          "score": 5.6,
+          "matched_terms": [
+            "compounds",
+            "elements"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 5.1,
+          "matched_terms": [
+            "compounds",
+            "covalent",
+            "elements",
+            "molecular",
+            "structure"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Periodic table diagram with elements W, X, Y, Z; question asks which two form covalent compounds",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question with diagram and options",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete periodic table diagram with all labels visible",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-08",
+      "subtopic_id": "O-CHEM-08.1",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-CHEM-02.5",
+      "second_choice_confidence": 0.4,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-08",
+      "subtopic_id": "O-CHEM-08.1",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

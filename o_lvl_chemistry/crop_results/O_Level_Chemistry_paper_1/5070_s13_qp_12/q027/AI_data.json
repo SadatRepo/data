@@ -1,0 +1,235 @@
+{
+  "question_id": "o_level.chemistry.5070.2013.s.12.q027",
+  "status": "ok",
+  "question_explanation": "Tests recall of materials that accumulate at the bottom of a blast furnace.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-09",
+    "topic_name": "Metals",
+    "subtopic_id": "O-CHEM-09.6",
+    "subtopic_name": "Extraction of metals",
+    "confidence": 0.9615,
+    "evidence": [
+      "blast furnace extraction of iron"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires knowledge of iron extraction process and arrangement of slag and iron in a blast furnace.",
+    "drivers": [
+      "recall",
+      "table_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 2,
+    "reasoning": "No urgent issue identified, straightforward content.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall of blast furnace arrangement"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "mistaking iron for solid at bottom, confusing slag with iron",
+      "believing calcium carbonate forms slag"
+    ],
+    "keywords": [
+      "blast furnace",
+      "calcium silicate",
+      "iron",
+      "slag"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "In a blast furnace the molten calcium silicate forms the slag layer at the bottom, separating from the molten iron.",
+    "solution_steps": [
+      "Identify materials that can exist at furnace temperature"
+    ],
+    "option_explanations": {
+      "A": "Calcium carbonate is calcined to calcium oxide – it does not form the bottom layer.",
+      "B": "As slag (CaSiO3) it remains liquid at furnace temperatures and occupies the furnace bottom.",
+      "C": "Carbon (coke) is solid or gas but does not accumulate as a liquid at the bottom.",
+      "D": "Iron is liquid at temperature but the question asks for the given physical state “solid”."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "The table is fully visible and contains all necessary information for the question.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.2,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.6",
+          "subtopic_name": "Extraction of metals",
+          "score": 3.0,
+          "matched_terms": [
+            "blast",
+            "calcium",
+            "carbon",
+            "carbonate",
+            "furnace",
+            "iron"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.3",
+          "subtopic_name": "Group VII properties",
+          "score": 2.8,
+          "matched_terms": [
+            "given",
+            "liquid",
+            "solid",
+            "state",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.4",
+          "subtopic_name": "Reactivity series",
+          "score": 2.5,
+          "matched_terms": [
+            "calcium",
+            "carbon",
+            "given",
+            "iron",
+            "state"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 2.5,
+          "matched_terms": [
+            "calcium",
+            "carbon",
+            "carbonate",
+            "given",
+            "iron"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 2.3,
+          "matched_terms": [
+            "state",
+            "table"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "A table with columns 'substance' and 'physical state' listing options A-D: A (calcium carbonate solid), B (calcium silicate liquid), C (carbon liquid), D (iron solid).",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "The table is fully visible and contains all necessary information for the question.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-09",
+      "subtopic_id": "O-CHEM-09.6",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-09",
+      "subtopic_id": "O-CHEM-09.6",
+      "confidence": 0.9,
+      "correct_option": "B",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

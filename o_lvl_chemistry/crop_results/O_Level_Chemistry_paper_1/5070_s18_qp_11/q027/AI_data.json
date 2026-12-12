@@ -1,0 +1,261 @@
+{
+  "question_id": "o_level.chemistry.5070.2018.s.11.q027",
+  "status": "ok",
+  "question_explanation": "Given four element positions on a partial periodic table, select the one that is a solid non‑metal at room temperature.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-08",
+    "topic_name": "The Periodic Table",
+    "subtopic_id": "O-CHEM-08.1",
+    "subtopic_name": "Arrangement of elements",
+    "confidence": 0.96,
+    "alternate_topics": [],
+    "evidence": [
+      "The question requires locating each element on a partial periodic table diagram and using its group/period position to infer its physical state at room temperature.",
+      "Identifying a solid non‑metal relies on knowledge of typical states of elements in different groups (e.g., sulfur is a solid non‑metal)."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The task only needs recall of the usual state of elements and simple interpretation of a diagram.",
+    "drivers": [
+      "recall",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward, the correct answer is provided in the mark scheme, and there is no ambiguity.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identification of element types",
+      "reading positions on the periodic table"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing non‑metals with gases",
+      "mistaking metalloids for non‑metals"
+    ],
+    "keywords": [
+      "solid",
+      "non‑metal",
+      "room temperature",
+      "periodic table"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Element D corresponds to sulfur, which is a solid non‑metal at room temperature.",
+    "solution_steps": [
+      "Locate each element (A‑D) on the diagram and note its group/period.",
+      "Recall the typical physical state of elements in those groups: metals are solid metals, halogens in the upper p‑block are gases, metalloids are not classified as non‑metals, and elements like sulfur (group 16) are solid non‑metals.",
+      "Identify which of the four positions matches a solid non‑metal; only D does."
+    ],
+    "option_explanations": {
+      "A": "Position lies in a metal‑dominated region (e.g., aluminium); it is a solid metal, not a non‑metal.",
+      "B": "Position is in the upper p‑block where gases such as nitrogen or oxygen occur; it is a gas at r.t.p.",
+      "C": "Position corresponds to a metalloid (e.g., silicon); although solid, it is not classified as a non‑metal.",
+      "D": "Position corresponds to sulfur, a solid non‑metal at room temperature."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question with diagram",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete diagram showing element positions",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.7,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.1",
+          "subtopic_name": "Arrangement of elements",
+          "score": 7.6,
+          "matched_terms": [
+            "The Periodic Table",
+            "element",
+            "elements",
+            "non",
+            "periodic",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.4",
+          "subtopic_name": "Transition elements",
+          "score": 5.9,
+          "matched_terms": [
+            "The Periodic Table",
+            "elements",
+            "periodic",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.3",
+          "subtopic_name": "Group VII properties",
+          "score": 5.25,
+          "matched_terms": [
+            "The Periodic Table",
+            "elements",
+            "non",
+            "periodic",
+            "solid",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 4.75,
+          "matched_terms": [
+            "elements",
+            "periodic",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.2",
+          "subtopic_name": "Group I properties",
+          "score": 4.25,
+          "matched_terms": [
+            "The Periodic Table",
+            "elements",
+            "periodic",
+            "table"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram shows periodic table outline with elements A, B, C, D in specific positions",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question with diagram",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete diagram showing element positions",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-08",
+      "subtopic_id": "O-CHEM-08.3",
+      "confidence": 0.92,
+      "second_choice_subtopic_id": "O-CHEM-08.1",
+      "second_choice_confidence": 0.68,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-08",
+      "subtopic_id": "O-CHEM-08.1",
+      "confidence": 0.92,
+      "correct_option": "D",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

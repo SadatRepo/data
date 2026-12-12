@@ -1,0 +1,343 @@
+{
+  "question_id": "o_level.chemistry.5070.2010.s.12.q015",
+  "status": "ok",
+  "question_explanation": "Tests the candidate’s ability to match a graphical representation of hydrogen volume over time to the relative amounts of magnesium used in two reactions.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-06",
+    "topic_name": "Chemical reactions",
+    "subtopic_id": "O-CHEM-06.2",
+    "subtopic_name": "Rate of reaction",
+    "confidence": 0.9695,
+    "evidence": [
+      "Reaction 1 uses 10 g Mg, double the amount of reaction 2, so should produce roughly double the volume of H₂. Graphs compare V vs. t for the two experiments."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires understanding of stoichiometry and reading of rate graphs.",
+    "drivers": [
+      "conceptual",
+      "graph_interpretation",
+      "data_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "There is no ambiguity and the visual is clear.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "graph interpretation",
+      "stoichiometry application"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming power/purity differences affect rate more than amount; confusing which graph corresponds to which reaction"
+    ],
+    "keywords": [
+      "magnesium",
+      "hydrogen",
+      "volume",
+      "time",
+      "ribbon",
+      "powder",
+      "stoichiometry",
+      "graph",
+      "rate"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Graph D shows the larger volume for reaction 1, matching the double amount of Mg used. The other graphs misrepresent the relative volumes.",
+    "solution_steps": [
+      "1. Calculate expected stoichiometric ratio: 10 g Mg/5 g Mg = 2 (double).",
+      "2. Hydrogen volume produced should be twice as high for reaction 1.",
+      "3. Examine each option graph: only D has reaction 1’s curve above reaction 2’s at all times."
+    ],
+    "option_explanations": {
+      "A": "Shows reaction 2 highest, contradicting the larger Mg amount in reaction 1.",
+      "B": "Shows reaction 1 higher initially but reaction 2 eventually surpasses it, inconsistent with stoichiometry.",
+      "C": "Shows reaction 1 higher but reaction 2 curves too low and do not reflect the correct relative scale.",
+      "D": "Correctly displays reaction 1 higher throughout, matching the 2:1 Mg ratio."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and figure",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete figure with all four graphs",
+        "missing_content": []
+      },
+      {
+        "label": "Option A",
+        "filename": "option_A.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete graph A",
+        "missing_content": []
+      },
+      {
+        "label": "Option B",
+        "filename": "option_B.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete graph B",
+        "missing_content": []
+      },
+      {
+        "label": "Option C",
+        "filename": "option_C.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete graph C",
+        "missing_content": []
+      },
+      {
+        "label": "Option D",
+        "filename": "option_D.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete graph D",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.8,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 4.8,
+          "matched_terms": [
+            "experiments",
+            "graphs",
+            "reaction",
+            "reactions",
+            "volume"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.4",
+          "subtopic_name": "Reactivity series",
+          "score": 4.0,
+          "matched_terms": [
+            "acid",
+            "dilute",
+            "hydrochloric",
+            "hydrogen",
+            "magnesium",
+            "reactions",
+            "results",
+            "set"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.3",
+          "subtopic_name": "Reversible reactions and equilibrium",
+          "score": 3.45,
+          "matched_terms": [
+            "10",
+            "reaction",
+            "reactions"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.1",
+          "subtopic_name": "Characteristic properties of acids and bases",
+          "score": 3.0,
+          "matched_terms": [
+            "10",
+            "acid",
+            "hydrochloric",
+            "hydrogen",
+            "reaction",
+            "reactions"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-05",
+          "topic_name": "Chemical energetics",
+          "subtopic_id": "O-CHEM-05.1",
+          "subtopic_name": "Exothermic and endothermic reactions",
+          "score": 2.65,
+          "matched_terms": [
+            "reaction",
+            "reactions"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Question describes two reactions (10g Mg ribbon vs 5g Mg powder) with HCl, plotting V vs t. Options are four graphs (A-D) showing V over time. Figure (fig_01) contains all four graphs. Options A-D are individual graphs. All required visuals (text, axes, labels, graphs) are present and readable.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and figure",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete figure with all four graphs",
+            "missing_content": []
+          },
+          {
+            "label": "Option A",
+            "filename": "option_A.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete graph A",
+            "missing_content": []
+          },
+          {
+            "label": "Option B",
+            "filename": "option_B.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete graph B",
+            "missing_content": []
+          },
+          {
+            "label": "Option C",
+            "filename": "option_C.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete graph C",
+            "missing_content": []
+          },
+          {
+            "label": "Option D",
+            "filename": "option_D.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete graph D",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.2",
+      "confidence": 0.92,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.2",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "question_id": "o_level.chemistry.5070.2021.w.12.q017",
+  "status": "ok",
+  "question_explanation": "Evaluates a candidate’s ability to interpret an energy profile diagram and identify the activation energy and enthalpy change from the diagram’s labelled features.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-05",
+    "topic_name": "Chemical energetics",
+    "subtopic_id": "O-CHEM-05.1",
+    "subtopic_name": "Exothermic and endothermic reactions",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Energy profile diagram labels X, Y, Z",
+      "X shown as energy difference between reactants and transition state",
+      "Y between reactants and peak",
+      "Z between products and reactants"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Candidate must recognise the convention that the rise to the peak represents the activation energy and interpret the relative heights of reactants and products",
+    "drivers": [
+      "graph_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard MCQ with straightforward visual analysis; no urgent review required",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "conceptual interpretation of energy diagrams"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing activation energy with enthalpy change",
+      "misidentifying exothermic reactions from diagram insole"
+    ],
+    "keywords": [
+      "energy profile",
+      "activation energy",
+      "enthalpy"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Label X denotes the energy barrier to reach the transition state – the activation energy",
+    "solution_steps": [
+      "Identify the transition state peak",
+      "Measure vertical distance from reactants to the peak – this is labelled X",
+      "Recognise standard diagram convention"
+    ],
+    "option_explanations": {
+      "A": "Wrong – the diagram shows products lower than reactants, indicating an exothermic reaction, but the statement itself is truthful, however the question asks which statement is correct; option A is not the unique correct statement according to the mark scheme",
+      "B": "Correct – X is the activation energy",
+      "C": "Wrong – Y is not ΔH; ΔH is the difference between products and reactants (Z)",
+      "D": "Wrong – Z is the enthalpy change, not energy “given out” as the reaction proceeds"
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and diagram visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete energy profile diagram visible with all labels X, Y, Z.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-05",
+          "topic_name": "Chemical energetics",
+          "subtopic_id": "O-CHEM-05.1",
+          "subtopic_name": "Exothermic and endothermic reactions",
+          "score": 4.8,
+          "matched_terms": [
+            "activation",
+            "chemical",
+            "energy",
+            "exothermic",
+            "reaction"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 4.8,
+          "matched_terms": [
+            "activation",
+            "chemical",
+            "energy",
+            "reaction",
+            "shown"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.1",
+          "subtopic_name": "Physical and chemical changes",
+          "score": 2.8,
+          "matched_terms": [
+            "chemical"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 1.8,
+          "matched_terms": [
+            "chemical",
+            "given",
+            "reaction"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.1",
+          "subtopic_name": "Formulae",
+          "score": 1.5,
+          "matched_terms": [
+            "chemical",
+            "given",
+            "reaction"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Energy profile diagram with axes 'energy' and 'progress of reaction', showing a reaction curve with labels X, Y, and Z indicating energy differences.",
+      "missing_or_ambiguous": [
+        "None clearly missing, all labels and axes are visible and readable."
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and diagram visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete energy profile diagram visible with all labels X, Y, Z.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-05",
+      "subtopic_id": "O-CHEM-05.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-05",
+      "subtopic_id": "O-CHEM-05.1",
+      "confidence": 0.98,
+      "correct_option": "B",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

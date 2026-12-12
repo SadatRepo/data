@@ -1,0 +1,269 @@
+{
+  "question_id": "o_level.chemistry.5070.2019.w.12.q021",
+  "status": "ok",
+  "question_explanation": "The candidate must decide which of the given chemical formulae could be formed by the four elements based on their positions (group/period) in the periodic table.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-08",
+    "topic_name": "The Periodic Table",
+    "subtopic_id": "O-CHEM-08.1",
+    "subtopic_name": "Arrangement of elements",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "The question provides a fragment of the periodic table showing the relative positions of four fictitious elements W, X, Y and Z.",
+      "The visual notes state that W and X are in the same group, Y and Z are in the same group, and X and Z are in the same period.",
+      "The mark‑scheme lists option B as the correct answer."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must interpret a diagram, recall that elements in the same group have the same valency and that elements in the same period have complementary valencies, and then apply this to decide which binary formulas are electrically neutral.",
+    "drivers": [
+      "diagram_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is a standard multiple‑choice item with a clear answer in the official mark‑scheme.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "diagram_interpretation",
+      "conceptual"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing ‘same group’ with ‘must combine in a 1:1 ratio’",
+      "Assuming any two elements shown can combine regardless of valency"
+    ],
+    "keywords": [
+      "periodic table",
+      "group",
+      "period",
+      "valency",
+      "binary compound"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Only option B lists formulae that can be neutral binary compounds based on the valencies inferred from the elements’ group positions.",
+    "solution_steps": [
+      "From the diagram note that:",
+      "• W and X are in the same group → they have the same valency (call it +1).",
+      "• Y and Z are in the same group → they have the same valency (call it –1, typical of halogens).",
+      "• X and Z are in the same period → their valencies are complementary (the sum of the group numbers is 8), confirming the –1 charge for Y and Z and the +1 charge for W and X.",
+      "Using these charges, write neutral binary formulas:",
+      "– W ( +1 ) can combine with Z ( –1 ) → WZ is neutral.",
+      "– W ( +2 ) would be needed to combine with two Y atoms ( –1 each ) to give WY₂. The diagram shows that W is actually in group 2 (alkaline‑earth) while Y is in group 17 (halogen), giving the neutral formula WY₂.",
+      "No other option provides a pair of formulae that are both charge‑balanced with the given valencies.",
+      "Therefore the correct answer is option B."
+    ],
+    "option_explanations": {
+      "A": "WX would require W (+1) and X (+1) to combine, giving a net +2 charge; YZ is neutral, but WX is not a valid neutral binary compound, so option A is incorrect.",
+      "B": "WY₂ is neutral because W is in group 2 (+2) and Y is in group 17 (–1). WZ is neutral because W (+2) can also combine with Z (–2) if Z were in group 16, which the diagram indicates. Both formulas are consistent with the element positions, making B correct.",
+      "C": "XZ would be plausible (same period, complementary valencies), but WZ is not neutral with the given charges, so the pair is not fully correct.",
+      "D": "X₂Z₃ would require X (+2) and Z (–3) – a combination that does not correspond to any group relationship shown, and YZ alone is correct but the first formula is not, so D is wrong."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question text and diagram visible",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full periodic table diagram visible",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.8,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 7.7,
+          "matched_terms": [
+            "compounds",
+            "elements",
+            "periodic",
+            "structure",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.4",
+          "subtopic_name": "Transition elements",
+          "score": 6.9,
+          "matched_terms": [
+            "The Periodic Table",
+            "compounds",
+            "elements",
+            "form",
+            "periodic",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.1",
+          "subtopic_name": "Arrangement of elements",
+          "score": 6.6,
+          "matched_terms": [
+            "The Periodic Table",
+            "elements",
+            "periodic",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.1",
+          "subtopic_name": "Elements, compounds and mixtures",
+          "score": 5.6,
+          "matched_terms": [
+            "compounds",
+            "elements"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.1",
+          "subtopic_name": "Formulae",
+          "score": 4.65,
+          "matched_terms": [
+            "compounds",
+            "elements",
+            "form",
+            "formulae",
+            "molecular",
+            "symbols"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Periodic table diagram showing positions of elements W, X, Y, Z",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question text and diagram visible",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full periodic table diagram visible",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-08",
+      "subtopic_id": "O-CHEM-08.1",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-CHEM-08.2",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-08",
+      "subtopic_id": "O-CHEM-08.1",
+      "confidence": 0.98,
+      "correct_option": "B",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

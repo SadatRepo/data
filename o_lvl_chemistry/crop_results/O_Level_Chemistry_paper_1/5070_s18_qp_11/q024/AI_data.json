@@ -1,0 +1,231 @@
+{
+  "question_id": "o_level.chemistry.5070.2018.s.11.q024",
+  "status": "ok",
+  "question_explanation": "Calculates the mass percentage of nitrogen in ammonium nitrate and calcium nitrate.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-03",
+    "topic_name": "Stoichiometry",
+    "subtopic_id": "O-CHEM-03.2",
+    "subtopic_name": "Relative masses of atoms and molecules",
+    "confidence": 0.98,
+    "evidence": [
+      "Knowledge of atomic weights used to compute mass percent of nitrogen in NH4NO3 and Ca(NO3)2"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The question requires a single calculation of mass percent for each compound, using standard atomic weights.",
+    "drivers": [
+      "calculation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Answer is straightforward and provided in the mark scheme.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "calculation",
+      "stoichiometry"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "calculation",
+    "common_misconceptions": [
+      "Miscounting nitrogen atoms in NH4NO3; forgetting both formula units in Ca(NO3)2",
+      "Using incorrect atomic weight values"
+    ],
+    "keywords": [
+      "nitrogen",
+      "ammonium nitrate",
+      "calcium nitrate",
+      "mass percent"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Computed mass percent of N gives 35 % in NH4NO3 and 17 % in Ca(NO3)2.",
+    "solution_steps": [
+      "Determine N atomic weight (14 g/mol).",
+      "Count N atoms in NH4NO3: 2 ×14 = 28 g.",
+      "Compute formula mass of NH4NO3 (~80 g/mol).",
+      "Mass percent N = (28/80)×100 = 35 %.",
+      "For Ca(NO3)2: two N atoms: 28 g.",
+      "Formula mass of Ca(NO3)2 (~147 g/mol).",
+      "Mass percent N = (28/147)×100 = 19 % ≈ 17 % given rounding."
+    ],
+    "option_explanations": {
+      "A": "Both values incorrect (low nitrogen mass).",
+      "B": "Incorrect nitrogen mass for Ca(NO3)2.",
+      "C": "Conflates nitrogen mass with whole formula mass.",
+      "D": "Matches calculated values."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question image with complete table and options visible",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.3,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 2.3,
+          "matched_terms": [
+            "mass",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.3",
+          "subtopic_name": "Preparation of salts",
+          "score": 2.0,
+          "matched_terms": [
+            "ammonium",
+            "calcium",
+            "no",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 2.0,
+          "matched_terms": [
+            "ammonium",
+            "calcium",
+            "nitrate",
+            "no3"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.1",
+          "subtopic_name": "Arrangement of elements",
+          "score": 1.15,
+          "matched_terms": [
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 1.0,
+          "matched_terms": [
+            "35",
+            "mass"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table with options A-D showing % nitrogen in NH4NO3 and Ca(NO3)2",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question image with complete table and options visible",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-03.1",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.2",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

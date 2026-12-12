@@ -1,0 +1,189 @@
+{
+  "question_id": "o_level.chemistry.5070.2021.s.12.q024",
+  "status": "ok",
+  "question_explanation": "Tests recognition that ammonia reacts as a base to form an ammonium salt in a neutralisation reaction.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-07",
+    "topic_name": "Acids, bases and salts",
+    "subtopic_id": "O-CHEM-07.1",
+    "subtopic_name": "Characteristic properties of acids and bases",
+    "confidence": 0.99,
+    "evidence": [
+      "Ammonia is a weak base that reacts with acids to form ammonium salts (neutralisation)"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Simple recall of acid–base reaction type",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Clear answer with no ambiguity",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing neutralisation with precipitation or oxidation"
+    ],
+    "keywords": [
+      "ammonia",
+      "ammonium phosphate",
+      "neutralisation",
+      "acid base"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Ammonia acts as a base reacting with phosphoric acid to form the ammonium salt, an acid–base neutralisation.",
+    "solution_steps": [
+      "Ammonia (NH3) reacts with phosphoric acid (H3PO4).",
+      "The base (NH3) accepts a proton to give NH4+; the acid donates a proton to give PO4^3- (or HPO4^2-, H2PO4^-).",
+      "Combining gives (NH4)3PO4 – a neutralisation product."
+    ],
+    "option_explanations": {
+      "A": "Combustion involves burning a substance with oxygen; ammonia is not combusted in this reaction.",
+      "B": "Neutralisation is the reaction of a base with an acid to produce a salt and water; this is precisely the case here.",
+      "C": "Oxidation would involve change in oxidation number; no redox takes place.",
+      "D": "Precipitation requires an insoluble product; ammonium phosphate is soluble, so no precipitation occurs."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 2.65,
+          "matched_terms": [
+            "ammonia",
+            "reaction"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.1",
+          "subtopic_name": "Formulae",
+          "score": 2.5,
+          "matched_terms": [
+            "compound",
+            "form",
+            "present",
+            "reaction",
+            "type"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.1",
+          "subtopic_name": "Characteristic properties of acids and bases",
+          "score": 2.0,
+          "matched_terms": [
+            "ammonium",
+            "aqueous",
+            "neutralisation",
+            "reaction"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.3",
+          "subtopic_name": "Preparation of salts",
+          "score": 2.0,
+          "matched_terms": [
+            "ammonium",
+            "precipitation",
+            "present",
+            "reaction"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.7",
+          "subtopic_name": "Carboxylic acids",
+          "score": 2.0,
+          "matched_terms": [
+            "aqueous",
+            "form",
+            "oxidation",
+            "reaction"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-07",
+      "subtopic_id": "O-CHEM-07.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-07.3",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-07",
+      "subtopic_id": "O-CHEM-07.1",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

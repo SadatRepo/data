@@ -1,0 +1,186 @@
+{
+  "question_id": "o_level.chemistry.5070.2014.w.11.q009",
+  "status": "ok",
+  "question_explanation": "Tests the ability to count the number of electrons involved in the covalent bonds of a given molecule.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-02",
+    "topic_name": "Atoms, elements and compounds",
+    "subtopic_id": "O-CHEM-02.5",
+    "subtopic_name": "Simple molecules and covalent bonds",
+    "confidence": 0.99,
+    "evidence": [
+      "count of electrons in covalent bonds"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "All options consist of small molecules with at most a single type of bond; the correct answer requires only a simple count of bonding electrons.",
+    "drivers": [
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard question without extraction or visual complexities.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "counting electrons in covalent bonds"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "assuming all bonds contribute the same number of electrons; confusing single with double bonds"
+    ],
+    "keywords": [
+      "covalent bond",
+      "electron count",
+      "H2S",
+      "Cl2",
+      "CO2",
+      "N2"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "H₂S has two single H–S bonds, each contributing two electrons, for a total of four electrons in covalent bonds.",
+    "solution_steps": [
+      "Identify the type of bonds in each molecule: H₂S: two single bonds; CO₂: two double bonds; Cl₂: one single bond; N₂: one triple bond.",
+      "Count electrons: H₂S: 2×2=4; CO₂: 2×4=8; Cl₂: 2; N₂: 6.",
+      "Select the molecule with four electrons – H₂S."
+    ],
+    "option_explanations": {
+      "A": "Two single H–S bonds contribute 2 × 2 = 4 electrons.",
+      "B": "Two C=O double bonds contribute 2 × 4 = 8 electrons.",
+      "C": "Cl₂ has one single bond contributing 2 electrons.",
+      "D": "N₂ has a triple bond contributing 6 electrons."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 4.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 6.3,
+          "matched_terms": [
+            "bonds",
+            "co2",
+            "covalent",
+            "electrons",
+            "n2",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.6",
+          "subtopic_name": "Giant covalent structures",
+          "score": 2.15,
+          "matched_terms": [
+            "covalent"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.4",
+          "subtopic_name": "Ions and ionic bonds",
+          "score": 1.8,
+          "matched_terms": [
+            "bonds"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.1",
+          "subtopic_name": "Formulae, functional groups and terminology",
+          "score": 1.5,
+          "matched_terms": [
+            "bonds",
+            "molecule",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 1.5,
+          "matched_terms": [
+            "cl",
+            "co2",
+            "involved"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.5",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.5",
+      "confidence": 1,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

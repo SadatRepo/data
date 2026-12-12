@@ -1,0 +1,195 @@
+{
+  "question_id": "o_level.chemistry.5070.2008.s.1.q004",
+  "status": "warning",
+  "question_explanation": "The question tests the candidate’s ability to determine which cation would not form a visible precipitate when aqueous NaOH is added too rapidly.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-06",
+    "topic_name": "Chemical reactions",
+    "subtopic_id": "O-CHEM-06.1",
+    "subtopic_name": "Physical and chemical changes",
+    "confidence": 0.68,
+    "evidence": [
+      "precipitate formation with NaOH",
+      "solubility behaviour of hydroxides"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Conceptual reasoning about solubility and precipitation kinetics",
+    "drivers": [
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 3,
+    "reasoning": "Standard question with no apparent extraction issues",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identify ions from precipitation behavior"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "NH4+ can form precipitates with NaOH",
+      "Ca2+ forms insoluble hydroxide"
+    ],
+    "keywords": [
+      "precipitate",
+      "NaOH",
+      "solubility",
+      "hydroxide",
+      "ion"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Calcium hydroxide is comparatively soluble and, when NaOH is added too quickly, the ion is unlikely to precipitate, so its presence would explain the absence of a precipitate.",
+    "solution_steps": [
+      "1. Identify hydroxide precipitation reactions for Al3+, Ca2+, NH4+ and Zn2+.\n2. Note Ksp values: Al(OH)3 (very low), Zn(OH)2 (low), Ca(OH)2 (moderately soluble) and NH4+ (no precipitation).\n3. Rapid addition of NaOH may not allow Ca(OH)2 to form a noticeable precipitate.\n4. Thus Ca2+ is the ion that could not have been present if no precipitate was observed."
+    ],
+    "option_explanations": {
+      "A": "Al3+ would form Al(OH)3 precipitate quickly—cannot explain no precipitate.",
+      "B": "Ca2+ forms Ca(OH)2; its moderate solubility and fast mixing could prevent a visible precipitate – consistent with the observation.",
+      "C": "NH4+ does not precipitate with NaOH, so its presence cannot explain the lack of precipitate but it also would not produce a precipitate to begin with.",
+      "D": "Zn2+ forms Zn(OH)2 precipitate—would be seen if present."
+    },
+    "answer_confidence": 0.55,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 4.0,
+          "matched_terms": [
+            "adding",
+            "al",
+            "aqueous",
+            "ca2",
+            "hydroxide",
+            "nh4",
+            "sodium",
+            "zn2"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.5",
+          "subtopic_name": "Identification of ions and gases",
+          "score": 1.5,
+          "matched_terms": [
+            "ca2",
+            "not",
+            "sodium"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 1.0,
+          "matched_terms": [
+            "aqueous",
+            "because"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 1.0,
+          "matched_terms": [
+            "aqueous",
+            "solution"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-04",
+          "topic_name": "Electrochemistry",
+          "subtopic_id": "O-CHEM-04.1",
+          "subtopic_name": "Electrolysis",
+          "score": 1.0,
+          "matched_terms": [
+            "aqueous",
+            "solution"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-12",
+      "subtopic_id": "O-CHEM-12.5",
+      "confidence": 0.78,
+      "second_choice_subtopic_id": "O-CHEM-12.4",
+      "second_choice_confidence": 0.22,
+      "uncertainty_reason": "Mark scheme indicates a different answer, but classification is based on content"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.1",
+      "confidence": 0.68,
+      "correct_option": "B",
+      "answer_confidence": 0.55
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "LOW_EXPERT_CLASSIFICATION_CONFIDENCE",
+        "LOW_EXPERT_ANSWER_CONFIDENCE",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": true,
+      "error": "adjudicator failed after 2 attempts: Model output did not contain a JSON object"
+    },
+    "audit_issues": [
+      "ADJUDICATOR_FAILED"
+    ]
+  }
+}

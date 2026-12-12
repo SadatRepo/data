@@ -1,0 +1,253 @@
+{
+  "question_id": "o_level.chemistry.5070.2022.w.12.q004",
+  "status": "ok",
+  "question_explanation": "The question tests the candidate’s ability to match the direction of transitions in a diagram of changes of state with the correct terminology (condensing, freezing, boiling, melting).",
+  "classified_topics": {
+    "topic_id": "O-CHEM-01",
+    "topic_name": "States of matter",
+    "subtopic_id": "O-CHEM-01.1",
+    "subtopic_name": "Solids, liquids and gases",
+    "confidence": 0.99,
+    "evidence": [
+      "diagram shows transitions gas↔liquid and liquid↔solid; table lists state changes"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Only a single diagram interpretation is required; no calculation or multi-step reasoning.",
+    "drivers": [
+      "diagram_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Fully extractable content, no ambiguity or missing context.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "graph_interpretation",
+      "table_interpretation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing freezing with melting; condensing with boiling"
+    ],
+    "keywords": [
+      "chain of states",
+      "condensing",
+      "freezing",
+      "boiling",
+      "melting"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "P represents a gas–liquid transition so the change is condensing; Q is liquid–solid so it is freezing; R is liquid–gas, so boiling; S is solid–liquid, so melting.",
+    "solution_steps": [
+      "Read the diagram to determine the type of transition for each point.",
+      "Match each point with the correct phase change term.",
+      "Choose the table row that lists these terms in order P–Q–R–S.",
+      "Select option B."
+    ],
+    "option_explanations": {
+      "A": "Pairs phases incorrectly – boiling and freezing are not both sandwiched correctly.",
+      "B": "Matches the diagram: condensing, then freezing, then boiling, then melting.",
+      "C": "Misplaces freezing and condensing – doesn't fit the diagram order.",
+      "D": "Invert many of the transitions – does not match the diagram."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "Option B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full question text and diagram visible.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Diagram clearly shows gas-liquid-solid transitions with labels P, Q, R, S.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 6.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-01",
+          "topic_name": "States of matter",
+          "subtopic_id": "O-CHEM-01.1",
+          "subtopic_name": "Solids, liquids and gases",
+          "score": 9.45,
+          "matched_terms": [
+            "boiling",
+            "changes",
+            "condensing",
+            "freezing",
+            "gases",
+            "liquids",
+            "melting",
+            "solids",
+            "state"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.5",
+          "subtopic_name": "Noble gases",
+          "score": 2.95,
+          "matched_terms": [
+            "gases",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 2.8,
+          "matched_terms": [
+            "gases",
+            "state",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.1",
+          "subtopic_name": "Physical and chemical changes",
+          "score": 2.65,
+          "matched_terms": [
+            "between",
+            "changes"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.5",
+          "subtopic_name": "Identification of ions and gases",
+          "score": 2.65,
+          "matched_terms": [
+            "gases",
+            "liquids"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram showing gas-liquid-solid transitions with labels P, Q, R, S indicating direction of change. Table lists options A-D for changes at P, Q, R, S.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full question text and diagram visible.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Diagram clearly shows gas-liquid-solid transitions with labels P, Q, R, S.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-01",
+      "subtopic_id": "O-CHEM-01.1",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-01",
+      "subtopic_id": "O-CHEM-01.1",
+      "confidence": 0.99,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

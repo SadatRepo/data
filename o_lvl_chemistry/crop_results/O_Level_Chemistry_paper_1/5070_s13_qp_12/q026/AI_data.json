@@ -1,0 +1,192 @@
+{
+  "question_id": "o_level.chemistry.5070.2013.s.12.q026",
+  "status": "ok",
+  "question_explanation": "Tests recall that the Sr2+ ion has the same electronic configuration as krypton, by removing two 5s electrons from neutral Sr.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-02",
+    "topic_name": "Atoms, elements and compounds",
+    "subtopic_id": "O-CHEM-02.2",
+    "subtopic_name": "Atomic structure and the Periodic Table",
+    "confidence": 0.99,
+    "evidence": [
+      "Electronic configuration of Sr2+ is identical to noble gas krypton"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Requires recall of electronic arrangements and basic ionization of Sr",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard recall question",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall electronic configuration of ions",
+      "Identify stable noble gas configurations"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Thinking Sr ion still has 5s² electrons",
+      "Confusing Sr with Ca"
+    ],
+    "keywords": [
+      "strontium",
+      "Sr2+",
+      "krypton",
+      "electronic configuration",
+      "noble gas"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Sr²⁺ loses its two 5s⁻ electrons, giving the noble-gas configuration [Kr] which is that of krypton.",
+    "solution_steps": [
+      "Write electronic configuration of neutral Sr (38): [Ar] 3d¹⁰ 4s² 4p⁶ 5s²",
+      "Remove 2 electrons from outermost 5s orbital to form Sr²⁺ → [Ar] 3d¹⁰ 4s² 4p⁶ = [Kr]",
+      "Recognise [Kr] is krypton",
+      "Thus the element whose neutral atom has the same configuration as Sr²⁺ is krypton."
+    ],
+    "option_explanations": {
+      "A": "Calcium has configuration [Ar]4s², not [Kr]",
+      "B": "Krypton has configuration [Kr] matching Sr²⁺",
+      "C": "Rubidium is [Kr]5s¹, not [Kr]",
+      "D": "Selenium is [Ar]3d¹⁰4s²4p⁴"
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 2.5,
+          "matched_terms": [
+            "configuration",
+            "electronic",
+            "element",
+            "ion",
+            "same"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.1",
+          "subtopic_name": "Arrangement of elements",
+          "score": 2.0,
+          "matched_terms": [
+            "configuration",
+            "electronic",
+            "element",
+            "same"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 1.5,
+          "matched_terms": [
+            "atom",
+            "configuration",
+            "electronic"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.4",
+          "subtopic_name": "Redox",
+          "score": 1.5,
+          "matched_terms": [
+            "element",
+            "ion",
+            "same"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.1",
+          "subtopic_name": "Formulae, functional groups and terminology",
+          "score": 1.5,
+          "matched_terms": [
+            "atom",
+            "not",
+            "same"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.2",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-CHEM-02.4",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.2",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

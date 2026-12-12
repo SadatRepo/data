@@ -1,0 +1,187 @@
+{
+  "question_id": "o_level.chemistry.5070.2007.w.1.q038",
+  "status": "ok",
+  "question_explanation": "The question asks which substance is obtained when a protein is hydrolysed.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-11",
+    "topic_name": "Organic chemistry",
+    "subtopic_id": "O-CHEM-11.8",
+    "subtopic_name": "Polymers",
+    "confidence": 0.92,
+    "alternate_topics": [],
+    "evidence": [
+      "Proteins are polymers (polyamides) composed of amino‑acid monomers linked by peptide (amide) bonds.",
+      "Hydrolysis of a polymer breaks the peptide bonds, releasing the constituent amino acids.",
+      "The Polymers subtopic covers polyamides and the breakdown of condensation polymers to their monomers."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The answer is a factual recall of the product of protein hydrolysis.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Straight‑forward recall question with a clear, unambiguous answer.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing the hydrolysis products with sugars or alcohols."
+    ],
+    "keywords": [
+      "protein",
+      "hydrolysis",
+      "amino acid",
+      "polymer",
+      "peptide bond"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Hydrolysis of proteins cleaves peptide bonds, yielding the constituent amino acids.",
+    "solution_steps": [
+      "Recognise that proteins are polymers of amino acids linked by peptide (amide) bonds.",
+      "Hydrolysis adds water to break each peptide bond.",
+      "The resulting monomers are the free amino acids."
+    ],
+    "option_explanations": {
+      "A": "Proteins do not break down to alcohols on hydrolysis.",
+      "B": "Amide bonds are present in proteins; they are broken, not formed.",
+      "C": "Correct – the monomer units released are amino acids.",
+      "D": "Proteins do not contain sugars that are released by hydrolysis."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.7",
+          "subtopic_name": "Carboxylic acids",
+          "score": 3.15,
+          "matched_terms": [
+            "acids",
+            "alcohols",
+            "produced"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.1",
+          "subtopic_name": "Characteristic properties of acids and bases",
+          "score": 2.8,
+          "matched_terms": [
+            "acids"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.6",
+          "subtopic_name": "Alcohols",
+          "score": 2.15,
+          "matched_terms": [
+            "alcohols"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.1",
+          "subtopic_name": "Formulae, functional groups and terminology",
+          "score": 1.5,
+          "matched_terms": [
+            "acids",
+            "alcohols",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.2",
+          "subtopic_name": "Naming organic compounds",
+          "score": 1.5,
+          "matched_terms": [
+            "acids",
+            "alcohols",
+            "present"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-11",
+      "subtopic_id": "O-CHEM-11.7",
+      "confidence": 0.85,
+      "second_choice_subtopic_id": "O-CHEM-11.1",
+      "second_choice_confidence": 0.15,
+      "uncertainty_reason": "Subtopic list does not explicitly include proteins; amino acids are a type of carboxylic acid"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.5",
+      "confidence": 0.95,
+      "correct_option": "C",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

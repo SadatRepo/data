@@ -1,0 +1,239 @@
+{
+  "question_id": "o_level.chemistry.5070.2007.s.1.q006",
+  "status": "ok",
+  "question_explanation": "Determine the number of protons, neutrons and electrons in the 2+ ion of the isotope ⁹⁰Sr.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-02",
+    "topic_name": "Atoms, elements and compounds",
+    "subtopic_id": "O-CHEM-02.2",
+    "subtopic_name": "Atomic structure and the Periodic Table",
+    "confidence": 0.97,
+    "alternate_topics": [
+      "O-CHEM-02.3"
+    ],
+    "evidence": [
+      "The question provides mass number (90), atomic number (38) and ion charge (+2) and asks for protons, neutrons and electrons.",
+      "Answer requires using the definitions of atomic number, mass number and ion charge – core concepts of atomic structure."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The task is a straightforward recall of definitions and a simple subtraction; no multi‑step reasoning required.",
+    "drivers": [
+      "recall",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is clear, the answer is unambiguous and the mark‑scheme matches the inferred solution.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Basic nuclear structure",
+      "Electron count for ions",
+      "Interpretation of isotope notation"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing the number of protons with neutrons",
+      "Forgetting to subtract the ion charge when counting electrons"
+    ],
+    "keywords": [
+      "atomic number",
+      "mass number",
+      "isotope",
+      "ion charge",
+      "electrons"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Protons equal the atomic number (38); neutrons = mass number – atomic number (90‑38 = 52); electrons = protons – charge (38‑2 = 36).",
+    "solution_steps": [
+      "Identify the atomic number Z from the notation: Z = 38 → 38 protons.",
+      "Calculate neutrons: mass number A = 90, so neutrons = A – Z = 90 – 38 = 52.",
+      "Determine electrons for a 2+ ion: neutral Sr has 38 electrons; losing two gives 38 – 2 = 36 electrons.",
+      "Match these values to the options; only option A fits."
+    ],
+    "option_explanations": {
+      "A": "38 protons, 52 neutrons, 36 electrons – matches the calculations.",
+      "B": "Electrons 38 correspond to the neutral atom, not the 2+ ion.",
+      "C": "Neutrons 90 would give a mass number of 128, which is incorrect.",
+      "D": "Protons 52 would be xenon, not strontium."
+    },
+    "answer_confidence": 0.98,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and table visible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.95,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 5.45,
+          "matched_terms": [
+            "electrons",
+            "neutrons",
+            "protons",
+            "structure",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 2.5,
+          "matched_terms": [
+            "electrons",
+            "ion",
+            "neutrons",
+            "protons",
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.1",
+          "subtopic_name": "Arrangement of elements",
+          "score": 1.15,
+          "matched_terms": [
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 1.0,
+          "matched_terms": [
+            "electrons",
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.7",
+          "subtopic_name": "Metallic bonding",
+          "score": 1.0,
+          "matched_terms": [
+            "electrons",
+            "structure"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table showing options A-D with columns for protons, neutrons, and electrons for the ion 90 38Sr 2+",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and table visible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.2",
+      "confidence": 0.78,
+      "second_choice_subtopic_id": "O-CHEM-02.3",
+      "second_choice_confidence": 0.22,
+      "uncertainty_reason": "question involves isotope but primarily tests atomic structure concepts"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.3",
+      "confidence": 0.95,
+      "correct_option": "A",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "question_id": "o_level.chemistry.5070.2011.w.12.q036",
+  "status": "ok",
+  "question_explanation": "The question tests the ability to balance a combustion reaction and deduce the hydrogen content of a hydrocarbon by matching element counts.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-03",
+    "topic_name": "Stoichiometry",
+    "subtopic_id": "O-CHEM-03.1",
+    "subtopic_name": "Formulae",
+    "confidence": 0.8925,
+    "evidence": [
+      "Elemental balance of the combustion equation",
+      "Hydrogen atoms correspond to H₂O coefficient",
+      "Coefficient of 5O₂ balances oxygen atoms"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires balancing equations and performing elemental accounting, but no complex calculations or data interpretation.",
+    "drivers": [
+      "conceptual",
+      "calculation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Answer is straightforward via standard stoichiometry knowledge; no urgent review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "elemental_balancing",
+      "stoichiometric_coefficient_determination"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "calculation",
+    "common_misconceptions": [
+      "Misinterpreting the coefficient of H₂O as directly giving hydrogen count; confusing the factor of 2 in H₂O."
+    ],
+    "keywords": [
+      "combustion",
+      "stoichiometry",
+      "hydrocarbon",
+      "C3Hy",
+      "H2O",
+      "oxygen_balancing"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Balancing gives 3C on each side ⇒ 3CO₂; O atoms: 5×2=10 on LHS; RHS: 6 from CO₂ plus y/2 from water → y/2=4 ⇒ y=8.",
+    "solution_steps": [
+      "Write balanced combustion: C3Hy + 5 O₂ → 3 CO₂ + (y/2) H₂O",
+      "Count carbon: 3=3 satisfied",
+      "Count oxygen: 5×2=10 on left; on right: 3×2 for CO₂ plus 1×(y/2) for H₂O → 6 + y/2 =10",
+      "Solve for y: y/2 =4 → y=8"
+    ],
+    "option_explanations": {
+      "A": "If the water coefficient were y, y would be 4. But the equation uses y/2, not y.",
+      "B": "Assumes same oxygen coefficient as carbon, leading to y=6 wrongly.",
+      "C": "Assumes water coefficient equals y, leading to y=7 incorrectly.",
+      "D": "Correctly solves the balanced equation, yielding y=8."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.3",
+          "subtopic_name": "Air quality and climate",
+          "score": 3.65,
+          "matched_terms": [
+            "air",
+            "carbon",
+            "dioxide",
+            "form"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.1",
+          "subtopic_name": "Water",
+          "score": 3.15,
+          "matched_terms": [
+            "carbon",
+            "not",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.4",
+          "subtopic_name": "Reactivity series",
+          "score": 1.5,
+          "matched_terms": [
+            "carbon",
+            "form",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.6",
+          "subtopic_name": "Extraction of metals",
+          "score": 1.5,
+          "matched_terms": [
+            "carbon",
+            "dioxide",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 1.0,
+          "matched_terms": [
+            "h2o",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.1",
+      "confidence": 0.7,
+      "second_choice_subtopic_id": "O-CHEM-03.2",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": "question involves stoichiometry but could fit either formulae or relative masses subtopics"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.1",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

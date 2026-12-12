@@ -1,0 +1,194 @@
+{
+  "question_id": "o_level.chemistry.5070.2017.w.11.q026",
+  "status": "warning",
+  "question_explanation": "The question asks which of the listed applications of sulphuric acid are correct: as battery acid, for making ammonia from ammonium salts, and for making fertilisers.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-07",
+    "topic_name": "Acids, bases and salts",
+    "subtopic_id": "O-CHEM-07.3",
+    "subtopic_name": "Preparation of salts",
+    "confidence": 0.9,
+    "alternate_topics": [],
+    "evidence": [
+      "Sulphuric acid is used in lead‑acid batteries (acid reacts with lead to form lead sulfate, a salt).",
+      "Sulphuric acid reacts with phosphate rocks to produce phosphoric acid and subsequently ammonium/sulfate fertilisers (salt preparation).",
+      "Sulphuric acid is not employed to produce ammonia from ammonium salts."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The candidate only needs to recall factual information about common industrial uses of sulphuric acid.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question is straightforward with a clear mark‑scheme answer; no urgent review required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "knowledge_of_acid_applications"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Sulphuric acid is used to make ammonia from ammonium salts"
+    ],
+    "keywords": [
+      "sulphuric acid",
+      "battery acid",
+      "fertiliser",
+      "ammonia",
+      "industrial uses"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Sulphuric acid is correctly used as battery acid and in fertiliser production, but it is not used to make ammonia from ammonium salts.",
+    "solution_steps": [
+      "Recall that lead‑acid batteries contain dilute sulphuric acid as the electrolyte.",
+      "Recall that many fertilisers (e.g., ammonium sulphate, super‑phosphate) are produced using sulphuric acid.",
+      "Recognise that ammonia is industrially produced by the Haber process (N₂ + 3H₂) and not by reacting sulphuric acid with ammonium salts.",
+      "Select the option that includes statements 1 and 3 only."
+    ],
+    "option_explanations": {
+      "A": "Includes statement 2, which is incorrect.",
+      "B": "Omits the correct fertiliser use (statement 3).",
+      "C": "Correctly includes battery acid (1) and fertiliser use (3) and excludes the false ammonia claim (2).",
+      "D": "Includes the incorrect ammonia claim (2) and omits the battery acid use (1)."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.3",
+          "subtopic_name": "Preparation of salts",
+          "score": 4.3,
+          "matched_terms": [
+            "acid",
+            "ammonium",
+            "present",
+            "salts"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.2",
+          "subtopic_name": "Fertilisers",
+          "score": 3.15,
+          "matched_terms": [
+            "ammonium",
+            "fertilisers",
+            "salts"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.1",
+          "subtopic_name": "Characteristic properties of acids and bases",
+          "score": 2.65,
+          "matched_terms": [
+            "acid",
+            "ammonium",
+            "salts",
+            "sulfuric"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.2",
+          "subtopic_name": "Uses of metals",
+          "score": 2.15,
+          "matched_terms": [
+            "uses"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.2",
+          "subtopic_name": "Acid-base titrations",
+          "score": 1.8,
+          "matched_terms": [
+            "acid"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "retrieval_fallback",
+      "failed": true,
+      "error": "fast_classifier failed after 2 attempts: Model output did not contain a JSON object",
+      "topic_id": "O-CHEM-07",
+      "subtopic_id": "O-CHEM-07.3",
+      "confidence": 0.0,
+      "second_choice_subtopic_id": "O-CHEM-10.2",
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": "hosted fast classifier failed"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-07",
+      "subtopic_id": "O-CHEM-07.1",
+      "confidence": 0.9,
+      "correct_option": "C",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "LOW_FAST_CLASSIFIER_CONFIDENCE",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "FAST_CLASSIFIER_FAILED"
+    ]
+  }
+}

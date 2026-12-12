@@ -1,0 +1,191 @@
+{
+  "question_id": "o_level.chemistry.5070.2008.w.1.q039",
+  "status": "ok",
+  "question_explanation": "Testing understanding of the sequence of events in eutrophication, a process involving increased nitrate, algal growth, oxygen depletion and plant death.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-10",
+    "topic_name": "Chemistry of the environment",
+    "subtopic_id": "O-CHEM-10.1",
+    "subtopic_name": "Water",
+    "confidence": 0.9695,
+    "evidence": [
+      "question stem mentions nitrate, algae, oxygen, aquatic plants",
+      "eutrophication process",
+      "environmental chemistry"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Single-step recall of the typical eutrophication order",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "No special flags or extraction issues detected",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "conceptual"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Assuming algae growth happens before nitrate increase",
+      "Mixing oxygen drop with plant death sequence"
+    ],
+    "keywords": [
+      "eutrophication",
+      "nitrate",
+      "algae",
+      "oxygen depletion",
+      "plant death"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Nitrate (nutrient) rises first, causing algal bloom, then decomposition of algae consumes dissolved oxygen leading to hypoxia and subsequent death of aquatic plants.",
+    "solution_steps": [
+      "Increase in nitrate concentration occurs due to nutrient input.",
+      "Algae grow rapidly in response to high nitrate.",
+      "Decomposition of excess algae consumes dissolved oxygen, causing hypoxia.",
+      "Aquatic plants die due to lack of oxygen."
+    ],
+    "option_explanations": {
+      "A": "Wrong: nitrate increase precedes algae growth, also plant death follows oxygen depletion.",
+      "B": "Wrong: suggests algae growth before nitrate increase and oxygen depletion before plant death in wrong order.",
+      "C": "Wrong: correct initial two steps but places plant death before oxygen depletion.",
+      "D": "Correct sequence: 2 → 1 → 4 → 3."
+    },
+    "answer_confidence": 0.98,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.7,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.1",
+          "subtopic_name": "Water",
+          "score": 2.5,
+          "matched_terms": [
+            "aquatic",
+            "dissolved",
+            "eutrophication",
+            "not",
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-04",
+          "topic_name": "Electrochemistry",
+          "subtopic_id": "O-CHEM-04.2",
+          "subtopic_name": "Hydrogen-oxygen fuel cells",
+          "score": 1.8,
+          "matched_terms": [
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-05",
+          "topic_name": "Chemical energetics",
+          "subtopic_id": "O-CHEM-05.1",
+          "subtopic_name": "Exothermic and endothermic reactions",
+          "score": 1.5,
+          "matched_terms": [
+            "decrease",
+            "during",
+            "increase"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.4",
+          "subtopic_name": "Redox",
+          "score": 1.5,
+          "matched_terms": [
+            "decrease",
+            "increase",
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 1.0,
+          "matched_terms": [
+            "concentration",
+            "during"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-10",
+      "subtopic_id": "O-CHEM-10.1",
+      "confidence": 0.92,
+      "second_choice_subtopic_id": "O-CHEM-10.2",
+      "second_choice_confidence": 0.65,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-10",
+      "subtopic_id": "O-CHEM-10.1",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

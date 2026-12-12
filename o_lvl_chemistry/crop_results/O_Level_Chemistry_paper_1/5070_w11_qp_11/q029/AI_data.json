@@ -1,0 +1,202 @@
+{
+  "question_id": "o_level.chemistry.5070.2011.w.11.q029",
+  "status": "ok",
+  "question_explanation": "The item asks students to select the chemical equation that represents a feasible redox displacement reaction, using knowledge of the metal reactivity series.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-06",
+    "topic_name": "Chemical reactions",
+    "subtopic_id": "O-CHEM-06.4",
+    "subtopic_name": "Redox",
+    "confidence": 0.97,
+    "alternate_topics": [],
+    "evidence": [
+      "displacement reactions involving metal oxides and metals",
+      "use of the reactivity series to decide if a redox reaction will occur",
+      "identifying oxidation and reduction of metals in the given equations"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires applying the reactivity series to decide which metal can reduce another metal oxide; a straightforward application of a memorised hierarchy.",
+    "drivers": [
+      "conceptual",
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard multiple‑choice question; no ambiguity or unusual context.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "apply reactivity series",
+      "recognise displacement reactions",
+      "understand redox changes in metal‑oxide reactions",
+      "interpret chemical equations"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming any metal can displace another from its oxide",
+      "Confusing the reducing ability of carbon with that of metals"
+    ],
+    "keywords": [
+      "reactivity series",
+      "metal oxide",
+      "displacement reaction",
+      "redox",
+      "Zn",
+      "Pb",
+      "Mg",
+      "Cu",
+      "hydrogen reduction"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Zinc is higher than lead in the reactivity series, so it can reduce PbO to Pb, forming ZnO.",
+    "solution_steps": [
+      "Identify the metals and their oxides in each equation.",
+      "Recall the reactivity series (Zn > Pb > Mg > Cu).",
+      "A metal higher in the series can reduce the oxide of a metal lower in the series.",
+      "Check each option: only Zn (higher) reducing PbO (lower) satisfies this condition."
+    ],
+    "option_explanations": {
+      "A": "Carbon cannot reduce MgO because magnesium is more reactive than carbon; the reaction is not spontaneous.",
+      "B": "Copper is less reactive than magnesium, so it cannot reduce MgO to Mg; the reaction will not occur.",
+      "C": "Zinc is more reactive than lead; it can displace lead from lead(II) oxide, giving ZnO and metallic Pb.",
+      "D": "Zinc oxide is very stable and is not reduced by hydrogen under normal conditions; the reaction is unlikely."
+    },
+    "answer_confidence": 0.98,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 2.65,
+          "matched_terms": [
+            "equation",
+            "reaction"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 2.0,
+          "matched_terms": [
+            "co2",
+            "h2",
+            "h2o",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.1",
+          "subtopic_name": "Formulae",
+          "score": 1.5,
+          "matched_terms": [
+            "equation",
+            "present",
+            "reaction"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.2",
+          "subtopic_name": "Oxides",
+          "score": 1.5,
+          "matched_terms": [
+            "co2",
+            "cuo",
+            "zno"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.3",
+          "subtopic_name": "Chromatography",
+          "score": 1.5,
+          "matched_terms": [
+            "equation",
+            "not",
+            "unknown"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.3",
+      "confidence": 0.6,
+      "second_choice_subtopic_id": "O-CHEM-06.2",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": "subtopic list does not include a dedicated displacement or redox subtopic"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.4",
+      "confidence": 0.92,
+      "correct_option": "C",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "LOW_FAST_CLASSIFIER_CONFIDENCE"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

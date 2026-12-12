@@ -1,0 +1,206 @@
+{
+  "question_id": "o_level.chemistry.5070.2015.w.11.q011",
+  "status": "ok",
+  "question_explanation": "Calculate the volume of dilute sulfuric acid needed to neutralise a given volume and concentration of sodium hydroxide solution using stoichiometry.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-03",
+    "topic_name": "Stoichiometry",
+    "subtopic_id": "O-CHEM-03.3",
+    "subtopic_name": "The mole and the Avogadro constant",
+    "confidence": 0.95,
+    "alternate_topics": [],
+    "evidence": [
+      "Balanced equation gives 2 mol NaOH : 1 mol H2SO4",
+      "Molarity used to convert volume of NaOH solution to moles",
+      "Mole concept (Avogadro constant) applied to find required volume of acid"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires two calculation steps: converting volume to moles using molarity, then applying the stoichiometric ratio to find moles of acid and converting back to volume.",
+    "drivers": [
+      "calculation",
+      "conceptual",
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard stoichiometry problem; no ambiguous wording or missing data.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "stoichiometry calculation",
+      "molarity to moles conversion",
+      "using balanced equations for neutralisation"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "calculation",
+    "common_misconceptions": [
+      "Using the reverse 1:2 stoichiometric ratio",
+      "Incorrectly converting cm³ to dm³",
+      "Confusing concentration with amount of substance"
+    ],
+    "keywords": [
+      "stoichiometry",
+      "mole",
+      "molarity",
+      "neutralisation",
+      "NaOH",
+      "H2SO4",
+      "balanced equation"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "2 mol NaOH react with 1 mol H₂SO₄; 0.100 mol NaOH requires 0.050 mol H₂SO₄, which at 1.0 M corresponds to 50 cm³.",
+    "solution_steps": [
+      "Calculate moles of NaOH: 100 cm³ = 0.100 dm³; n(NaOH) = 0.100 dm³ × 1.0 mol dm⁻³ = 0.100 mol.",
+      "Use stoichiometric ratio 2 NaOH : 1 H₂SO₄ → n(H₂SO₄) = 0.100 mol ÷ 2 = 0.050 mol.",
+      "Convert moles of H₂SO₄ to volume using its concentration (1.0 mol dm⁻³): V = n/c = 0.050 mol ÷ 1.0 mol dm⁻³ = 0.050 dm³ = 50 cm³."
+    ],
+    "option_explanations": {
+      "A": "50 cm³ of 2.0 M acid gives 0.100 mol acid – twice the amount needed.",
+      "B": "100 cm³ of 1.0 M acid gives 0.100 mol acid – twice the amount needed.",
+      "C": "25 cm³ of 0.5 M acid gives 0.0125 mol acid – far less than required.",
+      "D": "Correct: 0.050 mol acid at 1.0 M requires 50 cm³."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.1",
+          "subtopic_name": "Characteristic properties of acids and bases",
+          "score": 2.5,
+          "matched_terms": [
+            "acid",
+            "aq",
+            "aqueous",
+            "neutralisation",
+            "sulfuric"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 2.5,
+          "matched_terms": [
+            "acid",
+            "aqueous",
+            "dilute",
+            "hydroxide",
+            "sodium"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 2.0,
+          "matched_terms": [
+            "aqueous",
+            "cm3",
+            "dm3",
+            "mol"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.4",
+          "subtopic_name": "Reactivity series",
+          "score": 2.0,
+          "matched_terms": [
+            "acid",
+            "aqueous",
+            "dilute",
+            "sodium"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.8",
+          "subtopic_name": "Polymers",
+          "score": 2.0,
+          "matched_terms": [
+            "acid",
+            "not",
+            "represents",
+            "required"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-07",
+      "subtopic_id": "O-CHEM-07.1",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-CHEM-07.3",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.1",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

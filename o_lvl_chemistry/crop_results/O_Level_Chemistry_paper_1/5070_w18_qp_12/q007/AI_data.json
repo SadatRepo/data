@@ -1,0 +1,234 @@
+{
+  "question_id": "o_level.chemistry.5070.2018.w.12.q007",
+  "status": "ok",
+  "question_explanation": "The question assesses the ability to determine a valid ionic compound from given element options and a stoichiometric ratio, based on charge balance.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-02",
+    "topic_name": "Atoms, elements and compounds",
+    "subtopic_id": "O-CHEM-02.4",
+    "subtopic_name": "Ions and ionic bonds",
+    "confidence": 0.99,
+    "evidence": [
+      "Ionic compound balanced charge requires calcium +2 net charge with two chloride -1 ions"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "No calculation required, simple application of ionic charge balance.",
+    "drivers": [
+      "conceptual",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "No errors detected, low likelihood of human review required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identify ion types",
+      "understand ionic bonding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming oxide can produce a 2+ cation with 2 Y atoms",
+      "Ignoring charge balance"
+    ],
+    "keywords": [
+      "ionic compound",
+      "charge balance",
+      "calcium",
+      "sodium",
+      "chlorine",
+      "oxygen"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Charge balance: 1 Ca²⁺ + 2 Cl⁻ gives a neutral compound CaCl₂.",
+    "solution_steps": [
+      "Identify oxidation states of candidate elements.",
+      "Determine required charge for X to balance 2 Y atoms.",
+      "Only Ca with Cl gives the correct 1:2 ratio."
+    ],
+    "option_explanations": {
+      "A": "Calcium gives +2; chlorine gives -1, giving CaCl₂.",
+      "B": "Calcium +2 with two O²⁻ would give CaO₂, not a stable ionic compound (charge imbalance).",
+      "C": "Sodium +1 with two Cl⁻ would give NaCl₂ which is not balanced (net -1).",
+      "D": "Sodium +1 with two O²⁻ gives NaO₂, charge imbalance and not stable."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full table and question text visible",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.05,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 4.3,
+          "matched_terms": [
+            "atoms",
+            "element",
+            "elements",
+            "ion",
+            "ionic",
+            "positive"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 4.25,
+          "matched_terms": [
+            "atom",
+            "atoms",
+            "elements",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.1",
+          "subtopic_name": "Arrangement of elements",
+          "score": 3.8,
+          "matched_terms": [
+            "element",
+            "elements",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.1",
+          "subtopic_name": "Elements, compounds and mixtures",
+          "score": 3.6,
+          "matched_terms": [
+            "atoms",
+            "elements"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.4",
+          "subtopic_name": "Transition elements",
+          "score": 3.45,
+          "matched_terms": [
+            "elements",
+            "form",
+            "table"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "A table with columns X and Y, rows A-D listing element pairs (calcium/chlorine, calcium/oxygen, sodium/chlorine, sodium/oxygen)",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full table and question text visible",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.4",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-02.2",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.4",
+      "confidence": 0.99,
+      "correct_option": "A",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

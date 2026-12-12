@@ -1,0 +1,254 @@
+{
+  "question_id": "o_level.chemistry.5070.2024.s.11.q020",
+  "status": "ok",
+  "question_explanation": "Identify the process, starting material, and air component used in the industrial synthesis of ammonia from a given flowchart.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-06",
+    "topic_name": "Chemical reactions",
+    "subtopic_id": "O-CHEM-06.1",
+    "subtopic_name": "Physical and chemical changes",
+    "confidence": 0.9565,
+    "evidence": [
+      "Flowchart describes conversion of long-chain alkanes into hydrogen via cracking, air providing nitrogen; process and substances matching option A"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires interpretation of a simple flowchart, matching labels to options; no calculations required.",
+    "drivers": [
+      "diagram_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Correct answer provided in mark scheme; no evident issues",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "definition",
+    "common_misconceptions": [
+      "confusing cracking with catalytic cracking",
+      "mistaking nitrogen with oxygen",
+      "thinking ammonia synthesis is a redox reaction"
+    ],
+    "keywords": [
+      "ammonia",
+      "cracking",
+      "long-chain alkanes",
+      "nitrogen",
+      "air",
+      "hydrogen"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The flowchart shows air as the source of nitrogen (substance 2) and long‑chain alkanes undergo cracking to give hydrogen (process X); hydrogen then reacts with nitrogen to form ammonia – exactly as in option A.",
+    "solution_steps": [
+      "Identify substance 2 as the gas from air – nitrogen.",
+      "Determine process X: conversion of long‑chain alkanes to hydrogen – cracking.",
+      "Confirm substance 1 is the starting material for cracking – long‑chain alkanes.",
+      "Match these to the options: only option A lists cracking, long‑chain alkanes and nitrogen."
+    ],
+    "option_explanations": {
+      "A": "Correct – matches flowchart description.",
+      "B": "Wrong – alkenes would not be the feedstock for cracking to hydrogen; nitrogen is not oxygen.",
+      "C": "Wrong – fractional distillation does not produce hydrogen from alkanes.",
+      "D": "Wrong – water‐gas shift or cracking, but nitrogen cannot be obtained by distillation."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and diagram visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete flowchart diagram visible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.3,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.3",
+          "subtopic_name": "Reversible reactions and equilibrium",
+          "score": 3.45,
+          "matched_terms": [
+            "oxygen",
+            "process",
+            "reactions"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 3.15,
+          "matched_terms": [
+            "ammonia",
+            "formation",
+            "process",
+            "reactions",
+            "some"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.5",
+          "subtopic_name": "Alkenes",
+          "score": 3.15,
+          "matched_terms": [
+            "alkenes",
+            "cracking",
+            "reactions"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-05",
+          "topic_name": "Chemical energetics",
+          "subtopic_id": "O-CHEM-05.1",
+          "subtopic_name": "Exothermic and endothermic reactions",
+          "score": 2.65,
+          "matched_terms": [
+            "process",
+            "reactions"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.4",
+          "subtopic_name": "Redox",
+          "score": 2.15,
+          "matched_terms": [
+            "oxygen",
+            "reactions",
+            "substance"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Flowchart showing air -> substance 2, substance 1 ->(process X)-> hydrogen, and substance 2 + hydrogen -> ammonia. Table with options A-D for process X, substance 1, substance 2.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and diagram visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete flowchart diagram visible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.1",
+      "confidence": 0.92,
+      "second_choice_subtopic_id": "O-CHEM-06.3",
+      "second_choice_confidence": 0.08,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.1",
+      "confidence": 0.93,
+      "correct_option": "A",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

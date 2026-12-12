@@ -1,0 +1,184 @@
+{
+  "question_id": "o_level.chemistry.5070.2024.s.12.q007",
+  "status": "ok",
+  "question_explanation": "Tests recall of the chemical formula for the ionic compound zinc oxide.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-03",
+    "topic_name": "Stoichiometry",
+    "subtopic_id": "O-CHEM-03.1",
+    "subtopic_name": "Formulae",
+    "confidence": 0.96,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks for the chemical formula of an ionic compound (zinc oxide).",
+      "Syllabus O-CHEM-03.1 explicitly requires stating the formulae of elements and compounds."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The answer is a single factual recall of a common ionic formula.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is straightforward with no ambiguity or special context.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall formula of common ionic compounds"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing ZnO with Zn2O or ZnO2 due to incorrect oxidation‑state reasoning"
+    ],
+    "keywords": [
+      "zinc",
+      "oxide",
+      "ionic compound",
+      "formula"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Zinc forms a +2 ion and oxygen a –2 ion; they combine in a 1:1 ratio giving ZnO.",
+    "solution_steps": [
+      "Identify oxidation states: Zn = +2, O = –2.",
+      "Set the ratio of Zn to O so that total charge is zero: 1 Zn2+ + 1 O2‑.",
+      "Write the neutral formula: ZnO."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – Zn2O would require O to have a –4 charge, which is not possible.",
+      "B": "Correct – 1 Zn2+ balances 1 O2‑, giving ZnO.",
+      "C": "Incorrect – Zn2O3 would need Zn in a +3 state, which zinc does not exhibit.",
+      "D": "Incorrect – ZnO2 would imply Zn4+ and O‑, both unrealistic."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "ZnO"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.1",
+          "subtopic_name": "Formulae",
+          "score": 1.0,
+          "matched_terms": [
+            "formula",
+            "present"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.4",
+          "subtopic_name": "Reactivity series",
+          "score": 1.0,
+          "matched_terms": [
+            "oxide",
+            "zinc"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.5",
+          "subtopic_name": "Corrosion of metals",
+          "score": 1.0,
+          "matched_terms": [
+            "oxide",
+            "zinc"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.6",
+          "subtopic_name": "Extraction of metals",
+          "score": 1.0,
+          "matched_terms": [
+            "not",
+            "oxide"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.1",
+          "subtopic_name": "Formulae, functional groups and terminology",
+          "score": 1.0,
+          "matched_terms": [
+            "formula",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-02.5",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.1",
+      "confidence": 0.98,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "question_id": "o_level.chemistry.5070.2005.w.1.q010",
+  "status": "ok",
+  "question_explanation": "Match four substances to their described electrical conductivity behaviours (non‑conducting, aqueous‑only, solid + molten, molten + aqueous).",
+  "classified_topics": {
+    "topic_id": "O-CHEM-09",
+    "topic_name": "Metals",
+    "subtopic_id": "O-CHEM-09.1",
+    "subtopic_name": "Properties of metals",
+    "confidence": 0.9,
+    "alternate_topics": [],
+    "evidence": [
+      "Electrical conductivity of metals (Pb) in solid and molten states",
+      "Electrical conductivity of ionic compound (NaCl) in molten and aqueous states",
+      "Electrical conductivity of molecular acid (HCl) only in aqueous solution",
+      "Non‑conductivity of non‑metallic covalent solid (S) in all states"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires recalling the conductivity characteristics of a metal, an ionic salt, a molecular acid and a non‑metal, and correctly mapping them to the given properties.",
+    "drivers": [
+      "recall",
+      "table_interpretation",
+      "data_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Straight‑forward factual recall with a table; low risk of mis‑interpretation.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "data interpretation"
+    ],
+    "cognitive_level": "analysis",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Thinking HCl conducts as a solid",
+      "Assuming sulphur conducts when molten"
+    ],
+    "keywords": [
+      "electrical conductivity",
+      "metal",
+      "ionic compound",
+      "covalent compound",
+      "non‑metal"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "W is non‑conducting → S; X conducts only in aqueous solution → HCl; Y conducts as solid and molten → Pb; Z conducts in molten and aqueous → NaCl.",
+    "solution_steps": [
+      "Identify the substance that never conducts electricity: sulphur (S).",
+      "Identify the substance that conducts only when dissolved in water: hydrochloric acid (HCl).",
+      "Identify the substance that conducts as a solid metal and when molten: lead (Pb).",
+      "Identify the substance that conducts when molten and when dissolved: sodium chloride (NaCl).",
+      "Match these to W, X, Y, Z respectively."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – assigns HCl to a non‑conductor and S to a molten conductor.",
+      "B": "Incorrect – swaps the positions of HCl and NaCl.",
+      "C": "Correct – matches S, HCl, Pb, NaCl to W, X, Y, Z as explained.",
+      "D": "Incorrect – places NaCl in the non‑conducting position and swaps S and HCl."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and tables visible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.2,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.1",
+          "subtopic_name": "Characteristic properties of acids and bases",
+          "score": 3.65,
+          "matched_terms": [
+            "aqueous",
+            "hcl",
+            "properties",
+            "solution"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.3",
+          "subtopic_name": "Group VII properties",
+          "score": 3.45,
+          "matched_terms": [
+            "properties",
+            "solid",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.2",
+          "subtopic_name": "Group I properties",
+          "score": 2.95,
+          "matched_terms": [
+            "properties",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.1",
+          "subtopic_name": "Properties of metals",
+          "score": 2.65,
+          "matched_terms": [
+            "electrical",
+            "properties"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 2.5,
+          "matched_terms": [
+            "aqueous",
+            "electrical",
+            "molten",
+            "properties",
+            "solid"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Two tables: one listing electrical properties for substances W, X, Y, Z; the other listing multiple choice options A-D with substances for W, X, Y, Z.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and tables visible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-09",
+      "subtopic_id": "O-CHEM-09.1",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.1",
+      "confidence": 0.8,
+      "correct_option": "C",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

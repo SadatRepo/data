@@ -1,0 +1,254 @@
+{
+  "question_id": "o_level.chemistry.5070.2016.w.11.q009",
+  "status": "ok",
+  "question_explanation": "The question tests the candidate’s knowledge of how the rate of diffusion of gases depends on their molar masses, applying Graham’s law to rank four gases from slowest to fastest diffusion.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-01",
+    "topic_name": "States of matter",
+    "subtopic_id": "O-CHEM-01.2",
+    "subtopic_name": "Diffusion",
+    "confidence": 0.99,
+    "evidence": [
+      "The question asks for the rate of diffusion of four gases",
+      "Diffusion rates are governed by Graham’s law, which involves molar mass"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires recalling Graham’s law and ordering gases by molar mass, a standard conceptual question.",
+    "drivers": [
+      "recall",
+      "conceptual",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard question; no immediate red flags.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "application"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing diffusion with effusion",
+      "assuming heavier gases diffuse faster"
+    ],
+    "keywords": [
+      "diffusion",
+      "Graham’s law",
+      "molar mass"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Rate of diffusion ∝1/√(molar mass) – the lightest gas diffuses fastest, the heaviest slowest.",
+    "solution_steps": [
+      "Calculate approximate molar masses: CH4=16 g/mol, NH3=17 g/mol, N2=28 g/mol, CO2=44 g/mol.",
+      "Rank by increasing mass: CH4<NH3<N2<CO2.",
+      "Invert for diffusion rate: CO2 slowest, then N2, then NH3, then CH4 fastest.",
+      "Thus slowest–fastest sequence is 3,4,2,1 (option C)."
+    ],
+    "option_explanations": {
+      "A": "Incorrect ordering – places CH4 as slowest and CO2 fastest.",
+      "B": "Incorrect – places NH3 as slowest.",
+      "C": "Correct – follows Graham’s law.",
+      "D": "Incorrect – places CO2 fastest."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full question text and table visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "List of gases visible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 3.65,
+          "matched_terms": [
+            "gases",
+            "pressure",
+            "rate",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-01",
+          "topic_name": "States of matter",
+          "subtopic_id": "O-CHEM-01.1",
+          "subtopic_name": "Solids, liquids and gases",
+          "score": 3.15,
+          "matched_terms": [
+            "gases",
+            "pressure",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-01",
+          "topic_name": "States of matter",
+          "subtopic_id": "O-CHEM-01.2",
+          "subtopic_name": "Diffusion",
+          "score": 3.15,
+          "matched_terms": [
+            "diffusion",
+            "gases",
+            "rate"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 3.0,
+          "matched_terms": [
+            "dm3",
+            "gases",
+            "mol",
+            "pressure",
+            "room",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.5",
+          "subtopic_name": "Noble gases",
+          "score": 2.95,
+          "matched_terms": [
+            "gases",
+            "table"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Question text and a table of options (A-D) showing the order of gases from slowest to fastest diffusion.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full question text and table visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "List of gases visible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-01",
+      "subtopic_id": "O-CHEM-01.2",
+      "confidence": 0.98,
+      "second_choice_subtopic_id": "O-CHEM-01.1",
+      "second_choice_confidence": 0.45,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-01",
+      "subtopic_id": "O-CHEM-01.2",
+      "confidence": 0.99,
+      "correct_option": "C",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

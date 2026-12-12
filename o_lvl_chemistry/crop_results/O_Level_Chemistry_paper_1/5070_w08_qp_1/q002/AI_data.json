@@ -1,0 +1,196 @@
+{
+  "question_id": "o_level.chemistry.5070.2008.w.1.q002",
+  "status": "ok",
+  "question_explanation": "Determines the most appropriate laboratory technique to separate a solid, insoluble material (charcoal) from an inorganic salt (sodium chloride).",
+  "classified_topics": {
+    "topic_id": "O-CHEM-12",
+    "topic_name": "Experimental techniques and chemical analysis",
+    "subtopic_id": "O-CHEM-12.4",
+    "subtopic_name": "Separation and purification",
+    "confidence": 0.99,
+    "evidence": [
+      "Solubility of NaCl in water",
+      "Filtration of insoluble charcoal"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Conceptual understanding of basic separation procedure (washing and filtration).",
+    "drivers": [
+      "recall",
+      "practical_skill"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Correct answer confirmed by mark scheme, no conflict.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Separation techniques",
+      "Washing",
+      "Filtration"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "procedure",
+    "common_misconceptions": [
+      "Believing heating or distillation will separate the two substances"
+    ],
+    "keywords": [
+      "charcoal",
+      "sodium chloride",
+      "filtration",
+      "washing",
+      "solubility"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Sweeping the mixture with water dissolves the sodium chloride, leaving the insoluble charcoal to be separated by filtration.",
+    "solution_steps": [
+      "Add small amount of water to mixture.",
+      "Shake to dissolve NaCl.",
+      "Filter to collect charcoal residue."
+    ],
+    "option_explanations": {
+      "A": "Chromatography is unsuitable for solid–solid separation and would not separate NaCl from charcoal.",
+      "B": "Correct – washing with water dissolves the soluble NaCl while leaving the insoluble charcoal for filtration.",
+      "C": "Heating would not separate the components and may pyrolyze or alter the charcoal.",
+      "D": "Distillation requires volatile components; neither charcoal nor NaCl is volatile under these conditions."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.1",
+          "subtopic_name": "Water",
+          "score": 4.15,
+          "matched_terms": [
+            "chloride",
+            "filtration",
+            "not",
+            "used",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.3",
+          "subtopic_name": "Chromatography",
+          "score": 3.65,
+          "matched_terms": [
+            "chromatography",
+            "not",
+            "unknown",
+            "used"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.3",
+          "subtopic_name": "Fuels",
+          "score": 2.0,
+          "matched_terms": [
+            "distillation",
+            "heating",
+            "mixture",
+            "used"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.1",
+          "subtopic_name": "Experimental design",
+          "score": 2.0,
+          "matched_terms": [
+            "after",
+            "distillation",
+            "filtration",
+            "mixture"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 2.0,
+          "matched_terms": [
+            "chloride",
+            "distillation",
+            "filtration",
+            "sodium"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-12",
+      "subtopic_id": "O-CHEM-12.4",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-12",
+      "subtopic_id": "O-CHEM-12.4",
+      "confidence": 0.99,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

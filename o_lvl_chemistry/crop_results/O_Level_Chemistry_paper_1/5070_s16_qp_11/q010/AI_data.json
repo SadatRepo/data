@@ -1,0 +1,195 @@
+{
+  "question_id": "o_level.chemistry.5070.2016.s.11.q010",
+  "status": "warning",
+  "question_explanation": "The item tests recall of the correct industrial uses of sulfuric acid among four statements.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-07",
+    "topic_name": "Acids, bases and salts",
+    "subtopic_id": "O-CHEM-07.1",
+    "subtopic_name": "Characteristic properties of acids and bases",
+    "confidence": 0.96,
+    "alternate_topics": [],
+    "evidence": [
+      "Sulfuric acid is a common strong acid used in industry and preservation; knowledge of its applications is factual recall.",
+      "The question asks for correct industrial uses of sulfuric acid, which falls under knowledge of acid properties and applications covered by O-CHEM-07.1."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Answering requires straightforward factual recall of common uses of sulfuric acid; no calculation or reasoning is needed.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is unambiguous, answer is clearly provided in the mark scheme, and no further review is required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Belief that sulfuric acid is used as a food preservative in canned foods",
+      "Assuming sulfuric acid itself is a fertiliser"
+    ],
+    "keywords": [
+      "sulfuric acid",
+      "bleach",
+      "detergents",
+      "fertiliser"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Only the use of sulfuric acid as a raw material in detergent manufacture is correct.",
+    "solution_steps": [
+      "Examine each listed use of sulfuric acid:",
+      "1. Bleach in wood‑pulp manufacture – not a common use; other chemicals (e.g., chlorine) are used.",
+      "2. Food preservative in tinned foods – sulfuric acid is not used for preservation in cans.",
+      "3. Raw material in detergent manufacture – sulfuric acid is widely used to produce surfactants and other detergent components.",
+      "4. Fertiliser – sulfuric acid itself is not applied as a fertiliser, though it is used to produce some fertilisers, but the acid alone is not a fertiliser.",
+      "Only statement 3 is correct, so the answer is option D (3 only)."
+    ],
+    "option_explanations": {
+      "A": "Includes statement 1, which is incorrect; therefore A is wrong.",
+      "B": "Both statements 2 and 4 are incorrect; therefore B is wrong.",
+      "C": "Statement 2 is incorrect; therefore C is wrong.",
+      "D": "Only statement 3 is correct; therefore D is the correct answer."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.2",
+          "subtopic_name": "Uses of metals",
+          "score": 3.15,
+          "matched_terms": [
+            "food",
+            "manufacture",
+            "uses"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.2",
+          "subtopic_name": "Acid-base titrations",
+          "score": 1.8,
+          "matched_terms": [
+            "acid"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.1",
+          "subtopic_name": "Characteristic properties of acids and bases",
+          "score": 1.5,
+          "matched_terms": [
+            "acid",
+            "paper",
+            "sulfuric"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.5",
+          "subtopic_name": "Alkenes",
+          "score": 1.5,
+          "matched_terms": [
+            "acid",
+            "manufacture",
+            "only"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.6",
+          "subtopic_name": "Alcohols",
+          "score": 1.5,
+          "matched_terms": [
+            "acid",
+            "manufacture",
+            "uses"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "retrieval_fallback",
+      "failed": true,
+      "error": "fast_classifier failed after 2 attempts: NVIDIA response did not contain choices[0].message.content",
+      "topic_id": "O-CHEM-09",
+      "subtopic_id": "O-CHEM-09.2",
+      "confidence": 0.0,
+      "second_choice_subtopic_id": "O-CHEM-12.2",
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": "hosted fast classifier failed"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-07",
+      "subtopic_id": "O-CHEM-07.1",
+      "confidence": 0.96,
+      "correct_option": "D",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "LOW_FAST_CLASSIFIER_CONFIDENCE",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "FAST_CLASSIFIER_FAILED"
+    ]
+  }
+}

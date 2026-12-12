@@ -1,0 +1,206 @@
+{
+  "question_id": "o_level.chemistry.5070.2025.w.12.q012",
+  "status": "ok",
+  "question_explanation": "Tests a student’s understanding of when chemical reactions release or absorb heat and how that affects surrounding temperature.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-05",
+    "topic_name": "Chemical energetics",
+    "subtopic_id": "O-CHEM-05.1",
+    "subtopic_name": "Exothermic and endothermic reactions",
+    "confidence": 0.99,
+    "evidence": [
+      "Enthalpy change ΔH",
+      "exothermic reactions release heat",
+      "activation energy misunderstanding"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Conceptual reasoning about energy changes",
+    "drivers": [
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Standard question with clear answer",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "All reactions with equal bond breaking/forming have ΔH=0",
+      "Combustion can be endothermic",
+      "Activation energy is only collision energy"
+    ],
+    "keywords": [
+      "enthalpy",
+      "ΔH",
+      "exothermic",
+      "endothermic",
+      "combustion",
+      "activation energy"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "In exothermic reactions heat is released; surrounding temperature increases.",
+    "solution_steps": [
+      "Evaluate each statement: A – not always zero ΔH; B – combustion is always exothermic; C – exothermic releases heat, rises temp; D – activation energy is barrier, not mere collision energy."
+    ],
+    "option_explanations": {
+      "A": "Bonds broken equals bonds formed does not guarantee ΔH=0 because bond energies can differ.",
+      "B": "Combustion reactions release heat; they are exothermic by definition.",
+      "C": "Correct – exothermic reactions transfer energy to surroundings, raising its temperature.",
+      "D": "Activation energy is the energy required to reach transition state, not merely to collide."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 4.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-05",
+          "topic_name": "Chemical energetics",
+          "subtopic_id": "O-CHEM-05.1",
+          "subtopic_name": "Exothermic and endothermic reactions",
+          "score": 12.45,
+          "matched_terms": [
+            "activation",
+            "change",
+            "ea",
+            "endothermic",
+            "energy",
+            "enthalpy",
+            "exothermic",
+            "minimum",
+            "must",
+            "particles"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 7.8,
+          "matched_terms": [
+            "activation",
+            "can",
+            "change",
+            "ea",
+            "energy",
+            "increases",
+            "number",
+            "particles",
+            "reaction",
+            "reactions"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 3.15,
+          "matched_terms": [
+            "bonds",
+            "formed",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.1",
+          "subtopic_name": "Arrangement of elements",
+          "score": 3.0,
+          "matched_terms": [
+            "about",
+            "can",
+            "change",
+            "formed",
+            "number",
+            "order"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.3",
+          "subtopic_name": "Reversible reactions and equilibrium",
+          "score": 2.95,
+          "matched_terms": [
+            "reaction",
+            "reactions"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-05",
+      "subtopic_id": "O-CHEM-05.1",
+      "confidence": 0.97,
+      "second_choice_subtopic_id": "O-CHEM-06.2",
+      "second_choice_confidence": 0.73,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-05",
+      "subtopic_id": "O-CHEM-05.1",
+      "confidence": 1,
+      "correct_option": "C",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

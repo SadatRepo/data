@@ -1,0 +1,254 @@
+{
+  "question_id": "o_level.chemistry.5070.2017.w.11.q030",
+  "status": "ok",
+  "question_explanation": "This question tests the candidate’s knowledge of which solid materials conduct electricity, assessing awareness that metals (brass, zinc) are good conductors whereas a polymer (nylon) is an insulator.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-09",
+    "topic_name": "Metals",
+    "subtopic_id": "O-CHEM-09.1",
+    "subtopic_name": "Properties of metals",
+    "confidence": 0.99,
+    "evidence": [
+      "Metallic conductivity of brass and zinc.\nNylon is a non-conducting polymer.\nBulb lights when circuit completed.\nTherefore only metal strips conduct."
+    ],
+    "alternate_topics": []
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Simple recall of property that metals conduct while certain plastics do not.",
+    "drivers": [
+      "recall",
+      "conceptual",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "No ambiguity or technical difficulty; automated solution is expected to be correct.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identify conductors among solids"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "believing nylon is a conductor",
+      "confusing brass with a non-conductor"
+    ],
+    "keywords": [
+      "conduction",
+      "brass",
+      "zinc",
+      "nylon",
+      "bulb",
+      "battery"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Only metals conduct; nylon is an insulator.",
+    "solution_steps": [
+      "1. Recognise that a bulb lights only if a complete circuit is provided.",
+      "2. Determine which strips (brass, nylon, zinc) are good conductors.",
+      "3. Note brass and zinc are metals and conduct, nylon does not.",
+      "4. Conclude the bulb lights for brass and zinc only."
+    ],
+    "option_explanations": {
+      "A": "All three conduct – incorrect, nylon is an insulator.",
+      "B": "Brass and nylon only – incorrect, nylon does not conduct.",
+      "C": "Nylon and zinc only – incorrect, nylon is an insulator.",
+      "D": "Zinc and brass only – correct, both conduct."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete diagram and text visible"
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Diagram matches question image content"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.3",
+          "subtopic_name": "Fuels",
+          "score": 2.3,
+          "matched_terms": [
+            "chemistry",
+            "into",
+            "only",
+            "used"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.1",
+          "subtopic_name": "Water",
+          "score": 2.15,
+          "matched_terms": [
+            "chemistry",
+            "test",
+            "used"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.5",
+          "subtopic_name": "Alkenes",
+          "score": 1.8,
+          "matched_terms": [
+            "chemistry",
+            "only",
+            "test"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.8",
+          "subtopic_name": "Polymers",
+          "score": 1.8,
+          "matched_terms": [
+            "chemistry",
+            "into",
+            "nylon"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 1.5,
+          "matched_terms": [
+            "conductivity",
+            "electrical",
+            "solid"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Circuit diagram with battery, bulb, and strip of solid material; options A-D listed below",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete diagram and text visible"
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Diagram matches question image content"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-09",
+      "subtopic_id": "O-CHEM-09.1",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-CHEM-09.3",
+      "second_choice_confidence": 0.2,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-09",
+      "subtopic_id": "O-CHEM-09.1",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

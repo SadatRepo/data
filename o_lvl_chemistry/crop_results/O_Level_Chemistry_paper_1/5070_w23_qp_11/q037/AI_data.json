@@ -1,0 +1,256 @@
+{
+  "question_id": "o_level.chemistry.5070.2023.w.11.q037",
+  "status": "ok",
+  "question_explanation": "The question requires students to write the correctly balanced chemical equation for the complete combustion of glycerol, an alcohol with three –OH groups.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-11",
+    "topic_name": "Organic chemistry",
+    "subtopic_id": "O-CHEM-11.6",
+    "subtopic_name": "Alcohols",
+    "confidence": 0.95,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks for the combustion equation of glycerol, an alcohol.",
+      "Syllabus O-CHEM-11.6 explicitly requires describing the combustion of alcohols."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Balancing a combustion equation involves counting atoms and solving for the correct coefficient of O₂; a single‑step calculation but requires correct stoichiometric reasoning.",
+    "drivers": [
+      "calculation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard O‑Level exam question; no special review needed beyond verification of answer.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "balance chemical equations",
+      "identify combustion of alcohols"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "procedure",
+    "common_misconceptions": [
+      "Using an incorrect coefficient for O₂ (e.g., 5 instead of 7).",
+      "Omitting water as a product or writing H₂ gas instead of H₂O.",
+      "Using the wrong molecular formula for glycerol."
+    ],
+    "keywords": [
+      "glycerol",
+      "combustion",
+      "alcohol",
+      "redox",
+      "balanced equation"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Option C correctly balances carbon, hydrogen and oxygen atoms for the complete combustion of glycerol.",
+    "solution_steps": [
+      "1. Write the unbalanced formula: C₃H₈O₃ + O₂ → CO₂ + H₂O.",
+      "2. To balance carbon, place a coefficient 2 before glycerol: 2C₃H₈O₃ + O₂ → 6CO₂ + H₂O.",
+      "3. Balance hydrogen: 2C₃H₈O₃ gives 16 H atoms, so need 8 H₂O on the right: 2C₃H₈O₃ + O₂ → 6CO₂ + 8H₂O.",
+      "4. Count oxygen atoms on each side. Left: 2×3 = 6 from glycerol + 2x (from O₂) = 6 + 2x. Right: 6CO₂ gives 12 O, 8H₂O gives 8 O, total 20 O.",
+      "5. Solve 6 + 2x = 20 → 2x = 14 → x = 7. Therefore, 7 O₂ molecules are required.",
+      "6. Final balanced equation: 2C₃H₈O₃ + 7O₂ → 6CO₂ + 8H₂O."
+    ],
+    "option_explanations": {
+      "A": "Oxygen atoms are not balanced; the equation leaves excess oxygen on the reactant side.",
+      "B": "Hydrogen gas (H₂) is not a product of combustion; water should be formed, and the oxygen balance is incorrect.",
+      "C": "All atoms are balanced; this is the correct combustion equation for glycerol.",
+      "D": "Incorrect molecular formula for glycerol (C₃H₅O₃) and coefficients do not balance the equation."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question text and options visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full molecular structure diagram visible."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.1",
+          "subtopic_name": "Formulae, functional groups and terminology",
+          "score": 2.8,
+          "matched_terms": [
+            "groups",
+            "molecular",
+            "molecule"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 2.65,
+          "matched_terms": [
+            "groups",
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.1",
+          "subtopic_name": "Formulae",
+          "score": 1.5,
+          "matched_terms": [
+            "equation",
+            "molecular",
+            "molecule"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.2",
+          "subtopic_name": "Naming organic compounds",
+          "score": 1.5,
+          "matched_terms": [
+            "molecular",
+            "molecule",
+            "per"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 1.0,
+          "matched_terms": [
+            "molecular",
+            "structure"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Question 37 asks for the combustion equation of glycerol, showing its molecular structure and four multiple-choice options (A-D).",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question text and options visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full molecular structure diagram visible."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-11",
+      "subtopic_id": "O-CHEM-11.6",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.4",
+      "confidence": 0.99,
+      "correct_option": "C",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

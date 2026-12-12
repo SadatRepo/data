@@ -1,0 +1,194 @@
+{
+  "question_id": "o_level.chemistry.5070.2017.s.12.q007",
+  "status": "ok",
+  "question_explanation": "Tests recognition of single covalent bonds in simple diatomic and molecular species; count how many of the given molecules contain only one bond.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-02",
+    "topic_name": "Atoms, elements and compounds",
+    "subtopic_id": "O-CHEM-02.5",
+    "subtopic_name": "Simple molecules and covalent bonds",
+    "confidence": 0.99,
+    "evidence": [
+      "identifying the number of covalent bonds in simple diatomic and molecular species"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "basic identification and counting of single covalent bonds in very familiar molecules",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "question is clear, no ambiguity, no figure/table needed",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identify number of covalent bonds",
+      "count molecules with given bond type"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing triple or double bonds for single bonds",
+      "overlooking one‑bond character of HCl"
+    ],
+    "keywords": [
+      "covalent bond",
+      "single bond",
+      "diatomic molecules",
+      "Cl2",
+      "H2",
+      "HCl",
+      "N2",
+      "O2"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Cl2, H2 and HCl each have one covalent bond, giving a total of 3",
+    "solution_steps": [
+      "Recognise bond types for each molecule",
+      "Count only those with a single covalent bond",
+      "Cl2 – one bond, H2 – one bond, HCl – one bond, N2 – triple bond, O2 – double bond",
+      "3 molecules meet the criterion"
+    ],
+    "option_explanations": {
+      "A": "only counts two molecules (e.g., excludes HCl) – incorrect",
+      "B": "correctly counts three molecules with single covalent bonds",
+      "C": "too many – would count N2 or O2 erroneously",
+      "D": "also too many – would count all five"
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 5.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 7.3,
+          "matched_terms": [
+            "bond",
+            "covalent",
+            "h2",
+            "hcl",
+            "molecules",
+            "n2",
+            "not",
+            "o2"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.6",
+          "subtopic_name": "Giant covalent structures",
+          "score": 2.15,
+          "matched_terms": [
+            "covalent"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.5",
+          "subtopic_name": "Alkenes",
+          "score": 2.0,
+          "matched_terms": [
+            "bond",
+            "covalent",
+            "molecules",
+            "only"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.2",
+          "subtopic_name": "Relative masses of atoms and molecules",
+          "score": 1.8,
+          "matched_terms": [
+            "molecules"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.1",
+          "subtopic_name": "Characteristic properties of acids and bases",
+          "score": 1.5,
+          "matched_terms": [
+            "cl",
+            "contain",
+            "hcl"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.5",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.5",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

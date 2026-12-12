@@ -1,0 +1,253 @@
+{
+  "question_id": "o_level.chemistry.5070.2020.w.12.q020",
+  "status": "ok",
+  "question_explanation": "Determine the activation energy from an energy profile diagram by calculating the energy difference between reactants and the transition state.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-06",
+    "topic_name": "Chemical reactions",
+    "subtopic_id": "O-CHEM-06.2",
+    "subtopic_name": "Rate of reaction",
+    "confidence": 0.99,
+    "evidence": [
+      "Energy profile shows reactants at 150 kJ mol⁻¹ and activation peak at 250 kJ mol⁻¹, so activation energy is the difference of +100 kJ mol⁻¹",
+      "Activation energy is a kinetic concept linked to rate laws, matching the subtopic on rate of reaction"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Direct calculation from a diagram",
+    "drivers": [
+      "calculation",
+      "graph_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard easy calculation, low risk of error",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "calculation",
+      "graph_interpretation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing activation energy with overall enthalpy change",
+      "interpreting negative energy differences incorrectly"
+    ],
+    "keywords": [
+      "activation energy",
+      "energy profile",
+      "transition state",
+      "reaction kinetics"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Activation energy equals the difference between the transition state and reactant energy levels.",
+    "solution_steps": [
+      "Read reactant energy level = 150 kJ mol⁻¹",
+      "Read peak (activation hurdle) = 250 kJ mol⁻¹",
+      "Subtract 150 from 250 → 100 kJ mol⁻¹ (positive)",
+      "Thus option C (+100 kJ mol⁻¹) is correct"
+    ],
+    "option_explanations": {
+      "A": "Activation energy cannot be negative; energy must be higher than reactants.",
+      "B": "Negative value incorrectly suggests reactants are higher than transition state.",
+      "C": "Correct, 250 – 150 = +100 kJ mol⁻¹.",
+      "D": "Exceeds the transition state level; not matching diagram."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "+100 kJ / mol"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question and diagram visible"
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full energy profile diagram visible"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 4.8,
+          "matched_terms": [
+            "activation",
+            "chemical",
+            "energy",
+            "reaction",
+            "shown"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.1",
+          "subtopic_name": "Physical and chemical changes",
+          "score": 2.8,
+          "matched_terms": [
+            "chemical"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-05",
+          "topic_name": "Chemical energetics",
+          "subtopic_id": "O-CHEM-05.1",
+          "subtopic_name": "Exothermic and endothermic reactions",
+          "score": 2.65,
+          "matched_terms": [
+            "activation",
+            "chemical",
+            "energy",
+            "reaction"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.3",
+          "subtopic_name": "Reversible reactions and equilibrium",
+          "score": 2.3,
+          "matched_terms": [
+            "20",
+            "200",
+            "chemical",
+            "reaction"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 1.8,
+          "matched_terms": [
+            "12",
+            "chemical",
+            "reaction"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Energy profile diagram showing reactants at 150 kJ/mol, peak at 250 kJ/mol, and products at 50 kJ/mol. Y-axis is energy kJ/mol, X-axis is progress of reaction.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question and diagram visible"
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full energy profile diagram visible"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-05.1",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.2",
+      "confidence": 0.99,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

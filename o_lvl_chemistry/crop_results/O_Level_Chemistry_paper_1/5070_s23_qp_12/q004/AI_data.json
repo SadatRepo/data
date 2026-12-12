@@ -1,0 +1,255 @@
+{
+  "question_id": "o_level.chemistry.5070.2023.s.12.q004",
+  "status": "warning",
+  "question_explanation": "The question asks which description of electron loss/gain between element X (2,8,3) and element Y (2,6) correctly represents the electron transfer and the resulting type of compound (ionic or covalent).",
+  "classified_topics": {
+    "topic_id": "O-CHEM-02",
+    "topic_name": "Atoms, elements and compounds",
+    "subtopic_id": "O-CHEM-02.4",
+    "subtopic_name": "Ions and ionic bonds",
+    "confidence": 0.99,
+    "alternate_topics": [
+      "O-CHEM-02.5"
+    ],
+    "evidence": [
+      "Electronic configuration X = 2,8,3 shows 3 valence electrons (needs to lose 3).",
+      "Electronic configuration Y = 2,6 shows 6 valence electrons (needs to gain 2).",
+      "The correct electron transfer (2 X atoms lose 3 e⁻ each, 3 Y atoms gain 2 e⁻ each) produces an ionic compound."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires understanding of how valence electrons determine ionic versus covalent bonding and interpreting a table of options.",
+    "drivers": [
+      "conceptual",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The answer is unambiguous and matches the mark scheme; no visual or extraction issues remain.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Identify electron transfer between elements",
+      "Classify the resulting compound as ionic or covalent"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming that any compound formed between non‑noble‑gas elements is covalent.",
+      "Confusing the direction of electron transfer (who loses vs who gains)."
+    ],
+    "keywords": [
+      "electronic configuration",
+      "electron transfer",
+      "ionic bond",
+      "covalent bond"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "X needs to lose 3 electrons to achieve a noble‑gas configuration, Y needs to gain 2 electrons; this transfer produces an ionic compound.",
+    "solution_steps": [
+      "Determine valence electrons from the configurations: X has 3 valence electrons, Y has 6.",
+      "X will lose its 3 valence electrons to become X³⁺; Y will gain 2 electrons to become Y²⁻.",
+      "To balance charge, 2 X³⁺ ions (total +6) combine with 3 Y²⁻ ions (total –6).",
+      "The resulting compound is formed by electrostatic attraction of ions → ionic."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – the electron transfer described is correct, but the compound would be ionic, not covalent.",
+      "B": "Correct – matches the required loss/gain of electrons and correctly identifies the compound as ionic.",
+      "C": "Incorrect – reverses the direction of electron transfer (X would gain electrons, which is not supported by its configuration).",
+      "D": "Incorrect – both elements are shown as gaining electrons, which is impossible; also misclassifies the bond type."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": true,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "rejected",
+    "question_complete": "true",
+    "all_required_visuals_present": "true",
+    "issues": [
+      "REQUIRED_CROP_CONTENT_MISSING"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "missing_edges": [],
+        "notes": "Full question text and table visible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.2,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 5.3,
+          "matched_terms": [
+            "atoms",
+            "configurations",
+            "covalent",
+            "electronic",
+            "electrons",
+            "formed"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 4.1,
+          "matched_terms": [
+            "atoms",
+            "electron",
+            "electronic",
+            "electrons",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 3.15,
+          "matched_terms": [
+            "atoms",
+            "electronic",
+            "electrons",
+            "element",
+            "ionic"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 3.0,
+          "matched_terms": [
+            "atoms",
+            "compound",
+            "electrons",
+            "formed",
+            "ionic",
+            "transfer"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.6",
+          "subtopic_name": "Giant covalent structures",
+          "score": 2.95,
+          "matched_terms": [
+            "atoms",
+            "covalent"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Chemistry MCQ asking for electron transfer and compound type based on electronic configurations X=2,8,3 and Y=2,6. Table shows 4 options (A-D) describing electron loss/gain and covalent/ionic classification.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "rejected",
+        "question_complete": "true",
+        "all_required_visuals_present": "true",
+        "issues": [
+          "REQUIRED_CROP_CONTENT_MISSING"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "missing_edges": [],
+            "notes": "Full question text and table visible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.4",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-02.5",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02.4",
+      "subtopic_id": "O-CHEM-02.4",
+      "confidence": 0.99,
+      "correct_option": "B",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "EXPERT_CLASSIFIER_TAXONOMY_INVALID",
+        "FAST_EXPERT_TOPIC_DISAGREEMENT",
+        "AI_CROP_REVIEW_REJECTED",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REJECTED"
+    ]
+  }
+}

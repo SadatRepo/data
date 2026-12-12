@@ -1,0 +1,188 @@
+{
+  "question_id": "o_level.chemistry.5070.2018.s.11.q005",
+  "status": "ok",
+  "question_explanation": "Tests ability to deduce an element from the ion's charge and its complete electron shells by using shell capacities and periodic table knowledge.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-02",
+    "topic_name": "Atoms, elements and compounds",
+    "subtopic_id": "O-CHEM-02.2",
+    "subtopic_name": "Atomic structure and the Periodic Table",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Electron shell capacities: 1st shell 2 e⁻, 2nd shell 8 e⁻, 3rd shell 18 e⁻; a cation with 3 complete shells has 18 e⁻; a 2+ ion has 18 e⁻, so the neutral atom has 20 e⁻, which corresponds to calcium"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Quick recall of shell capacities and application of ionization concept; no complex steps required",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Clear question, straightforward answer, no technical issues",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identify element from ionic charge and shell configuration"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing valence electrons with total electrons; incorrect shell capacities; confusing 2+ ion with neutral element"
+    ],
+    "keywords": [
+      "electron shells",
+      "complete shells",
+      "ion",
+      "2+",
+      "atomic number",
+      "calcium",
+      "periodic table"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The ion has 18 electrons (3 full shells). A 2+ ion implies the neutral atom has 20 electrons, which corresponds to calcium.",
+    "solution_steps": [
+      "1. Three full shells → 2 + 8 + 8 = 18 e⁻ on the ion.",
+      "2. Ion is 2⁺ → neutral atom has 18 + 2 = 20 e⁻.",
+      "3. Element with atomic number 20 is calcium."
+    ],
+    "option_explanations": {
+      "A": "Calcium has 20 electrons and forms a 2⁺ ion with 18 e⁻, matching the conditions.",
+      "B": "Magnesium has 12 electrons and cannot produce 3 full shells.",
+      "C": "Oxygen has 8 electrons.",
+      "D": "Sulfur has 16 electrons."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.2,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.3",
+          "subtopic_name": "Air quality and climate",
+          "score": 2.0,
+          "matched_terms": [
+            "calcium",
+            "complete",
+            "oxygen",
+            "sulfur"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-04",
+          "topic_name": "Electrochemistry",
+          "subtopic_id": "O-CHEM-04.2",
+          "subtopic_name": "Hydrogen-oxygen fuel cells",
+          "score": 1.8,
+          "matched_terms": [
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.4",
+          "subtopic_name": "Redox",
+          "score": 1.5,
+          "matched_terms": [
+            "electrons",
+            "ion",
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 1.5,
+          "matched_terms": [
+            "calcium",
+            "oxygen",
+            "sulfur"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 1.0,
+          "matched_terms": [
+            "electrons",
+            "shells"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.2",
+      "confidence": 1.0,
+      "correct_option": "A",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "question_id": "o_level.chemistry.5070.2009.w.1.q028",
+  "status": "ok",
+  "question_explanation": "It asks which reaction in a blast furnace releases heat necessary for iron production.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-09",
+    "topic_name": "Metals",
+    "subtopic_id": "O-CHEM-09.6",
+    "subtopic_name": "Extraction of metals",
+    "confidence": 0.98,
+    "evidence": [
+      "Chemistry of iron extraction in a blast furnace"
+    ],
+    "alternate_topics": []
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "recognising the exothermic nature of the reactions",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "well‑defined question with authoritative answer",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "believing reduction of iron oxide with CO is the main heat source",
+      "confusing exothermic and endothermic reactions in metal extraction"
+    ],
+    "keywords": [
+      "blast furnace",
+      "heat generation",
+      "carbon",
+      "oxygen",
+      "exothermic"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Combustion of carbon with oxygen is highly exothermic, providing the heat for the blast furnace",
+    "solution_steps": [
+      "Identify heat‑producing reactions",
+      "Recognise combustion of C → CO₂ releases heat",
+      "Confirm other options are endothermic or not dominant"
+    ],
+    "option_explanations": {
+      "A": "Endothermic decomposition of CaCO₃ consumes heat",
+      "B": "Reduction of Fe₂O₃ by CO is largely endothermic and not the primary heat source",
+      "C": "Combustion C + O₂ → CO₂ releases heat",
+      "D": "C + CO₂ → 2CO is endothermic (reverse of combustion)"
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 3.15,
+          "matched_terms": [
+            "heat",
+            "reaction",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.6",
+          "subtopic_name": "Extraction of metals",
+          "score": 2.5,
+          "matched_terms": [
+            "blast",
+            "furnace",
+            "heat",
+            "iron",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 2.5,
+          "matched_terms": [
+            "co2",
+            "iron",
+            "o2",
+            "reaction",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 1.5,
+          "matched_terms": [
+            "co2",
+            "not",
+            "o2"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.3",
+          "subtopic_name": "Reversible reactions and equilibrium",
+          "score": 1.5,
+          "matched_terms": [
+            "iron",
+            "o2",
+            "reaction"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-09",
+      "subtopic_id": "O-CHEM-09.6",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-09",
+      "subtopic_id": "O-CHEM-09.6",
+      "confidence": 0.95,
+      "correct_option": "C",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

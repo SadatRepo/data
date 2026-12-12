@@ -1,0 +1,186 @@
+{
+  "question_id": "o_level.chemistry.5070.2012.s.12.q020",
+  "status": "ok",
+  "question_explanation": "The item tests the candidate’s recall of which element is commonly employed as an industrial catalyst.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-06",
+    "topic_name": "Chemical reactions",
+    "subtopic_id": "O-CHEM-06.2",
+    "subtopic_name": "Rate of reaction",
+    "confidence": 0.98,
+    "alternate_topics": [],
+    "evidence": [
+      "The syllabus lists catalysts under O-CHEM-06.2 (Rate of reaction).",
+      "The question asks which element is most likely to be used as an industrial catalyst, requiring recall of which elements are commonly employed as catalysts."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The question requires simple factual recall; no calculation or reasoning is needed.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The answer is unambiguous and matches the mark‑scheme; no further review is required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Choosing alkali metals (Li, Cs) because they are metals, or assuming any metal can be a catalyst."
+    ],
+    "keywords": [
+      "catalyst",
+      "industrial",
+      "transition metal",
+      "rhodium"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Rhodium is a transition metal that is widely used as an industrial catalyst.",
+    "solution_steps": [
+      "Identify the element types: Li and Cs are alkali metals, Po is a radioactive element, Rh is a transition metal.",
+      "Recall that transition metals, especially Rhodium, are commonly employed as catalysts in industrial processes.",
+      "Select the element that fits this description."
+    ],
+    "option_explanations": {
+      "A": "Lithium is an alkali metal; it is not commonly used as an industrial catalyst.",
+      "B": "Cesium is also an alkali metal and is not a typical industrial catalyst.",
+      "C": "Rhodium is a transition metal known for its catalytic properties in many industrial reactions.",
+      "D": "Polonium is radioactive and not used as an industrial catalyst."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.3",
+          "subtopic_name": "Reversible reactions and equilibrium",
+          "score": 1.5,
+          "matched_terms": [
+            "20",
+            "catalyst",
+            "used"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.3",
+          "subtopic_name": "Chromatography",
+          "score": 1.5,
+          "matched_terms": [
+            "not",
+            "unknown",
+            "used"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.2",
+          "subtopic_name": "Relative masses of atoms and molecules",
+          "score": 1.0,
+          "matched_terms": [
+            "element",
+            "used"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.1",
+          "subtopic_name": "Arrangement of elements",
+          "score": 1.0,
+          "matched_terms": [
+            "element",
+            "used"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.1",
+          "subtopic_name": "Water",
+          "score": 1.0,
+          "matched_terms": [
+            "not",
+            "used"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-06.3",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.4",
+      "confidence": 1,
+      "correct_option": "C",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

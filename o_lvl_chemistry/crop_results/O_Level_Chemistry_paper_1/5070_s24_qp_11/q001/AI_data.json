@@ -1,0 +1,297 @@
+{
+  "question_id": "o_level.chemistry.5070.2024.s.11.q001",
+  "status": "warning",
+  "question_explanation": "Interpret a temperature‑time graph for a heated liquid and decide which statements about particle speed and separation are correct for the three labelled regions.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-01",
+    "topic_name": "States of matter",
+    "subtopic_id": "O-CHEM-01.1",
+    "subtopic_name": "Solids, liquids and gases",
+    "confidence": 0.97,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks about temperature changes during heating of a liquid and the associated particle behaviour (speed, separation) across three regions of a temperature‑time graph.",
+      "These concepts are explicitly covered in O-CHEM-01.1, which includes describing particle motion, changes of state, and interpreting heating/cooling curves using kinetic particle theory."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires interpretation of a graph and application of the kinetic particle theory to explain temperature rise, the plateau (latent heat) and the behaviour of particles in the gas phase.",
+    "drivers": [
+      "graph_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question and answer are clear, the visual is complete, and the classification can be resolved without further review.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "conceptual understanding",
+      "graph interpretation",
+      "particle theory of states of matter"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming temperature must always increase when a substance is heated, even during a phase change.",
+      "Thinking that a constant temperature on a heating curve means no energy is being supplied.",
+      "Believing that particle separation only changes with temperature, not with phase."
+    ],
+    "keywords": [
+      "temperature",
+      "time",
+      "graph",
+      "phase change",
+      "latent heat",
+      "boiling",
+      "particle motion",
+      "kinetic particle theory"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "All three statements correctly describe the behaviour of the liquid and its particles in the three regions of the temperature‑time graph.",
+    "solution_steps": [
+      "Identify the three regions of the graph: W‑X (temperature rising), X‑Y (horizontal plateau), Y‑Z (temperature rising again).",
+      "W‑X: temperature rise indicates particles gaining kinetic energy and moving faster – statement 1 is true.",
+      "X‑Y: temperature remains constant because the supplied energy is used as latent heat to convert liquid to gas – statement 2 is true.",
+      "Y‑Z: after vaporisation the substance is a gas; gas particles are farther apart than in the liquid and continue to move apart as temperature rises – statement 3 is true.",
+      "Since all statements are correct, option A (1, 2 and 3) is the answer."
+    ],
+    "option_explanations": {
+      "A": "All three statements are correct, matching the three regions of the graph.",
+      "B": "Statement 3 is also correct, so this option is incomplete.",
+      "C": "Statement 2 is also correct, so this option is incomplete.",
+      "D": "Statements 1 and 3 are also correct, so this option is incomplete."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "review",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [
+      "Image 2 is a partial crop of the graph, missing surrounding text"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question text and graph visible"
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "review",
+        "complete": false,
+        "contains_required_content": false,
+        "missing_edges": [
+          "left",
+          "top",
+          "bottom",
+          "right"
+        ],
+        "missing_content": [
+          "question text, options A-D"
+        ],
+        "notes": "Partial crop of the graph only"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 4.5,
+          "matched_terms": [
+            "between",
+            "change",
+            "data",
+            "energy",
+            "gas",
+            "increases",
+            "no",
+            "particles",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 2.5,
+          "matched_terms": [
+            "between",
+            "data",
+            "gas",
+            "particles",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.3",
+          "subtopic_name": "Fuels",
+          "score": 2.5,
+          "matched_terms": [
+            "change",
+            "gas",
+            "into",
+            "only",
+            "points"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-05",
+          "topic_name": "Chemical energetics",
+          "subtopic_id": "O-CHEM-05.1",
+          "subtopic_name": "Exothermic and endothermic reactions",
+          "score": 2.0,
+          "matched_terms": [
+            "change",
+            "energy",
+            "particles",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.1",
+          "subtopic_name": "Experimental design",
+          "score": 2.0,
+          "matched_terms": [
+            "gas",
+            "liquid",
+            "temperature",
+            "time"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Graph showing temperature vs time with points W, X, Y, Z; text options A-D",
+      "missing_or_ambiguous": [
+        "The second image is a cropped crop of the graph, missing the question text and options"
+      ],
+      "crop_review": {
+        "overall_status": "review",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [
+          "Image 2 is a partial crop of the graph, missing surrounding text"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question text and graph visible"
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "review",
+            "complete": false,
+            "contains_required_content": false,
+            "missing_edges": [
+              "left",
+              "top",
+              "bottom",
+              "right"
+            ],
+            "missing_content": [
+              "question text, options A-D"
+            ],
+            "notes": "Partial crop of the graph only"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-01",
+      "subtopic_id": "O-CHEM-01.1",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-05",
+      "subtopic_id": "O-CHEM-05.1",
+      "confidence": 0.95,
+      "correct_option": "A",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "AI_CROP_REVIEW_REVIEW",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REVIEW"
+    ]
+  }
+}

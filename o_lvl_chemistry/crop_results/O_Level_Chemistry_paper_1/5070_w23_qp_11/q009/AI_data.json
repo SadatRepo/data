@@ -1,0 +1,191 @@
+{
+  "question_id": "o_level.chemistry.5070.2023.w.11.q009",
+  "status": "ok",
+  "question_explanation": "Calculate the number of sodium ions present in 30 g of sodium sulfate by converting mass to moles and applying Avogadro's constant.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-03",
+    "topic_name": "Stoichiometry",
+    "subtopic_id": "O-CHEM-03.3",
+    "subtopic_name": "The mole and the Avogadro constant",
+    "confidence": 0.99,
+    "evidence": [
+      "The question requires converting a mass of Na2SO4 to moles using its molar mass, then using the stoichiometric ratio (2 Na⁺ per formula unit) and Avogadro's number to obtain the number of ions."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Straight‑forward conversion of mass to moles and multiplication by Avogadro's number; only one calculation step after the molar mass is known.",
+    "drivers": [
+      "recall",
+      "calculation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The mark‑scheme provides an unambiguous answer; no conflict between models.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "molar conversion",
+      "stoichiometry of ions"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "calculation",
+    "common_misconceptions": [
+      "Forgetting that Na2SO4 contains two Na⁺ ions per formula unit",
+      "Using an incorrect molar mass for sodium sulfate"
+    ],
+    "keywords": [
+      "Na2SO4",
+      "mole",
+      "Avogadro",
+      "Na+",
+      "stoichiometry"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "30 g Na2SO4 ≈ 0.211 mol; each mole gives 2 mol Na⁺ → 0.422 mol Na⁺ → 2.54 × 10²³ ions.",
+    "solution_steps": [
+      "Calculate molar mass of Na2SO4: Na (22.99 g mol⁻¹) ×2 + S (32.07) + O4 (16.00 × 4) ≈ 142 g mol⁻¹.",
+      "Moles of Na2SO4 = 30 g ÷ 142 g mol⁻¹ ≈ 0.211 mol.",
+      "Moles of Na⁺ ions = 0.211 mol × 2 = 0.422 mol.",
+      "Number of Na⁺ ions = 0.422 mol × 6.022 × 10²³ mol⁻¹ ≈ 2.54 × 10²³ ions."
+    ],
+    "option_explanations": {
+      "A": "1.52 × 10²³ – too low; would correspond to about half the correct amount of Na⁺ ions.",
+      "B": "Correct: 2.54 × 10²³ ions as calculated.",
+      "C": "6.02 × 10²³ – corresponds to 1 mol of Na⁺ ions, ignoring that each Na2SO4 yields two Na⁺ ions.",
+      "D": "1.20 × 10²⁴ – too high; would imply more Na⁺ ions than possible from 30 g of Na2SO4."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "Option B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.5",
+          "subtopic_name": "Identification of ions and gases",
+          "score": 3.3,
+          "matched_terms": [
+            "30",
+            "ions",
+            "not",
+            "sodium"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.4",
+          "subtopic_name": "Ions and ionic bonds",
+          "score": 1.8,
+          "matched_terms": [
+            "ions"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 1.5,
+          "matched_terms": [
+            "02",
+            "1023",
+            "ions"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.8",
+          "subtopic_name": "Polymers",
+          "score": 1.5,
+          "matched_terms": [
+            "10",
+            "many",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 1.5,
+          "matched_terms": [
+            "ions",
+            "sodium",
+            "sulfate"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-02.4",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.3",
+      "confidence": 0.99,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

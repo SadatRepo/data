@@ -1,0 +1,200 @@
+{
+  "question_id": "o_level.chemistry.5070.2019.s.11.q005",
+  "status": "ok",
+  "question_explanation": "Tests understanding of atomic composition, ion charge determination and neutron counting for a cobalt particle.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-02",
+    "topic_name": "Atoms, elements and compounds",
+    "subtopic_id": "O-CHEM-02.2",
+    "subtopic_name": "Atomic structure and the Periodic Table",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "nucleon number provided",
+      "electron count given",
+      "Co has atomic number 27",
+      "neutron count derived from mass number"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "basic application of atomic number, mass number and ion charge",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "standard exam item, no urgent review needed",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "application"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing protons with electrons; assuming Neutrons = number of electrons; not using mass number to find neutrons",
+      "Assuming 24 protons as given"
+    ],
+    "keywords": [
+      "cobalt",
+      "atomic structure",
+      "nucleon number",
+      "electrons",
+      "protons",
+      "neutrons",
+      "ion charge"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Co has 27 protons; 24 electrons implies loss of 3 electrons ⇒ Co^3+ ion.",
+    "solution_steps": [
+      "Determine number of protons (27 for Co).",
+      "Subtract 3 to find 24 electrons (ion charge +3).",
+      "Compute neutrons: mass number 60 – 27 protons = 33 neutrons, not 24.  Hence options C and D false."
+    ],
+    "option_explanations": {
+      "A": "Co loses 3 electrons, becoming a 3+ ion.",
+      "B": "Electrons 24 would mean a 3– ion, contradicting neutron/proton count.",
+      "C": "Neutron count is 33, not 24.",
+      "D": "Protons number 27, not 24."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 3.0,
+          "matched_terms": [
+            "electrons",
+            "element",
+            "ion",
+            "neutrons",
+            "number",
+            "protons"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 2.5,
+          "matched_terms": [
+            "electrons",
+            "neutrons",
+            "nucleon",
+            "number",
+            "protons"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.4",
+          "subtopic_name": "Transition elements",
+          "score": 2.15,
+          "matched_terms": [
+            "transition"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 2.0,
+          "matched_terms": [
+            "24",
+            "contains",
+            "electrons",
+            "number"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.4",
+          "subtopic_name": "Redox",
+          "score": 2.0,
+          "matched_terms": [
+            "electrons",
+            "element",
+            "ion",
+            "number"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-08.4",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.2",
+      "confidence": 1.0,
+      "correct_option": "A",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

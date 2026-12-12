@@ -1,0 +1,201 @@
+{
+  "question_id": "o_level.chemistry.5070.2015.s.12.q003",
+  "status": "ok",
+  "question_explanation": "Tests recognition of which given molecules contain one or more double covalent bonds.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-02",
+    "topic_name": "Atoms, elements and compounds",
+    "subtopic_id": "O-CHEM-02.5",
+    "subtopic_name": "Simple molecules and covalent bonds",
+    "confidence": 0.98,
+    "alternate_topics": [],
+    "evidence": [
+      "Identification of double covalent bonds in common molecules (O=O, C=C, C=O)"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Requires recall of simple molecular bond types; no calculations or multifaceted steps.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Answer directly matches mark scheme; low risk.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "understanding"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Misidentifying single bonds as double, overlooking the triple bond in N2"
+    ],
+    "keywords": [
+      "double covalent bond",
+      "O2",
+      "C=O",
+      "C=C",
+      "NH3"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "All molecules listed in option D contain at least one double bond (O=O, CO2 has two C=O double bonds, and ethene has a C=C double bond).",
+    "solution_steps": [
+      "Identify bond types in each molecule of each option.\nCl2: single \nN2: triple \nCH4: single\nO2: double \nHCl: single \nC2H4: double\nCO2: two double \nCompile that only option D contains double bonds in every molecule."
+    ],
+    "option_explanations": {
+      "A": "Cl2 has a single bond; N2 a triple; CH4 all single. No double bonds. ",
+      "B": "Cl2 has a single bond, violating the condition. Oxygen and ethene have double bonds, but not all. ",
+      "C": "HCl has a single bond, violating the condition. Oxygen and ethene double, but not all. ",
+      "D": "All three molecules contain double bonds: O2 (O=O), CO2 (two C=O double bonds), C2H4 (C=C)."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.8,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 6.95,
+          "matched_terms": [
+            "bonds",
+            "covalent",
+            "molecules",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.5",
+          "subtopic_name": "Alkenes",
+          "score": 5.15,
+          "matched_terms": [
+            "alkane",
+            "alkenes",
+            "carbon",
+            "covalent",
+            "double",
+            "hydrogen",
+            "molecules"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.3",
+          "subtopic_name": "Air quality and climate",
+          "score": 4.5,
+          "matched_terms": [
+            "alkane",
+            "alkanes",
+            "carbon",
+            "contain",
+            "dioxide",
+            "hydrogen",
+            "methane",
+            "nitrogen",
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.1",
+          "subtopic_name": "Formulae, functional groups and terminology",
+          "score": 4.0,
+          "matched_terms": [
+            "alkanes",
+            "alkenes",
+            "all",
+            "bonds",
+            "carbon",
+            "molecules",
+            "more",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-04",
+          "topic_name": "Electrochemistry",
+          "subtopic_id": "O-CHEM-04.2",
+          "subtopic_name": "Hydrogen-oxygen fuel cells",
+          "score": 3.6,
+          "matched_terms": [
+            "hydrogen",
+            "oxygen"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.5",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.5",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

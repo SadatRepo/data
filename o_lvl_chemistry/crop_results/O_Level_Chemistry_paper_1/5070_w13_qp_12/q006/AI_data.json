@@ -1,0 +1,259 @@
+{
+  "question_id": "o_level.chemistry.5070.2013.w.12.q006",
+  "status": "warning",
+  "question_explanation": "Identify which table row correctly states the possible nature (element only or element/compound) of a substance with a simple molecular structure (X) and a substance with a giant covalent structure (Y).",
+  "classified_topics": {
+    "topic_id": "O-CHEM-02",
+    "topic_name": "Atoms, elements and compounds",
+    "subtopic_id": "O-CHEM-02.6",
+    "subtopic_name": "Giant covalent structures",
+    "confidence": 0.96,
+    "alternate_topics": [
+      "O-CHEM-02.5"
+    ],
+    "evidence": [
+      "The question distinguishes between a simple molecular structure (e.g., O₂, H₂O) and a giant molecular structure (e.g., graphite, SiO₂).",
+      "The correct answer requires knowing that simple molecular substances can be elements or compounds, and that giant covalent substances can also be elements or compounds."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "The candidate must recall the definitions of simple molecular and giant covalent structures and interpret a short comparison table.",
+    "drivers": [
+      "conceptual",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is a standard content‑recall item with a clear mark‑scheme answer; no urgent issues detected.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "definition",
+      "concept"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "believing only elements can form giant covalent structures",
+      "thinking all simple molecules are compounds"
+    ],
+    "keywords": [
+      "simple molecular structure",
+      "giant covalent structure",
+      "element",
+      "compound"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Both simple molecular substances and giant covalent substances can be either elements or compounds, which is reflected only in row D.",
+    "solution_steps": [
+      "Recognise that a simple molecular structure can be an element (e.g., N₂) or a compound (e.g., H₂O).",
+      "Recognise that a giant covalent structure can be an element (e.g., graphite) or a compound (e.g., SiO₂).",
+      "Select the row that allows both X and Y to be either an element or a compound."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – Y cannot be only an element; giant covalent structures also include compounds such as SiO₂.",
+      "B": "Incorrect – X cannot be only an element; simple molecular substances can also be compounds.",
+      "C": "Incorrect – Y cannot be only an element for the same reason as in A.",
+      "D": "Correct – X may be an element or a compound, and Y may also be an element or a compound."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "Answer: D"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "review",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [
+      "ASSET_REVIEW_REQUIRED"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full question and table visible.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "review",
+        "complete": false,
+        "contains_required_content": false,
+        "notes": "Image 2 is a blank/partial crop showing only a horizontal line, likely the bottom border of the table in Image 1. It does not contain new information.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.8,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 3.95,
+          "matched_terms": [
+            "structure",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 3.15,
+          "matched_terms": [
+            "molecular",
+            "simple",
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.6",
+          "subtopic_name": "Giant covalent structures",
+          "score": 2.15,
+          "matched_terms": [
+            "giant"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 2.0,
+          "matched_terms": [
+            "compound",
+            "molecular",
+            "simple",
+            "substance"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.1",
+          "subtopic_name": "Arrangement of elements",
+          "score": 1.65,
+          "matched_terms": [
+            "element",
+            "table"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "A table with four rows (A, B, C, D) comparing 'X could be' and 'Y could be' based on molecular structure types (simple vs giant).",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "review",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [
+          "ASSET_REVIEW_REQUIRED"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full question and table visible.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "review",
+            "complete": false,
+            "contains_required_content": false,
+            "notes": "Image 2 is a blank/partial crop showing only a horizontal line, likely the bottom border of the table in Image 1. It does not contain new information.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.6",
+      "confidence": 0.7,
+      "second_choice_subtopic_id": "O-CHEM-02.5",
+      "second_choice_confidence": 0.4,
+      "uncertainty_reason": "Both subtopics are relevant"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.6",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "AI_CROP_REVIEW_REVIEW",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REVIEW"
+    ]
+  }
+}

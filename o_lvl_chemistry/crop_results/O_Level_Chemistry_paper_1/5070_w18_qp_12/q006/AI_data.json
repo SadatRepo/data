@@ -1,0 +1,183 @@
+{
+  "question_id": "o_level.chemistry.5070.2018.w.12.q006",
+  "status": "ok",
+  "question_explanation": "Tests recall of which substance possesses a giant covalent structure at ambient conditions.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-02",
+    "topic_name": "Atoms, elements and compounds",
+    "subtopic_id": "O-CHEM-02.6",
+    "subtopic_name": "Giant covalent structures",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "The concept of giant covalent structure applies to materials such as silicon dioxide (sand)"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "pure recall of basic structural chemistry fact",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "straightforward, no issues detected",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Water is a liquid with hydrogen bonds, not a giant covalent solid; methane is a gaseous molecule; sodium chloride is ionic"
+    ],
+    "keywords": [
+      "giant covalent structure",
+      "sand",
+      "SiO2",
+      "methane",
+      "sodium chloride",
+      "water"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Sand (SiO₂) is a network solid with a giant covalent structure, unlike methane (gas), sodium chloride (ionic), or water (molecule)",
+    "solution_steps": [
+      "Identify network structure of candidate substances",
+      "Check known structures: SiO₂ is network solid; CH₄ gas; NaCl ionic; H₂O molecular"
+    ],
+    "option_explanations": {
+      "A": "Methane is a gas composed of discrete molecules, not a giant covalent network",
+      "B": "Sand (SiO₂) is a glassy, network-solid with giant covalent bonds",
+      "C": "Sodium chloride is an ionic crystal, not covalent",
+      "D": "Water exists as liquid molecules linked by hydrogen bonds, not a covalent network"
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "Sand"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.6",
+          "subtopic_name": "Giant covalent structures",
+          "score": 4.3,
+          "matched_terms": [
+            "covalent",
+            "giant"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 3.15,
+          "matched_terms": [
+            "covalent",
+            "not",
+            "structure"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.1",
+          "subtopic_name": "Water",
+          "score": 3.15,
+          "matched_terms": [
+            "chloride",
+            "not",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.4",
+          "subtopic_name": "Alkanes",
+          "score": 2.65,
+          "matched_terms": [
+            "alkanes",
+            "covalent"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 2.15,
+          "matched_terms": [
+            "structure"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.6",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.6",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

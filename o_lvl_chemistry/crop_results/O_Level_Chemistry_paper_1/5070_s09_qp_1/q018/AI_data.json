@@ -1,0 +1,196 @@
+{
+  "question_id": "o_level.chemistry.5070.2009.s.1.q018",
+  "status": "ok",
+  "question_explanation": "Identifies which chemical process is not an oxidation reaction, testing knowledge of oxidation and reduction definition within redox chemistry.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-06",
+    "topic_name": "Chemical reactions",
+    "subtopic_id": "O-CHEM-06.4",
+    "subtopic_name": "Redox",
+    "confidence": 0.99,
+    "evidence": [
+      "definition of oxidation as loss of electrons, oxidation state change from +3 to +2 equals reduction",
+      "example of magnesium atom losing two electrons to form Mg2+ is oxidation",
+      "oxidation of Cu at anode in electrolysis",
+      "oxidation of chloride to chlorine gas"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Recall of oxidation definition",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard question, no ambiguity",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "concept recognition"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "believing oxidation always involves oxygen or metals"
+    ],
+    "keywords": [
+      "oxidation",
+      "reduction",
+      "redox",
+      "iron(III)",
+      "magnesium",
+      "copper anode",
+      "chloride"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Only A describes a reduction (Fe^3+ to Fe^2+).",
+    "solution_steps": [
+      "Recall oxidation=loss of electrons.",
+      "Check each option's electron change.",
+      "Identify A as electron gain.",
+      "Identify others as loss or conversion to a higher oxidation state."
+    ],
+    "option_explanations": {
+      "A": "Conversion of Fe(III) to Fe(II) is a gain of electrons (reduction).",
+      "B": "Mg to Mg²⁺ involves loss of two electrons (oxidation).",
+      "C": "Dissolution of Cu anode is oxidation of Cu to Cu²⁺.",
+      "D": "Cl⁻ to Cl₂ is oxidation of chloride to chlorine gas."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.2,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 3.5,
+          "matched_terms": [
+            "chloride",
+            "chlorine",
+            "copper",
+            "ii",
+            "iii",
+            "ions",
+            "iron"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.5",
+          "subtopic_name": "Identification of ions and gases",
+          "score": 3.3,
+          "matched_terms": [
+            "copper",
+            "ii",
+            "ions",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.3",
+          "subtopic_name": "Preparation of salts",
+          "score": 3.3,
+          "matched_terms": [
+            "present",
+            "salts"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-04",
+          "topic_name": "Electrochemistry",
+          "subtopic_id": "O-CHEM-04.1",
+          "subtopic_name": "Electrolysis",
+          "score": 3.15,
+          "matched_terms": [
+            "anode",
+            "electrolysis",
+            "oxidation"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.4",
+          "subtopic_name": "Ions and ionic bonds",
+          "score": 2.6,
+          "matched_terms": [
+            "atoms",
+            "ions"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.4",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-04.1",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.4",
+      "confidence": 1,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

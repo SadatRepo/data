@@ -1,0 +1,193 @@
+{
+  "question_id": "o_level.chemistry.5070.2022.s.11.q026",
+  "status": "review",
+  "question_explanation": "The question asks which types of chemical reactions (acid‑base, combustion, redox) take place during iron extraction in a blast furnace.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-06",
+    "topic_name": "Chemical reactions",
+    "subtopic_id": "O-CHEM-06.4",
+    "subtopic_name": "Redox",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "Blast furnace involves reduction of iron oxides (redox)",
+      "Combustion of coke provides heat (combustion)",
+      "Mark scheme lists acid‑base as occurring"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Recall of the processes that occur in a blast furnace.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The answer is straightforward, but there is a conflict between the mark‑scheme and the reasoning expert, so human review is required.",
+    "recommended_action": "review_answer"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Identify reaction types"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Assuming an acid‑base reaction occurs in the blast furnace"
+    ],
+    "keywords": [
+      "blast furnace",
+      "iron extraction",
+      "combustion",
+      "redox",
+      "acid-base"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The official mark‑scheme states that acid‑base, combustion and redox reactions all occur in the blast furnace.",
+    "solution_steps": [
+      "1. Combustion of coke: C + O₂ → CO₂ (combustion).",
+      "2. Reduction of CO₂ to CO: CO₂ + C → 2CO (redox).",
+      "3. Reduction of iron ore: Fe₂O₃ + 3CO → 2Fe + 3CO₂ (redox).",
+      "4. Decomposition of limestone: CaCO₃ → CaO + CO₂ (thermal decomposition).",
+      "5. Reaction of CaO (basic oxide) with SiO₂ (acidic oxide) to form slag, interpreted as an acid‑base reaction in the mark‑scheme."
+    ],
+    "option_explanations": {
+      "A": "Includes all three reaction types as indicated by the mark‑scheme.",
+      "B": "Excludes redox reactions, which are essential for iron reduction.",
+      "C": "Excludes combustion, which provides the heat and CO needed.",
+      "D": "Excludes acid‑base reactions, which the mark‑scheme counts as occurring."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.25,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.2",
+          "subtopic_name": "Acid-base titrations",
+          "score": 4.4,
+          "matched_terms": [
+            "acid",
+            "base",
+            "chemical"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.6",
+          "subtopic_name": "Extraction of metals",
+          "score": 4.15,
+          "matched_terms": [
+            "blast",
+            "extraction",
+            "furnace",
+            "iron",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 3.8,
+          "matched_terms": [
+            "chemical",
+            "reaction",
+            "some"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.4",
+          "subtopic_name": "Redox",
+          "score": 2.95,
+          "matched_terms": [
+            "chemical",
+            "redox"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.1",
+          "subtopic_name": "Physical and chemical changes",
+          "score": 2.8,
+          "matched_terms": [
+            "chemical"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-09",
+      "subtopic_id": "O-CHEM-09.6",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-06.4",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.4",
+      "confidence": 0.99,
+      "correct_option": "D",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "MARK_SCHEME_ANSWER_CONFLICT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

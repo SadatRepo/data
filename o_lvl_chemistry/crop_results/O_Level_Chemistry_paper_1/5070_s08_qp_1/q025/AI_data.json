@@ -1,0 +1,196 @@
+{
+  "question_id": "o_level.chemistry.5070.2008.s.1.q025",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of the reaction that produces ammonia gas when ammonium chloride is heated with a suitable reagent.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-06",
+    "topic_name": "Chemical reactions",
+    "subtopic_id": "O-CHEM-06.1",
+    "subtopic_name": "Physical and chemical changes",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "Ammonia gas is liberated when solid NH4Cl is heated in the presence of a base such as Ca(OH)2 because NH4Cl decomposes to NH3 and HCl, and the HCl is neutralised by Ca(OH)2."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The answer requires simple recall of a well‑known laboratory reaction.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question is clear, unambiguous and the mark‑scheme answer matches the chemistry.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identifying chemical reactions"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing the reaction with simple thermal decomposition of NH4Cl alone",
+      "Assuming HCl would generate NH3 without a base present"
+    ],
+    "keywords": [
+      "ammonium chloride",
+      "calcium hydroxide",
+      "ammonia gas",
+      "heating",
+      "reaction"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Calcium hydroxide neutralises the HCl formed from NH4Cl, freeing NH3 gas.",
+    "solution_steps": [
+      "NH4Cl(s) → NH3(g) + HCl(g)   (thermal decomposition)",
+      "Ca(OH)2(s) + HCl(g) → CaCl2(s) + H2O(l)   (acid‑base neutralisation)",
+      "Overall: NH4Cl(s) + Ca(OH)2(s) → NH3(g) + CaCl2(s) + H2O(l)"
+    ],
+    "option_explanations": {
+      "A": "Correct – Ca(OH)2 reacts with the HCl produced, liberating NH3 gas.",
+      "B": "Incorrect – Calcium sulphate does not react with HCl to release NH3.",
+      "C": "Incorrect – Adding HCl would not generate NH3; it would simply shift the equilibrium.",
+      "D": "Incorrect – Magnesium nitrate is not a base and does not produce NH3 with NH4Cl."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 4.0,
+          "matched_terms": [
+            "acid",
+            "ammonia",
+            "ammonium",
+            "calcium",
+            "chloride",
+            "gas",
+            "hydroxide",
+            "nitrate"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 2.0,
+          "matched_terms": [
+            "ammonia",
+            "chloride",
+            "gas",
+            "when"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.3",
+          "subtopic_name": "Preparation of salts",
+          "score": 2.0,
+          "matched_terms": [
+            "acid",
+            "ammonium",
+            "calcium",
+            "present"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.4",
+          "subtopic_name": "Reactivity series",
+          "score": 2.0,
+          "matched_terms": [
+            "acid",
+            "calcium",
+            "hydrochloric",
+            "magnesium"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.2",
+          "subtopic_name": "Acid-base titrations",
+          "score": 1.8,
+          "matched_terms": [
+            "acid"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.1",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-CHEM-06.2",
+      "second_choice_confidence": 0.2,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.1",
+      "confidence": 1,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

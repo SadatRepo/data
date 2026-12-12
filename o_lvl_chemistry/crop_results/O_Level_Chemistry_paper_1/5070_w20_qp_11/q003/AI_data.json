@@ -1,0 +1,257 @@
+{
+  "question_id": "o_level.chemistry.5070.2020.w.11.q003",
+  "status": "ok",
+  "question_explanation": "The question asks the examinee to identify which spot on a paper chromatography result has a specific Rf value, requiring interpretation of distances on a diagram.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-12",
+    "topic_name": "Experimental techniques and chemical analysis",
+    "subtopic_id": "O-CHEM-12.3",
+    "subtopic_name": "Chromatography",
+    "confidence": 0.99,
+    "evidence": [],
+    "alternate_topics": [],
+    "signal": "react"
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "requires simple calculation of Rf from diagram, no complex reasoning",
+    "drivers": [
+      "diagram_interpretation",
+      "data_interpretation",
+      "calculation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "standard question with clear visual and low risk of error",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "measurement",
+      "ratio calculation"
+    ],
+    "cognitive_level": "applying",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing distance from spot to solvent front with distance to start",
+      "ignoring that Rf is dimensionless"
+    ],
+    "keywords": [
+      "paper chromatography",
+      "Rf value",
+      "distance"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Spot B is located at 0.37 of the distance the solvent travelled.",
+    "solution_steps": [
+      "Measure distance from starting line to spot B",
+      "Measure distance from starting line to solvent front",
+      "Divide first distance by second gives 0.37"
+    ],
+    "option_explanations": {
+      "A": "Rf ≈0.18",
+      "B": "Rf=0.37",
+      "C": "Rf≈0.60",
+      "D": "Rf≈0.85"
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question and diagram visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full diagram visible showing relative positions of spots."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.3",
+          "subtopic_name": "Chromatography",
+          "score": 5.65,
+          "matched_terms": [
+            "chromatography",
+            "mixtures",
+            "paper",
+            "rf",
+            "solvent",
+            "substances",
+            "suitable",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 2.5,
+          "matched_terms": [
+            "paper",
+            "solvent",
+            "substances",
+            "suitable",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.1",
+          "subtopic_name": "Elements, compounds and mixtures",
+          "score": 2.15,
+          "matched_terms": [
+            "mixtures"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.1",
+          "subtopic_name": "Water",
+          "score": 2.0,
+          "matched_terms": [
+            "may",
+            "some",
+            "substances",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.1",
+          "subtopic_name": "Experimental design",
+          "score": 1.5,
+          "matched_terms": [
+            "solvent",
+            "suitable",
+            "using"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram showing paper chromatography results with spots A, B, C, D and solvent front.",
+      "missing_or_ambiguous": [
+        "exact distances needed for calculation"
+      ],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question and diagram visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full diagram visible showing relative positions of spots."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-12",
+      "subtopic_id": "O-CHEM-12.3",
+      "confidence": 0.98,
+      "second_choice_subtopic_id": "O-CHEM-12.4",
+      "second_choice_confidence": 0.45,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-12",
+      "subtopic_id": "O-CHEM-12.3",
+      "confidence": 0.97,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

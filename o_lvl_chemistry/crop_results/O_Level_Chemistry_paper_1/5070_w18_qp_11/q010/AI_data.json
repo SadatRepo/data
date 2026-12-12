@@ -1,0 +1,236 @@
+{
+  "question_id": "o_level.chemistry.5070.2018.w.11.q010",
+  "status": "ok",
+  "question_explanation": "The question asks for the molar masses of one mole of solid magnesium and one mole of gaseous chlorine, testing recall of atomic masses and understanding that chlorine gas is diatomic.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-03",
+    "topic_name": "Stoichiometry",
+    "subtopic_id": "O-CHEM-03.2",
+    "subtopic_name": "Relative masses of atoms and molecules",
+    "confidence": 0.99,
+    "evidence": [
+      "relative formula masses of one mole of solid magnesium and gaseous chlorine",
+      "use of atomic mass 24 for Mg",
+      "doubling of chlorine's atomic mass 35.5 to give Cl2 molar mass 71"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Simple retrieval and a one‐step calculation (doubling the chlorine atomic mass).",
+    "drivers": [
+      "recall",
+      "calculation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Clear, straightforward question with no ambiguous formatting.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall atomic weights",
+      "Calculate molar mass of diatomic molecules"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Thinking chlorine exists as single atoms rather than Cl₂"
+    ],
+    "keywords": [
+      "magnesium",
+      "chlorine",
+      "molar mass",
+      "atomic mass",
+      "diatomic molecule"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Mg has an atomic mass of ~24 g mol⁻¹; gaseous chlorine is Cl₂, so its molar mass is 35.5×2≈71 g mol⁻¹.",
+    "solution_steps": [
+      "1. Look up atomic mass of Mg (≈24).",
+      "2. Look up atomic mass of Cl (≈35.5).",
+      "3. Chlorine gas is Cl₂, so multiply by 2 → 71.",
+      "4. Match these values to option C."
+    ],
+    "option_explanations": {
+      "A": "Incorrect: Mg=12 g mol⁻¹ (wrong), Cl=17 g mol⁻¹ (wrong).",
+      "B": "Mg=24 correct, Cl=35.5 would be atomic Cl, not Cl₂.",
+      "C": "Correct: Mg=24, Cl₂=71.",
+      "D": "Mg=48 incorrect (twice too high)."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Full table visible, text legible.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.2",
+          "subtopic_name": "Relative masses of atoms and molecules",
+          "score": 4.8,
+          "matched_terms": [
+            "formula",
+            "masses",
+            "relative"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 4.15,
+          "matched_terms": [
+            "24",
+            "formula",
+            "masses",
+            "mole",
+            "relative"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 2.8,
+          "matched_terms": [
+            "masses",
+            "relative",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 2.5,
+          "matched_terms": [
+            "12",
+            "35",
+            "masses",
+            "relative",
+            "solid"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.3",
+          "subtopic_name": "Group VII properties",
+          "score": 1.8,
+          "matched_terms": [
+            "chlorine",
+            "solid",
+            "table"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "A table displaying relative formula masses for magnesium and chlorine across options A, B, C, and D.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Full table visible, text legible.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-03.3",
+      "second_choice_confidence": 0.4,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.2",
+      "confidence": 0.99,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

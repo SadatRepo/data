@@ -1,0 +1,257 @@
+{
+  "question_id": "o_level.chemistry.5070.2005.w.1.q007",
+  "status": "warning",
+  "question_explanation": "Identify the elements Y and Z in the molecule YZ₂ from a Lewis‑type diagram showing the number of outer electrons on each atom.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-02",
+    "topic_name": "Atoms, elements and compounds",
+    "subtopic_id": "O-CHEM-02.5",
+    "subtopic_name": "Simple molecules and covalent bonds",
+    "confidence": 0.96,
+    "alternate_topics": [],
+    "evidence": [
+      "The diagram shows the central atom Y with four outer‑electron symbols and each surrounding atom Z with six outer‑electron symbols.",
+      "Elements with four valence electrons are in Group 14 (e.g., carbon). Elements with six valence electrons are in Group 16 (e.g., oxygen).",
+      "Option B (Y = carbon, Z = oxygen) matches these valence‑electron counts, whereas the other options do not."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires interpreting a diagram of electron arrangement and matching valence‑electron counts to the periodic table.",
+    "drivers": [
+      "diagram_interpretation",
+      "data_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "high",
+    "score": 4,
+    "reasoning": "The official mark‑scheme answer (D) conflicts with the logical interpretation of the diagram; a review is needed to resolve the discrepancy.",
+    "recommended_action": "review_answer"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recognise valence electrons",
+      "identify elements from electron diagrams"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing the number of valence electrons shown for each atom",
+      "selecting elements based on atomic number rather than valence electrons"
+    ],
+    "keywords": [
+      "valence electrons",
+      "electron diagram",
+      "YZ2",
+      "covalent molecule",
+      "periodic table"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Y has four valence electrons → carbon; each Z has six valence electrons → oxygen.",
+    "solution_steps": [
+      "Observe the diagram: the central atom Y is surrounded by four outer‑electron symbols; each peripheral atom Z is surrounded by six outer‑electron symbols.",
+      "Recall that elements in Group 14 have four valence electrons (e.g., carbon) and elements in Group 16 have six valence electrons (e.g., oxygen).",
+      "Match the observed electron counts to the options: only option B (carbon, oxygen) fits the pattern.",
+      "Select option B."
+    ],
+    "option_explanations": {
+      "A": "Calcium has 2 valence electrons and chlorine has 7 – does not match the diagram.",
+      "B": "Carbon (4 valence electrons) and oxygen (6 valence electrons) exactly match the diagram.",
+      "C": "Oxygen has 6 valence electrons but hydrogen has only 1 – does not match Y’s 4 electrons.",
+      "D": "Sulphur has 6 valence electrons and chlorine 7 – opposite of what the diagram shows."
+    },
+    "answer_confidence": 0.92,
+    "final_answer_text": "B: carbon and oxygen"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and diagram visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete diagram visible showing electron arrangement.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.1",
+          "subtopic_name": "Arrangement of elements",
+          "score": 5.45,
+          "matched_terms": [
+            "arrangement",
+            "elements",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 4.95,
+          "matched_terms": [
+            "atom",
+            "electron",
+            "electrons",
+            "elements",
+            "outer",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-04",
+          "topic_name": "Electrochemistry",
+          "subtopic_id": "O-CHEM-04.2",
+          "subtopic_name": "Hydrogen-oxygen fuel cells",
+          "score": 3.6,
+          "matched_terms": [
+            "hydrogen",
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.4",
+          "subtopic_name": "Transition elements",
+          "score": 2.95,
+          "matched_terms": [
+            "elements",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.1",
+          "subtopic_name": "Elements, compounds and mixtures",
+          "score": 2.8,
+          "matched_terms": [
+            "elements"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram of three overlapping circles representing atoms Y and Z with electron symbols (o for Y, x for Z). Table lists options for elements Y and Z.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and diagram visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete diagram visible showing electron arrangement.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.2",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.5",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 0.8
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "MARK_SCHEME_ANSWER_CONFLICT"
+    ]
+  }
+}

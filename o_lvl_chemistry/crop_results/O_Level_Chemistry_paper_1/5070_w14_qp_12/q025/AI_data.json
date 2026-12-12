@@ -1,0 +1,191 @@
+{
+  "question_id": "o_level.chemistry.5070.2014.w.12.q025",
+  "status": "ok",
+  "question_explanation": "Tests recall of how many periods contain the first 18 elements of the periodic table.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-08",
+    "topic_name": "The Periodic Table",
+    "subtopic_id": "O-CHEM-08.1",
+    "subtopic_name": "Arrangement of elements",
+    "confidence": 0.99,
+    "evidence": [
+      "Period 1 contains atomic numbers 1–2, Period 2 contains 3–10, Period 3 contains 11–18. The question covers elements 1–18, which span periods 1, 2 and 3."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Simple recall of the arrangement of the periodic table.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "A straightforward question requiring low-level recall; no special review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall the number of periods occupied by first 18 elements"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing block structure with period count; assuming only 1st period is needed"
+    ],
+    "keywords": [
+      "periods",
+      "atomic numbers",
+      "periodic table"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Elements 1–18 occupy periods 1, 2 and 3, so 3 periods are required.",
+    "solution_steps": [
+      "Identify period ranges: 1st: 1–2; 2nd: 3–10; 3rd: 11–18.",
+      "Count periods: 1, 2 and 3 = 3."
+    ],
+    "option_explanations": {
+      "A": "Claims only 2 periods; this would cover 1–10, missing elements 11–18.",
+      "B": "Correct – periods 1, 2 and 3 together hold 1–18.",
+      "C": "Assumes 4 periods needed, which would include up to element 18+ (next period).",
+      "D": "8 periods is far beyond the required range."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.7,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.1",
+          "subtopic_name": "Arrangement of elements",
+          "score": 7.6,
+          "matched_terms": [
+            "The Periodic Table",
+            "atomic",
+            "elements",
+            "periodic",
+            "periods",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 6.9,
+          "matched_terms": [
+            "atomic",
+            "elements",
+            "periodic",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.4",
+          "subtopic_name": "Transition elements",
+          "score": 6.4,
+          "matched_terms": [
+            "The Periodic Table",
+            "elements",
+            "numbers",
+            "periodic",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.2",
+          "subtopic_name": "Group I properties",
+          "score": 4.25,
+          "matched_terms": [
+            "The Periodic Table",
+            "elements",
+            "periodic",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.3",
+          "subtopic_name": "Group VII properties",
+          "score": 4.25,
+          "matched_terms": [
+            "The Periodic Table",
+            "elements",
+            "periodic",
+            "table"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-08",
+      "subtopic_id": "O-CHEM-08.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-08",
+      "subtopic_id": "O-CHEM-08.1",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

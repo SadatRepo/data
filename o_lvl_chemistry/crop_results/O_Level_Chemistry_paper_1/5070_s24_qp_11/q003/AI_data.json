@@ -1,0 +1,240 @@
+{
+  "question_id": "o_level.chemistry.5070.2024.s.11.q003",
+  "status": "ok",
+  "question_explanation": "Calculates the number of neutrons of a chlorine isotope and determines how many electrons fill the second electron shell.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-02",
+    "topic_name": "Atoms, elements and compounds",
+    "subtopic_id": "O-CHEM-02.2",
+    "subtopic_name": "Atomic structure and the Periodic Table",
+    "confidence": 0.99,
+    "evidence": [
+      "Atomic number of chlorine is 17",
+      "Mass number is 37",
+      "Neutrons = 37 – 17 = 20",
+      "Electrons = 17 which means 8 electrons occupy the second shell"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Simple arithmetic and knowledge of electron shell capacities",
+    "drivers": [
+      "recall",
+      "calculation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "No complex reasoning or ambiguity detected",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Calculate neutrons",
+      "Determine electrons in a shell"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing neutrons with electrons",
+      "Assuming all electrons occupy the lowest shells"
+    ],
+    "keywords": [
+      "chlorine",
+      "nucleon number",
+      "mass number",
+      "neutrons",
+      "electrons",
+      "electron shell",
+      "atomic number"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Neutrons = 37 – 17 = 20; electrons = 17 → second shell holds 8 electrons",
+    "solution_steps": [
+      "Determine atomic number of chlorine = 17",
+      "Subtract to find neutrons: 37-17=20",
+      "Electrons equal atomic number =17, so there are 8 electrons in the second shell",
+      "Option D lists 20 neutrons and 8 second‑shell electrons",
+      "Hence D is correct"
+    ],
+    "option_explanations": {
+      "A": "20 neutrons correct, but only 7 electrons in the second shell – incorrect",
+      "B": "20 neutrons correct, but only 7 electrons in the second shell – incorrect",
+      "C": "20 neutrons correct, but 7 electrons in the second shell – incorrect",
+      "D": "20 neutrons and 8 electrons in the second shell – correct"
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "Option D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question and table visible",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 5.3,
+          "matched_terms": [
+            "20",
+            "atom",
+            "electrons",
+            "neutrons",
+            "nucleon",
+            "number",
+            "shell",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.1",
+          "subtopic_name": "Arrangement of elements",
+          "score": 1.65,
+          "matched_terms": [
+            "number",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 1.5,
+          "matched_terms": [
+            "electrons",
+            "neutrons",
+            "number"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.3",
+          "subtopic_name": "Group VII properties",
+          "score": 1.3,
+          "matched_terms": [
+            "chlorine",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 1.0,
+          "matched_terms": [
+            "electrons",
+            "number"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table with columns 'number of neutrons in Z' and 'number of electrons in the second shell of Z', rows A-D with values 17/17/20/20 and 7/8/7/8",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question and table visible",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-02.3",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.2",
+      "confidence": 1.0,
+      "correct_option": "D",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

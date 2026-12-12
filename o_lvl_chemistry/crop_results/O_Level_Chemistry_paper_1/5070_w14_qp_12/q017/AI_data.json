@@ -1,0 +1,232 @@
+{
+  "question_id": "o_level.chemistry.5070.2014.w.12.q017",
+  "status": "ok",
+  "question_explanation": "The question tests the student’s ability to classify a set of oxides as acidic, basic, neutral or amphoteric based on their chemical behaviour.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-07",
+    "topic_name": "Acids, bases and salts",
+    "subtopic_id": "O-CHEM-07.2",
+    "subtopic_name": "Oxides",
+    "confidence": 0.99,
+    "evidence": [
+      "acidic nature of CO₂ due to CO₂ + H₂O → H₂CO₃",
+      "amphoteric character of CuO reacting with acids and bases",
+      "basic nature of ZnO reacting with acids to form zinc salts"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Requires recall of oxides’ acid-base character and basic table interpretation",
+    "drivers": [
+      "recall",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Clear table, no ambiguity, standard question",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "classification",
+      "recall"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "definition",
+    "common_misconceptions": [],
+    "keywords": [
+      "oxide",
+      "acidic",
+      "basic",
+      "neutral",
+      "amphoteric"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "CO₂ is acidic; CuO is amphoteric; ZnO is basic",
+    "solution_steps": [
+      "Identify CO₂ reacts with bases to form carbamates ⇒ acidic",
+      "CuO reacts with both acids and bases ⇒ amphoteric",
+      "ZnO reacts with acids but not bases ⇒ basic"
+    ],
+    "option_explanations": {
+      "A": "Incorrect. CuO is not amphoteric and ZnO is not basic",
+      "B": "Correct. Matches the known properties of each oxide",
+      "C": "Incorrect. ZnO is basic, not neutral",
+      "D": "Incorrect. No oxide listed is neutral in this set"
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete table with all headers and option values visible",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.2",
+          "subtopic_name": "Oxides",
+          "score": 3.65,
+          "matched_terms": [
+            "acidic",
+            "amphoteric",
+            "basic",
+            "oxides"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 2.5,
+          "matched_terms": [
+            "carbon",
+            "copper",
+            "dioxide",
+            "ii",
+            "zinc"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.4",
+          "subtopic_name": "Reactivity series",
+          "score": 2.0,
+          "matched_terms": [
+            "carbon",
+            "copper",
+            "oxide",
+            "zinc"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.3",
+          "subtopic_name": "Air quality and climate",
+          "score": 2.0,
+          "matched_terms": [
+            "carbon",
+            "dioxide",
+            "oxide",
+            "oxides"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 1.8,
+          "matched_terms": [
+            "table"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table classifying carbon dioxide, copper(II) oxide, and zinc oxide as acidic, basic, neutral, or amphoteric in rows A-D",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete table with all headers and option values visible",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-07",
+      "subtopic_id": "O-CHEM-07.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-07",
+      "subtopic_id": "O-CHEM-07.2",
+      "confidence": 0.99,
+      "correct_option": "B",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

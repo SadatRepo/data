@@ -1,0 +1,204 @@
+{
+  "question_id": "o_level.chemistry.5070.2012.s.11.q010",
+  "status": "ok",
+  "question_explanation": "A recall/recognition question testing knowledge of the relationship between the number of protons, the resulting element, its commonly occurring isotope and its valence electron count.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-02",
+    "topic_name": "Atoms, elements and compounds",
+    "subtopic_id": "O-CHEM-02.2",
+    "subtopic_name": "Atomic structure and the Periodic Table",
+    "confidence": 0.987,
+    "alternate_topics": [],
+    "evidence": [
+      "number of protons identifies element (sulphur)",
+      "valence electron count derived from electron configuration"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "straightforward recall of atomic number and electron configuration",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "single, short answer question with no complexity",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall and application of atomic number to identify element"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Assuming elements cannot form ions",
+      "Assuming neutron number equals proton number for every isotope",
+      "Confusing relative atomic mass with mass number"
+    ],
+    "keywords": [
+      "protons",
+      "neutrons",
+      "electrons",
+      "valence shell",
+      "atomic number",
+      "isotope",
+      "sulphur"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "16 protons ⇒ sulphur; 16 protons + 16 neutrons gives mass 32, not 16; valence electrons 6 (3s²3p⁴).",
+    "solution_steps": [
+      "Identify element by atomic number = 16 → sulphur.\nDetermine common isotope: mass number ≈ 32, so 16 neutrons.\nCount valence electrons: outer shell 3s²3p⁴ ⇒ 6 electrons.\nCompare with statements."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – sulphur readily forms ions (e.g., S²⁻).",
+      "B": "Correct – sulphur's electronic configuration gives 6 valence electrons.",
+      "C": "Incorrect – the neutrons can vary; 16 is one possibility but not guaranteed in all isotopes.",
+      "D": "Incorrect – relative atomic mass is about 32, not 16."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "B – It contains 6 electrons in the outer shell."
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 6.15,
+          "matched_terms": [
+            "atom",
+            "atomic",
+            "electrons",
+            "mass",
+            "neutrons",
+            "outer",
+            "protons",
+            "relative",
+            "shell"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.2",
+          "subtopic_name": "Relative masses of atoms and molecules",
+          "score": 3.65,
+          "matched_terms": [
+            "atom",
+            "atomic",
+            "mass",
+            "relative"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 3.5,
+          "matched_terms": [
+            "atomic",
+            "electrons",
+            "ion",
+            "mass",
+            "neutrons",
+            "protons",
+            "relative"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 2.5,
+          "matched_terms": [
+            "atomic",
+            "contains",
+            "electrons",
+            "mass",
+            "relative"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.1",
+          "subtopic_name": "Formulae",
+          "score": 1.5,
+          "matched_terms": [
+            "form",
+            "present",
+            "relative"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.2",
+      "confidence": 0.97,
+      "second_choice_subtopic_id": "O-CHEM-02.3",
+      "second_choice_confidence": 0.23,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.2",
+      "confidence": 0.95,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

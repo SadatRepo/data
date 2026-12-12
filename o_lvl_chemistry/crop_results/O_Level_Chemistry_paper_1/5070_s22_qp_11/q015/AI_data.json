@@ -1,0 +1,200 @@
+{
+  "question_id": "o_level.chemistry.5070.2022.s.11.q015",
+  "status": "ok",
+  "question_explanation": "Calculate the mass of aluminium oxide needed to produce a given mass of aluminium using stoichiometric relationships.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-03",
+    "topic_name": "Stoichiometry",
+    "subtopic_id": "O-CHEM-03.3",
+    "subtopic_name": "The mole and the Avogadro constant",
+    "confidence": 0.97,
+    "alternate_topics": [
+      "O-CHEM-09.6"
+    ],
+    "evidence": [
+      "The question requires converting a given mass of aluminium to moles using its atomic mass, applying the stoichiometric ratio from the balanced equation Al2O3 → 2Al, and converting the required moles of Al2O3 back to mass using its molar mass.",
+      "No information about the industrial extraction steps (cryolite, electrolysis) is needed."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must perform unit conversion, use molar masses, and apply the 2:1 mole ratio from the extraction reaction.",
+    "drivers": [
+      "calculation",
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The answer is clearly provided in the mark scheme and there is no ambiguity in the question.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "stoichiometric calculation",
+      "mole‑mass conversion",
+      "use of balanced chemical equations"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "calculation",
+    "common_misconceptions": [
+      "ignoring the 2 Al : 1 Al₂O₃ stoichiometric ratio",
+      "using the wrong molar mass for Al₂O₃"
+    ],
+    "keywords": [
+      "aluminium oxide",
+      "aluminium",
+      "stoichiometry",
+      "molar mass",
+      "mole ratio"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Two moles of Al are produced from one mole of Al₂O₃; converting 27 t Al to moles and then to Al₂O₃ gives ≈51 t.",
+    "solution_steps": [
+      "Convert 27 tonnes of Al to grams: 27 t × 10⁶ g t⁻¹ = 2.7 × 10⁷ g.",
+      "Calculate moles of Al: 2.7 × 10⁷ g ÷ 26.98 g mol⁻¹ ≈ 1.00 × 10⁶ mol Al.",
+      "From the reaction Al₂O₃ → 2 Al, 1 mol Al₂O₃ yields 2 mol Al, so required moles of Al₂O₃ = 1.00 × 10⁶ mol ÷ 2 = 5.0 × 10⁵ mol.",
+      "Molar mass of Al₂O₃ = (2 × 26.98) + (3 × 16.00) = 101.96 g mol⁻¹.",
+      "Mass of Al₂O₃ needed = 5.0 × 10⁵ mol × 101.96 g mol⁻¹ = 5.098 × 10⁷ g ≈ 5.1 × 10⁷ g = 51 tonnes.",
+      "Therefore the correct answer is 51 t, option B."
+    ],
+    "option_explanations": {
+      "A": "Would be correct only if the mass of Al₂O₃ equalled the mass of Al, ignoring stoichiometry.",
+      "B": "Correct – accounts for the 2 Al : 1 Al₂O₃ mole ratio and uses correct molar masses.",
+      "C": "Overestimates the required mass; corresponds to a slightly larger ratio than the correct one.",
+      "D": "Further overestimation; not consistent with the stoichiometry of the reaction."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.6",
+          "subtopic_name": "Extraction of metals",
+          "score": 2.5,
+          "matched_terms": [
+            "aluminium",
+            "not",
+            "oxide",
+            "produce",
+            "required"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.8",
+          "subtopic_name": "Polymers",
+          "score": 1.5,
+          "matched_terms": [
+            "many",
+            "not",
+            "required"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.3",
+          "subtopic_name": "Chromatography",
+          "score": 1.5,
+          "matched_terms": [
+            "not",
+            "required",
+            "unknown"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 1.0,
+          "matched_terms": [
+            "not",
+            "required"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.4",
+          "subtopic_name": "Reactivity series",
+          "score": 1.0,
+          "matched_terms": [
+            "aluminium",
+            "oxide"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-09",
+      "subtopic_id": "O-CHEM-09.6",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-09.4",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.3",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

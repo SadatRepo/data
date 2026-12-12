@@ -1,0 +1,201 @@
+{
+  "question_id": "o_level.chemistry.5070.2013.w.12.q016",
+  "status": "ok",
+  "question_explanation": "Tests knowledge of fuel cell technology and safety risks associated with hydrogen.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-04",
+    "topic_name": "Electrochemistry",
+    "subtopic_id": "O-CHEM-04.2",
+    "subtopic_name": "Hydrogen-oxygen fuel cells",
+    "confidence": 0.98,
+    "evidence": [
+      "Fuel cell uses reaction of H2 and O2 to produce electricity; disadvantage involving hydrogen tank explosion"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Simple recall of a safety hazard",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Correct answer confirmed by mark scheme",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "A car cannot be powered by electricity",
+      "Hydrogen‑oxygen product is toxic"
+    ],
+    "keywords": [
+      "fuel cell",
+      "hydrogen",
+      "oxygen",
+      "explosion",
+      "safety"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Hydrogen is highly flammable; a leak can cause an explosion.",
+    "solution_steps": [
+      "Identify that fuel cells use H2 and O2 to generate electricity.",
+      "Consider hazards of storing H2 in tanks.",
+      "Recognise that H2 tanks can explode in accidents.",
+      "Select option B."
+    ],
+    "option_explanations": {
+      "A": "False – electric cars exist.",
+      "B": "True – hydrogen tanks can explode in an accident.",
+      "C": "False – product is water, non‑toxic.",
+      "D": "False – oxygen from air is usual and not a disadvantage."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.7,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-04",
+          "topic_name": "Electrochemistry",
+          "subtopic_id": "O-CHEM-04.2",
+          "subtopic_name": "Hydrogen-oxygen fuel cells",
+          "score": 7.2,
+          "matched_terms": [
+            "cells",
+            "fuel",
+            "hydrogen",
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-04",
+          "topic_name": "Electrochemistry",
+          "subtopic_id": "O-CHEM-04.1",
+          "subtopic_name": "Electrolysis",
+          "score": 5.5,
+          "matched_terms": [
+            "cell",
+            "cells",
+            "chemical",
+            "electricity",
+            "fuel",
+            "hydrogen",
+            "oxygen",
+            "produce",
+            "product",
+            "uses"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.3",
+          "subtopic_name": "Air quality and climate",
+          "score": 5.15,
+          "matched_terms": [
+            "air",
+            "car",
+            "hydrogen",
+            "leading",
+            "oxygen",
+            "toxic",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 4.8,
+          "matched_terms": [
+            "between",
+            "chemical",
+            "product",
+            "reaction",
+            "using"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.1",
+          "subtopic_name": "Physical and chemical changes",
+          "score": 3.3,
+          "matched_terms": [
+            "between",
+            "chemical"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-04",
+      "subtopic_id": "O-CHEM-04.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-04.1",
+      "second_choice_confidence": 0.05,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-04",
+      "subtopic_id": "O-CHEM-04.2",
+      "confidence": 0.95,
+      "correct_option": "B",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

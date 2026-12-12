@@ -1,0 +1,239 @@
+{
+  "question_id": "o_level.chemistry.5070.2007.s.1.q033",
+  "status": "ok",
+  "question_explanation": "Identify the correct combination of pollutant, its source, and the problem it causes in eutrophication.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-10",
+    "topic_name": "Chemistry of the environment",
+    "subtopic_id": "O-CHEM-10.1",
+    "subtopic_name": "Water",
+    "confidence": 0.98,
+    "alternate_topics": [],
+    "evidence": [
+      "Eutrophication is caused by excess nutrients (nitrates or phosphates) in water bodies.",
+      "Phosphates are commonly introduced from detergent waste, while nitrates are mainly from fertilisers.",
+      "The main problem of eutrophication is oxygen depletion due to algal bloom decay."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires simple recall of which nutrients cause eutrophication, their typical sources, and the resulting oxygen depletion; the table format makes it a straightforward data‑interpretation task.",
+    "drivers": [
+      "recall",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The visual information is clear, the answer is unambiguous and matches the mark‑scheme; no further review is needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall of environmental chemistry concepts",
+      "Interpretation of data tables"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing nitrates and phosphates as sources of different problems",
+      "Assuming eutrophication results in excess oxygen rather than depletion"
+    ],
+    "keywords": [
+      "eutrophication",
+      "phosphates",
+      "detergents",
+      "oxygen depletion",
+      "nitrates",
+      "fertilisers"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Phosphates from detergents enter water bodies, promote algal growth and, when the algae die, their decomposition depletes dissolved oxygen.",
+    "solution_steps": [
+      "Recall that eutrophication is caused by excess nutrients (nitrates or phosphates).",
+      "Identify the typical source of each nutrient: nitrates → fertilisers; phosphates → detergents.",
+      "Remember that the main problem of eutrophication is oxygen depletion, not excess oxygen.",
+      "Match the correct pollutant, source and problem: phosphates – detergents – oxygen depletion."
+    ],
+    "option_explanations": {
+      "A": "Nitrates are not a major component of detergents; the source is fertilisers.",
+      "B": "Nitrates from fertilisers cause oxygen depletion, not excess oxygen.",
+      "C": "Correct – phosphates from detergents cause oxygen depletion via eutrophication.",
+      "D": "Phosphates from fertilisers also cause oxygen depletion; the problem is not excess oxygen."
+    },
+    "answer_confidence": 0.96,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete table with all required columns and rows visible"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.1",
+          "subtopic_name": "Water",
+          "score": 4.0,
+          "matched_terms": [
+            "cause",
+            "detergents",
+            "eutrophication",
+            "fertilisers",
+            "nitrates",
+            "oxygen",
+            "phosphates",
+            "sources"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.2",
+          "subtopic_name": "Fertilisers",
+          "score": 2.65,
+          "matched_terms": [
+            "fertilisers",
+            "nitrates"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.3",
+          "subtopic_name": "Air quality and climate",
+          "score": 2.0,
+          "matched_terms": [
+            "cause",
+            "oxygen",
+            "pollutants",
+            "source"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 1.8,
+          "matched_terms": [
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-04",
+          "topic_name": "Electrochemistry",
+          "subtopic_id": "O-CHEM-04.2",
+          "subtopic_name": "Hydrogen-oxygen fuel cells",
+          "score": 1.8,
+          "matched_terms": [
+            "oxygen"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table with columns pollutant, source, problem; rows A-D listing nitrates/phosphates, detergents/fertilisers, oxygen depletion/excess oxygen",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete table with all required columns and rows visible"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-10",
+      "subtopic_id": "O-CHEM-10.1",
+      "confidence": 0.92,
+      "second_choice_subtopic_id": "O-CHEM-10.2",
+      "second_choice_confidence": 0.68,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-10.1",
+      "subtopic_id": "O-CHEM-10.1",
+      "confidence": 0.9,
+      "correct_option": "C",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "EXPERT_CLASSIFIER_TAXONOMY_INVALID",
+        "FAST_EXPERT_TOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

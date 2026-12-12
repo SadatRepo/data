@@ -1,0 +1,193 @@
+{
+  "question_id": "o_level.chemistry.5070.2017.w.11.q006",
+  "status": "ok",
+  "question_explanation": "The question asks for the correct isotope notation of a sulfur particle given its neutron and electron counts.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-02",
+    "topic_name": "Atoms, elements and compounds",
+    "subtopic_id": "O-CHEM-02.3",
+    "subtopic_name": "Isotopes",
+    "confidence": 0.97,
+    "alternate_topics": [],
+    "evidence": [
+      "The particle is described as an isotope of sulfur (neutron count differs from the most common isotope).",
+      "The answer requires writing the isotope symbol with mass number (protons + neutrons) and charge (electron excess).",
+      "Sulfur atomic number (protons) = 16, neutrons = 18 → mass number 34.",
+      "Electrons = 18, protons = 16 → 2‑ charge."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The task involves recalling sulfur's atomic number, adding neutrons to obtain the mass number, and determining the ion charge from the electron count.",
+    "drivers": [
+      "recall",
+      "calculation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The mark‑scheme answer is clear and there is no ambiguity or extraction issue.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "calculation"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing a neutral atom with an ion when electrons differ from protons",
+      "Using an incorrect mass number for the isotope"
+    ],
+    "keywords": [
+      "isotope",
+      "sulfur",
+      "neutrons",
+      "electrons",
+      "mass number",
+      "charge",
+      "symbol"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Sulfur has 16 protons; 18 neutrons give a mass number of 34, and 18 electrons give a 2‑ negative charge, so the symbol is ^34_16S^{2-}.",
+    "solution_steps": [
+      "Identify the atomic number of sulfur (Z = 16).",
+      "Calculate mass number: A = protons + neutrons = 16 + 18 = 34.",
+      "Determine charge: electrons (18) – protons (16) = 2 excess electrons → 2‑ charge.",
+      "Write the isotope symbol with subscript 16, superscript 34, and charge 2‑: ^34_16S^{2-}."
+    ],
+    "option_explanations": {
+      "A": "Shows the correct mass number but an incorrect 2+ charge.",
+      "B": "Correct mass number but omits the charge and subscript formatting.",
+      "C": "Correct isotope mass number, atomic number, and 2‑ charge.",
+      "D": "Incorrect mass number (36) and no charge indicated."
+    },
+    "answer_confidence": 0.96,
+    "final_answer_text": "^34_16S^{2-}"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 1.0,
+          "matched_terms": [
+            "electrons",
+            "neutrons"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 1.0,
+          "matched_terms": [
+            "electrons",
+            "neutrons"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 1.0,
+          "matched_terms": [
+            "electrons",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.1",
+          "subtopic_name": "Formulae",
+          "score": 1.0,
+          "matched_terms": [
+            "present",
+            "symbol"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 1.0,
+          "matched_terms": [
+            "contains",
+            "electrons"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-02.2",
+      "second_choice_confidence": 0.8,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.2",
+      "confidence": 0.95,
+      "correct_option": "C",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

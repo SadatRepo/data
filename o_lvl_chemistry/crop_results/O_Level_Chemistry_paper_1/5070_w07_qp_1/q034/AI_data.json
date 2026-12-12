@@ -1,0 +1,192 @@
+{
+  "question_id": "o_level.chemistry.5070.2007.w.1.q034",
+  "status": "ok",
+  "question_explanation": "Tests recall of typical dissolved substances present in sea, drinking, river and distilled waters.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-10",
+    "topic_name": "Chemistry of the environment",
+    "subtopic_id": "O-CHEM-10.1",
+    "subtopic_name": "Water",
+    "confidence": 0.98,
+    "evidence": [
+      "Fact relating to dissolved salts in river water"
+    ],
+    "alternate_topics": []
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "straightforward factual recall",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "no issues detected",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall of standard water compositions"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [],
+    "keywords": [
+      "sea water",
+      "river water",
+      "dissolved sodium chloride",
+      "drinking water",
+      "fertiliser"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "River water commonly contains dissolved sodium chloride, unlike the other options.",
+    "solution_steps": [
+      "Recall typical dissolved substances in each water type",
+      "Check each statement"
+    ],
+    "option_explanations": {
+      "A": "Sea water may contain salts from fertilizers but not the primary feature; statement is not the most correct link.",
+      "B": "Drinking water typically contains some dissolved substances; statement is incorrect.",
+      "C": "River water commonly has dissolved sodium chloride – correct link.",
+      "D": "Distilled water cannot be desalinated by chlorine; statement is incorrect."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 5.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.1",
+          "subtopic_name": "Water",
+          "score": 7.15,
+          "matched_terms": [
+            "chloride",
+            "contain",
+            "contains",
+            "dissolved",
+            "distilled",
+            "fertilisers",
+            "may",
+            "not",
+            "substances",
+            "treatment"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.2",
+          "subtopic_name": "Fertilisers",
+          "score": 2.15,
+          "matched_terms": [
+            "fertilisers"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 2.0,
+          "matched_terms": [
+            "can",
+            "chloride",
+            "no",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.3",
+          "subtopic_name": "Preparation of salts",
+          "score": 2.0,
+          "matched_terms": [
+            "no",
+            "present",
+            "sodium",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 2.0,
+          "matched_terms": [
+            "chloride",
+            "chlorine",
+            "sodium",
+            "substances"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-10",
+      "subtopic_id": "O-CHEM-10.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-10",
+      "subtopic_id": "O-CHEM-10.1",
+      "confidence": 0.95,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

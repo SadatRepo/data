@@ -1,0 +1,195 @@
+{
+  "question_id": "o_level.chemistry.5070.2009.s.1.q008",
+  "status": "ok",
+  "question_explanation": "Identify which of the given compounds contains both ionic and covalent bonds.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-02",
+    "topic_name": "Atoms, elements and compounds",
+    "subtopic_id": "O-CHEM-02.4",
+    "subtopic_name": "Ions and ionic bonds",
+    "confidence": 0.94,
+    "alternate_topics": [
+      "O-CHEM-02.5"
+    ],
+    "evidence": [
+      "Ammonium chloride consists of NH4+ (a polyatomic ion whose N–H bonds are covalent) and Cl‑ (ionic).",
+      "The question asks for a compound that contains both ionic and covalent bonds, which directly relates to the concept of ionic compounds containing covalently‑bonded polyatomic ions."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The candidate only needs to recall the nature of bonding in each listed compound.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The answer is clearly provided in the mark scheme and the concept is straightforward.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recognise ionic vs covalent bonding",
+      "identify compounds containing both bond types"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Assuming that an ionic salt contains only ionic bonds and overlooking covalent bonds within polyatomic ions."
+    ],
+    "keywords": [
+      "ionic bond",
+      "covalent bond",
+      "ammonium chloride",
+      "polyatomic ion"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Ammonium chloride is an ionic lattice of NH4+ and Cl‑; the NH4+ ion itself contains covalent N–H bonds.",
+    "solution_steps": [
+      "Determine the type of bonding in each option:",
+      "• NH4Cl – ionic lattice of NH4+ (covalent N–H bonds) and Cl‑ (ionic).",
+      "• CO2 – only covalent bonds.",
+      "• Ethyl ethanoate – organic molecule with only covalent bonds.",
+      "• NaCl – purely ionic.",
+      "Select the compound that shows both bond types – ammonium chloride."
+    ],
+    "option_explanations": {
+      "A": "Ammonium chloride is an ionic salt, but the ammonium ion contains covalent N–H bonds.",
+      "B": "Carbon dioxide consists solely of covalent C=O bonds.",
+      "C": "Ethyl ethanoate is an organic ester; all its bonds are covalent.",
+      "D": "Sodium chloride is a classic ionic compound with only ionic bonds."
+    },
+    "answer_confidence": 0.98,
+    "final_answer_text": "Ammonium chloride"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.2,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 4.8,
+          "matched_terms": [
+            "bonds",
+            "covalent",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.4",
+          "subtopic_name": "Ions and ionic bonds",
+          "score": 3.6,
+          "matched_terms": [
+            "bonds",
+            "ionic"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 2.5,
+          "matched_terms": [
+            "ammonium",
+            "carbon",
+            "chloride",
+            "dioxide",
+            "sodium"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.6",
+          "subtopic_name": "Giant covalent structures",
+          "score": 2.15,
+          "matched_terms": [
+            "covalent"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.6",
+          "subtopic_name": "Extraction of metals",
+          "score": 2.0,
+          "matched_terms": [
+            "carbon",
+            "dioxide",
+            "ionic",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.4",
+      "confidence": 0.85,
+      "second_choice_subtopic_id": "O-CHEM-02.5",
+      "second_choice_confidence": 0.15,
+      "uncertainty_reason": "small chance of covalent-only subtopic"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.5",
+      "confidence": 0.95,
+      "correct_option": "A",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

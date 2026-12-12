@@ -1,0 +1,278 @@
+{
+  "question_id": "o_level.chemistry.5070.2017.w.11.q017",
+  "status": "warning",
+  "question_explanation": "Calculate the activation energy for the reverse reaction using the given energy profile values.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-06",
+    "topic_name": "Chemical reactions",
+    "subtopic_id": "O-CHEM-06.2",
+    "subtopic_name": "Rate of reaction",
+    "confidence": 0.97,
+    "alternate_topics": [],
+    "evidence": [
+      "Energy profile diagram shows activation energy and enthalpy change",
+      "Question asks for activation energy of reverse reaction"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Requires a single arithmetic operation using values read from the diagram.",
+    "drivers": [
+      "calculation",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard MCQ with clear data; no ambiguity detected.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "calculating activation energies",
+      "interpreting energy diagrams"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "calculation",
+    "common_misconceptions": [
+      "Confusing ΔH with activation energy",
+      "Ignoring the sign of the activation energy for the reverse reaction"
+    ],
+    "keywords": [
+      "activation energy",
+      "energy profile",
+      "enthalpy change",
+      "reverse reaction"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Reverse activation energy = forward activation energy – ΔH = 447 kJ mol⁻¹ – 164 kJ mol⁻¹ = 283 kJ mol⁻¹.",
+    "solution_steps": [
+      "Identify the forward activation energy (Ea_fwd) = 447 kJ mol⁻¹.",
+      "Identify the enthalpy change (ΔH) = +164 kJ mol⁻¹ (products higher than reactants).",
+      "Calculate reverse activation energy: Ea_rev = Ea_fwd – ΔH = 447 – 164 = 283 kJ mol⁻¹.",
+      "Select the option that matches +283 kJ mol⁻¹."
+    ],
+    "option_explanations": {
+      "A": "Negative sign is incorrect; activation energy is always a positive quantity.",
+      "B": "Magnitude is correct but sign is wrong; reverse Ea is positive, not negative.",
+      "C": "Incorrect value; not derived from the given data.",
+      "D": "Correct calculation as described."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "D – +283 kJ mol⁻¹"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "review",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [
+      "ASSET_REVIEW_REQUIRED"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question text and diagram are visible and complete."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "review",
+        "complete": false,
+        "contains_required_content": false,
+        "missing_edges": [
+          "left",
+          "right",
+          "top",
+          "bottom"
+        ],
+        "missing_content": [
+          "The diagram is cut off; only the chemical equation is visible, missing the energy profile graph needed to solve the problem."
+        ],
+        "notes": ""
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 4.65,
+          "matched_terms": [
+            "activation",
+            "conditions",
+            "energy",
+            "reaction",
+            "reverse",
+            "shown"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.3",
+          "subtopic_name": "Air quality and climate",
+          "score": 2.5,
+          "matched_terms": [
+            "energy",
+            "form",
+            "nitrogen",
+            "o2",
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.3",
+          "subtopic_name": "Reversible reactions and equilibrium",
+          "score": 2.0,
+          "matched_terms": [
+            "conditions",
+            "o2",
+            "oxygen",
+            "reaction"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-04",
+          "topic_name": "Electrochemistry",
+          "subtopic_id": "O-CHEM-04.2",
+          "subtopic_name": "Hydrogen-oxygen fuel cells",
+          "score": 1.8,
+          "matched_terms": [
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-05",
+          "topic_name": "Chemical energetics",
+          "subtopic_id": "O-CHEM-05.1",
+          "subtopic_name": "Exothermic and endothermic reactions",
+          "score": 1.5,
+          "matched_terms": [
+            "activation",
+            "energy",
+            "reaction"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Energy profile diagram showing reactants at lower energy than products, with activation energy for forward reaction (+447 kJ/mol) and energy change (+164 kJ/mol).",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "review",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [
+          "ASSET_REVIEW_REQUIRED"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question text and diagram are visible and complete."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "review",
+            "complete": false,
+            "contains_required_content": false,
+            "missing_edges": [
+              "left",
+              "right",
+              "top",
+              "bottom"
+            ],
+            "missing_content": [
+              "The diagram is cut off; only the chemical equation is visible, missing the energy profile graph needed to solve the problem."
+            ],
+            "notes": ""
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.2",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.2",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "AI_CROP_REVIEW_REVIEW"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REVIEW"
+    ]
+  }
+}

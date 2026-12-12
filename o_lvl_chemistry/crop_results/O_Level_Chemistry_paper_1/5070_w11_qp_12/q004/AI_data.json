@@ -1,0 +1,194 @@
+{
+  "question_id": "o_level.chemistry.5070.2011.w.12.q004",
+  "status": "ok",
+  "question_explanation": "Identify which pair of listed substances are both mixtures.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-02",
+    "topic_name": "Atoms, elements and compounds",
+    "subtopic_id": "O-CHEM-02.1",
+    "subtopic_name": "Elements, compounds and mixtures",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "identifying mixtures vs pure substances",
+      "air is a mixture of gases",
+      "sea water is a solution (mixture) of salts in water"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question only requires recalling the definition of a mixture and recognising common examples; no calculation or multi‑step reasoning is needed.",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is straightforward, answer is unambiguous and matches the mark‑scheme; no further review is required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identify mixtures"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "definition",
+    "common_misconceptions": [
+      "believing that solutions such as water are mixtures",
+      "thinking that all liquids are mixtures"
+    ],
+    "keywords": [
+      "mixture",
+      "air",
+      "sea water",
+      "limewater",
+      "quicklime",
+      "water"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Both sea water and air are physical mixtures; the other options each contain at least one pure substance.",
+    "solution_steps": [
+      "Air is a mixture of gases (mainly N₂ and O₂).",
+      "Sea water is a solution containing dissolved salts; therefore it is a mixture.",
+      "Water is a pure substance (H₂O).",
+      "Limewater is a solution of Ca(OH)₂ in water – a mixture.",
+      "Quicklime is calcium oxide (CaO) – a pure compound."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – water is a pure substance, while air is a mixture.",
+      "B": "Incorrect – water is pure, limewater is a mixture.",
+      "C": "Incorrect – quicklime is a pure compound, limewater is a mixture.",
+      "D": "Correct – both sea water and air are mixtures."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.3",
+          "subtopic_name": "Air quality and climate",
+          "score": 3.15,
+          "matched_terms": [
+            "air",
+            "each",
+            "mixture"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.1",
+          "subtopic_name": "Water",
+          "score": 2.65,
+          "matched_terms": [
+            "not",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.3",
+          "subtopic_name": "Preparation of salts",
+          "score": 1.5,
+          "matched_terms": [
+            "present",
+            "substance",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.3",
+          "subtopic_name": "Chromatography",
+          "score": 1.5,
+          "matched_terms": [
+            "not",
+            "substance",
+            "unknown"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 1.0,
+          "matched_terms": [
+            "not",
+            "pair"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.1",
+      "confidence": 0.88,
+      "correct_option": "D",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

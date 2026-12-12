@@ -1,0 +1,179 @@
+{
+  "question_id": "o_level.chemistry.5070.2013.s.12.q036",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of elemental composition of common polymers, asking which polymer contains only three elements.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-11",
+    "topic_name": "Organic chemistry",
+    "subtopic_id": "O-CHEM-11.8",
+    "subtopic_name": "Polymers",
+    "confidence": 0.99,
+    "evidence": [
+      "polymer composition",
+      "elements in polymer"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Recall of polymer composition",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "No issue with extraction or ambiguous content",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing protein with polymer",
+      "assuming all polymers contain more than three elements"
+    ],
+    "keywords": [
+      "polymer",
+      "elements",
+      "starch",
+      "poly(ethene)",
+      "poly(propene)"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Starch is a polysaccharide built from glucose units (C6H10O5) which contain only carbon, hydrogen and oxygen, i.e. three elements. Poly(ethene) and poly(propene) contain only carbon and hydrogen (two elements), while proteins contain many additional elements such as nitrogen.",
+    "solution_steps": [
+      "Identify elements in each polymer:\n- Protein: C, H, O, N, S etc.\n- Poly(ethene): C, H only.\n- Poly(propene): C, H only.\n- Starch: C, H, O only.\nCount distinct elements – only starch has exactly three."
+    ],
+    "option_explanations": {
+      "A": "Proteins contain C, H, O, N and sometimes S – at least five elements.",
+      "B": "Poly(ethene) has only C and H.",
+      "C": "Poly(propene) also has only C and H.",
+      "D": "Starch (a polysaccharide of glucose, C6H10O5) has exactly three elements: C, H, O."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.1",
+          "subtopic_name": "Elements, compounds and mixtures",
+          "score": 2.8,
+          "matched_terms": [
+            "elements"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.5",
+          "subtopic_name": "Alkenes",
+          "score": 2.65,
+          "matched_terms": [
+            "alkenes",
+            "only"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.1",
+          "subtopic_name": "Arrangement of elements",
+          "score": 2.15,
+          "matched_terms": [
+            "elements"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.4",
+          "subtopic_name": "Transition elements",
+          "score": 2.15,
+          "matched_terms": [
+            "elements"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.6",
+          "subtopic_name": "Alcohols",
+          "score": 1.5,
+          "matched_terms": [
+            "alkene",
+            "alkenes",
+            "ethene"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-11",
+      "subtopic_id": "O-CHEM-11.8",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-11",
+      "subtopic_id": "O-CHEM-11.8",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

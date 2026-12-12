@@ -1,0 +1,188 @@
+{
+  "question_id": "o_level.chemistry.5070.2018.s.11.q018",
+  "status": "ok",
+  "question_explanation": "The item asks the candidate to identify which of the given compounds is a constituent of crude oil.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-11",
+    "topic_name": "Organic chemistry",
+    "subtopic_id": "O-CHEM-11.4",
+    "subtopic_name": "Alkanes",
+    "confidence": 0.97,
+    "alternate_topics": [],
+    "evidence": [
+      "Petroleum (crude oil) is a mixture of hydrocarbons.",
+      "Octane (C8H18) is an alkane, a typical hydrocarbon component of crude oil.",
+      "The other options (ethanol, acetic acid, glucose) are not hydrocarbons found in petroleum."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires simple recall of a common hydrocarbon present in petroleum.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The answer is unambiguous and matches the mark‑scheme; no further review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing petroleum components with alcohols, acids or sugars."
+    ],
+    "keywords": [
+      "petroleum",
+      "crude oil",
+      "octane",
+      "alkane",
+      "hydrocarbon"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "C8H18 (octane) is an alkane and a typical constituent of petroleum.",
+    "solution_steps": [
+      "Recognise that petroleum consists mainly of hydrocarbons (alkanes and alkenes).",
+      "Identify which formula among the options represents a hydrocarbon alkane.",
+      "C8H18 matches the general formula CnH2n+2 for alkanes, so it is a constituent of crude oil.",
+      "The other formulas contain oxygen and are not typical petroleum components."
+    ],
+    "option_explanations": {
+      "A": "Ethanol (C2H5OH) is an alcohol, not a major component of crude oil.",
+      "B": "Acetic acid (CH3CO2H) is an organic acid, not found in petroleum.",
+      "C": "Octane (C8H18) is an alkane, a hydrocarbon present in crude oil.",
+      "D": "Glucose (C6H12O6) is a carbohydrate, not a petroleum constituent."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.3",
+          "subtopic_name": "Fuels",
+          "score": 1.5,
+          "matched_terms": [
+            "constituent",
+            "oil",
+            "petroleum"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.1",
+          "subtopic_name": "Formulae",
+          "score": 1.0,
+          "matched_terms": [
+            "compound",
+            "present"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.1",
+          "subtopic_name": "Formulae, functional groups and terminology",
+          "score": 1.0,
+          "matched_terms": [
+            "compound",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.2",
+          "subtopic_name": "Naming organic compounds",
+          "score": 1.0,
+          "matched_terms": [
+            "compound",
+            "present"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.3",
+          "subtopic_name": "Chromatography",
+          "score": 1.0,
+          "matched_terms": [
+            "not",
+            "unknown"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-11",
+      "subtopic_id": "O-CHEM-11.3",
+      "confidence": 0.98,
+      "second_choice_subtopic_id": "O-CHEM-11.1",
+      "second_choice_confidence": 0.45,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-11",
+      "subtopic_id": "O-CHEM-11.4",
+      "confidence": 0.95,
+      "correct_option": "C",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

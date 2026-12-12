@@ -1,0 +1,260 @@
+{
+  "question_id": "o_level.chemistry.5070.2020.w.11.q012",
+  "status": "ok",
+  "question_explanation": "Tests calculation of total electrons in a molecule and electrons involved in covalent bonds of C2H6.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-02",
+    "topic_name": "Atoms, elements and compounds",
+    "subtopic_id": "O-CHEM-02.5",
+    "subtopic_name": "Simple molecules and covalent bonds",
+    "confidence": 0.9475,
+    "evidence": [
+      "Diagram shows a covalent structure of C2H6",
+      "Question asks for total electrons and bond electrons - a basic counting exercise"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "Calculation and diagram interpretation",
+    "drivers": [
+      "calculation",
+      "diagram_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard assessment question with clear marks",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "count electrons",
+      "identify covalent bonds",
+      "use molecular formula"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "calculation",
+    "common_misconceptions": [
+      "confusing total vs. bond electrons",
+      "counting only bonded electrons",
+      "mis‑differentiating C and H electron counts"
+    ],
+    "keywords": [
+      "electrons",
+      "molecule",
+      "covalent",
+      "bond electrons",
+      "C2H6"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "C2H6 has 12 H and 2 C atoms giving 18 electrons; 6 C–H bonds (12 electrons) plus one C–C bond (2 electrons) gives 14 electrons in bonds.",
+    "solution_steps": [
+      "Count atoms: 2 C + 6 H = 8 atoms.",
+      "Calculate total electrons: 2×(6) + 6×(1) = 12 + 6 = 18.",
+      "Identify bonds: 6 C–H + 1 C–C = 7 bonds.",
+      "Bond electrons: 6×2 + 2 = 12 + 2 = 14.",
+      "Thus X=18, Y=14."
+    ],
+    "option_explanations": {
+      "A": "Total electrons 14 is too low.",
+      "B": "Total electrons 14 is wrong; bond electrons 14 is correct but first part fails.",
+      "C": "Total electrons 18 correct but bond electrons 12 assumes no C–C bond.",
+      "D": "Both X and Y are correct for C2H6."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "Option D: 18 & 14."
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and diagram visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete chemical structure diagram visible."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 4.8,
+          "matched_terms": [
+            "bonds",
+            "covalent",
+            "electrons"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.2",
+          "subtopic_name": "Naming organic compounds",
+          "score": 3.45,
+          "matched_terms": [
+            "compound",
+            "molecule",
+            "organic"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 3.3,
+          "matched_terms": [
+            "electrons",
+            "number",
+            "table",
+            "total"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 2.5,
+          "matched_terms": [
+            "12",
+            "bonds",
+            "electrons",
+            "number",
+            "numbers"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.1",
+          "subtopic_name": "Formulae, functional groups and terminology",
+          "score": 2.3,
+          "matched_terms": [
+            "bonds",
+            "compound",
+            "molecule",
+            "organic"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Chemical structure diagram of ethane (two C atoms bonded, each with 3 H atoms attached, plus one H on each C), text questions asking for total electrons (X) and electrons in bonds (Y), and a multiple choice table with options A-D.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and diagram visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete chemical structure diagram visible."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.5",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-02.2",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": "None"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.5",
+      "confidence": 0.9,
+      "correct_option": "D",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

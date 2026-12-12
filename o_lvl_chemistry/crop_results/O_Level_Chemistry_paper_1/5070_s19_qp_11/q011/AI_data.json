@@ -1,0 +1,190 @@
+{
+  "question_id": "o_level.chemistry.5070.2019.s.11.q011",
+  "status": "ok",
+  "question_explanation": "A volumetric experiment that uses stoichiometry to find the concentration of sulfuric acid.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-03",
+    "topic_name": "Stoichiometry",
+    "subtopic_id": "O-CHEM-03.3",
+    "subtopic_name": "The mole and the Avogadro constant",
+    "confidence": 0.99,
+    "evidence": [
+      "Stoichiometry",
+      "Mole concept",
+      "Volume–concentration conversion"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Only a straightforward stoichiometric calculation requiring basic mole and volume conversion.",
+    "drivers": [
+      "recall",
+      "conceptual",
+      "calculation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Standard question with no extraction issues.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "stoichiometry",
+      "volume to concentration conversion"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "calculation",
+    "common_misconceptions": [
+      "Using wrong stoichiometric ratio",
+      "Incorrect unit conversion"
+    ],
+    "keywords": [
+      "stoichiometry",
+      "moles",
+      "volume"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The acidity moles are half the base moles, giving 0.0625 M.",
+    "solution_steps": [
+      "Find moles of NaOH: 0.100 M × 0.025 L = 0.0025 mol.",
+      "Use 2 NaOH per 1 H₂SO₄: moles of H₂SO₄ = 0.0025÷2 = 0.00125 mol.",
+      "Divide by volume 0.020 L to get concentration: 0.00125 mol ÷ 0.020 L = 0.0625 M."
+    ],
+    "option_explanations": {
+      "A": "Correctly calculated concentration.",
+      "B": "Assumes 1:1 stoichiometry rather than 2:1.",
+      "C": "Double the required concentration; misapplies stoichiometry.",
+      "D": "Zeroes in on the base concentration, ignoring stoichiometry."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 2.0,
+          "matched_terms": [
+            "cm3",
+            "concentration",
+            "dm3",
+            "mol"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.1",
+          "subtopic_name": "Characteristic properties of acids and bases",
+          "score": 2.0,
+          "matched_terms": [
+            "11",
+            "acid",
+            "concentration",
+            "sulfuric"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.2",
+          "subtopic_name": "Acid-base titrations",
+          "score": 1.8,
+          "matched_terms": [
+            "acid"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.3",
+          "subtopic_name": "Preparation of salts",
+          "score": 1.5,
+          "matched_terms": [
+            "acid",
+            "present",
+            "sodium"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.2",
+          "subtopic_name": "Naming organic compounds",
+          "score": 1.5,
+          "matched_terms": [
+            "11",
+            "acid",
+            "present"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.3",
+      "confidence": 0.99,
+      "correct_option": "A",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

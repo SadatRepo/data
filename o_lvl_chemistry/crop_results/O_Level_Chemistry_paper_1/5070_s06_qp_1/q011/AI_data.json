@@ -1,0 +1,200 @@
+{
+  "question_id": "o_level.chemistry.5070.2006.s.1.q011",
+  "status": "ok",
+  "question_explanation": "Tests the calculation of an element's relative atomic mass using equal quantities of atoms derived from a given mass of oxygen.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-03",
+    "topic_name": "Stoichiometry",
+    "subtopic_id": "O-CHEM-03.2",
+    "subtopic_name": "Relative masses of atoms and molecules",
+    "confidence": 0.99,
+    "evidence": [
+      "mass and mole relationships"
+    ],
+    "alternate_topics": []
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "single-step calculation using Avogadro's constant and known atomic mass of oxygen",
+    "drivers": [
+      "calculation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "straightforward calculation, no ambiguous context",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "calculation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "definition",
+    "common_misconceptions": [
+      "confusing molar mass with relative atomic mass",
+      "assuming mass of X equals 16 g"
+    ],
+    "keywords": [
+      "relative atomic mass",
+      "mole",
+      "atomic mass of oxygen"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The number of atoms in 8 g O (≈0.5 mol) equals the number in 16 g of X, so X’s mass is 32 g per mole.",
+    "solution_steps": [
+      "1. Compute moles of O: 8 g ÷ 16 g mol⁻¹ = 0.5 mol",
+      "2. Set moles of X = 0.5 mol",
+      "3. Relate mass of X to moles: 16 g ÷ 0.5 mol = 32 g mol⁻¹",
+      "4. Conclude Ar of X = 32"
+    ],
+    "option_explanations": {
+      "A": "4 g would need only 0.125 mol of X, not equal to 0.5 mol of O",
+      "B": "8 g would be 0.16 mol of X, not equal to 0.5 mol of O",
+      "C": "16 g would be 0.08 mol of X, not equal to 0.5 mol of O",
+      "D": "32 g gives 0.5 mol of X, matching the 0.5 mol of O"
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.2",
+          "subtopic_name": "Relative masses of atoms and molecules",
+          "score": 5.95,
+          "matched_terms": [
+            "ar",
+            "atomic",
+            "atoms",
+            "element",
+            "mass",
+            "relative"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 4.45,
+          "matched_terms": [
+            "atomic",
+            "atoms",
+            "mass",
+            "number",
+            "relative"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 4.15,
+          "matched_terms": [
+            "atomic",
+            "atoms",
+            "element",
+            "mass",
+            "number",
+            "relative",
+            "same"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 3.0,
+          "matched_terms": [
+            "atomic",
+            "atoms",
+            "contains",
+            "mass",
+            "number",
+            "relative"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.1",
+          "subtopic_name": "Formulae",
+          "score": 2.0,
+          "matched_terms": [
+            "atoms",
+            "number",
+            "present",
+            "relative"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-02.2",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.2",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

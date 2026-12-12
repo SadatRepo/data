@@ -1,0 +1,197 @@
+{
+  "question_id": "o_level.chemistry.5070.2014.w.12.q005",
+  "status": "ok",
+  "question_explanation": "The question tests the ability to distinguish a mixture of gases from a pure element or a compound.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-02",
+    "topic_name": "Atoms, elements and compounds",
+    "subtopic_id": "O-CHEM-02.1",
+    "subtopic_name": "Elements, compounds and mixtures",
+    "confidence": 0.99,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks which gas is neither an element nor a compound.",
+      "Air is a mixture of gases (mainly N2 and O2) and therefore is not a pure element or a chemical compound.",
+      "The syllabus subtopic O-CHEM-02.1 explicitly covers elements, compounds and mixtures."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Requires simple recall of the definitions of element, compound and mixture.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The answer is unambiguous and matches the mark‑scheme; no further review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "definition",
+    "common_misconceptions": [
+      "Students may think that air, being a gas, is a single chemical substance rather than a mixture."
+    ],
+    "keywords": [
+      "air",
+      "mixture",
+      "element",
+      "compound",
+      "gas"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Air is a mixture of gases, not a pure element or a chemical compound.",
+    "solution_steps": [
+      "Identify each option:",
+      "A) Ammonia (NH3) – a covalent compound.",
+      "B) Chlorine (Cl2) – the elemental form of chlorine.",
+      "C) Air – a mixture of nitrogen, oxygen and other gases.",
+      "D) Carbon monoxide (CO) – a covalent compound.",
+      "Select the option that is neither an element nor a compound → air."
+    ],
+    "option_explanations": {
+      "A": "Ammonia is a simple covalent compound (NH3).",
+      "B": "Chlorine exists as the diatomic element Cl2.",
+      "C": "Air is a mixture of several gases (mainly N2 and O2); it is not a single substance.",
+      "D": "Carbon monoxide is a covalent compound (CO)."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.3",
+          "subtopic_name": "Air quality and climate",
+          "score": 3.65,
+          "matched_terms": [
+            "air",
+            "carbon",
+            "gas",
+            "monoxide"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 2.0,
+          "matched_terms": [
+            "ammonia",
+            "carbon",
+            "chlorine",
+            "gas"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.6",
+          "subtopic_name": "Extraction of metals",
+          "score": 1.5,
+          "matched_terms": [
+            "carbon",
+            "monoxide",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.1",
+          "subtopic_name": "Formulae, functional groups and terminology",
+          "score": 1.5,
+          "matched_terms": [
+            "carbon",
+            "compound",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.2",
+          "subtopic_name": "Naming organic compounds",
+          "score": 1.5,
+          "matched_terms": [
+            "carbon",
+            "compound",
+            "present"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-10",
+      "subtopic_id": "O-CHEM-10.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.1",
+      "confidence": 1,
+      "correct_option": "C",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

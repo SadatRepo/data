@@ -1,0 +1,193 @@
+{
+  "question_id": "o_level.chemistry.5070.2018.s.12.q033",
+  "status": "ok",
+  "question_explanation": "The question asks which of the listed properties (low density and corrosion resistance) are possessed by aluminium, in the context of aircraft manufacture.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-09",
+    "topic_name": "Metals",
+    "subtopic_id": "O-CHEM-09.1",
+    "subtopic_name": "Properties of metals",
+    "confidence": 1.0,
+    "alternate_topics": [
+      "O-CHEM-09.2"
+    ],
+    "evidence": [
+      "Aluminium is known to have a relatively low density compared with many other metals.",
+      "Aluminium forms a protective oxide layer, giving it resistance to corrosion."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The candidate only needs to recall factual information about aluminium's physical properties.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward factual recall with no ambiguity or complex reasoning required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall of metal properties"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Aluminium is heavy because it is a metal",
+      "Aluminium readily corrodes like iron"
+    ],
+    "keywords": [
+      "aluminium",
+      "density",
+      "corrosion",
+      "aircraft",
+      "metal properties"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Aluminium possesses both a relatively low density and resistance to corrosion, satisfying conditions 1 and 2.",
+    "solution_steps": [
+      "Recall that aluminium has a low density compared with many other metals.",
+      "Recall that aluminium forms a protective oxide layer, giving it good corrosion resistance."
+    ],
+    "option_explanations": {
+      "A": "Correct – aluminium satisfies both conditions.",
+      "B": "Incorrect – aluminium also resists corrosion.",
+      "C": "Incorrect – aluminium also has low density.",
+      "D": "Incorrect – aluminium satisfies both conditions."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.7,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.2",
+          "subtopic_name": "Uses of metals",
+          "score": 3.0,
+          "matched_terms": [
+            "aircraft",
+            "aluminium",
+            "corrosion",
+            "density",
+            "low",
+            "manufacture"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.5",
+          "subtopic_name": "Corrosion of metals",
+          "score": 2.3,
+          "matched_terms": [
+            "conditions",
+            "corrosion"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-04",
+          "topic_name": "Electrochemistry",
+          "subtopic_id": "O-CHEM-04.1",
+          "subtopic_name": "Electrolysis",
+          "score": 1.5,
+          "matched_terms": [
+            "corrosion",
+            "metal",
+            "only"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.6",
+          "subtopic_name": "Extraction of metals",
+          "score": 1.5,
+          "matched_terms": [
+            "aluminium",
+            "metal",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 1.0,
+          "matched_terms": [
+            "low",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-09",
+      "subtopic_id": "O-CHEM-09.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-09.5",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-09",
+      "subtopic_id": "O-CHEM-09.1",
+      "confidence": 1,
+      "correct_option": "A",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "question_id": "o_level.chemistry.5070.2022.w.11.q036",
+  "status": "ok",
+  "question_explanation": "Tests recognition of the correct formula for octane and the trend in boiling point for alkanes with increasing carbon number.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-11",
+    "topic_name": "Organic chemistry",
+    "subtopic_id": "O-CHEM-11.4",
+    "subtopic_name": "Alkanes",
+    "confidence": 0.99,
+    "evidence": [
+      "octane is an alkane",
+      "formula C8H18 for an alkane with 8 carbons",
+      "boiling point increases with chain length, therefore higher than butane"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Straight recall of alkane formula and boiling point trend.",
+    "drivers": [
+      "recall",
+      "data_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Well‑posed question with reliable image, no red flags.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall chemical formula",
+      "Compare boiling points"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing C8H16 with octane",
+      "Assuming boiling point of octane lower than butane"
+    ],
+    "keywords": [
+      "octane",
+      "C8H18",
+      "butane",
+      "boiling point",
+      "alkanes"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Octane has 8 carbons, so its formula is C8H18, and as an alkane with a longer chain its boiling point is higher than butane’s.",
+    "solution_steps": [
+      "Identify that octane has 8 carbons.",
+      "Use alkane formula: CnH2n+2 → C8H18.",
+      "Recall that boiling point of alkanes rises with chain length.",
+      "Thus compare with butane (C4H10)."
+    ],
+    "option_explanations": {
+      "A": "Incorrect formula – C8H16 would be for an alkene, and boiling point would be lower than butane.",
+      "B": "Incorrect formula and incorrect comparison – both elements are wrong.",
+      "C": "Incorrect formula – C8H18 is correct but lower boiling point contradicts trend.",
+      "D": "Correct formula and correct comparison – boiling point higher than butane, as expected for an alkane with 8 C atoms."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question and table visible."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.2",
+          "subtopic_name": "Naming organic compounds",
+          "score": 3.5,
+          "matched_terms": [
+            "alkanes",
+            "atoms",
+            "carbon",
+            "formula",
+            "molecular",
+            "molecule",
+            "per"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.1",
+          "subtopic_name": "Formulae, functional groups and terminology",
+          "score": 3.0,
+          "matched_terms": [
+            "alkanes",
+            "atoms",
+            "carbon",
+            "formula",
+            "molecular",
+            "molecule"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.3",
+          "subtopic_name": "Fuels",
+          "score": 3.0,
+          "matched_terms": [
+            "alkane",
+            "alkanes",
+            "boiling",
+            "carbon",
+            "higher",
+            "lower"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.2",
+          "subtopic_name": "Relative masses of atoms and molecules",
+          "score": 2.8,
+          "matched_terms": [
+            "atoms",
+            "formula",
+            "molecular"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.4",
+          "subtopic_name": "Alkanes",
+          "score": 2.65,
+          "matched_terms": [
+            "alkanes",
+            "atoms"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "A table presenting four options (A-D) for the molecular formula and boiling point of octane compared to butane.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question and table visible."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-11",
+      "subtopic_id": "O-CHEM-11.4",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-11.1",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-11",
+      "subtopic_id": "O-CHEM-11.4",
+      "confidence": 0.99,
+      "correct_option": "D",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

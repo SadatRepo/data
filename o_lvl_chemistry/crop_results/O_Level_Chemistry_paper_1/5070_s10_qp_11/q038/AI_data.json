@@ -1,0 +1,228 @@
+{
+  "question_id": "o_level.chemistry.5070.2010.s.11.q038",
+  "status": "ok",
+  "question_explanation": "The question tests balancing the combustion of butanol, requiring correct allocation of hydrogen, oxygen and carbon atoms in the reactants and products.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-06",
+    "topic_name": "Chemical reactions",
+    "subtopic_id": "O-CHEM-06.1",
+    "subtopic_name": "Physical and chemical changes",
+    "confidence": 0.8125,
+    "evidence": [
+      "balancing chemical equations",
+      "balancing stoichiometry"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Simple algebraic balancing of a straightforward combustion reaction",
+    "drivers": [
+      "calculation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Straightforward question with no evidence of extraction challenges",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "balancing equations",
+      "stoichiometric calculation"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "procedure",
+    "common_misconceptions": [
+      "miscounting hydrogen from the OH group",
+      "incorrect oxygen balance"
+    ],
+    "keywords": [
+      "butanol",
+      "combustion",
+      "balancing",
+      "equation"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The correct set of integers satisfies all element balances.",
+    "solution_steps": [
+      "Assign w=9 so that the left side has 10 H atoms (9+1).",
+      "With y=5 the right side has 10 H atoms (5×2).",
+      "Check O: left O = 1 from –OH + 2x from O2; set equal to     right O = 8 from CO2 + 5 from H2O → 1+2x=13 → x=6.",
+      "All elemental counts match – therefore option C is correct."
+    ],
+    "option_explanations": {
+      "A": "w=8 gives 9 H atoms, cannot yield 4 H2O (requires 8 H).",
+      "B": "w=9, x=6, y=4 gives only 8 H on product side.",
+      "C": "w=9, x=6, y=5 satisfies C, H, O balances.",
+      "D": "w=10 gives 11 H atoms (10+1), cannot balance to 5 H2O; x not consistent."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question text, equation, and table are visible."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.3",
+          "subtopic_name": "Air quality and climate",
+          "score": 3.15,
+          "matched_terms": [
+            "air",
+            "carbon",
+            "dioxide"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.1",
+          "subtopic_name": "Water",
+          "score": 2.65,
+          "matched_terms": [
+            "carbon",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.6",
+          "subtopic_name": "Alcohols",
+          "score": 2.65,
+          "matched_terms": [
+            "alcohol",
+            "alcohols"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.3",
+          "subtopic_name": "Reversible reactions and equilibrium",
+          "score": 2.0,
+          "matched_terms": [
+            "10",
+            "air",
+            "dioxide",
+            "equation"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 1.8,
+          "matched_terms": [
+            "table"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "A multiple choice question asking to balance the chemical equation C4HwOH + xO2 -> 4CO2 + yH2O. A table provides four options (A, B, C, D) with values for w, x, and y.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question text, equation, and table are visible."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.1",
+      "confidence": 0.75,
+      "second_choice_subtopic_id": "O-CHEM-03.1",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": "The question could also be seen as a stoichiometry exercise, but the most direct match is the chemical reactions subtopic"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.1",
+      "confidence": 0.8,
+      "correct_option": "C",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

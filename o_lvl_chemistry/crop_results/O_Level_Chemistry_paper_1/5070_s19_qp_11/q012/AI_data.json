@@ -1,0 +1,197 @@
+{
+  "question_id": "o_level.chemistry.5070.2019.s.11.q012",
+  "status": "ok",
+  "question_explanation": "Calculate the percentage yield of ethanol produced from a given mass of bromoethane using stoichiometry and molar masses.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-03",
+    "topic_name": "Stoichiometry",
+    "subtopic_id": "O-CHEM-03.3",
+    "subtopic_name": "The mole and the Avogadro constant",
+    "confidence": 0.95,
+    "evidence": [
+      "Percentage yield calculation requires converting mass of reactant to moles using its molar mass",
+      "Theoretical yield is obtained by stoichiometric conversion of moles of reactant to product",
+      "The mole concept (mol = mass / molar mass) is explicitly used"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must convert mass to moles, apply the 1:1 stoichiometric ratio, calculate theoretical mass of product, then compute percentage yield.",
+    "drivers": [
+      "calculation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard quantitative question; no special review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Calculation",
+      "Stoichiometry",
+      "Percent yield"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "calculation",
+    "common_misconceptions": [
+      "Using the mass of reactant directly as theoretical product mass",
+      "Forgetting the 1:1 mole ratio between bromoethane and ethanol",
+      "Using incorrect molar masses"
+    ],
+    "keywords": [
+      "percent yield",
+      "stoichiometry",
+      "bromoethane",
+      "ethanol",
+      "molar mass"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Percentage yield = (actual mass ÷ theoretical mass) × 100 = (3.45 g ÷ 4.6 g) × 100 = 75 %.",
+    "solution_steps": [
+      "Calculate moles of bromoethane: 10.90 g ÷ 109 g mol⁻¹ = 0.100 mol.",
+      "From the balanced equation, 1 mol C₂H₅Br gives 1 mol C₂H₅OH, so theoretical moles of ethanol = 0.100 mol.",
+      "Convert theoretical moles of ethanol to mass: 0.100 mol × 46 g mol⁻¹ = 4.6 g.",
+      "Percentage yield = (actual mass of ethanol ÷ theoretical mass) × 100 = (3.45 g ÷ 4.6 g) × 100 ≈ 75 %."
+    ],
+    "option_explanations": {
+      "A": "32 % would result from using an incorrect theoretical mass (e.g., 10.8 g instead of 4.6 g).",
+      "B": "42 % corresponds to a lower assumed theoretical yield.",
+      "C": "Correct value based on proper stoichiometric calculation.",
+      "D": "100 % would imply no loss of product, which is not the case here."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.6",
+          "subtopic_name": "Alcohols",
+          "score": 3.15,
+          "matched_terms": [
+            "alcohol",
+            "alcohols",
+            "ethanol"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 2.65,
+          "matched_terms": [
+            "reaction",
+            "shown"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.7",
+          "subtopic_name": "Carboxylic acids",
+          "score": 2.0,
+          "matched_terms": [
+            "alcohol",
+            "alcohols",
+            "ethanol",
+            "reaction"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.8",
+          "subtopic_name": "Polymers",
+          "score": 2.0,
+          "matched_terms": [
+            "10",
+            "converted",
+            "into",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 1.5,
+          "matched_terms": [
+            "conversion",
+            "percentage",
+            "yield"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.3",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-CHEM-03.2",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.2",
+      "confidence": 0.95,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

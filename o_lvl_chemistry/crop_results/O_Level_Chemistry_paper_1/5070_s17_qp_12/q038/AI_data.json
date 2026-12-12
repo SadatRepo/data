@@ -1,0 +1,256 @@
+{
+  "question_id": "o_level.chemistry.5070.2017.s.12.q038",
+  "status": "ok",
+  "question_explanation": "Identify which of the four given unbranched hydrocarbon formulas correspond to alkanes and which correspond to alkenes.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-11",
+    "topic_name": "Organic chemistry",
+    "subtopic_id": "O-CHEM-11.1",
+    "subtopic_name": "Formulae, functional groups and terminology",
+    "confidence": 0.96,
+    "alternate_topics": [
+      "O-CHEM-11.4",
+      "O-CHEM-11.5"
+    ],
+    "evidence": [
+      "The question asks to classify unbranched hydrocarbons as alkanes or alkenes based solely on their molecular formulae.",
+      "O-CHEM-11.1 explicitly requires students to write and interpret the general formulae CnH2n+2 for alkanes and CnH2n for alkenes.",
+      "Molecule 1 (C10H22) matches CnH2n+2 → alkane; Molecule 2 (C10H20) matches CnH2n → alkene; Molecule 3 (C9H20) matches CnH2n+2 → alkane; Molecule 4 (C8H16) matches CnH2n → alkene."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The task requires recalling the general formulas for alkanes (CnH2n+2) and alkenes (CnH2n) and applying them to four simple molecular formulas.",
+    "drivers": [
+      "recall",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is straightforward, with clear visual information and no ambiguity; the answer is already supplied by the mark scheme.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identify hydrocarbons by molecular formula",
+      "distinguish alkanes from alkenes"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing the alkane formula CnH2n+2 with the alkene formula CnH2n",
+      "misreading the number of hydrogen atoms in a given formula",
+      "assuming any CnH2n formula must be an alkene without considering cyclic alkanes"
+    ],
+    "keywords": [
+      "alkane",
+      "alkene",
+      "CnH2n+2",
+      "CnH2n",
+      "unbranched hydrocarbons"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Apply the general formulas CnH2n+2 (alkane) and CnH2n (alkene) to each molecular formula.",
+    "solution_steps": [
+      "Molecule 1: C10H22 → 2×10+2 = 22 → matches alkane formula → alkane.",
+      "Molecule 2: C10H20 → 2×10 = 20 → matches alkene formula → alkene.",
+      "Molecule 3: C9H20 → 2×9+2 = 20 → matches alkane formula → alkane.",
+      "Molecule 4: C8H16 → 2×8 = 16 → matches alkene formula → alkene.",
+      "Thus the alkane column should contain 1 and 3; the alkene column should contain 2 and 4, which corresponds to option B."
+    ],
+    "option_explanations": {
+      "A": "Lists 2 as an alkane and 3 as an alkene – both are incorrect.",
+      "B": "Correct – 1 and 3 are alkanes; 2 and 4 are alkenes.",
+      "C": "Incorrectly places 1 in the alkene column and 4 in the alkane column.",
+      "D": "Swaps the classifications of 1 and 2; both are wrong."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full question text and table visible",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full list of molecules visible",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.5",
+          "subtopic_name": "Alkenes",
+          "score": 3.65,
+          "matched_terms": [
+            "alkane",
+            "alkenes",
+            "hydrocarbons",
+            "molecules"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.4",
+          "subtopic_name": "Alkanes",
+          "score": 2.65,
+          "matched_terms": [
+            "alkanes",
+            "hydrocarbons"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 2.15,
+          "matched_terms": [
+            "molecules"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 1.8,
+          "matched_terms": [
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.2",
+          "subtopic_name": "Relative masses of atoms and molecules",
+          "score": 1.8,
+          "matched_terms": [
+            "molecules"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table listing molecules 1-4 with chemical formulas and a multiple choice table identifying alkanes and alkenes.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full question text and table visible",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full list of molecules visible",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-11",
+      "subtopic_id": "O-CHEM-11.5",
+      "confidence": 0.7,
+      "second_choice_subtopic_id": "O-CHEM-11.4",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": "Both alkanes and alkenes concepts are relevant"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-11",
+      "subtopic_id": "O-CHEM-11.4",
+      "confidence": 0.95,
+      "correct_option": "B",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

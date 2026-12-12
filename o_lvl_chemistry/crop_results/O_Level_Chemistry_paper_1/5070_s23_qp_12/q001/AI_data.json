@@ -1,0 +1,193 @@
+{
+  "question_id": "o_level.chemistry.5070.2023.s.12.q001",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of the behaviour of particles in a solid, specifically iodine at room temperature and pressure.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-01",
+    "topic_name": "States of matter",
+    "subtopic_id": "O-CHEM-01.1",
+    "subtopic_name": "Solids, liquids and gases",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks which description of particle behaviour in a solid (iodine at r.t.p.) is correct.",
+      "Option D correctly states that particles vibrate about a fixed point, which is the defining particle motion for solids in the States of Matter subtopic.",
+      "Other options refer to giant lattice (covalent network), zero kinetic energy, or random motion – none describe solids correctly."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Requires recalling the state of iodine at r.t.p. and the characteristic particle motion in solids.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question is straightforward with a clear correct answer and no ambiguities.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Assuming solids have zero kinetic energy",
+      "Assuming particles in a solid move randomly like liquids or gases"
+    ],
+    "keywords": [
+      "iodine",
+      "solid",
+      "particles",
+      "vibrate",
+      "fixed point"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "In a solid, particles vibrate about fixed points; iodine is a solid at room temperature, making option D the only correct statement.",
+    "solution_steps": [
+      "Identify the state of iodine at room temperature and pressure – it is a solid.",
+      "Recall that in solids particles have kinetic energy and vibrate about fixed positions.",
+      "Select the option that matches this behaviour."
+    ],
+    "option_explanations": {
+      "A": "A giant lattice describes covalent network solids (e.g., diamond, graphite), not molecular solids like iodine.",
+      "B": "Particles in any substance above absolute zero have kinetic energy; zero kinetic energy would only occur at 0 K.",
+      "C": "Random movement of particles is characteristic of liquids and gases, not solids.",
+      "D": "Correct – particles in a solid vibrate about fixed points."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 2.5,
+          "matched_terms": [
+            "energy",
+            "kinetic",
+            "particles",
+            "pressure",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.6",
+          "subtopic_name": "Giant covalent structures",
+          "score": 2.15,
+          "matched_terms": [
+            "giant"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 2.0,
+          "matched_terms": [
+            "particles",
+            "pressure",
+            "room",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-01",
+          "topic_name": "States of matter",
+          "subtopic_id": "O-CHEM-01.1",
+          "subtopic_name": "Solids, liquids and gases",
+          "score": 1.5,
+          "matched_terms": [
+            "kinetic",
+            "pressure",
+            "temperature"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 1.5,
+          "matched_terms": [
+            "giant",
+            "lattice",
+            "solid"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-01",
+      "subtopic_id": "O-CHEM-01.1",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-01",
+      "subtopic_id": "O-CHEM-01.2",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

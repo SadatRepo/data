@@ -1,0 +1,198 @@
+{
+  "question_id": "o_level.chemistry.5070.2017.w.12.q006",
+  "status": "ok",
+  "question_explanation": "Tests the ability to count neutrons and electrons in ions and identify the one where the numbers are equal.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-02",
+    "topic_name": "Atoms, elements and compounds",
+    "subtopic_id": "O-CHEM-02.2",
+    "subtopic_name": "Atomic structure and the Periodic Table",
+    "confidence": 0.99,
+    "evidence": [
+      "neutrons = mass number − atomic number",
+      "electrons = atomic number ± ion charge",
+      "identification of ion with equal neutron and electron count"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Recall basic atomic data",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "No human review needed",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall basic atomic data",
+      "count electrons/neutrons"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing atomic number with mass number",
+      "Assuming ion charge affects neutrons"
+    ],
+    "keywords": [
+      "neutron",
+      "electron",
+      "ion",
+      "charge",
+      "atomic number",
+      "mass number",
+      "Ca",
+      "Mg",
+      "F",
+      "S"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "In F⁻ the number of neutrons (10) equals the number of electrons (10).",
+    "solution_steps": [
+      "Determine neutrons: mass‑number (19) – atomic‑number (9) =10.",
+      "Determine electrons: neutral F has 9 e⁻; gaining one gives 10 e⁻.",
+      "Compare: 10 neutrons = 10 electrons."
+    ],
+    "option_explanations": {
+      "A": "Ca²⁺ has 20 neutrons but 18 electrons.",
+      "B": "Mg²⁺ has 12 neutrons but 10 electrons.",
+      "C": "Equal numbers of neutrons and electrons.",
+      "D": "S²⁻ has 16 neutrons but 16 electrons? Actually S has 16 neutrons but 8e⁻ +2 =10 e⁻ – not equal."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "Option C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 2.0,
+          "matched_terms": [
+            "electrons",
+            "neutrons",
+            "number",
+            "same"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 2.0,
+          "matched_terms": [
+            "24",
+            "contains",
+            "electrons",
+            "number"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.5",
+          "subtopic_name": "Identification of ions and gases",
+          "score": 2.0,
+          "matched_terms": [
+            "40",
+            "both",
+            "not",
+            "same"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 1.5,
+          "matched_terms": [
+            "electrons",
+            "neutrons",
+            "number"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.4",
+          "subtopic_name": "Redox",
+          "score": 1.5,
+          "matched_terms": [
+            "electrons",
+            "number",
+            "same"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-02.3",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.2",
+      "confidence": 1,
+      "correct_option": "C",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

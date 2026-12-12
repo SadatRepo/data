@@ -1,0 +1,255 @@
+{
+  "question_id": "o_level.chemistry.5070.2005.w.1.q013",
+  "status": "ok",
+  "question_explanation": "Interpret an energy‑profile diagram to identify the activation energy and the enthalpy change (ΔH) for the reaction P + Q → R + S.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-05",
+    "topic_name": "Chemical energetics",
+    "subtopic_id": "O-CHEM-05.1",
+    "subtopic_name": "Exothermic and endothermic reactions",
+    "confidence": 0.97,
+    "alternate_topics": [],
+    "evidence": [
+      "Energy profile diagram shows reactants at H1, products at H2 and a transition‑state peak at H3.",
+      "Activation energy is defined as the energy difference between the reactant level and the transition‑state peak.",
+      "Enthalpy change (ΔH) is the energy difference between products and reactants."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "The candidate must read the diagram, recall definitions of activation energy and ΔH, and apply them to the labelled energy levels.",
+    "drivers": [
+      "graph_interpretation",
+      "diagram_interpretation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard O‑Level question with clear visual information and no extraction issues.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "interpret_energetic_diagram",
+      "identify_activation_energy",
+      "determine_enthalpy_change"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing activation energy with ΔH",
+      "reading the energy difference from the wrong reference level"
+    ],
+    "keywords": [
+      "energy profile",
+      "activation energy",
+      "ΔH",
+      "transition state",
+      "endothermic"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Activation energy is the difference between the transition‑state peak (H3) and the reactant energy (H1).",
+    "solution_steps": [
+      "Read the diagram: reactants P+Q are at energy level H1, products R+S at H2, transition‑state peak at H3.",
+      "Activation energy (Eₐ) = H3 – H1 (height of the peak above the reactants).",
+      "Enthalpy change ΔH = H2 – H1 (energy of products minus reactants)."
+    ],
+    "option_explanations": {
+      "A": "Correct – EA = H3 – H1.",
+      "B": "Incorrect – EA is not measured from the product level.",
+      "C": "Incorrect – ΔH is H2 – H1, not H1 – H2.",
+      "D": "Incorrect – ΔH does not involve the transition‑state level."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text and diagram visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete energy profile diagram visible with all labels.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 3.15,
+          "matched_terms": [
+            "activation",
+            "energy",
+            "reaction"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-05",
+          "topic_name": "Chemical energetics",
+          "subtopic_id": "O-CHEM-05.1",
+          "subtopic_name": "Exothermic and endothermic reactions",
+          "score": 1.5,
+          "matched_terms": [
+            "activation",
+            "energy",
+            "reaction"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.4",
+          "subtopic_name": "Alkanes",
+          "score": 1.5,
+          "matched_terms": [
+            "activation",
+            "energy",
+            "reaction"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 1.0,
+          "matched_terms": [
+            "h2",
+            "reaction"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 0.5,
+          "matched_terms": [
+            "h2"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Energy profile diagram showing reactants P+Q at energy H1, products R+S at energy H2, and a transition state peak. Y-axis is 'energy' with labels H3, H2, H1, 0. X-axis is horizontal.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text and diagram visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete energy profile diagram visible with all labels.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.2",
+      "confidence": 0.92,
+      "second_choice_subtopic_id": "O-CHEM-05.1",
+      "second_choice_confidence": 0.35,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-05",
+      "subtopic_id": "O-CHEM-05.1",
+      "confidence": 0.95,
+      "correct_option": "A",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

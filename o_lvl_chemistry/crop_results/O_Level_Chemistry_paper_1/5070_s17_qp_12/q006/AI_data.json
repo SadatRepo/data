@@ -1,0 +1,263 @@
+{
+  "question_id": "o_level.chemistry.5070.2017.s.12.q006",
+  "status": "warning",
+  "question_explanation": "Interpret a paper chromatography diagram to determine which sample travelled the farthest and which sample corresponds to the pure compound Q spot.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-12",
+    "topic_name": "Experimental techniques and chemical analysis",
+    "subtopic_id": "O-CHEM-12.3",
+    "subtopic_name": "Chromatography",
+    "confidence": 0.96,
+    "alternate_topics": [],
+    "evidence": [
+      "chromatography paper",
+      "sample spots",
+      "pure compound Q",
+      "diagram showing relative travel distances"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must read the chromatogram, identify the furthest spot and match the Q reference spot with one of the samples.",
+    "drivers": [
+      "data_interpretation",
+      "diagram_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The question is clear and all required visual information is present; no ambiguity remains after adjudication.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "interpretation of paper chromatography results",
+      "identifying Rf values and matching unknowns to standards"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "confusing the furthest travelling spot with the pure compound reference"
+    ],
+    "keywords": [
+      "chromatography",
+      "Rf value",
+      "pure compound Q",
+      "sample identification"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Sample 4 is the furthest travelling spot; the spot for pure Q aligns with sample 2, making option D the only correct statement.",
+    "solution_steps": [
+      "1. Examine the chromatogram and locate the spot that is closest to the solvent front – this is sample 4, so it has travelled the furthest.",
+      "2. Locate the spot labelled Q (the pure compound). Compare its position with the four sample spots.",
+      "3. The Q spot coincides with the spot of sample 2, indicating that sample 2 is the pure compound Q.",
+      "4. Choose the option that states both facts correctly – option D."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – sample 2 does not travel the furthest; sample 4 does.",
+      "B": "Incorrect – sample 3 is not the furthest; also the pure Q spot does not match sample 2 in this option.",
+      "C": "Incorrect – while sample 4 is the furthest, the pure Q spot aligns with sample 2, not sample 1.",
+      "D": "Correct – sample 4 is the furthest travelling spot and the pure Q spot matches sample 2."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "Option D"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": true,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": false,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "rejected",
+    "question_complete": "true",
+    "all_required_visuals_present": "true",
+    "issues": [
+      "REQUIRED_CROP_CONTENT_MISSING"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "missing_edges": [],
+        "notes": "Complete question text and diagram visible.",
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": "true",
+        "contains_required_content": "true",
+        "missing_edges": [],
+        "notes": "Complete diagram visible showing spot positions.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.3",
+          "subtopic_name": "Chromatography",
+          "score": 5.15,
+          "matched_terms": [
+            "chromatography",
+            "known",
+            "paper",
+            "pure",
+            "separate",
+            "solvent",
+            "travelled"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 1.8,
+          "matched_terms": [
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.1",
+          "subtopic_name": "Arrangement of elements",
+          "score": 1.15,
+          "matched_terms": [
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 1.0,
+          "matched_terms": [
+            "paper",
+            "solvent"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.2",
+          "subtopic_name": "Group I properties",
+          "score": 0.8,
+          "matched_terms": [
+            "table"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Chromatogram diagram showing sample positions 1-4 and Q, with spots at varying distances from the start line and a solvent front at the top.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "rejected",
+        "question_complete": "true",
+        "all_required_visuals_present": "true",
+        "issues": [
+          "REQUIRED_CROP_CONTENT_MISSING"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "missing_edges": [],
+            "notes": "Complete question text and diagram visible.",
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": "true",
+            "contains_required_content": "true",
+            "missing_edges": [],
+            "notes": "Complete diagram visible showing spot positions.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-12",
+      "subtopic_id": "O-CHEM-12.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-12.4",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": true,
+      "error": "reasoning_expert failed after 4 attempts: invalid final result shape: MISSING_FLAGS, MISSING_ANSWER_ANSWER_CONFIDENCE, MISSING_FLAG_NEEDS_HUMAN_REVIEW, MISSING_FLAG_ANSWER_MISSING_IN_DATASET, MISSING_FLAG_INSUFFICIENT_CONTEXT, MISSING_FLAG_USES_FIGURE, MISSING_FLAG_USES_TABLE, MISSING_FLAG_USES_FORMAL_TABLE, MISSING_FLAG_USES_TABULAR_LAYOUT, MISSING_FLAG_USES_CALCULATION, MISSING_FLAG_AMBIGUOUS_QUESTION, MISSING_FLAG_POSSIBLE_EXTRACTION_ERROR",
+      "topic_id": "O-CHEM-12",
+      "subtopic_id": "O-CHEM-12.3",
+      "confidence": 0.0,
+      "correct_option": "D",
+      "answer_confidence": 0.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "REASONING_EXPERT_FAILED",
+        "LOW_EXPERT_CLASSIFICATION_CONFIDENCE",
+        "LOW_EXPERT_ANSWER_CONFIDENCE",
+        "AI_CROP_REVIEW_REJECTED"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REJECTED",
+      "REASONING_EXPERT_FAILED"
+    ]
+  }
+}

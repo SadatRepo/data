@@ -1,0 +1,187 @@
+{
+  "question_id": "o_level.chemistry.5070.2015.s.11.q028",
+  "status": "ok",
+  "question_explanation": "The question tests recall of the typical use of mild steel in everyday products.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-09",
+    "topic_name": "Metals",
+    "subtopic_id": "O-CHEM-09.2",
+    "subtopic_name": "Uses of metals",
+    "confidence": 0.96,
+    "alternate_topics": [],
+    "evidence": [
+      "The question asks which everyday item is manufactured from mild steel, which requires knowledge of typical applications of mild steel.",
+      "Mild steel is a low‑alloy structural steel commonly used for car bodies, whereas other items listed require corrosion‑resistant or high‑strength alloys."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The candidate only needs to remember which common product is made from mild steel; no calculation or deeper reasoning is required.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "The question is straightforward with a clear correct answer and no ambiguity.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "fact"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Assuming all metal items are made of stainless steel or titanium"
+    ],
+    "keywords": [
+      "mild steel",
+      "car body",
+      "metal uses",
+      "structural steel"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Mild steel is a structural, low‑alloy steel used for car bodies because of its adequate strength and low cost.",
+    "solution_steps": [
+      "Identify the material requirements for each listed item.",
+      "Recall that mild steel is used for structural components such as car bodies.",
+      "Eliminate options that require corrosion‑resistant (stainless steel) or high‑strength alloy steels."
+    ],
+    "option_explanations": {
+      "A": "Correct – mild steel is commonly used for car bodies.",
+      "B": "Incorrect – gas storage containers need corrosion‑resistant or high‑strength alloy steels, not mild steel.",
+      "C": "Incorrect – surgical scalpels are made from high‑grade stainless or surgical steel.",
+      "D": "Incorrect – cutlery is normally made from stainless steel for corrosion resistance."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.1",
+          "subtopic_name": "Physical and chemical changes",
+          "score": 2.8,
+          "matched_terms": [
+            "chemical"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.3",
+          "subtopic_name": "Chromatography",
+          "score": 2.3,
+          "matched_terms": [
+            "chemical",
+            "not",
+            "unknown",
+            "use"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.1",
+          "subtopic_name": "Experimental design",
+          "score": 1.8,
+          "matched_terms": [
+            "chemical",
+            "gas",
+            "use"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.5",
+          "subtopic_name": "Identification of ions and gases",
+          "score": 1.8,
+          "matched_terms": [
+            "chemical",
+            "not",
+            "use"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 1.65,
+          "matched_terms": [
+            "chemical",
+            "gas"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-09",
+      "subtopic_id": "O-CHEM-09.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-09.1",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-09",
+      "subtopic_id": "O-CHEM-09.1",
+      "confidence": 1,
+      "correct_option": "A",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "question_id": "o_level.chemistry.5070.2016.w.12.q034",
+  "status": "ok",
+  "question_explanation": "Tests knowledge of atmospheric pollutants and their environmental effects, requiring the student to identify an incorrect statement.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-10",
+    "topic_name": "Chemistry of the environment",
+    "subtopic_id": "O-CHEM-10.3",
+    "subtopic_name": "Air quality and climate",
+    "confidence": 0.99,
+    "evidence": [
+      "Table lists pollutants and their effects; familiarity with environmental chemistry contexts clarifies correct/incorrect pairings"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Direct fact recall with no calculation required.",
+    "drivers": [
+      "recall",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "No ambiguity; answer uncomplicated.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "CO₂ can produce photochemical smog",
+      "Carbon monoxide is sometimes mistaken for CO₂"
+    ],
+    "keywords": [
+      "CFCs",
+      "ozone depletion",
+      "CO₂",
+      "photochemical smog",
+      "CO",
+      "poisonous",
+      "NO₂",
+      "acid rain"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "CO₂ does not form photochemical smog; smog is formed by NOx and VOCs in sunlight.",
+    "solution_steps": [
+      "Review each row; identify which statement conflicts with known facts.",
+      "A: CFCs deplete ozone – correct.",
+      "B: CO₂ forms photochemical smog – incorrect.",
+      "C: CO is poisonous – correct.",
+      "D: NO₂ forms acid rain – correct."
+    ],
+    "option_explanations": {
+      "A": "Correct – CFCs break down ozone molecules in the stratosphere.",
+      "B": "Incorrect – CO₂ is a greenhouse gas; smog forms from NOx and VOCs reacting with sunlight, not CO₂.",
+      "C": "Correct – CO binds strongly to hemoglobin, impairing oxygen transport.",
+      "D": "Correct – NO₂ hydrolyzes to form nitric acid, a component of acid rain."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full question and table visible."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.85,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.3",
+          "subtopic_name": "Air quality and climate",
+          "score": 4.5,
+          "matched_terms": [
+            "acid",
+            "cause",
+            "co2",
+            "effects",
+            "photochemical",
+            "pollutants",
+            "rain",
+            "smog",
+            "their"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.3",
+          "subtopic_name": "Alloys and their properties",
+          "score": 2.65,
+          "matched_terms": [
+            "no",
+            "their"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 2.3,
+          "matched_terms": [
+            "table",
+            "their"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.2",
+          "subtopic_name": "Acid-base titrations",
+          "score": 1.8,
+          "matched_terms": [
+            "acid"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.1",
+          "subtopic_name": "Arrangement of elements",
+          "score": 1.65,
+          "matched_terms": [
+            "table",
+            "their"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "A table listing atmospheric pollutants and their effects, with rows labeled A through D.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full question and table visible."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-10",
+      "subtopic_id": "O-CHEM-10.3",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-10",
+      "subtopic_id": "O-CHEM-10.3",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

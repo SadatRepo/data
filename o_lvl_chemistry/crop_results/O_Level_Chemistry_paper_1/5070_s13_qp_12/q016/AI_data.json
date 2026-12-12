@@ -1,0 +1,269 @@
+{
+  "question_id": "o_level.chemistry.5070.2013.s.12.q016",
+  "status": "ok",
+  "question_explanation": "Interpret an energy‑profile diagram of a reversible reaction to determine the sign of the activation energy and whether the reverse reaction is endothermic or exothermic.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-05",
+    "topic_name": "Chemical energetics",
+    "subtopic_id": "O-CHEM-05.1",
+    "subtopic_name": "Exothermic and endothermic reactions",
+    "confidence": 0.98,
+    "alternate_topics": [
+      "O-CHEM-06.3"
+    ],
+    "evidence": [
+      "The question asks for the sign of the activation energy and the type of enthalpy change for the reverse reaction based on an energy profile diagram.",
+      "Syllabus O-CHEM-05.1 explicitly requires students to draw, label and interpret reaction pathway diagrams for exothermic and endothermic reactions, including activation energy (Ea).",
+      "The concept does not require equilibrium or position of equilibrium knowledge, which belongs to O-CHEM-06.3."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must read a graph, recognise that activation energy is always positive, and infer the enthalpy sign for the reverse direction from the forward profile – no calculations required.",
+    "drivers": [
+      "graph_interpretation",
+      "table_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The correct answer is provided in the mark scheme and there is no ambiguity in the visual or textual information.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "interpretation of energy diagrams",
+      "understanding of activation energy",
+      "application of enthalpy sign concepts"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Activation energy can be negative",
+      "The reverse reaction has the same enthalpy sign as the forward reaction"
+    ],
+    "keywords": [
+      "activation energy",
+      "enthalpy change",
+      "exothermic",
+      "endothermic",
+      "energy profile",
+      "reversible reaction"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The forward reaction is exothermic, so the reverse reaction is endothermic; activation energy is always a positive energy barrier.",
+    "solution_steps": [
+      "Observe the energy‑profile diagram: products lie lower than reactants, indicating the forward reaction releases energy (exothermic).",
+      "For the reverse direction, the enthalpy change is the opposite sign: ΔH becomes positive, i.e., the reverse reaction is endothermic.",
+      "Activation energy represents the height of the energy barrier; it is always a positive quantity for any reaction direction.",
+      "Select the option that shows a positive activation energy and an endothermic enthalpy change for the reverse reaction."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – activation energy cannot be negative; also the reverse reaction is endothermic, not exothermic.",
+      "B": "Incorrect – activation energy cannot be negative; the reverse reaction is endothermic, not exothermic.",
+      "C": "Correct – activation energy is positive and the reverse reaction is endothermic.",
+      "D": "Incorrect – while activation energy is positive, the reverse reaction is endothermic, not exothermic."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete question text and table visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Complete energy profile diagram visible with all labels."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-05",
+          "topic_name": "Chemical energetics",
+          "subtopic_id": "O-CHEM-05.1",
+          "subtopic_name": "Exothermic and endothermic reactions",
+          "score": 7.8,
+          "matched_terms": [
+            "activation",
+            "change",
+            "endothermic",
+            "energy",
+            "enthalpy",
+            "exothermic",
+            "negative",
+            "positive",
+            "reaction"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 6.15,
+          "matched_terms": [
+            "activation",
+            "change",
+            "direction",
+            "energy",
+            "forward",
+            "reaction",
+            "reverse",
+            "reversible",
+            "shown"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.3",
+          "subtopic_name": "Reversible reactions and equilibrium",
+          "score": 2.3,
+          "matched_terms": [
+            "reaction",
+            "reversible"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 1.8,
+          "matched_terms": [
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.1",
+          "subtopic_name": "Arrangement of elements",
+          "score": 1.65,
+          "matched_terms": [
+            "change",
+            "table"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Energy profile diagram showing forward reaction: reactants at higher energy than products (exothermic forward), activation energy arrow from reactants to peak. Reverse reaction implies starting from products (lower energy) going to reactants (higher energy).",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete question text and table visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Complete energy profile diagram visible with all labels."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-05",
+      "subtopic_id": "O-CHEM-05.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.3",
+      "confidence": 1,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

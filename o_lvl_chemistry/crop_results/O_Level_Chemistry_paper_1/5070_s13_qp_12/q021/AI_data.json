@@ -1,0 +1,186 @@
+{
+  "question_id": "o_level.chemistry.5070.2013.s.12.q021",
+  "status": "ok",
+  "question_explanation": "The question asks which of the given options describes an industrial use of sulphuric acid.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-10",
+    "topic_name": "Chemistry of the environment",
+    "subtopic_id": "O-CHEM-10.2",
+    "subtopic_name": "Fertilisers",
+    "confidence": 0.97,
+    "alternate_topics": [
+      "O-CHEM-07"
+    ],
+    "evidence": [
+      "Sulphuric acid reacts with ammonia to form ammonium sulphate, a widely used fertiliser.",
+      "Industrial textbooks list the production of ammonium sulphate fertiliser as a major use of sulphuric acid."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The answer requires simple factual recall of a common industrial application.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward and the correct answer is unambiguous; no further review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Sulphuric acid is a bleach",
+      "Sulphuric acid is used in the manufacture of ammonia"
+    ],
+    "keywords": [
+      "sulphuric acid",
+      "fertiliser",
+      "ammonium sulphate",
+      "industrial use"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Sulphuric acid is a key reagent in the manufacture of ammonium sulphate fertiliser.",
+    "solution_steps": [],
+    "option_explanations": {
+      "A": "Sulphuric acid is not used as a bleach; bleaching agents are typically chlorine‑based.",
+      "B": "Ammonia is produced by the Haber process, not by reacting sulphuric acid.",
+      "C": "Sulphuric acid reacts with ammonia to give ammonium sulphate, a common fertiliser.",
+      "D": "Sulphur trioxide is produced by oxidising sulphur dioxide, not by using sulphuric acid."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.85,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.2",
+          "subtopic_name": "Fertilisers",
+          "score": 2.65,
+          "matched_terms": [
+            "fertilisers",
+            "use"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.2",
+          "subtopic_name": "Acid-base titrations",
+          "score": 1.8,
+          "matched_terms": [
+            "acid"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.1",
+          "subtopic_name": "Water",
+          "score": 1.5,
+          "matched_terms": [
+            "fertilisers",
+            "not",
+            "use"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.3",
+          "subtopic_name": "Air quality and climate",
+          "score": 1.5,
+          "matched_terms": [
+            "acid",
+            "sulfur",
+            "use"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.3",
+          "subtopic_name": "Chromatography",
+          "score": 1.5,
+          "matched_terms": [
+            "not",
+            "unknown",
+            "use"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-10",
+      "subtopic_id": "O-CHEM-10.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-07",
+      "subtopic_id": "O-CHEM-07.1",
+      "confidence": 1,
+      "correct_option": "C",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

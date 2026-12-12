@@ -1,0 +1,239 @@
+{
+  "question_id": "o_level.chemistry.5070.2011.w.11.q021",
+  "status": "ok",
+  "question_explanation": "Identify how many different transition metals appear in the catalysts listed in the table.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-08",
+    "topic_name": "The Periodic Table",
+    "subtopic_id": "O-CHEM-08.4",
+    "subtopic_name": "Transition elements",
+    "confidence": 0.99,
+    "evidence": [
+      "Published table lists Fe, Mo, V (in V₂O₅), Ti (in TiCl₄), Cu"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Simple extraction and recall of transition metal symbols",
+    "drivers": [
+      "data_interpretation",
+      "table_interpretation",
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "No evidence of extraction error or ambiguity",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall transition metal symbols",
+      "identify metals in compounds"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "mistaking non‑metal symbols such as Al or Si for transition metals"
+    ],
+    "keywords": [
+      "transition metals",
+      "catalyst",
+      "Fe",
+      "Mo",
+      "V",
+      "Ti",
+      "Cu"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The catalysts contain Fe, Mo, V, Ti and Cu – five distinct transition metals.",
+    "solution_steps": [
+      "List catalysts: Fe+Mo, V₂O₅, Al₂O₃+SiO₂, Al(C₂H₅)₃+TiCl₄, CuCl.",
+      "Identify metal symbols in each formula: Fe, Mo, V, Ti, Cu.",
+      "Count distinct metals = 5.",
+      "Answer option C (5)."
+    ],
+    "option_explanations": {
+      "A": "Only 3 transition metals – incorrect, missing V or Ti.",
+      "B": "4 transition metals – incorrect, all 5 present.",
+      "C": "5 – correct, all transition metals are accounted for.",
+      "D": "6 – incorrect, no 6th transition metal present."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full question and table visible",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.4",
+          "subtopic_name": "Transition elements",
+          "score": 6.6,
+          "matched_terms": [
+            "catalysts",
+            "compounds",
+            "elements",
+            "metals",
+            "table",
+            "transition"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.1",
+          "subtopic_name": "Elements, compounds and mixtures",
+          "score": 5.6,
+          "matched_terms": [
+            "compounds",
+            "elements"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.1",
+          "subtopic_name": "Formulae, functional groups and terminology",
+          "score": 4.15,
+          "matched_terms": [
+            "alkanes",
+            "alkenes",
+            "compounds",
+            "different",
+            "formulae"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.5",
+          "subtopic_name": "Alkenes",
+          "score": 4.15,
+          "matched_terms": [
+            "alkenes",
+            "catalyst",
+            "cracking",
+            "formulae",
+            "manufacture"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.1",
+          "subtopic_name": "Arrangement of elements",
+          "score": 3.8,
+          "matched_terms": [
+            "elements",
+            "table",
+            "used"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Table listing industrial processes and their catalysts. Need to count distinct transition metals (elements or compounds containing them) in the catalyst column.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full question and table visible",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-08",
+      "subtopic_id": "O-CHEM-08.4",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-02.2",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-08",
+      "subtopic_id": "O-CHEM-08.4",
+      "confidence": 0.97,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

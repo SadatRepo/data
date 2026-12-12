@@ -1,0 +1,200 @@
+{
+  "question_id": "o_level.chemistry.5070.2024.s.12.q003",
+  "status": "ok",
+  "question_explanation": "Tests knowledge of subatomic particle charges and masses, requiring the identification of a pair that sums to zero charge and approximately one atomic mass unit.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-02",
+    "topic_name": "Atoms, elements and compounds",
+    "subtopic_id": "O-CHEM-02.2",
+    "subtopic_name": "Atomic structure and the Periodic Table",
+    "confidence": 0.99,
+    "evidence": [
+      "Subatomic particle charges",
+      "Subatomic particle masses (electron negligible, proton ≈1 u)"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Straight recall of basic properties of electron, proton and neutron mass/charge",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "No formatting or extraction issues",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "convention of atomic mass"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "confusing electron mass with proton/neutron",
+      "assuming 12C mass equals 12 amu"
+    ],
+    "keywords": [
+      "electron",
+      "proton",
+      "neutron",
+      "charge",
+      "mass",
+      "atomic mass unit"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Electron and proton have opposite charges canceling to zero and their masses sum to ≈1 u, the mass of a 12C atom.",
+    "solution_steps": [
+      "Check charge of electron (-1) + proton (+1) = 0",
+      "Add masses: ≈0 + 1 u = 1 u (≈mass of 12C atom)"
+    ],
+    "option_explanations": {
+      "A": "Electrons and neutrons: charges −1 and 0 do not cancel, mass ≈1 u but charge not zero",
+      "B": "Correct: charges cancel and masses give ≈1 u",
+      "C": "Proton + neutron: charge +1, mass ≈2 u",
+      "D": "Two neutrons: charge 0, mass ≈2 u"
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.85,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 5.0,
+          "matched_terms": [
+            "atom",
+            "charges",
+            "electron",
+            "equal",
+            "mass",
+            "masses",
+            "neutron",
+            "neutrons",
+            "proton",
+            "their"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.2",
+          "subtopic_name": "Relative masses of atoms and molecules",
+          "score": 4.15,
+          "matched_terms": [
+            "12c",
+            "atom",
+            "mass",
+            "masses",
+            "sum"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 2.5,
+          "matched_terms": [
+            "12",
+            "mass",
+            "masses",
+            "neutrons",
+            "same"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.4",
+          "subtopic_name": "Redox",
+          "score": 2.5,
+          "matched_terms": [
+            "equal",
+            "same",
+            "sum",
+            "their",
+            "zero"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.3",
+          "subtopic_name": "Alloys and their properties",
+          "score": 2.15,
+          "matched_terms": [
+            "their"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.2",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "question_id": "o_level.chemistry.5070.2011.w.12.q005",
+  "status": "ok",
+  "question_explanation": "Tests knowledge that radioactive atoms release energy, distinguishing it from processes such as light absorption, evaporation, or reaction with inert gases.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-02",
+    "topic_name": "Atoms, elements and compounds",
+    "subtopic_id": "O-CHEM-02.3",
+    "subtopic_name": "Isotopes",
+    "confidence": 0.85,
+    "alternate_topics": [
+      "O-CHEM-05.1"
+    ],
+    "evidence": [
+      "The question asks why atoms release energy; the correct answer is that they are radioactive, which is a property of certain isotopes.",
+      "Radioactivity is covered under the isotopes subtopic in the O-Level syllabus."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The answer requires simple recall of the definition of radioactivity and its energetic nature.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The mark scheme clearly indicates the correct answer; there is no ambiguity or need for further review.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "definition",
+    "common_misconceptions": [
+      "Energy release due to light absorption",
+      "Evaporation can release energy",
+      "Reaction with argon produces energy"
+    ],
+    "keywords": [
+      "radioactive",
+      "energy release",
+      "atoms",
+      "radioactivity"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Atoms are radioactive and therefore release energy spontaneously as part of nuclear decay.",
+    "solution_steps": [],
+    "option_explanations": {
+      "A": "Absorbing light would involve taking in energy, not releasing it.",
+      "B": "Evaporation is a phase change and does not involve the release of nuclear energy.",
+      "C": "Radioactive atoms undergo nuclear decay, which releases energy.",
+      "D": "Argon is an inert gas; it does not react with most elements to release energy."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.3",
+          "subtopic_name": "Air quality and climate",
+          "score": 2.65,
+          "matched_terms": [
+            "air",
+            "energy"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.2",
+          "subtopic_name": "Relative masses of atoms and molecules",
+          "score": 2.3,
+          "matched_terms": [
+            "atoms",
+            "element"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 1.65,
+          "matched_terms": [
+            "atoms",
+            "element"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 1.65,
+          "matched_terms": [
+            "atoms",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.4",
+          "subtopic_name": "Alkanes",
+          "score": 1.5,
+          "matched_terms": [
+            "atoms",
+            "energy",
+            "light"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.3",
+      "confidence": 0.7,
+      "second_choice_subtopic_id": "O-CHEM-05.1",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": "radioactivity is nuclear, but syllabus includes isotopes"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-05",
+      "subtopic_id": "O-CHEM-05.1",
+      "confidence": 0.9,
+      "correct_option": "C",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

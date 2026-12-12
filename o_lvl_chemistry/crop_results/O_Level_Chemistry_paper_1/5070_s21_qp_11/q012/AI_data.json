@@ -1,0 +1,187 @@
+{
+  "question_id": "o_level.chemistry.5070.2021.s.11.q012",
+  "status": "ok",
+  "question_explanation": "The question asks the candidate to determine how many different elements are present in the compound ammonium sulfate.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-03",
+    "topic_name": "Stoichiometry",
+    "subtopic_id": "O-CHEM-03.1",
+    "subtopic_name": "Formulae",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "The question requires reading the formula (NH4)2SO4 and counting the distinct elements present (N, H, S, O).",
+      "This tests the ability to identify elements from a chemical formula, which is covered under the Formulae subtopic."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The candidate only needs to recognise the formula and list the unique element symbols; no calculation or deeper reasoning is required.",
+    "drivers": [
+      "recall",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question and answer are clear, with no ambiguity or conflict with the mark scheme.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identifying distinct elements in a chemical formula"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing the number of atoms with the number of different elements",
+      "Assuming sulfate only contains S and O and overlooking the ammonium part"
+    ],
+    "keywords": [
+      "ammonium sulfate",
+      "elements",
+      "formula",
+      "compound"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Ammonium sulfate (NH4)2SO4 contains four distinct elements: nitrogen (N), hydrogen (H), sulfur (S) and oxygen (O).",
+    "solution_steps": [
+      "Write the chemical formula of ammonium sulfate: (NH4)2SO4.",
+      "List each different element symbol appearing in the formula: N, H, S, O.",
+      "Count the unique elements: 4."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – the compound contains more than two elements.",
+      "B": "Correct – the four elements are N, H, S and O.",
+      "C": "Incorrect – ten elements are far more than are present in the formula.",
+      "D": "Incorrect – fifteen elements are far more than are present in the formula."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.1",
+          "subtopic_name": "Elements, compounds and mixtures",
+          "score": 2.8,
+          "matched_terms": [
+            "elements"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.4",
+          "subtopic_name": "Transition elements",
+          "score": 2.65,
+          "matched_terms": [
+            "elements",
+            "form"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.1",
+          "subtopic_name": "Arrangement of elements",
+          "score": 2.15,
+          "matched_terms": [
+            "elements"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.1",
+          "subtopic_name": "Formulae",
+          "score": 2.0,
+          "matched_terms": [
+            "compound",
+            "elements",
+            "form",
+            "present"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.4",
+          "subtopic_name": "Redox",
+          "score": 1.5,
+          "matched_terms": [
+            "10",
+            "compound",
+            "elements"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-07.3",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.1",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

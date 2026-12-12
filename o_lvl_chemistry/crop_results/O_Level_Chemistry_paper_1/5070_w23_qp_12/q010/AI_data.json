@@ -1,0 +1,186 @@
+{
+  "question_id": "o_level.chemistry.5070.2023.w.12.q010",
+  "status": "ok",
+  "question_explanation": "Calculates the mass percent of chromium in chrome alum based on its formula and atomic masses.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-03",
+    "topic_name": "Stoichiometry",
+    "subtopic_id": "O-CHEM-03.2",
+    "subtopic_name": "Relative masses of atoms and molecules",
+    "confidence": 0.9625,
+    "evidence": [
+      "Calculation of percentage mass requires knowledge of atomic masses"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Simple mass percent calculation using given atomic weights",
+    "drivers": [
+      "recall",
+      "calculation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Straightforward question with authoritative mark‑scheme answer",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "calculation of mass percent",
+      "recall of atomic masses"
+    ],
+    "cognitive_level": "calculation",
+    "knowledge_type": "calculation",
+    "common_misconceptions": [
+      "confusing molar mass with percent composition",
+      "incorrectly squaring masses"
+    ],
+    "keywords": [
+      "chrome alum",
+      "CrK(SO4)2",
+      "percentage by mass",
+      "atomic weight"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Cr mass fraction = 52 g ÷ 283 g ≈ 18.4 %",
+    "solution_steps": [
+      "Determine atomic masses: Cr ≈ 52 g/mol, K ≈ 39.1 g/mol, S ≈ 32.1 g/mol, O ≈ 16 g/mol",
+      "Calculate molar mass of CrK(SO4)2: 52 + 39.1 + 2×(32.1+4×16) = 283.2 g/mol",
+      "Find mass of Cr in one mole: 52 g",
+      "Percentage = (52 ÷ 283.2)×100 ≈ 18.4 %"
+    ],
+    "option_explanations": {
+      "A": "17.3 % would correspond to using an incorrect atomic mass for Cr or K",
+      "B": "Correct value calculated above",
+      "C": "20.7 % is too high, would result from using a larger Cr mass",
+      "D": "21.3 % is too high, corresponds to an even larger Cr mass"
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "B 18.4"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 1.5,
+          "matched_terms": [
+            "formula",
+            "mass",
+            "percentage"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.2",
+          "subtopic_name": "Naming organic compounds",
+          "score": 1.5,
+          "matched_terms": [
+            "formula",
+            "name",
+            "present"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 1.0,
+          "matched_terms": [
+            "20",
+            "mass"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.1",
+          "subtopic_name": "Formulae",
+          "score": 1.0,
+          "matched_terms": [
+            "formula",
+            "present"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.2",
+          "subtopic_name": "Relative masses of atoms and molecules",
+          "score": 1.0,
+          "matched_terms": [
+            "formula",
+            "mass"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.2",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-CHEM-03.3",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.2",
+      "confidence": 0.95,
+      "correct_option": "B",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

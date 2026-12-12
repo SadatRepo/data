@@ -1,0 +1,192 @@
+{
+  "question_id": "o_level.chemistry.5070.2017.w.11.q005",
+  "status": "ok",
+  "question_explanation": "Tests understanding of how temperature and pressure affect the volume of an ideal gas.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-01",
+    "topic_name": "States of matter",
+    "subtopic_id": "O-CHEM-01.1",
+    "subtopic_name": "Solids, liquids and gases",
+    "confidence": 0.9475,
+    "evidence": [
+      "Ideal gas law: PV=nRT, V ∝ T/P; lower temperature and higher pressure give smallest volume"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires conceptual application of the ideal gas law, not numerical calculation",
+    "drivers": [
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Answer is clearly provided in mark scheme; no ambiguity noted",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "application of ideal gas law",
+      "comparison of volumes"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "thinking pressure does not affect volume when temperature changes",
+      "ignoring that equal masses give equal moles"
+    ],
+    "keywords": [
+      "ideal gas law",
+      "pressure",
+      "temperature",
+      "volume",
+      "methane"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Lowest volume occurs at the lowest temperature and highest pressure.",
+    "solution_steps": [
+      "Use PV=nRT with n=constant (equal masses give equal moles).",
+      "Compare V ∝ T/P for each choice:",
+      "A: 273‑K / 1 atm = 273",
+      "B: 273‑K / 2 atm = 136.5",
+      "C: 303‑K / 1 atm = 303",
+      "D: 303‑K / 2 atm = 151.5",
+      "Smallest is B."
+    ],
+    "option_explanations": {
+      "A": "Same temperature as B but lower pressure → larger volume.",
+      "B": "Same lowest temperature as A but twice the pressure → smallest volume.",
+      "C": "Higher temperature than A at same pressure → larger volume.",
+      "D": "Higher temperature than A, though higher pressure → still larger than B."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.35,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 2.5,
+          "matched_terms": [
+            "conditions",
+            "equal",
+            "gas",
+            "pressure",
+            "volume"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.2",
+          "subtopic_name": "Relative masses of atoms and molecules",
+          "score": 2.15,
+          "matched_terms": [
+            "masses"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.4",
+          "subtopic_name": "Alkanes",
+          "score": 2.15,
+          "matched_terms": [
+            "alkanes"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 2.0,
+          "matched_terms": [
+            "gas",
+            "masses",
+            "pressure",
+            "volume"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.3",
+          "subtopic_name": "Air quality and climate",
+          "score": 2.0,
+          "matched_terms": [
+            "alkane",
+            "alkanes",
+            "gas",
+            "methane"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-01",
+      "subtopic_id": "O-CHEM-01.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-01",
+      "subtopic_id": "O-CHEM-01.1",
+      "confidence": 0.9,
+      "correct_option": "B",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

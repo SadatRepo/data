@@ -1,0 +1,201 @@
+{
+  "question_id": "o_level.chemistry.5070.2012.w.11.q016",
+  "status": "ok",
+  "question_explanation": "Identify which listed industrial process proceeds without the use of a catalyst.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-06",
+    "topic_name": "Chemical reactions",
+    "subtopic_id": "O-CHEM-06.2",
+    "subtopic_name": "Rate of reaction",
+    "confidence": 0.96,
+    "alternate_topics": [
+      "O-CHEM-09.6"
+    ],
+    "evidence": [
+      "Question asks which industrial reaction does not involve a catalyst.",
+      "Answer requires knowledge of catalyst use in cracking, Haber‑Bosch, catalytic converters and blast furnace processes."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "The candidate must recall which common industrial processes employ catalysts and which do not.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard O‑Level content; no special review needed.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall of industrial processes involving catalysts"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "assuming all industrial reactions use a catalyst",
+      "thinking the blast‑furnace iron extraction uses a catalyst"
+    ],
+    "keywords": [
+      "catalyst",
+      "industrial reaction",
+      "cracking",
+      "blast furnace",
+      "Haber process",
+      "catalytic converter"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Iron extraction in a blast furnace is a high‑temperature redox process that proceeds without a catalyst, whereas the other listed processes all require catalysts.",
+    "solution_steps": [
+      "Recall that hydrocarbon cracking uses metal catalysts (e.g., nickel).",
+      "Recall that the Haber‑Bosch synthesis of ammonia uses an iron catalyst.",
+      "Recall that removal of exhaust pollutants uses catalytic converters containing Pt/Pd/Rh.",
+      "Recognise that the blast‑furnace reduction of haematite relies only on high temperature and reducing gases, not a catalyst."
+    ],
+    "option_explanations": {
+      "A": "Cracking of hydrocarbons is carried out with a metal catalyst to increase the rate of the reaction.",
+      "B": "Extraction of iron from haematite in a blast furnace is a redox process that does not involve any catalyst.",
+      "C": "Ammonia production by the Haber‑Bosch process uses an iron catalyst.",
+      "D": "Removal of combustion pollutants from car exhausts uses a catalytic converter (typically Pt/Pd/Rh)."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.6",
+          "subtopic_name": "Extraction of metals",
+          "score": 4.15,
+          "matched_terms": [
+            "blast",
+            "extraction",
+            "furnace",
+            "iron",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 3.65,
+          "matched_terms": [
+            "ammonia",
+            "catalyst",
+            "production",
+            "reaction"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.4",
+          "subtopic_name": "Redox",
+          "score": 2.65,
+          "matched_terms": [
+            "involving",
+            "redox"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.3",
+          "subtopic_name": "Air quality and climate",
+          "score": 2.5,
+          "matched_terms": [
+            "car",
+            "combustion",
+            "hydrogen",
+            "nitrogen",
+            "pollutants"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.5",
+          "subtopic_name": "Alkenes",
+          "score": 2.5,
+          "matched_terms": [
+            "catalyst",
+            "cracking",
+            "hydrocarbons",
+            "hydrogen",
+            "reaction"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-09",
+      "subtopic_id": "O-CHEM-09.6",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.2",
+      "confidence": 0.95,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

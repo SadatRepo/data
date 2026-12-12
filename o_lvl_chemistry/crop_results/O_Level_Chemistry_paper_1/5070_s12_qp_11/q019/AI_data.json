@@ -1,0 +1,192 @@
+{
+  "question_id": "o_level.chemistry.5070.2012.s.11.q019",
+  "status": "ok",
+  "question_explanation": "Identify which chemical equation involves the reduction of an element by tracking changes in oxidation state.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-06",
+    "topic_name": "Chemical reactions",
+    "subtopic_id": "O-CHEM-06.4",
+    "subtopic_name": "Redox",
+    "confidence": 0.98,
+    "evidence": [
+      "Element with changing oxidation number from +2 to 0 is reduced in equation A"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires understanding of oxidation‑number changes and identification of the reducing event, not a simple recall of a list.",
+    "drivers": [
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard question; minimal risk of misinterpretation.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identify oxidation number changes",
+      "recognise reduction",
+      "interpret redox equations"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Confusing oxidation with reduction; misidentifying the underlined element; forgetting to adjust oxidation number for the compound's salt form"
+    ],
+    "keywords": [
+      "reduction",
+      "oxidation number",
+      "Cu^2+",
+      "FeCl2",
+      "SO2",
+      "SO3",
+      "H2SO4"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Copper changes from +2 in CuSO4 to 0 in Cu(s), indicating reduction.",
+    "solution_steps": [
+      "Write oxidation states of elements in reactants and products.\nIn A, Cu^2+ → Cu^0.\nAll other elements either remain unchanged or are oxidised.\nThus the underlined element is reduced in equation A.",
+      "In B, Fe^2+ → Fe^3+ (oxidation).",
+      "In C, S remains +4 to +6 (oxidation).",
+      "In D, Zn remains 0.5+? Actually Zn → Zn^2+ (oxidation)."
+    ],
+    "option_explanations": {
+      "A": "Cu reduces from +2 to 0.",
+      "B": "Fe is oxidised from +2 to +3, not reduced.",
+      "C": "S is oxidised from +4 to +6, no reduction.",
+      "D": "Zn is oxidised from 0 to +2; acid is reduced but not the underlined element."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 2.0,
+          "matched_terms": [
+            "cl2",
+            "h2",
+            "not",
+            "o2"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.3",
+          "subtopic_name": "Reversible reactions and equilibrium",
+          "score": 2.0,
+          "matched_terms": [
+            "2so2",
+            "2so3",
+            "equation",
+            "o2"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.3",
+          "subtopic_name": "Chromatography",
+          "score": 1.5,
+          "matched_terms": [
+            "equation",
+            "not",
+            "unknown"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 1.5,
+          "matched_terms": [
+            "cl",
+            "h2",
+            "o2"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.1",
+          "subtopic_name": "Formulae",
+          "score": 1.0,
+          "matched_terms": [
+            "equation",
+            "present"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.4",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.4",
+      "confidence": 0.95,
+      "correct_option": "A",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

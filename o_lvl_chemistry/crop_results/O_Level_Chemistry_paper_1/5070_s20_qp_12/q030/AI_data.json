@@ -1,0 +1,275 @@
+{
+  "question_id": "o_level.chemistry.5070.2020.s.12.q030",
+  "status": "warning",
+  "question_explanation": "The question asks which statement correctly describes the interaction of the product formed at an electrode during the electrolysis of aluminium oxide, given that one electrode needs frequent replacement.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-04",
+    "topic_name": "Electrochemistry",
+    "subtopic_id": "O-CHEM-04.1",
+    "subtopic_name": "Electrolysis",
+    "confidence": 0.97,
+    "alternate_topics": [],
+    "evidence": [
+      "In the Hall–Héroult process, oxygen gas produced at the anode reacts with the carbon anode forming CO/CO2, causing the anode to be consumed and replaced frequently.",
+      "The product at the cathode is aluminium metal, which does not react with either electrode."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The candidate only needs to recall which electrode is consumed in the Hall‑Héroult process.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "Standard curriculum question; no urgent issues identified.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "understanding"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Believing the cathode is the electrode that wears out",
+      "Thinking aluminium is produced at the anode"
+    ],
+    "keywords": [
+      "aluminium",
+      "electrolysis",
+      "Hall‑Héroult",
+      "anode consumption",
+      "oxygen",
+      "carbon anode"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Oxygen gas produced at the anode reacts with the carbon anode, causing it to be consumed and replaced often.",
+    "solution_steps": [
+      "During electrolysis of Al2O3, Al³⁺ ions are reduced at the cathode: Al³⁺ + 3e⁻ → Al (solid).",
+      "Oxide ions are oxidised at the anode: 2O²⁻ → O₂(g) + 4e⁻.",
+      "The O₂ gas immediately reacts with the carbon anode: C + O₂ → CO₂ (or 2C + O₂ → 2CO).",
+      "Thus the anode material is gradually consumed and must be replaced regularly."
+    ],
+    "option_explanations": {
+      "A": "True – the oxygen produced at the anode reacts with the carbon anode, leading to its wear.",
+      "B": "False – the anode product (oxygen) does not react with the cathode.",
+      "C": "False – the cathode product (aluminium) does not react with the anode.",
+      "D": "False – aluminium deposits on the cathode; it does not react with the cathode itself."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": true,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "rejected",
+    "question_complete": true,
+    "all_required_visuals_present": false,
+    "issues": [
+      "figure_01.png is blank (no visual information)",
+      "REQUIRED_CROP_CONTENT_MISSING"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Question text and options are fully visible and complete"
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "rejected",
+        "complete": false,
+        "contains_required_content": false,
+        "missing_edges": [
+          "all"
+        ],
+        "missing_content": [
+          "entire figure content"
+        ],
+        "notes": "Figure is blank, no visual information present"
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.65,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-04",
+          "topic_name": "Electrochemistry",
+          "subtopic_id": "O-CHEM-04.1",
+          "subtopic_name": "Electrolysis",
+          "score": 3.65,
+          "matched_terms": [
+            "anode",
+            "cathode",
+            "electrolysis",
+            "product"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 2.0,
+          "matched_terms": [
+            "anode",
+            "cathode",
+            "electrodes",
+            "electrolysis"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.6",
+          "subtopic_name": "Extraction of metals",
+          "score": 2.0,
+          "matched_terms": [
+            "aluminium",
+            "electrodes",
+            "oxide",
+            "replaced"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 1.0,
+          "matched_terms": [
+            "process",
+            "product"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.3",
+          "subtopic_name": "Reversible reactions and equilibrium",
+          "score": 1.0,
+          "matched_terms": [
+            "oxide",
+            "process"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Text-based multiple-choice question with no visible diagram content (figure is blank)",
+      "missing_or_ambiguous": [
+        "figure content (blank)",
+        "no diagram labels or content"
+      ],
+      "crop_review": {
+        "overall_status": "rejected",
+        "question_complete": true,
+        "all_required_visuals_present": false,
+        "issues": [
+          "figure_01.png is blank (no visual information)",
+          "REQUIRED_CROP_CONTENT_MISSING"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Question text and options are fully visible and complete"
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "rejected",
+            "complete": false,
+            "contains_required_content": false,
+            "missing_edges": [
+              "all"
+            ],
+            "missing_content": [
+              "entire figure content"
+            ],
+            "notes": "Figure is blank, no visual information present"
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-04",
+      "subtopic_id": "O-CHEM-04.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-04",
+      "subtopic_id": "O-CHEM-04.1",
+      "confidence": 0.95,
+      "correct_option": "A",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "AI_CROP_REVIEW_REJECTED"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REJECTED"
+    ]
+  }
+}

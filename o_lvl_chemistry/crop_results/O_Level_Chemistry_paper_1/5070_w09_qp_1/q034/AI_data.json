@@ -1,0 +1,189 @@
+{
+  "question_id": "o_level.chemistry.5070.2009.w.1.q034",
+  "status": "ok",
+  "question_explanation": "The item tests the candidate’s knowledge of the gas exchange that occurs in the photosynthetic reaction.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-06",
+    "topic_name": "Chemical reactions",
+    "subtopic_id": "O-CHEM-06.1",
+    "subtopic_name": "Physical and chemical changes",
+    "confidence": 0.97,
+    "evidence": [
+      "Photosynthesis is a chemical change (synthesis reaction) where carbon dioxide is taken up and oxygen is released.",
+      "The question asks which gas exchange occurs during photosynthesis, testing knowledge of the chemical reaction involved."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires simple recall of the standard photosynthetic equation.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward, with a clear correct answer and no ambiguities.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Plants consume oxygen for photosynthesis instead of using CO2",
+      "Carbohydrates are decomposed during photosynthesis"
+    ],
+    "keywords": [
+      "photosynthesis",
+      "carbon dioxide",
+      "oxygen",
+      "carbohydrate",
+      "gas exchange"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "In photosynthesis CO₂ is taken in and O₂ is released.",
+    "solution_steps": [
+      "Recall the overall photosynthetic equation: 6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂.",
+      "Identify the reactants taken up by the plant (CO₂) and the product released (O₂)."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – carbohydrate is formed, not decomposed, during photosynthesis.",
+      "B": "Correct – CO₂ is taken in and O₂ is produced.",
+      "C": "Incorrect – O₂ is released, not taken in.",
+      "D": "Incorrect – O₂ is released, not taken in."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.2,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.1",
+          "subtopic_name": "Water",
+          "score": 2.0,
+          "matched_terms": [
+            "carbon",
+            "not",
+            "oxygen",
+            "process"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-04",
+          "topic_name": "Electrochemistry",
+          "subtopic_id": "O-CHEM-04.2",
+          "subtopic_name": "Hydrogen-oxygen fuel cells",
+          "score": 1.8,
+          "matched_terms": [
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 1.5,
+          "matched_terms": [
+            "during",
+            "formed",
+            "taken"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-05",
+          "topic_name": "Chemical energetics",
+          "subtopic_id": "O-CHEM-05.1",
+          "subtopic_name": "Exothermic and endothermic reactions",
+          "score": 1.5,
+          "matched_terms": [
+            "during",
+            "process",
+            "takes"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.3",
+          "subtopic_name": "Reversible reactions and equilibrium",
+          "score": 1.5,
+          "matched_terms": [
+            "dioxide",
+            "oxygen",
+            "process"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.1",
+      "confidence": 0.6,
+      "second_choice_subtopic_id": "O-CHEM-06.3",
+      "second_choice_confidence": 0.4,
+      "uncertainty_reason": "no explicit photosynthesis subtopic in syllabus"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-05",
+      "subtopic_id": "O-CHEM-05.1",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "LOW_FAST_CLASSIFIER_CONFIDENCE"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

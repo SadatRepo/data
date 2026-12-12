@@ -1,0 +1,190 @@
+{
+  "question_id": "o_level.chemistry.5070.2024.s.12.q001",
+  "status": "ok",
+  "question_explanation": "Identify which pair of phase changes are both exothermic (release heat to the surroundings).",
+  "classified_topics": {
+    "topic_id": "O-CHEM-05",
+    "topic_name": "Chemical energetics",
+    "subtopic_id": "O-CHEM-05.1",
+    "subtopic_name": "Exothermic and endothermic reactions",
+    "confidence": 0.96,
+    "alternate_topics": [
+      "O-CHEM-06.1"
+    ],
+    "evidence": [
+      "The question asks which physical changes release heat, i.e., are exothermic.",
+      "Freezing (liquid → solid) and condensation (gas → liquid) both release latent heat, making them exothermic processes.",
+      "Understanding of exothermic vs endothermic processes is covered under O-CHEM-05.1."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The answer requires simple recall of which phase changes are exothermic.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Straight‑forward multiple‑choice question with a single factual answer.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Thinking evaporation is exothermic",
+      "Confusing melting with condensation"
+    ],
+    "keywords": [
+      "exothermic",
+      "freezing",
+      "condensation",
+      "phase change"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Freezing and condensation both release heat to the surroundings, making them exothermic.",
+    "solution_steps": [
+      "Recall that exothermic processes release heat (ΔH negative).",
+      "Freezing (liquid → solid) releases the latent heat of fusion.",
+      "Condensation (gas → liquid) releases the latent heat of vaporisation.",
+      "Both listed processes in option C are exothermic, so C is correct."
+    ],
+    "option_explanations": {
+      "A": "Condensation releases heat but evaporation absorbs heat; the pair is not both exothermic.",
+      "B": "Evaporation is endothermic while melting is exothermic; the pair is not both exothermic.",
+      "C": "Both freezing and condensation release heat; they are the only pair that are both exothermic.",
+      "D": "Melting is endothermic whereas freezing is exothermic; the pair is not both exothermic."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.1",
+          "subtopic_name": "Physical and chemical changes",
+          "score": 4.3,
+          "matched_terms": [
+            "changes",
+            "physical"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-05",
+          "topic_name": "Chemical energetics",
+          "subtopic_id": "O-CHEM-05.1",
+          "subtopic_name": "Exothermic and endothermic reactions",
+          "score": 2.15,
+          "matched_terms": [
+            "exothermic"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-01",
+          "topic_name": "States of matter",
+          "subtopic_id": "O-CHEM-01.1",
+          "subtopic_name": "Solids, liquids and gases",
+          "score": 1.5,
+          "matched_terms": [
+            "changes",
+            "freezing",
+            "melting"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 1.0,
+          "matched_terms": [
+            "melting",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.1",
+          "subtopic_name": "Properties of metals",
+          "score": 1.0,
+          "matched_terms": [
+            "melting",
+            "physical"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.1",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-05",
+      "subtopic_id": "O-CHEM-05.1",
+      "confidence": 0.95,
+      "correct_option": "C",
+      "answer_confidence": 0.95
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

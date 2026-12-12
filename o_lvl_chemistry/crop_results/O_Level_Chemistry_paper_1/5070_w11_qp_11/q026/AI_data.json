@@ -1,0 +1,191 @@
+{
+  "question_id": "o_level.chemistry.5070.2011.w.11.q026",
+  "status": "ok",
+  "question_explanation": "Identify which statement about the blast‑furnace production of iron is false.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-09",
+    "topic_name": "Metals",
+    "subtopic_id": "O-CHEM-09.6",
+    "subtopic_name": "Extraction of metals",
+    "confidence": 0.96,
+    "alternate_topics": [
+      "O-CHEM-06.4"
+    ],
+    "evidence": [
+      "The question refers to the blast furnace process for iron production.",
+      "The syllabus subtopic O-CHEM-09.6 explicitly covers the extraction of iron from its ore in a blast furnace, including the role of the reducing agent and the nature of the product."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The candidate only needs to recall factual information about the blast furnace process.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is straightforward and the correct answer is already supplied by the mark‑scheme.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall of facts about metal extraction"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Pure iron is obtained directly from a blast furnace"
+    ],
+    "keywords": [
+      "blast furnace",
+      "iron ore",
+      "continuous process",
+      "reducing agent",
+      "pure iron"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Iron produced in a blast furnace is not pure; it contains slag and other impurities.",
+    "solution_steps": [
+      "The blast furnace reduces iron oxides with carbon monoxide to give metallic iron.",
+      "The metallic iron obtained is mixed with slag and other impurities; it is not pure iron.",
+      "Therefore the statement that pure iron is produced is false."
+    ],
+    "option_explanations": {
+      "A": "True – iron ore is widely available in nature.",
+      "B": "True – the blast furnace operates continuously.",
+      "C": "False – the iron obtained is not pure; it contains slag and other impurities.",
+      "D": "True – the reducing agent (carbon/CO) is inexpensive."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.6",
+          "subtopic_name": "Extraction of metals",
+          "score": 2.0,
+          "matched_terms": [
+            "blast",
+            "furnace",
+            "iron",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.3",
+          "subtopic_name": "Alloys and their properties",
+          "score": 1.5,
+          "matched_terms": [
+            "iron",
+            "its",
+            "pure"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.3",
+          "subtopic_name": "Chromatography",
+          "score": 1.5,
+          "matched_terms": [
+            "not",
+            "pure",
+            "unknown"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.3",
+          "subtopic_name": "Reversible reactions and equilibrium",
+          "score": 1.0,
+          "matched_terms": [
+            "iron",
+            "process"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.4",
+          "subtopic_name": "Redox",
+          "score": 1.0,
+          "matched_terms": [
+            "agent",
+            "reducing"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-09",
+      "subtopic_id": "O-CHEM-09.6",
+      "confidence": 0.97,
+      "second_choice_subtopic_id": "O-CHEM-09.4",
+      "second_choice_confidence": 0.28,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.4",
+      "confidence": 0.9,
+      "correct_option": "C",
+      "answer_confidence": 0.99
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

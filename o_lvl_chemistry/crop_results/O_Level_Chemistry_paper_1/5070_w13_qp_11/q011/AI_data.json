@@ -1,0 +1,200 @@
+{
+  "question_id": "o_level.chemistry.5070.2013.w.11.q011",
+  "status": "ok",
+  "question_explanation": "Determine the volume of CO₂ produced when 5 mol of sodium hydrogencarbonate decomposes at room temperature and pressure.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-03",
+    "topic_name": "Stoichiometry",
+    "subtopic_id": "O-CHEM-03.3",
+    "subtopic_name": "The mole and the Avogadro constant",
+    "confidence": 0.9695,
+    "alternate_topics": [],
+    "evidence": [
+      "Stoichiometric ratio of NaHCO3 to CO2 from balanced equation",
+      "Calculation of moles of CO2 from moles of NaHCO3",
+      "Use of ideal gas volume at RTP (24 dm³ per mol)"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "Simple stoichiometric conversion followed by volume calculation at RTP",
+    "drivers": [
+      "recall",
+      "calculation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Straightforward calculation, no complications",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "calculation of moles from stoichiometry",
+      "volume calculation using ideal gas"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "calculation",
+    "common_misconceptions": [
+      "mixing moles of reactant with product",
+      "using 22.4 dm³ instead of 24 dm³ for RTP"
+    ],
+    "keywords": [
+      "stoichiometry",
+      "NaHCO3",
+      "CO2",
+      "ideal gas",
+      "RTP",
+      "mole ratio"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Two moles of NaHCO₃ give one mole of CO₂; at RTP each mole occupies 24 dm³, so 2.5 mol × 24 dm³ = 60 dm³",
+    "solution_steps": [
+      "1. From the balanced equation, 2 mol NaHCO₃ → 1 mol CO₂.",
+      "2. Calculate moles of CO₂: (5 mol NaHCO₃ ÷ 2) = 2.5 mol CO₂.",
+      "3. Convert to volume at RTP: 2.5 mol × 24 dm³/mol = 60 dm³."
+    ],
+    "option_explanations": {
+      "A": "5 mol NaHCO₃ would give 5 mol CO₂, yielding 120 dm³ at RTP – wrong stoichiometry.",
+      "B": "Assumes 1 mol NaHCO₃ gives 1 mol CO₂ and uses 24 dm³, giving 120 dm³ – incorrect ratio.",
+      "C": "Calculates 2.5 mol CO₂ but uses 19 dm³ per mol (approx STP), incorrectly giving 48 dm³.",
+      "D": "Correct calculation using the 2:1 stoichiometry and 24 dm³ per mole at RTP."
+    },
+    "answer_confidence": 0.98,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 4.0,
+          "matched_terms": [
+            "24",
+            "dm3",
+            "measured",
+            "mol",
+            "pressure",
+            "room",
+            "temperature",
+            "volume"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-01",
+          "topic_name": "States of matter",
+          "subtopic_id": "O-CHEM-01.1",
+          "subtopic_name": "Solids, liquids and gases",
+          "score": 2.0,
+          "matched_terms": [
+            "heating",
+            "pressure",
+            "temperature",
+            "volume"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 2.0,
+          "matched_terms": [
+            "carbon",
+            "co2",
+            "dioxide",
+            "sodium"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 1.5,
+          "matched_terms": [
+            "co2",
+            "h2o",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 1.5,
+          "matched_terms": [
+            "pressure",
+            "temperature",
+            "volume"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.3",
+      "confidence": 0.92,
+      "second_choice_subtopic_id": "O-CHEM-03.1",
+      "second_choice_confidence": 0.35,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.3",
+      "confidence": 0.95,
+      "correct_option": "D",
+      "answer_confidence": 0.98
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

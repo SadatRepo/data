@@ -1,0 +1,193 @@
+{
+  "question_id": "o_level.chemistry.5070.2011.w.11.q009",
+  "status": "ok",
+  "question_explanation": "The question asks the candidate to identify which listed compound is composed of three different elements.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-03",
+    "topic_name": "Stoichiometry",
+    "subtopic_id": "O-CHEM-03.1",
+    "subtopic_name": "Formulae",
+    "confidence": 1,
+    "evidence": [
+      "compound contains three elements",
+      "requires identification of elements present in each chemical formula"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Requires simple recall of the element symbols in each formula.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Straightforward recall question with a clear, unambiguous answer.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [],
+    "keywords": [
+      "chemical formula",
+      "elements",
+      "compound",
+      "count elements"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Na₂CO₃ contains sodium, carbon and oxygen – three different elements.",
+    "solution_steps": [
+      "Identify the distinct elements in each formula:",
+      "- AlCl₃ → aluminium (Al) and chlorine (Cl) – 2 elements.",
+      "- Fe₂O₃ → iron (Fe) and oxygen (O) – 2 elements.",
+      "- K₂O → potassium (K) and oxygen (O) – 2 elements.",
+      "- Na₂CO₃ → sodium (Na), carbon (C) and oxygen (O) – 3 elements."
+    ],
+    "option_explanations": {
+      "A": "Aluminium chloride contains only aluminium and chlorine (2 elements).",
+      "B": "Iron(III) oxide contains only iron and oxygen (2 elements).",
+      "C": "Potassium oxide contains only potassium and oxygen (2 elements).",
+      "D": "Sodium carbonate contains sodium, carbon and oxygen (3 elements)."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 3.5,
+          "matched_terms": [
+            "aluminium",
+            "carbonate",
+            "chloride",
+            "iii",
+            "iron",
+            "potassium",
+            "sodium"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.6",
+          "subtopic_name": "Extraction of metals",
+          "score": 3.0,
+          "matched_terms": [
+            "aluminium",
+            "carbonate",
+            "iii",
+            "iron",
+            "not",
+            "oxide"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.1",
+          "subtopic_name": "Elements, compounds and mixtures",
+          "score": 2.8,
+          "matched_terms": [
+            "elements"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.4",
+          "subtopic_name": "Reactivity series",
+          "score": 2.5,
+          "matched_terms": [
+            "aluminium",
+            "iron",
+            "oxide",
+            "potassium",
+            "sodium"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.1",
+          "subtopic_name": "Arrangement of elements",
+          "score": 2.15,
+          "matched_terms": [
+            "elements"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.1",
+      "confidence": 0.99,
+      "second_choice_subtopic_id": "O-CHEM-02.4",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.1",
+      "confidence": 1,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "question_id": "o_level.chemistry.5070.2013.s.11.q011",
+  "status": "ok",
+  "question_explanation": "Determine the molecular formula of a gaseous hydrocarbon from the measured volumes of O₂ consumed and CO₂ produced in its combustion.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-03",
+    "topic_name": "Stoichiometry",
+    "subtopic_id": "O-CHEM-03.3",
+    "subtopic_name": "The mole and the Avogadro constant",
+    "confidence": 0.9,
+    "alternate_topics": [],
+    "evidence": [
+      "Gas volumes at r.t.p. are proportional to moles (Avogadro's law)",
+      "Balancing combustion equation using volume ratios to determine atomic composition"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Requires setting up the combustion equation, using the given volume ratios (which equal mole ratios) and solving for the numbers of C and H atoms.",
+    "drivers": [
+      "calculation",
+      "conceptual"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Straight‑forward stoichiometry problem with low risk of mis‑interpretation.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "stoichiometry",
+      "gas volume calculations",
+      "application of Avogadro's law"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "calculation",
+    "common_misconceptions": [
+      "Assuming the volume ratios directly give the formula without checking integer values",
+      "Ignoring that water produced does not affect the given volume data"
+    ],
+    "keywords": [
+      "hydrocarbon",
+      "combustion",
+      "gas volume",
+      "mole concept",
+      "Avogadro"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Balancing the combustion reaction using the given volume ratios yields C₃H₄.",
+    "solution_steps": [
+      "Assume the hydrocarbon has formula CₐH_b.",
+      "Combustion: CₐH_b + (a + b/4) O₂ → a CO₂ + (b/2) H₂O.",
+      "Given volume ratios (which equal mole ratios): O₂/X = 4/1 and CO₂/X = 3/1.",
+      "Thus a = 3 (since 3 cm³ CO₂ per 1 cm³ X).",
+      "From O₂ requirement: a + b/4 = 4 → 3 + b/4 = 4 → b/4 = 1 → b = 4.",
+      "Therefore the formula is C₃H₄, corresponding to option C."
+    ],
+    "option_explanations": {
+      "A": "C₂H₂ would need 2.5 cm³ O₂ and give 2 cm³ CO₂, not matching the data.",
+      "B": "C₂H₄ requires 3 cm³ O₂ and yields 2 cm³ CO₂, also not matching.",
+      "C": "C₃H₄ consumes 4 cm³ O₂ and produces 3 cm³ CO₂, exactly as observed.",
+      "D": "C₃H₈ needs 5 cm³ O₂ and gives 3 cm³ CO₂, which does not fit the given ratios."
+    },
+    "answer_confidence": 0.95,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.3",
+          "subtopic_name": "Air quality and climate",
+          "score": 3.0,
+          "matched_terms": [
+            "carbon",
+            "combustion",
+            "complete",
+            "dioxide",
+            "gas",
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 2.5,
+          "matched_terms": [
+            "cm3",
+            "formula",
+            "gas",
+            "measured",
+            "volumes"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 2.0,
+          "matched_terms": [
+            "c2h4",
+            "gas",
+            "not",
+            "required"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.6",
+          "subtopic_name": "Extraction of metals",
+          "score": 2.0,
+          "matched_terms": [
+            "carbon",
+            "dioxide",
+            "not",
+            "required"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.1",
+          "subtopic_name": "Water",
+          "score": 2.0,
+          "matched_terms": [
+            "carbon",
+            "not",
+            "oxygen",
+            "required"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.3",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.1",
+      "confidence": 0.85,
+      "correct_option": "C",
+      "answer_confidence": 0.9
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

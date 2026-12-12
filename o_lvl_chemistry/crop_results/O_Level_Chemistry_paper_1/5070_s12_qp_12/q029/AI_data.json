@@ -1,0 +1,201 @@
+{
+  "question_id": "o_level.chemistry.5070.2012.s.12.q029",
+  "status": "ok",
+  "question_explanation": "Identify which substance present in a blast furnace is thermally decomposed at the furnace's high temperature.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-06",
+    "topic_name": "Chemical reactions",
+    "subtopic_id": "O-CHEM-06.1",
+    "subtopic_name": "Physical and chemical changes",
+    "confidence": 0.98,
+    "alternate_topics": [
+      "O-CHEM-09.6"
+    ],
+    "evidence": [
+      "Calcium carbonate (limestone) is added to a blast furnace and undergoes thermal decomposition at the high temperature of the furnace.",
+      "The question asks which substance undergoes decomposition because of the high temperature, which is a chemical change.",
+      "Decomposition reactions are covered under the subtopic Physical and chemical changes."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 2,
+    "reasoning": "The question requires simple recall of the decomposition of calcium carbonate in a blast furnace; no calculation or deeper reasoning is needed.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Straightforward factual recall; low risk of mis‑interpretation.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall of decomposition reactions"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Thinking coke decomposes",
+      "Confusing slag with a reactant that decomposes"
+    ],
+    "keywords": [
+      "decomposition",
+      "blast furnace",
+      "calcium carbonate",
+      "thermal decomposition"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Calcium carbonate decomposes to calcium oxide and carbon dioxide when heated to the high temperatures inside a blast furnace.",
+    "solution_steps": [
+      "Recognise that the blast furnace operates at very high temperature.",
+      "Recall that calcium carbonate (limestone) undergoes thermal decomposition at such temperatures:",
+      "CaCO₃ → CaO + CO₂",
+      "Therefore the substance that decomposes is calcium carbonate."
+    ],
+    "option_explanations": {
+      "A": "Coke is used as a fuel and reducing agent; it does not decompose in the furnace.",
+      "B": "Calcium carbonate thermally decomposes to calcium oxide and carbon dioxide at the furnace temperature.",
+      "C": "Calcium silicate is a component of slag; it does not decompose under furnace conditions.",
+      "D": "Slag is a molten mixture of impurities; it is a product, not a substance that decomposes."
+    },
+    "answer_confidence": 0.99,
+    "final_answer_text": "B calcium carbonate"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 2.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.6",
+          "subtopic_name": "Extraction of metals",
+          "score": 4.0,
+          "matched_terms": [
+            "blast",
+            "calcium",
+            "carbonate",
+            "coke",
+            "decomposition",
+            "furnace",
+            "not",
+            "slag"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 2.0,
+          "matched_terms": [
+            "decomposition",
+            "substance",
+            "temperature",
+            "undergoes"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.3",
+          "subtopic_name": "Preparation of salts",
+          "score": 2.0,
+          "matched_terms": [
+            "calcium",
+            "carbonate",
+            "present",
+            "substance"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.3",
+          "subtopic_name": "Chromatography",
+          "score": 1.5,
+          "matched_terms": [
+            "not",
+            "substance",
+            "unknown"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 1.0,
+          "matched_terms": [
+            "because",
+            "high"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-09",
+      "subtopic_id": "O-CHEM-09.6",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": null,
+      "second_choice_confidence": 0.0,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.1",
+      "confidence": 0.95,
+      "correct_option": "B",
+      "answer_confidence": 0.97
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

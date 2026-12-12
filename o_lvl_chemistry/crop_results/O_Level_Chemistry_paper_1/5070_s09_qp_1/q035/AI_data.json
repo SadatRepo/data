@@ -1,0 +1,199 @@
+{
+  "question_id": "o_level.chemistry.5070.2009.s.1.q035",
+  "status": "ok",
+  "question_explanation": "Determine which hydrocarbon, when combusted completely, produces equal numbers of moles of carbon dioxide and water.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-03",
+    "topic_name": "Stoichiometry",
+    "subtopic_id": "O-CHEM-03.1",
+    "subtopic_name": "Formulae",
+    "confidence": 0.97,
+    "evidence": [
+      "Combustion of a hydrocarbon C_nH_m gives n CO2 and m/2 H2O.",
+      "Equality of moles requires n = m/2 → m = 2n.",
+      "Only C3H6 satisfies m = 2n among the options."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "Simple algebraic manipulation of the balanced combustion equation.",
+    "drivers": [
+      "recall",
+      "calculation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 1,
+    "reasoning": "Straight‑forward question; answer already provided by mark scheme.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "balancing combustion equations",
+      "relating molecular formula to product mole ratios",
+      "basic stoichiometry"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "calculation",
+    "common_misconceptions": [
+      "confusing the number of hydrogen atoms with the number of water molecules produced",
+      "assuming any hydrocarbon gives equal CO2 and H2O"
+    ],
+    "keywords": [
+      "combustion",
+      "hydrocarbon",
+      "CO2",
+      "H2O",
+      "stoichiometry",
+      "mole ratio"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "For equal moles of CO2 and H2O the hydrocarbon must satisfy H atoms = 2 × C atoms; only C3H6 does.",
+    "solution_steps": [
+      "Let the hydrocarbon be C_nH_m.",
+      "Complete combustion: C_nH_m + (n + m/4) O2 → n CO2 + (m/2) H2O.",
+      "Set n = m/2 for equal moles of CO2 and H2O → m = 2n.",
+      "Check each option:",
+      "C2H6: n=2, m=6 → m ≠ 2n (4). Not equal.",
+      "C3H6: n=3, m=6 → m = 2n (6). Equal.",
+      "C4H10: n=4, m=10 → m ≠ 2n (8). Not equal.",
+      "C5H12: n=5, m=12 → m ≠ 2n (10). Not equal."
+    ],
+    "option_explanations": {
+      "A": "C2H6 gives 2 CO2 and 3 H2O (unequal).",
+      "B": "C3H6 gives 3 CO2 and 3 H2O (equal).",
+      "C": "C4H10 gives 4 CO2 and 5 H2O (unequal).",
+      "D": "C5H12 gives 5 CO2 and 6 H2O (unequal)."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.85,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.1",
+          "subtopic_name": "Water",
+          "score": 3.65,
+          "matched_terms": [
+            "carbon",
+            "not",
+            "oxygen",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-04",
+          "topic_name": "Electrochemistry",
+          "subtopic_id": "O-CHEM-04.2",
+          "subtopic_name": "Hydrogen-oxygen fuel cells",
+          "score": 1.8,
+          "matched_terms": [
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.4",
+          "subtopic_name": "Redox",
+          "score": 1.5,
+          "matched_terms": [
+            "equal",
+            "numbers",
+            "oxygen"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.6",
+          "subtopic_name": "Extraction of metals",
+          "score": 1.5,
+          "matched_terms": [
+            "carbon",
+            "dioxide",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.3",
+          "subtopic_name": "Air quality and climate",
+          "score": 1.5,
+          "matched_terms": [
+            "carbon",
+            "dioxide",
+            "oxygen"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.1",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-CHEM-06.4",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.1",
+      "confidence": 1,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "question_id": "o_level.chemistry.5070.2006.w.1.q017",
+  "status": "warning",
+  "question_explanation": "Identify which of the three given reactions (oxidation of ethanol, neutralisation, esterification) involve oxidation.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-06",
+    "topic_name": "Chemical reactions",
+    "subtopic_id": "O-CHEM-06.4",
+    "subtopic_name": "Redox",
+    "confidence": 0.98,
+    "alternate_topics": [
+      "O-CHEM-11.7"
+    ],
+    "evidence": [
+      "Reaction X converts ethanol (CH3CH2OH) to ethanoic acid (CH3COOH), which involves loss of two hydrogen atoms (oxidation of the carbon atom).",
+      "Reaction Z is an esterification (acid + alcohol → ester + water) with no change in oxidation state of the carbon atoms.",
+      "Reaction Y is an acid‑base neutralisation forming sodium ethanoate, which does not involve electron transfer."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "The candidate must recognise oxidation by tracking changes in oxidation state of carbon and distinguish it from non‑redox processes.",
+    "drivers": [
+      "conceptual",
+      "diagram_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "normal",
+    "score": 2,
+    "reasoning": "The correct answer is clear from the mark scheme and the visual information; no ambiguity or extraction issues remain.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "identify oxidation in organic reactions",
+      "interpret reaction diagrams",
+      "apply redox concepts to organic chemistry"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming esterification is an oxidation reaction",
+      "Confusing acid‑base neutralisation with redox"
+    ],
+    "keywords": [
+      "oxidation",
+      "redox",
+      "ethanol",
+      "ethanoic acid",
+      "esterification",
+      "sodium ethanoate"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Only reaction X (ethanol → ethanoic acid) involves oxidation; the other two are non‑redox processes.",
+    "solution_steps": [
+      "Write the oxidation states of carbon in ethanol and ethanoic acid; note the increase in oxidation number.",
+      "Examine reaction Z (acid + alcohol → ester) and confirm that carbon oxidation numbers remain unchanged.",
+      "Examine reaction Y (acid + base → salt) and confirm that no electron transfer occurs.",
+      "Select the option that lists only the oxidation reaction."
+    ],
+    "option_explanations": {
+      "A": "Correct – only X is an oxidation reaction.",
+      "B": "Incorrect – Y is not an oxidation reaction.",
+      "C": "Incorrect – Y does not involve oxidation.",
+      "D": "Incorrect – Y is not oxidation; Z is also not oxidation."
+    },
+    "answer_confidence": 0.97,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "review",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [
+      "ASSET_REVIEW_REQUIRED"
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "missing_content": [],
+        "notes": "Full diagram and text visible."
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "review",
+        "complete": false,
+        "contains_required_content": false,
+        "missing_edges": [
+          "bottom",
+          "left"
+        ],
+        "missing_content": [
+          "rest of the diagram (reaction products)",
+          "options"
+        ],
+        "notes": "Only top part of diagram visible, likely a crop of the main image."
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 1.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.7",
+          "subtopic_name": "Carboxylic acids",
+          "score": 6.3,
+          "matched_terms": [
+            "acid",
+            "acids",
+            "carboxylic",
+            "ethanoic",
+            "oxidation",
+            "reactions"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.1",
+          "subtopic_name": "Characteristic properties of acids and bases",
+          "score": 4.8,
+          "matched_terms": [
+            "acid",
+            "acids",
+            "carboxylic",
+            "ethanoic",
+            "reactions"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.3",
+          "subtopic_name": "Reversible reactions and equilibrium",
+          "score": 2.45,
+          "matched_terms": [
+            "reactions"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.4",
+          "subtopic_name": "Redox",
+          "score": 2.15,
+          "matched_terms": [
+            "acids",
+            "oxidation",
+            "reactions"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-05",
+          "topic_name": "Chemical energetics",
+          "subtopic_id": "O-CHEM-05.1",
+          "subtopic_name": "Exothermic and endothermic reactions",
+          "score": 2.15,
+          "matched_terms": [
+            "reactions"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Diagram showing ethanol converting to ethanoic acid via reaction X, then to ethyl ethanoate via Z and sodium ethanoate via Y. Options A-D listed below.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "review",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [
+          "ASSET_REVIEW_REQUIRED"
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "missing_content": [],
+            "notes": "Full diagram and text visible."
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "review",
+            "complete": false,
+            "contains_required_content": false,
+            "missing_edges": [
+              "bottom",
+              "left"
+            ],
+            "missing_content": [
+              "rest of the diagram (reaction products)",
+              "options"
+            ],
+            "notes": "Only top part of diagram visible, likely a crop of the main image."
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.4",
+      "confidence": 0.9,
+      "second_choice_subtopic_id": "O-CHEM-11.7",
+      "second_choice_confidence": 0.6,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.4",
+      "confidence": 0.97,
+      "correct_option": "A",
+      "answer_confidence": 0.97
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "AI_CROP_REVIEW_REVIEW",
+        "SYLLABUS_SCOPE_EXPERT_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REVIEW"
+    ]
+  }
+}

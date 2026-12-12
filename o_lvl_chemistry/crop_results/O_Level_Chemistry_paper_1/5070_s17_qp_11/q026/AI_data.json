@@ -1,0 +1,187 @@
+{
+  "question_id": "o_level.chemistry.5070.2017.s.11.q026",
+  "status": "ok",
+  "question_explanation": "The MCQ asks which pair correctly lists two practical uses of the noble gas argon.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-08",
+    "topic_name": "The Periodic Table",
+    "subtopic_id": "O-CHEM-08.5",
+    "subtopic_name": "Noble gases",
+    "confidence": 0.95,
+    "alternate_topics": [],
+    "evidence": [
+      "Argon is an inert (noble) gas used in light bulbs to prevent filament oxidation",
+      "Argon provides an inert atmosphere in steel manufacturing to prevent oxidation of molten steel"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The question requires simple factual recall of two common industrial applications of argon.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The correct answer is clearly indicated in the mark scheme; no ambiguity or missing information.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Argon is used for disinfecting water",
+      "Argon is used in balloons"
+    ],
+    "keywords": [
+      "argon",
+      "noble gases",
+      "light bulbs",
+      "steel manufacturing",
+      "uses"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "D",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Argon is an inert gas employed in light bulbs to protect the filament and in steel making to provide an oxygen‑free atmosphere.",
+    "solution_steps": [
+      "Recall that argon is used in incandescent/halogen light bulbs as a protective inert atmosphere.",
+      "Recall that argon is used in the steel industry to prevent oxidation of molten steel.",
+      "Eliminate options that mention uses not associated with argon (disinfecting water, balloons).",
+      "Select the option that lists the two correct uses."
+    ],
+    "option_explanations": {
+      "A": "Argon is not used for disinfecting water and it is not used in balloons.",
+      "B": "Argon is not used for disinfecting water, although it is used in light bulbs.",
+      "C": "Argon is not used in balloons; it is used in steel manufacture but the pair is incomplete.",
+      "D": "Correct – argon is used both in light bulbs and in the manufacture of steel."
+    },
+    "answer_confidence": 1,
+    "final_answer_text": "D"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.2",
+          "subtopic_name": "Uses of metals",
+          "score": 2.65,
+          "matched_terms": [
+            "manufacture",
+            "uses"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-10",
+          "topic_name": "Chemistry of the environment",
+          "subtopic_id": "O-CHEM-10.1",
+          "subtopic_name": "Water",
+          "score": 2.65,
+          "matched_terms": [
+            "not",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 1.0,
+          "matched_terms": [
+            "not",
+            "pair"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-04",
+          "topic_name": "Electrochemistry",
+          "subtopic_id": "O-CHEM-04.1",
+          "subtopic_name": "Electrolysis",
+          "score": 1.0,
+          "matched_terms": [
+            "uses",
+            "water"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.3",
+          "subtopic_name": "Preparation of salts",
+          "score": 1.0,
+          "matched_terms": [
+            "present",
+            "water"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-09",
+      "subtopic_id": "O-CHEM-09.2",
+      "confidence": 0.75,
+      "second_choice_subtopic_id": "O-CHEM-09.5",
+      "second_choice_confidence": 0.25,
+      "uncertainty_reason": "argon is a gas, not a metal, but the question focuses on its uses in metal manufacturing"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-08",
+      "subtopic_id": "O-CHEM-08.5",
+      "confidence": 0.9,
+      "correct_option": "D",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

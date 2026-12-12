@@ -1,0 +1,284 @@
+{
+  "question_id": "o_level.chemistry.5070.2014.s.11.q018",
+  "status": "warning",
+  "question_explanation": "The question provides a table of melting points for chlorine, copper and iron and asks the candidate to supply the missing boiling‑point values (W, X, Y) by selecting the correct set of numbers.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-08",
+    "topic_name": "The Periodic Table",
+    "subtopic_id": "O-CHEM-08.1",
+    "subtopic_name": "Arrangement of elements",
+    "confidence": 0.9,
+    "alternate_topics": [
+      "O-CHEM-09.1"
+    ],
+    "evidence": [
+      "The question asks for the melting and boiling points of chlorine, copper and iron.",
+      "These are factual physical properties that are listed in the periodic table reference data.",
+      "The task requires recalling specific values for elements, which falls under the syllabus area dealing with using the periodic table to identify properties of elements."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must recall the standard melting and boiling points of three elements and match them to the options presented in a table.",
+    "drivers": [
+      "recall",
+      "table_interpretation",
+      "data_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question involves straightforward factual recall and simple table matching; no complex reasoning or calculation is required.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall",
+      "table interpretation"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Confusing melting and boiling points of the same element",
+      "Using a positive temperature for chlorine's boiling point instead of the correct negative value"
+    ],
+    "keywords": [
+      "melting point",
+      "boiling point",
+      "chlorine",
+      "copper",
+      "iron"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Option B provides the correct known boiling point for chlorine (‑34 °C), the correct melting point for copper (1083 °C) and the correct boiling point for iron (≈2887 °C).",
+    "solution_steps": [
+      "Chlorine: given melting point –101 °C; its boiling point is –34 °C → W = –34.",
+      "Copper: known melting point is about 1083 °C → X = 1083.",
+      "Iron: known boiling point is about 2862 °C; the nearest value offered is 2887 °C → Y = 2887."
+    ],
+    "option_explanations": {
+      "A": "Y is incorrect (445 °C is far below iron’s boiling point).",
+      "B": "All three values match the accepted physical data for the elements.",
+      "C": "Y is incorrect (445 °C) and W is correct but X is correct; overall wrong.",
+      "D": "Values are placed in the wrong order; W should be –34, not 445."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": true,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": true,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": true,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": true
+  },
+  "crop_review": {
+    "overall_status": "review",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [
+      "Image 2 is a partial crop of the options table, missing the option rows A-D which are present in Image 1."
+    ],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "notes": "Full question text and main data table are visible.",
+        "missing_edges": [],
+        "missing_content": []
+      },
+      {
+        "label": "fig_01",
+        "filename": "figure_01.png",
+        "status": "review",
+        "complete": false,
+        "contains_required_content": false,
+        "notes": "Image 2 is a crop of the options table header only, missing the actual option values (A-D) needed to solve the problem.",
+        "missing_edges": [],
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.2",
+          "subtopic_name": "Group I properties",
+          "score": 5.45,
+          "matched_terms": [
+            "about",
+            "elements",
+            "information",
+            "melting",
+            "point",
+            "properties",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.1",
+          "subtopic_name": "Arrangement of elements",
+          "score": 5.3,
+          "matched_terms": [
+            "about",
+            "element",
+            "elements",
+            "information",
+            "properties",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-08",
+          "topic_name": "The Periodic Table",
+          "subtopic_id": "O-CHEM-08.3",
+          "subtopic_name": "Group VII properties",
+          "score": 4.95,
+          "matched_terms": [
+            "about",
+            "chlorine",
+            "elements",
+            "information",
+            "properties",
+            "table"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.3",
+          "subtopic_name": "Alloys and their properties",
+          "score": 4.15,
+          "matched_terms": [
+            "copper",
+            "elements",
+            "iron",
+            "physical",
+            "properties"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 4.0,
+          "matched_terms": [
+            "about",
+            "boiling",
+            "chlorine",
+            "copper",
+            "information",
+            "iron",
+            "melting",
+            "point"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Main question image containing a table of physical properties for chlorine, copper, and iron with unknown values W, X, and Y, and a separate table listing multiple-choice options A-D for these values.",
+      "missing_or_ambiguous": [
+        "The options table in Image 2 is incomplete; it only shows the headers W, X, Y and lacks the option rows (A, B, C, D) which are fully visible in Image 1."
+      ],
+      "crop_review": {
+        "overall_status": "review",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [
+          "Image 2 is a partial crop of the options table, missing the option rows A-D which are present in Image 1."
+        ],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "notes": "Full question text and main data table are visible.",
+            "missing_edges": [],
+            "missing_content": []
+          },
+          {
+            "label": "fig_01",
+            "filename": "figure_01.png",
+            "status": "review",
+            "complete": false,
+            "contains_required_content": false,
+            "notes": "Image 2 is a crop of the options table header only, missing the actual option values (A-D) needed to solve the problem.",
+            "missing_edges": [],
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-08",
+      "subtopic_id": "O-CHEM-08.1",
+      "confidence": 0.7,
+      "second_choice_subtopic_id": "O-CHEM-09.1",
+      "second_choice_confidence": 0.3,
+      "uncertainty_reason": "question involves both metal and non‑metal properties, not exclusively covered by a single subtopic"
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.2",
+      "confidence": 0.95,
+      "correct_option": "B",
+      "answer_confidence": 1
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT",
+        "AI_CROP_REVIEW_REVIEW"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": [
+      "AI_CROP_REVIEW_REVIEW"
+    ]
+  }
+}

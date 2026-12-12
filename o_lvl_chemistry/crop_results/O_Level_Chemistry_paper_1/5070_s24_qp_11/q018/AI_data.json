@@ -1,0 +1,256 @@
+{
+  "question_id": "o_level.chemistry.5070.2024.s.11.q018",
+  "status": "ok",
+  "question_explanation": "Interprets data on hydrogen evolution from aluminium and HCl to identify which statement about the reaction is correct.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-06",
+    "topic_name": "Chemical reactions",
+    "subtopic_id": "O-CHEM-06.2",
+    "subtopic_name": "Rate of reaction",
+    "confidence": 0.9695,
+    "evidence": [
+      "table of hydrogen volume versus time showing reaction progress"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "Testing ability to interpret a volume–time table and apply basic stoichiometry to determine whether mass information can be derived",
+    "drivers": [
+      "table_interpretation",
+      "data_interpretation",
+      "calculation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "No extraction or data issues identified",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "data interpretation",
+      "calculation"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "data_handling",
+    "common_misconceptions": [
+      "Assuming volume data gives mass of reactant directly"
+    ],
+    "keywords": [
+      "reaction rate",
+      "volume-time data",
+      "stoichiometry"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "B",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The volume data give the amount of hydrogen released but do not provide any information on the amount of aluminium that reacted, so its mass cannot be deduced.",
+    "solution_steps": [
+      "Analyse the volume–time data to examine the progression of the reaction.",
+      "Show that the data give the quantity of H2 evolved, not the quantity of Al consumed.",
+      "Conclude that the mass of Al cannot be obtained from the provided information.",
+      "Hence option B is the correct statement."
+    ],
+    "option_explanations": {
+      "A": "Incorrect – the mass of Al is not given in the experiment data.",
+      "B": "Correct – mass of Al cannot be determined from the data presented.",
+      "C": "Incorrect – the maximum rate calculated from the table is 21 cm³ min⁻¹, not 71.5.",
+      "D": "Incorrect – the data show the rate decreases as the reaction proceeds, not that it depends only on acid concentration."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "B"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": true,
+    "uses_formal_table": true,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {
+    "overall_status": "accepted",
+    "question_complete": true,
+    "all_required_visuals_present": true,
+    "issues": [],
+    "asset_reviews": [
+      {
+        "label": "Question",
+        "filename": "question.png",
+        "status": "accepted",
+        "complete": true,
+        "contains_required_content": true,
+        "missing_edges": [],
+        "notes": "Complete question text, chemical equation, table with values, and all four options are fully visible and readable.",
+        "missing_content": []
+      }
+    ]
+  },
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 3.3,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-06",
+          "topic_name": "Chemical reactions",
+          "subtopic_id": "O-CHEM-06.2",
+          "subtopic_name": "Rate of reaction",
+          "score": 8.3,
+          "matched_terms": [
+            "3h2",
+            "concentration",
+            "gas",
+            "information",
+            "mass",
+            "rate",
+            "reaction",
+            "shown",
+            "volume",
+            "when"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 5.0,
+          "matched_terms": [
+            "12",
+            "acid",
+            "aluminium",
+            "cl",
+            "dilute",
+            "gas",
+            "given",
+            "hydrogen",
+            "information",
+            "reaction"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.1",
+          "subtopic_name": "Characteristic properties of acids and bases",
+          "score": 4.0,
+          "matched_terms": [
+            "10",
+            "12",
+            "acid",
+            "cl",
+            "concentration",
+            "hydrochloric",
+            "hydrogen",
+            "reaction"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 3.5,
+          "matched_terms": [
+            "cm3",
+            "concentration",
+            "gas",
+            "given",
+            "mass",
+            "volume",
+            "when"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.4",
+          "subtopic_name": "Reactivity series",
+          "score": 3.5,
+          "matched_terms": [
+            "acid",
+            "aluminium",
+            "dilute",
+            "given",
+            "hydrochloric",
+            "hydrogen",
+            "results"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": {
+      "visual_quality": "clear",
+      "visual_summary": "Chemical equation, text description of experiment, data table with time and volume values, and four multiple-choice options.",
+      "missing_or_ambiguous": [],
+      "crop_review": {
+        "overall_status": "accepted",
+        "question_complete": true,
+        "all_required_visuals_present": true,
+        "issues": [],
+        "asset_reviews": [
+          {
+            "label": "Question",
+            "filename": "question.png",
+            "status": "accepted",
+            "complete": true,
+            "contains_required_content": true,
+            "missing_edges": [],
+            "notes": "Complete question text, chemical equation, table with values, and all four options are fully visible and readable.",
+            "missing_content": []
+          }
+        ]
+      },
+      "failed": false,
+      "error": null
+    },
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.2",
+      "confidence": 0.92,
+      "second_choice_subtopic_id": "O-CHEM-06.1",
+      "second_choice_confidence": 0.28,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-06",
+      "subtopic_id": "O-CHEM-06.2",
+      "confidence": 0.95,
+      "correct_option": "B",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

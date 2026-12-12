@@ -1,0 +1,197 @@
+{
+  "question_id": "o_level.chemistry.5070.2017.s.12.q029",
+  "status": "ok",
+  "question_explanation": "Identify which property of aluminium justifies its use in aircraft manufacturing.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-09",
+    "topic_name": "Metals",
+    "subtopic_id": "O-CHEM-09.1",
+    "subtopic_name": "Properties of metals",
+    "confidence": 0.99,
+    "alternate_topics": [
+      "O-CHEM-09.2"
+    ],
+    "evidence": [
+      "The question asks for a property of aluminium that explains its use in aircraft, which directly tests knowledge of metal properties such as low density."
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The answer is a single factual recall of a well‑known property of aluminium.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question requires only straightforward recall with no ambiguity.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "recall"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Aluminium is a good conductor of heat",
+      "Aluminium is covered by an unreactive layer of aluminium carbonate"
+    ],
+    "keywords": [
+      "aluminium",
+      "aeroplanes",
+      "low density",
+      "property",
+      "use"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Aluminium’s low density makes it lightweight, which is essential for aircraft construction.",
+    "solution_steps": [
+      "Read the question and note it asks for a property that explains aluminium’s use in aeroplanes.",
+      "Recognise that low density is the relevant property.",
+      "Select the option that states aluminium has a low density."
+    ],
+    "option_explanations": {
+      "A": "Aluminium’s low density (lightweight) suits aircraft use.",
+      "B": "Good electrical conductivity is not a primary reason for structural use in aircraft.",
+      "C": "Aluminium is actually a good conductor of heat, not a poor one.",
+      "D": "Aluminium forms a protective oxide layer, not a carbonate layer."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.2",
+          "subtopic_name": "Uses of metals",
+          "score": 2.5,
+          "matched_terms": [
+            "aluminium",
+            "density",
+            "good",
+            "low",
+            "manufacture"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.5",
+          "subtopic_name": "Simple molecules and covalent bonds",
+          "score": 2.0,
+          "matched_terms": [
+            "low",
+            "not",
+            "poor",
+            "use"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.6",
+          "subtopic_name": "Extraction of metals",
+          "score": 2.0,
+          "matched_terms": [
+            "aluminium",
+            "carbonate",
+            "heat",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.3",
+          "subtopic_name": "Chromatography",
+          "score": 2.0,
+          "matched_terms": [
+            "not",
+            "unknown",
+            "use",
+            "used"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 1.5,
+          "matched_terms": [
+            "good",
+            "poor",
+            "use"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-09",
+      "subtopic_id": "O-CHEM-09.2",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-09.1",
+      "second_choice_confidence": 0.75,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-09",
+      "subtopic_id": "O-CHEM-09.1",
+      "confidence": 0.99,
+      "correct_option": "A",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

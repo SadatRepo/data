@@ -1,0 +1,203 @@
+{
+  "question_id": "o_level.chemistry.5070.2013.s.12.q005",
+  "status": "ok",
+  "question_explanation": "Tests understanding of how equal isotope proportions explain an average atomic mass that lies midway between two isotope masses.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-02",
+    "topic_name": "Atoms, elements and compounds",
+    "subtopic_id": "O-CHEM-02.3",
+    "subtopic_name": "Isotopes",
+    "confidence": 0.99,
+    "evidence": [
+      "Average atomic mass formula uses weighted sum of isotope masses",
+      "Given average 80 and masses 79 & 81, only equal proportions give 80"
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 2,
+    "reasoning": "The question requires calculation of weighted average to infer isotope proportions, a simple conceptual calculation.",
+    "drivers": [
+      "conceptual",
+      "data_interpretation"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "Accurate answer available, no ambiguity or missing info.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Interpretation of isotope masses",
+      "Calculation of weighted averages"
+    ],
+    "cognitive_level": "understanding",
+    "knowledge_type": "concept",
+    "common_misconceptions": [
+      "Assuming equal isotope abundance is required without calculation",
+      "Thinking isotopes affect oxidation states or radioactivity"
+    ],
+    "keywords": [
+      "bromine",
+      "isotopes",
+      "average atomic mass",
+      "proportional abundance"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "A",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "An average of 79 and 81 gives 80 only if they are present in equal amounts.",
+    "solution_steps": [
+      "Calculate average: 0.5×79+0.5×81=80",
+      "Conclusion: proportions must be 50:50"
+    ],
+    "option_explanations": {
+      "A": "Correct; equal proportions produce the given average.",
+      "B": "Incorrect; oxidation states are unrelated to isotope masses.",
+      "C": "Incorrect; all isotopes of an element have the same number of protons.",
+      "D": "Incorrect; bromine isotopes are stable and not radioactive."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "A"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.15,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.2",
+          "subtopic_name": "Relative masses of atoms and molecules",
+          "score": 5.8,
+          "matched_terms": [
+            "atomic",
+            "isotopes",
+            "mass",
+            "masses",
+            "relative"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.3",
+          "subtopic_name": "Isotopes",
+          "score": 5.65,
+          "matched_terms": [
+            "atomic",
+            "different",
+            "isotopes",
+            "mass",
+            "masses",
+            "numbers",
+            "protons",
+            "relative"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 4.65,
+          "matched_terms": [
+            "atomic",
+            "equal",
+            "mass",
+            "masses",
+            "protons",
+            "relative"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.3",
+          "subtopic_name": "The mole and the Avogadro constant",
+          "score": 3.0,
+          "matched_terms": [
+            "atomic",
+            "can",
+            "contains",
+            "mass",
+            "masses",
+            "relative"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-03",
+          "topic_name": "Stoichiometry",
+          "subtopic_id": "O-CHEM-03.1",
+          "subtopic_name": "Formulae",
+          "score": 2.5,
+          "matched_terms": [
+            "different",
+            "information",
+            "numbers",
+            "present",
+            "relative"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.3",
+      "confidence": 0.97,
+      "second_choice_subtopic_id": "O-CHEM-03.2",
+      "second_choice_confidence": 0.68,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-02",
+      "subtopic_id": "O-CHEM-02.3",
+      "confidence": 0.99,
+      "correct_option": "A",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": false,
+      "trigger_reasons": [],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

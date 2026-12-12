@@ -1,0 +1,192 @@
+{
+  "question_id": "o_level.chemistry.5070.2018.w.11.q030",
+  "status": "ok",
+  "question_explanation": "The question tests knowledge of the elemental composition of steel, specifically identifying the element that is present in all steel alloys.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-09",
+    "topic_name": "Metals",
+    "subtopic_id": "O-CHEM-09.3",
+    "subtopic_name": "Alloys and their properties",
+    "confidence": 1.0,
+    "alternate_topics": [],
+    "evidence": [
+      "Steel is an alloy whose base metal is iron",
+      "The question asks which element is always present in steel, i.e., the base metal of the alloy"
+    ]
+  },
+  "difficulty": {
+    "level": "easy",
+    "score": 1,
+    "reasoning": "The answer requires simple factual recall of the composition of steel.",
+    "drivers": [
+      "recall"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The item is a straightforward recall question with no ambiguity or need for calculation.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "Recall of elemental composition of steel"
+    ],
+    "cognitive_level": "recall",
+    "knowledge_type": "fact",
+    "common_misconceptions": [
+      "Students may mistakenly think copper or zinc are always present in steel"
+    ],
+    "keywords": [
+      "steel",
+      "iron",
+      "alloy",
+      "metal"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "Iron is the fundamental element in all steel alloys.",
+    "solution_steps": [
+      "Recognise that steel is an alloy of iron (with carbon and possibly other elements).",
+      "Identify iron as the element that is present in every type of steel.",
+      "Eliminate calcium, copper and zinc as they are not essential components of steel."
+    ],
+    "option_explanations": {
+      "A": "Calcium is not a component of steel.",
+      "B": "Copper may be added to some steels but is not always present.",
+      "C": "Iron is the base metal of all steel alloys.",
+      "D": "Zinc is used for galvanising steel but is not a constituent of the alloy itself."
+    },
+    "answer_confidence": 1.0,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": false,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.0,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.3",
+          "subtopic_name": "Alloys and their properties",
+          "score": 2.0,
+          "matched_terms": [
+            "copper",
+            "iron",
+            "steel",
+            "zinc"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.4",
+          "subtopic_name": "Reactivity series",
+          "score": 2.0,
+          "matched_terms": [
+            "calcium",
+            "copper",
+            "iron",
+            "zinc"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.4",
+          "subtopic_name": "Separation and purification",
+          "score": 2.0,
+          "matched_terms": [
+            "calcium",
+            "copper",
+            "iron",
+            "zinc"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.5",
+          "subtopic_name": "Corrosion of metals",
+          "score": 1.5,
+          "matched_terms": [
+            "iron",
+            "steel",
+            "zinc"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.6",
+          "subtopic_name": "Extraction of metals",
+          "score": 1.5,
+          "matched_terms": [
+            "calcium",
+            "iron",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-09",
+      "subtopic_id": "O-CHEM-09.3",
+      "confidence": 0.95,
+      "second_choice_subtopic_id": "O-CHEM-09.2",
+      "second_choice_confidence": 0.4,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-09",
+      "subtopic_id": "O-CHEM-09.1",
+      "confidence": 1.0,
+      "correct_option": "C",
+      "answer_confidence": 1.0
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}

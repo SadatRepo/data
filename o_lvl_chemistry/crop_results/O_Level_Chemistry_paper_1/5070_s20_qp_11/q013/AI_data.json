@@ -1,0 +1,196 @@
+{
+  "question_id": "o_level.chemistry.5070.2020.s.11.q013",
+  "status": "ok",
+  "question_explanation": "Calculate the mass of calcium present in an eggshell, given the egg’s total mass, the shell’s percentage of that mass, and that the shell is calcium carbonate.",
+  "classified_topics": {
+    "topic_id": "O-CHEM-03",
+    "topic_name": "Stoichiometry",
+    "subtopic_id": "O-CHEM-03.2",
+    "subtopic_name": "Relative masses of atoms and molecules",
+    "confidence": 0.96,
+    "alternate_topics": [],
+    "evidence": [
+      "The problem requires calculating the mass of calcium from the mass of CaCO₃ using atomic masses (Ca = 40, C = 12, O = 16).",
+      "No mole or Avogadro concepts are needed; only mass‑percentage derived from relative atomic masses."
+    ]
+  },
+  "difficulty": {
+    "level": "medium",
+    "score": 3,
+    "reasoning": "The candidate must determine the shell mass, compute the mass fraction of calcium in CaCO₃ from atomic masses, and apply it to the shell mass.",
+    "drivers": [
+      "calculation",
+      "multi_step"
+    ]
+  },
+  "priority": {
+    "level": "low",
+    "score": 1,
+    "reasoning": "The question is a straightforward quantitative calculation with no ambiguity or special context.",
+    "recommended_action": "accept"
+  },
+  "learning_metadata": {
+    "skills_tested": [
+      "calculation",
+      "mass percent"
+    ],
+    "cognitive_level": "application",
+    "knowledge_type": "calculation",
+    "common_misconceptions": [
+      "Forgetting to calculate the calcium fraction in CaCO₃",
+      "Confusing mass percent with mole fraction"
+    ],
+    "keywords": [
+      "egg shell",
+      "calcium carbonate",
+      "mass percent",
+      "relative atomic mass",
+      "calcium mass"
+    ]
+  },
+  "answer_explanation": {
+    "correct_option": "C",
+    "correct_option_source": "mark_scheme",
+    "short_reason": "The shell mass is 6 g CaCO₃; calcium makes up 40 % of CaCO₃ by mass, giving 2.4 g Ca.",
+    "solution_steps": [
+      "Total egg mass = 60 g.",
+      "Shell mass = 10 % of 60 g = 6 g (all CaCO₃).",
+      "Molar mass of CaCO₃ ≈ 40 (Ca) + 12 (C) + 3×16 (O) = 100 g mol⁻¹.",
+      "Mass fraction of Ca in CaCO₃ = 40 / 100 = 0.40 (40 %).",
+      "Mass of Ca = 6 g × 0.40 = 2.4 g."
+    ],
+    "option_explanations": {
+      "A": "Too low – corresponds to a calcium fraction of about 4 % of the shell mass.",
+      "B": "Incorrect – would be the result if calcium were 6 % of the shell mass.",
+      "C": "Correct – 40 % of 6 g gives 2.4 g calcium.",
+      "D": "Too high – would require calcium to be 66 % of the shell mass, which is impossible."
+    },
+    "answer_confidence": 0.97,
+    "final_answer_text": "C"
+  },
+  "flags": {
+    "needs_human_review": false,
+    "answer_missing_in_dataset": false,
+    "insufficient_context": false,
+    "uses_figure": false,
+    "uses_table": false,
+    "uses_formal_table": false,
+    "uses_tabular_layout": false,
+    "uses_calculation": true,
+    "ambiguous_question": false,
+    "possible_extraction_error": false
+  },
+  "crop_review": {},
+  "pipeline": {
+    "name": "layered_consensus_v1",
+    "models": {
+      "fast_classifier": "openai/gpt-oss-20b",
+      "reasoning_expert": "openai/gpt-oss-20b",
+      "adjudicator": "openai/gpt-oss-120b",
+      "vision_specialist": null
+    },
+    "candidate_retrieval": {
+      "top_k": 12,
+      "margin": 0.5,
+      "methods": [
+        "syllabus_lexical"
+      ],
+      "top_candidates": [
+        {
+          "topic_id": "O-CHEM-09",
+          "topic_name": "Metals",
+          "subtopic_id": "O-CHEM-09.6",
+          "subtopic_name": "Extraction of metals",
+          "score": 2.0,
+          "matched_terms": [
+            "10",
+            "calcium",
+            "carbonate",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-02",
+          "topic_name": "Atoms, elements and compounds",
+          "subtopic_id": "O-CHEM-02.2",
+          "subtopic_name": "Atomic structure and the Periodic Table",
+          "score": 1.5,
+          "matched_terms": [
+            "mass",
+            "shell",
+            "total"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-07",
+          "topic_name": "Acids, bases and salts",
+          "subtopic_id": "O-CHEM-07.3",
+          "subtopic_name": "Preparation of salts",
+          "score": 1.5,
+          "matched_terms": [
+            "calcium",
+            "carbonate",
+            "present"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-11",
+          "topic_name": "Organic chemistry",
+          "subtopic_id": "O-CHEM-11.8",
+          "subtopic_name": "Polymers",
+          "score": 1.5,
+          "matched_terms": [
+            "10",
+            "made",
+            "not"
+          ]
+        },
+        {
+          "topic_id": "O-CHEM-12",
+          "topic_name": "Experimental techniques and chemical analysis",
+          "subtopic_id": "O-CHEM-12.5",
+          "subtopic_name": "Identification of ions and gases",
+          "score": 1.5,
+          "matched_terms": [
+            "40",
+            "calcium",
+            "not"
+          ]
+        }
+      ],
+      "local_top_candidates": [],
+      "local_margin": 0.0
+    },
+    "vision": null,
+    "fast_classifier": {
+      "source": "hosted_model",
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.3",
+      "confidence": 0.8,
+      "second_choice_subtopic_id": "O-CHEM-03.1",
+      "second_choice_confidence": 0.2,
+      "uncertainty_reason": ""
+    },
+    "reasoning_expert": {
+      "failed": false,
+      "error": null,
+      "topic_id": "O-CHEM-03",
+      "subtopic_id": "O-CHEM-03.2",
+      "confidence": 0.95,
+      "correct_option": "C",
+      "answer_confidence": 0.97
+    },
+    "prior_opinions": [],
+    "adjudicator": {
+      "used": true,
+      "trigger_reasons": [
+        "FAST_EXPERT_SUBTOPIC_DISAGREEMENT"
+      ],
+      "failed": false,
+      "error": null
+    },
+    "audit_issues": []
+  }
+}
